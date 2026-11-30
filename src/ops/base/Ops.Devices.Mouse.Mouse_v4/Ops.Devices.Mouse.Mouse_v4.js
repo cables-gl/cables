@@ -28,6 +28,8 @@ inPassive.onChange =
 inCoords.onChange = updateCoordNormalizing;
 op.onDelete = removeListeners;
 
+op.patch.on("windowChanged", addListeners);
+
 addListeners();
 
 op.on("loadedValueSet", onStart);
@@ -323,8 +325,9 @@ function addListeners()
     {
         if (area.get() == "Canvas Area" && cgl && cgl.canvas)
         {
+            console.log("add listeners");
             areaElement = cgl.canvas.parentElement;
-            listenerElement = document.body;
+            listenerElement = cgl.canvas.ownerDocument.body;
         }
         if (area.get() == "Document") areaElement = listenerElement = document.body;
         if (area.get() == "Parent Element") listenerElement = areaElement = cgl.canvas.parentElement;
@@ -335,7 +338,14 @@ function addListeners()
         op.setUiError("noarea", "could not find area element for mouse", 2);
         return;
     }
+
+    if (!listenerElement)
+    {
+        op.setUiError("nolistener", "could not find listener element for mouse", 2);
+        return;
+    }
     op.setUiError("noarea", null);
+    op.setUiError("nolistener", null);
 
     if (!listenerElement) return;
     let passive = false;
@@ -369,5 +379,3 @@ function addListeners()
     listenerElement.addEventListener("contextmenu", onClickRight, passive);
     listenerElement.addEventListener("click", onmouseclick, passive);
 }
-
-//
