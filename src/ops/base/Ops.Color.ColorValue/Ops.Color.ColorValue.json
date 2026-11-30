@@ -47,9 +47,8 @@
                 "subType": "number"
             },
             {
-                "type": 0,
-                "name": "Hex",
-                "subType": "number"
+                "type": 5,
+                "name": "Hex"
             },
             {
                 "type": 3,

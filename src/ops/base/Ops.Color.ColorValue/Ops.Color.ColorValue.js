@@ -8,7 +8,7 @@ const outR = op.outNumber("outr");
 const outG = op.outNumber("outg");
 const outB = op.outNumber("outb");
 const outA = op.outNumber("outa");
-const outHex = op.outNumber("Hex", "000000");
+const outHex = op.outString("Hex", "000000");
 const arrOut = op.outArray("Array");
 
 r.onChange = g.onChange = b.onChange = a.onChange = exec;
