@@ -13,6 +13,13 @@
             "author": "pandur",
             "date": 1796047729858,
             "url": "https://github.com/cables-gl/cables/issues/8976"
+        },
+        {
+            "message": "check the custom canvas size every frame, so no fallback can reset it while recording",
+            "type": "bugfix",
+            "author": "pandur",
+            "date": 1796048804736,
+            "url": "https://github.com/cables-gl/cables/issues/8975"
         }
     ],
     "authorName": "pandur",
