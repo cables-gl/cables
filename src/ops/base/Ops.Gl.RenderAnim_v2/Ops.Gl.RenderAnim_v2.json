@@ -4,27 +4,8 @@
         {
             "message": "created op",
             "author": "cables",
-            "date": 1573902407264
-        },
-        {
-            "message": "Ops.User.cables.Renderanim2 renamed to Ops.Gl.Renderanim2",
-            "author": "cables",
-            "date": 1573993578343
-        },
-        {
-            "message": "Ops.Gl.Renderanim2 renamed to Ops.Gl.Renderanim_v2",
-            "author": "pandur",
-            "date": 1587361862143
-        },
-        {
-            "message": "Ops.Gl.Renderanim_v2 renamed to Ops.Gl.RenderAnim_v2",
-            "author": "pandur",
-            "date": 1587361904529
-        },
-        {
-            "message": " added lib: jszip.js",
-            "author": "cables",
-            "date": 1607928609198
+            "date": 1573902407264,
+            "type": "new op"
         }
     ],
     "authorName": "pandur",
