@@ -90,12 +90,7 @@
         ]
     },
     "exampleProjectId": "gOCdhL",
-    "dependencies": [
-        {
-            "src": "./perlin.js",
-            "type": "commonjs"
-        }
-    ],
+    "dependencies": [],
     "credits": [
         {
             "title": "Perlin Noise Library",

@@ -93,8 +93,8 @@
     "isReleased": true,
     "dependencies": [
         {
-            "src": "b1a19b32-4ccd-4bce-a37d-e386e53dfc1c",
-            "type": "op"
+            "src": "./perlin.js",
+            "type": "commonjs"
         }
     ],
     "credits": [

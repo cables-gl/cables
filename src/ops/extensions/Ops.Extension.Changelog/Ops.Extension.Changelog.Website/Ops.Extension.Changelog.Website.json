@@ -253,6 +253,36 @@
             "type": "improvement",
             "author": "pandur",
             "date": 1794905552696
+        },
+        {
+            "message": "Featured patches updated on homepage",
+            "type": "improvement",
+            "author": "pandur",
+            "date": 1794993300210
+        },
+        {
+            "message": "Rework team page header / read-only members are now subsribers/ team \"join\" is now called \"subscribe\"",
+            "type": "improvement",
+            "author": "pandur",
+            "date": 1795003115672
+        },
+        {
+            "message": "Docs: how to work with subpatchops https://dev.cables.gl/docs/5_writing_ops/patchingops/subpatchops",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1795694771527
+        },
+        {
+            "message": "Docs: How to navigate with keyboard: https://dev.cables.gl/docs/0_howtouse/keysnav/keynav",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1795694818023
+        },
+        {
+            "message": "Docs: Loops and stacking ops: https://dev.cables.gl/docs/2_intermediate/loops_and_stacking/loops_and_stacking",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1795694837923
         }
     ],
     "isReleased": true,
