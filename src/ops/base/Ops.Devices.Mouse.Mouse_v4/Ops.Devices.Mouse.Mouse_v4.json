@@ -60,6 +60,13 @@
             "type": "improvement",
             "author": "pandur",
             "date": 1757575734861
+        },
+        {
+            "message": "continue working in popout canvas in editor",
+            "type": "bugfix",
+            "author": "pandur",
+            "date": 1796056019780,
+            "url": "https://github.com/cables-gl/cables/issues/8038"
         }
     ],
     "layout": {
