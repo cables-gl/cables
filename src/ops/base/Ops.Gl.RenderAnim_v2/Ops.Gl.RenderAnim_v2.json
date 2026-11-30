@@ -6,6 +6,13 @@
             "author": "cables",
             "date": 1573902407264,
             "type": "new op"
+        },
+        {
+            "message": "Added stop button",
+            "type": "improvement",
+            "author": "pandur",
+            "date": 1796047729858,
+            "url": "https://github.com/cables-gl/cables/issues/8976"
         }
     ],
     "authorName": "pandur",
@@ -93,6 +100,10 @@
             {
                 "type": 1,
                 "name": "Start"
+            },
+            {
+                "type": 1,
+                "name": "Stop"
             }
         ],
         "portsOut": [
