@@ -644,6 +644,55 @@
             "type": "improvement",
             "author": "stephan",
             "date": 1794910029594
+        },
+        {
+            "message": "Added allow property for local network access in iframe",
+            "type": "improvement",
+            "author": "pandur",
+            "date": 1795076907017
+        },
+        {
+            "message": "Patch profiler fixed proportional bar display / remove heatmap when closing the tab / fix pausing ",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1795084426052
+        },
+        {
+            "message": "Added check and errorpage for missing ops before editor is loaded",
+            "type": "feature",
+            "author": "stephan",
+            "date": 1795171038972
+        },
+        {
+            "message": "Added WebHID api to iframe options",
+            "type": "feature",
+            "author": "stephan",
+            "date": 1795173114975
+        },
+        {
+            "message": "Added export option to export patches for \"headless\" mode",
+            "type": "feature",
+            "author": "stephan",
+            "date": 1795422125060,
+            "url": "https://cables.gl/docs/4_export_embed/dev_embed/export_headless/export_headless"
+        },
+        {
+            "message": "Subpatch op port are sortable by drag and drop ",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1795622434664
+        },
+        {
+            "message": "Subpatch op formular is more complete and shows more useful display attributes and properties",
+            "type": "improvement",
+            "author": "pandur",
+            "date": 1795622467354
+        },
+        {
+            "message": "Fixed problems with subpatch ops not creating/linking cables ",
+            "type": "bugfix",
+            "author": "pandur",
+            "date": 1795692527599
         }
     ],
     "isReleased": true,
