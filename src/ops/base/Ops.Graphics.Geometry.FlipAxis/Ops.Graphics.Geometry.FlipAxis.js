@@ -18,7 +18,7 @@ function update()
 {
     const oldGeom = geometry.get();
 
-    if (!oldGeom)
+    if (!oldGeom || !oldGeom.copy)
     {
         outGeom.set(null);
         return;
