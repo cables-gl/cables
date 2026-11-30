@@ -325,7 +325,6 @@ function addListeners()
     {
         if (area.get() == "Canvas Area" && cgl && cgl.canvas)
         {
-            console.log("add listeners");
             areaElement = cgl.canvas.parentElement;
             listenerElement = cgl.canvas.ownerDocument.body;
         }
