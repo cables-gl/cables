@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1795510831029
-        },
-        {
-            "message": "Local.Gl.VideoRecorder renamed to Ops.Gl.Dev.VideoRecorder",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1795616135962
         }
     ],
     "dependencies": [
@@ -116,5 +110,10 @@
                 "name": "Finished"
             }
         ]
+    },
+    "isReleased": false,
+    "exampleProjectId": "gO161C",
+    "docs": {
+        "ports": []
     }
 }
