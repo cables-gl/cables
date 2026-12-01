@@ -603,7 +603,8 @@ function printInfo()
                 html += "<tr>";
                 html += "  <td> Anim " + i + ": " + gltf.json.animations[i].name + "</td>";
 
-                html += "  <td>" + gltf.nodes[gltf.json.animations[i].channels[j].target.node].name + "</td>";
+                const node = gltf.nodes[gltf.json.animations[i].channels[j].target.node];
+                html += "  <td>" + (node ? node.name : "-") + "</td>";
                 html += "  <td>";
                 html += gltf.json.animations[i].channels[j].target.path + " ";
                 html += "  </td>";
