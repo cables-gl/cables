@@ -364,6 +364,7 @@ function updateDiffuseTexture()
         shader.removeDefine("HAS_TEXTURE_DIFFUSE");
         diffuseTextureUniform = null;
     }
+    shader.materialPropUniforms.diffuseTexture = diffuseTextureUniform;
 }
 
 function updateSpecularTexture()
