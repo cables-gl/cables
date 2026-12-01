@@ -130,6 +130,7 @@ textureDiffuse.onChange = function ()
         shader.removeUniform("texDiffuse");
         textureDiffuseUniform = null;
     }
+    shader.materialPropUniforms.diffuseTexture = textureDiffuseUniform;
 };
 
 textureNormal.onChange = function ()
