@@ -1,0 +1,72 @@
+{
+    "id": "778ba4a2-0106-405e-9788-2e1cb9db3016",
+    "created": 1788013338800,
+    "license": "MIT",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "message": "op created",
+            "type": "new op",
+            "author": "pandur",
+            "date": 1788013338801
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.HSV2RGB renamed to Ops.Extension.ShaderGraph.Glsl.Process.HSV2RGB",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796209003661
+        }
+    ],
+    "layout": {
+        "portsIn": [
+            {
+                "type": 2,
+                "name": "hue",
+                "objType": "sg_float"
+            },
+            {
+                "type": 2,
+                "name": "saturation",
+                "objType": "sg_float"
+            },
+            {
+                "type": 2,
+                "name": "value",
+                "objType": "sg_float"
+            }
+        ],
+        "portsOut": [
+            {
+                "type": 2,
+                "name": "result",
+                "objType": "sg_vec4"
+            }
+        ]
+    },
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "summary": "Convert HSV colour to RGB",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "color space",
+        "convert",
+        "hue saturation value",
+        "hsb",
+        "hsl"
+    ],
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "isReleased": false,
+    "exampleProjectId": "tiiLuA",
+    "docs": {
+        "ports": []
+    }
+}
