@@ -9,6 +9,18 @@
             "type": "new op",
             "author": "pandur",
             "date": 1786691304688
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Uv renamed to Ops.Extension.ShaderGraph.Glsl.Input.Uv",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796205258649
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Input.Uv renamed to Ops.Extension.ShaderGraph.Glsl.Input.Attrib.Uv",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796205305992
         }
     ],
     "layout": {
