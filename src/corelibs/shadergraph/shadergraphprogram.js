@@ -111,6 +111,7 @@ export class ShaderGraphProgram extends Events
 
         // this._headFuncSrc += "// addfunc " + node.name + "::" + node.srcUni + "\n";
 
+        if (!node) return;
         if (node.srcUni && this._opIdsHeadUniSrc[op.id] != node.srcUni)
         {
             this._headFuncSrc += (node.srcUni || "") + "\n";
@@ -146,6 +147,7 @@ export class ShaderGraphProgram extends Events
 
         this.execNode(otherPort.op);
 
+        if (!otherNode) return;
         if (otherNode.type == "bindstruct")
         {
             paramStr += otherPort.op.tempData.shaderNode.name + "." + otherPort.name;
@@ -208,6 +210,7 @@ export class ShaderGraphProgram extends Events
         /** @type {ShaderNode} */
         const node = op.tempData.shaderNode;
 
+        if (!node) return;
         if (node.srcInline) this._codeLines.push(node.srcInline);
 
         this.addOpShaderFuncCode(op);
