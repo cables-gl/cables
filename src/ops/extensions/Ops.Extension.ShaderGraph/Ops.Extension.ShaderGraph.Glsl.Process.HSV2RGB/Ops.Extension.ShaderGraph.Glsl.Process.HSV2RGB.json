@@ -9,6 +9,12 @@
             "type": "new op",
             "author": "pandur",
             "date": 1788013338801
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.HSV2RGB renamed to Ops.Extension.ShaderGraph.Glsl.Process.HSV2RGB",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796209003661
         }
     ],
     "layout": {
