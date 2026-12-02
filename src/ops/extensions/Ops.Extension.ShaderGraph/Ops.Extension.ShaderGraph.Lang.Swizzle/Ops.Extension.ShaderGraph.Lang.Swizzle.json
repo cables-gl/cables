@@ -78,7 +78,7 @@
             {
                 "type": 2,
                 "name": "Result Vec",
-                "objType": "sg_vec3"
+                "objType": "sg_float"
             }
         ]
     },
