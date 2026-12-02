@@ -1,19 +1,29 @@
 {
-    "id": "5b4dfc15-21c3-4474-8352-7320aab218f3",
-    "created": 1789039621303,
+    "id": "db059aa7-c47c-461b-8a38-94e56866f726",
+    "created": 1796204533948,
     "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dRect",
+            "message": "created op",
             "type": "new op",
             "author": "pandur",
-            "date": 1789039621303,
-            "cloneOf": "38765d09-75d3-424a-9179-bb2c276499d2"
+            "date": 1796204533948
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Checkerboard renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.Checkerboard",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796204859646
         }
     ],
     "layout": {
         "portsIn": [
+            {
+                "type": 0,
+                "name": "Square",
+                "subType": "boolean"
+            },
             {
                 "type": 2,
                 "name": "uv",
@@ -21,8 +31,13 @@
             },
             {
                 "type": 2,
-                "name": "siz",
-                "objType": "sg_vec2"
+                "name": "num",
+                "objType": "sg_float"
+            },
+            {
+                "type": 2,
+                "name": "num y",
+                "objType": "sg_float"
             }
         ],
         "portsOut": [
@@ -36,17 +51,16 @@
     "coreLibs": [
         "shadergraph"
     ],
-    "summary": "2D rectangle shape",
+    "summary": "2D checkerboard pattern",
     "tags": [
         "shader graph",
         "node",
         "glsl",
         "visual shader",
-        "rectangle",
-        "square",
-        "box",
-        "quad",
-        "sdf",
+        "checker",
+        "chess",
+        "grid",
+        "pattern",
         "2d shape"
     ],
     "dependencies": [
@@ -56,7 +70,6 @@
         }
     ],
     "isReleased": false,
-    "exampleProjectId": "DY5LuA",
     "docs": {
         "ports": []
     }

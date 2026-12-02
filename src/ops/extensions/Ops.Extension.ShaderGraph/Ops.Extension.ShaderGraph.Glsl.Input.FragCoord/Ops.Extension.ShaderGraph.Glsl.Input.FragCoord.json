@@ -9,6 +9,12 @@
             "type": "new op",
             "author": "pandur",
             "date": 1786533293986
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.FragCoord renamed to Ops.Extension.ShaderGraph.Glsl.Input.FragCoord",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796205249144
         }
     ],
     "layout": {

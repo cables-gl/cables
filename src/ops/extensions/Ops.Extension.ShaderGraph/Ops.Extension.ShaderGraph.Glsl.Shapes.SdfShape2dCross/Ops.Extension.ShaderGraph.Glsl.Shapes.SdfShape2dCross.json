@@ -10,6 +10,12 @@
             "author": "pandur",
             "date": 1789040543349,
             "cloneOf": "0c188b97-fc47-4182-b764-c50034807d69"
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Shape2dCross renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dCross",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796204933784
         }
     ],
     "layout": {

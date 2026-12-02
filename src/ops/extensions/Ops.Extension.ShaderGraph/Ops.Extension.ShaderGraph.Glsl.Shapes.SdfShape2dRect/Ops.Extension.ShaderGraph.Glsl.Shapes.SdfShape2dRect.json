@@ -1,15 +1,21 @@
 {
-    "id": "7682400e-37b9-4686-abfe-541efded151a",
-    "created": 1789040118914,
+    "id": "5b4dfc15-21c3-4474-8352-7320aab218f3",
+    "created": 1789039621303,
     "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dRectRound",
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dRect",
             "type": "new op",
             "author": "pandur",
-            "date": 1789040118915,
-            "cloneOf": "0c44192d-bb51-4b58-a6f3-5da3b76c8c02"
+            "date": 1789039621303,
+            "cloneOf": "38765d09-75d3-424a-9179-bb2c276499d2"
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Shape2dRect renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dRect",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796204896046
         }
     ],
     "layout": {
@@ -23,11 +29,6 @@
                 "type": 2,
                 "name": "siz",
                 "objType": "sg_vec2"
-            },
-            {
-                "type": 2,
-                "name": "round",
-                "objType": "sg_float"
             }
         ],
         "portsOut": [
@@ -41,15 +42,16 @@
     "coreLibs": [
         "shadergraph"
     ],
-    "summary": "2D rounded rectangle shape",
+    "summary": "2D rectangle shape",
     "tags": [
         "shader graph",
         "node",
         "glsl",
         "visual shader",
-        "rounded rectangle",
-        "rounded corners",
-        "pill",
+        "rectangle",
+        "square",
+        "box",
+        "quad",
         "sdf",
         "2d shape"
     ],

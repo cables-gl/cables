@@ -15,6 +15,12 @@
             "type": "rename",
             "author": "pandur",
             "date": 1794241690355
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Normal renamed to Ops.Extension.ShaderGraph.Glsl.Input.Attribs.Normal",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796205232635
         }
     ],
     "layout": {

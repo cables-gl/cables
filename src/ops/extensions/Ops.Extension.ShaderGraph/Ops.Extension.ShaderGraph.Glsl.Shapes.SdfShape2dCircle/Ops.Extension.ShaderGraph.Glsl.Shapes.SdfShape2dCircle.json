@@ -10,6 +10,12 @@
             "author": "pandur",
             "date": 1789039106427,
             "cloneOf": "4390330b-5c22-4377-83f3-7291ce256c3a"
+        },
+        {
+            "message": "Extension.ShaderGraph.Glsl.Shape2dCircle renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dCircle",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796204906626
         }
     ],
     "layout": {
