@@ -38,7 +38,7 @@ inExec.onTriggered = () =>
         reInit = false;
 
         let srcFrag = (inModuleFragment.get()?.src) || CGL.Shader.getDefaultFragmentShader();
-        let srcVert = (inModuleVertex.get()?.src) || CGL.Shader.getDefaultVertexShader();
+        let srcVert = (inModuleVertex.get()?.src) || attachments.default_vert;
 
         shader.setSource(srcVert, srcFrag, false);
 
