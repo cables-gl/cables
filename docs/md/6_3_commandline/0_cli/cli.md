@@ -13,3 +13,8 @@ A simple example of an [HTML Export](../../4_export_embed/dev_embed/export_zip/e
 
 Use `--help` to get more information or check the [documentation](https://github.com/cables-gl/cables-cli)
 in the repository.
+
+## Prerequisites
+
+- Any current version of node/npm
+- A patch that does not use browser features like WebGL or WebGPU
