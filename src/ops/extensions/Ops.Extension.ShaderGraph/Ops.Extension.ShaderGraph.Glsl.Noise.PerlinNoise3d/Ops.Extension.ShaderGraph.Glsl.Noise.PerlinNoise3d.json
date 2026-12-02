@@ -1,0 +1,51 @@
+{
+    "id": "1120acf4-d891-4e27-a25f-83771c6fbcf4",
+    "created": 1796208027598,
+    "license": "MIT",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "message": "op created",
+            "type": "new op",
+            "author": "pandur",
+            "date": 1796208027609
+        },
+        {
+            "message": "Local.PerlinNoise3d renamed to Ops.Extension.ShaderGraph.Glsl.Noise.PerlinNoise3d",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796209056982
+        }
+    ],
+    "layout": {
+        "portsIn": [
+            {
+                "type": 2,
+                "name": "position",
+                "objType": "sg_vec3"
+            },
+            {
+                "type": 2,
+                "name": "scale",
+                "objType": "sg_float"
+            },
+            {
+                "type": 2,
+                "name": "min",
+                "objType": "sg_float"
+            },
+            {
+                "type": 2,
+                "name": "max",
+                "objType": "sg_float"
+            }
+        ],
+        "portsOut": [
+            {
+                "type": 2,
+                "name": "result",
+                "objType": "sg_float"
+            }
+        ]
+    }
+}
