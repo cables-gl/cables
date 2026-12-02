@@ -57,7 +57,7 @@ function compile()
     str = str.replaceAll("{{HEADER}}", sgp.srcHeader);
 
     outCode.set(str);
-    outModule.setRef({ "src": str });
+    outModule.setRef({ "src": str, "updateShaderModule": op.updateShaderModule });
     needsUpdate = false;
 
     op.patch.removeOnAnimFrame(op);

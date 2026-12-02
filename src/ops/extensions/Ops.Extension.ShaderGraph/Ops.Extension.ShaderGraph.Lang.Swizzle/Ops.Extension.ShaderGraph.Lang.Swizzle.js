@@ -16,10 +16,8 @@ in1.onChange =
     inp.onChange = () =>
     {
 
-        if (inp.isLinked())
+        if (CABLES.ShaderGraphProgram.getSourcePort(inp))
         {
-            const inType = inp.links[0].getOtherPort(inp).op.tempData.shaderNode.results[0].type;
-
             op.tempData.shaderNode.results[0].type = resultType.get();
             op.tempData.shaderNode.srcSwizzle = ".";
             op.tempData.shaderNode.srcSwizzle += in1.get();

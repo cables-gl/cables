@@ -21,8 +21,8 @@ inModuleFragment.onChange =
 
 function updateModules()
 {
-    if (inModuleFragment.isLinked()) inModuleFragment.links[0].getOtherPort(inModuleFragment).op.updateShaderModule(shader);
-    if (inModuleVertex.isLinked()) inModuleVertex.links[0].getOtherPort(inModuleVertex).op.updateShaderModule(shader);
+    inModuleFragment.get()?.updateShaderModule?.(shader);
+    inModuleVertex.get()?.updateShaderModule?.(shader);
 }
 
 inExec.onTriggered = () =>
