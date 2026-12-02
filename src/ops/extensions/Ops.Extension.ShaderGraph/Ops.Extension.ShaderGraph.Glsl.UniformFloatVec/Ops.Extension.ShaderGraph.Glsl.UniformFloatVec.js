@@ -8,7 +8,7 @@ const
 
 const outValue = op.outObject("value");
 
-let uni = null;
+const unis = new Map();
 let uniformBuffer;
 const uniformArray = new Float32Array([0, 0, 0, 0]);
 const defaultName = "uF" + CABLES.simpleId();
@@ -27,7 +27,7 @@ inName.onChange =
     {
         updateUi();
 
-        uni = null;
+        unis.clear();
         updateShaderNode();
     };
 
@@ -59,16 +59,17 @@ function update(shader, bindings)
 {
     const name = inName.get() || defaultName;
     // const mgpu = op.patch.frameStore.mgpu;
-    if (!uni && shader)
+    if (shader && !unis.has(shader))
     {
         let uniType = "f";
         if (inType.get() == "vec4") uniType = "4f";
         if (inType.get() == "vec3") uniType = "3f";
         if (inType.get() == "vec2") uniType = "2f";
-        if (uniType == "f") uni = new CGL.Uniform(shader, uniType, name, inX); // why needed, bug in cgl_uniform
-        else uni = new CGL.Uniform(shader, uniType, name, inX, inY, inZ, inW);
+        if (uniType == "f") unis.set(shader, new CGL.Uniform(shader, uniType, name, inX)); // why needed, bug in cgl_uniform
+        else unis.set(shader, new CGL.Uniform(shader, uniType, name, inX, inY, inZ, inW));
 
-        op.tempData.shaderNode.setResultType(inType.get());
+        // updating the graph recompiles all modules using it, only needed once
+        if (unis.size == 1) op.tempData.shaderNode.setResultType(inType.get());
     }
 
 }

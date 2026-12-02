@@ -4,7 +4,7 @@ const
     inName = op.inString("Name", ""),
     outValue = op.outObject("value");
 
-let uni = null;
+const unis = new Map();
 let uniformBuffer;
 let needInit = true;
 const defaultName = "uMat" + CABLES.simpleId();
@@ -17,7 +17,7 @@ updateUi();
 /* minimalcore:end */
 inMat.onChange = () =>
 {
-    if (uni) uni.setValue(inMat.get());
+    for (const uni of unis.values()) uni.setValue(inMat.get());
 };
 
 inType.onChange =
@@ -26,7 +26,7 @@ inType.onChange =
     {
         updateUi();
 
-        uni = null;
+        unis.clear();
     };
 
 function updateUi()
@@ -43,22 +43,24 @@ function update(shader, bindings)
 {
     const name = inName.get() || defaultName;
 
-    if (!uni)
+    if (!unis.size)
     {
         op.tempData.shaderNode.srcUni = "uniform " + "vec4[99]" + " " + name + ";";
         op.tempData.shaderNode.name = op.tempData.shaderNode.resultVarName = inName.get() || defaultName;
         op.tempData.shaderNode.results[0].type = "array";
     }
 
-    if (!uni && shader)
+    if (shader && !unis.has(shader))
     {
         let t = "f[]";
         if (inType.get() == "vec2") t = "2f[]";
         if (inType.get() == "vec3") t = "3f[]";
         if (inType.get() == "vec4") t = "4f[]";
-        uni = new CGL.Uniform(shader, t, name);
+        const uni = new CGL.Uniform(shader, t, name);
+        unis.set(shader, uni);
         uni.setValue(inMat.get());
-        op.tempData.shaderNode.updateGraph();
+        // updating the graph recompiles all modules using it, only needed once
+        if (unis.size == 1) op.tempData.shaderNode.updateGraph();
     }
 
 }

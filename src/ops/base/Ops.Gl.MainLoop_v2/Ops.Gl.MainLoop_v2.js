@@ -105,6 +105,7 @@ function setPixelDensity()
 
 function render(time, frame, delta)
 {
+
     if (frame === lastFrame)
     {
         if (duplicate < 10) console.warn("duplicate frame?!");
@@ -153,6 +154,7 @@ function render(time, frame, delta)
 
     cgl.gl.clear(cgl.gl.COLOR_BUFFER_BIT | cgl.gl.DEPTH_BUFFER_BIT);
 
+    op.patch.emitEvent("preRenderFrame");
     trigger.trigger();
 
     if (cgl.lastMesh) cgl.lastMesh.unBind();
