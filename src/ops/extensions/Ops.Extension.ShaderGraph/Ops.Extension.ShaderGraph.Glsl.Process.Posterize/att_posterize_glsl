@@ -1,0 +1,8 @@
+vec4 posterize(vec4 color, float levels)
+{
+    vec3 amountPerLevel = vec3(1.0 / levels);
+    vec3 numOfLevels = floor(color.rgb / amountPerLevel);
+    vec3 col = numOfLevels * (vec3(1.0) / (vec3(levels) - vec3(1.0)));
+
+    return vec4(col, color.a);
+}
