@@ -1,0 +1,117 @@
+{
+    "authorName": "pandur",
+    "id": "306c9e80-7414-41ad-b6ce-e1c7855df3b7",
+    "created": 1796315888788,
+    "layout": {
+        "portsIn": [
+            {
+                "type": 1,
+                "name": "render"
+            },
+            {
+                "type": 2,
+                "name": "Atlas",
+                "objType": "texture"
+            },
+            {
+                "type": 0,
+                "name": "Blend Mode index",
+                "group": "Blending",
+                "subType": "integer"
+            },
+            {
+                "type": 0,
+                "name": "Amount",
+                "group": "Blending",
+                "subType": "number"
+            },
+            {
+                "type": 0,
+                "name": "Parts",
+                "group": "Grid",
+                "subType": "number"
+            },
+            {
+                "type": 0,
+                "name": "Columns",
+                "group": "Grid",
+                "subType": "number"
+            },
+            {
+                "type": 0,
+                "name": "Invert",
+                "group": "Grid",
+                "subType": "boolean"
+            },
+            {
+                "type": 0,
+                "name": "Flip Atlas Y",
+                "group": "Grid",
+                "subType": "boolean"
+            },
+            {
+                "type": 0,
+                "name": "Atlas Inset",
+                "group": "Grid",
+                "subType": "number"
+            },
+            {
+                "type": 0,
+                "name": "Crossfade",
+                "group": "Grid",
+                "subType": "boolean"
+            }
+        ],
+        "portsOut": [
+            {
+                "type": 1,
+                "name": "trigger"
+            }
+        ]
+    },
+    "changelog": [
+        {
+            "message": "Ops.User.pandur.PatternLookup renamed to Ops.Gl.TextureEffects.PatternLookup",
+            "author": "pandur",
+            "date": 1566733308555
+        },
+        {
+            "message": "created as a new version of Ops.Gl.ImageCompose.PatternLookup",
+            "type": "new op",
+            "author": "pandur",
+            "date": 1796315888788
+        }
+    ],
+    "summary": "map a pattern to value levels of your texture",
+    "tags": [
+        "pattern",
+        "levels",
+        "halftone",
+        "hatching",
+        "threshold",
+        "map",
+        "tone"
+    ],
+    "issues": "",
+    "youtubeids": [],
+    "docs": {
+        "ports": [
+            {
+                "name": "render",
+            },
+            {
+                "name": "Multiplier",
+            },
+            {
+                "name": "Width",
+            },
+            {
+                "name": "Height",
+            }
+        ]
+    },
+    "coreLibs": [
+        "cgl"
+    ],
+    "license": "MIT"
+}
