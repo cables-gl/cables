@@ -52,5 +52,13 @@
         "cgl"
     ],
     "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "changelog": [
+        {
+            "message": "Gl.Matrix.MatrixTranslation renamed to Ops.Gl.Matrix.GetMatrixTranslation",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796203468659
+        }
+    ]
 }
