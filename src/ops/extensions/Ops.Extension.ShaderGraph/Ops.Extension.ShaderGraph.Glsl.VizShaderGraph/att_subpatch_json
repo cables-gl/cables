@@ -1,0 +1,510 @@
+{
+  "ops": [
+    {
+      "opId": "f66c03d1-0a14-458d-bb6f-78b95b49a46a",
+      "id": "fd1qln3on",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4247.41229971625,
+          "y": -1503.5736009859843
+        },
+        "subPatch": "hs4t32vvi",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Next",
+          "links": [
+            {
+              "portIn": "exe",
+              "portOut": "Next",
+              "objIn": "bm9r7xu8q",
+              "objOut": "fd1qln3on"
+            }
+          ]
+        },
+        {
+          "name": "Code Vertex",
+          "value": "#version 300 es\n// \n// vertex shader customshader\n// \nprecision highp float;\nprecision highp sampler2D;\n\n#define WEBGL2\n#define texture2D texture\n#define UNI uniform\n#define IN in\n#define OUT out\n\n// active mods: --------------- \n\n// cgl generated\n\n// -- \n\nIN vec3 vPosition;\nIN vec2 attrTexCoord;\nIN vec3 attrVertNormal;\nIN vec3 attrTangent,attrBiTangent;\n\nIN float attrVertIndex;\n\nOUT vec2 texCoord;\nOUT vec3 norm;\nOUT vec3 positionModel;\nOUT vec3 positionWorld;\nUNI mat4 projMatrix;\nUNI mat4 viewMatrix;\nUNI mat4 modelMatrix;\n\nvoid main()\n{\n    texCoord=attrTexCoord;\n    norm=attrVertNormal;\n    vec4 pos=vec4(vPosition,  1.0);\n    vec3 tangent=attrTangent;\n    vec3 bitangent=attrBiTangent;\n    mat4 mMatrix=modelMatrix;\n    gl_PointSize=10.0;\n\n    \n\n    positionModel=pos.xyz;\n    positionWorld=(mMatrix*pos).xyz;\n\n    mat4 modelViewMatrix=viewMatrix*mMatrix;\n    \n\n    gl_Position = projMatrix * modelViewMatrix * pos;\n}\n"
+        },
+        {
+          "name": "Code Fragment",
+          "links": [
+            {
+              "portIn": "String",
+              "portOut": "Code Fragment",
+              "objIn": "4k9u3ptxf",
+              "objOut": "fd1qln3on"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94",
+      "id": "iyk1z816l",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4206.42963791517,
+          "y": -1568.4420670381262
+        },
+        "subPatch": "hs4t32vvi",
+        "extendTitle": "FRAGMENT",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Graph",
+          "multiPortNum": 2,
+          "multiPortManual": true
+        },
+        {
+          "name": "Stage index",
+          "value": 1
+        },
+        {
+          "name": "Stage",
+          "value": "FRAGMENT"
+        },
+        {
+          "name": "Code",
+          "value": "IN vec2 texCoord;\n\n{{HEADER}}\n{{MODULES_HEAD}}\n\nvoid main()\n{\n{{MAIN}}\noutColor = color;\n}"
+        },
+        {
+          "name": "Code Prepend",
+          "value": ""
+        },
+        {
+          "name": "Graph_1",
+          "value": 0,
+          "title": "add port"
+        },
+        {
+          "name": "Debug comments",
+          "value": 0
+        },
+        {
+          "name": "Set Type Title",
+          "value": 0
+        },
+        {
+          "name": "Show id",
+          "value": 0
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Module",
+          "links": [
+            {
+              "portIn": "Fragment",
+              "portOut": "Module",
+              "objIn": "fd1qln3on",
+              "objOut": "iyk1z816l"
+            }
+          ]
+        },
+        {
+          "name": "Final Code",
+          "value": "IN vec2 texCoord;\n\n\n{{MODULES_HEAD}}\n\nvoid main()\n{\n    vec2 rUv_11=texCoord.xy;\n\n    vec4 color=vec4(rUv_11, 0., 1.);\n\noutColor = color;\n}"
+        },
+        {
+          "name": "Count Compiles",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "c3be01a8-adca-4c03-b5a1-576a519e1f90",
+      "id": "uaiqnanuc",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4182.42963791517,
+          "y": -1624.8155434316013
+        },
+        "subPatch": "hs4t32vvi",
+        "extendTitle": "color ",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "color",
+          "attribs": {
+            "sg": "0."
+          }
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "result",
+          "links": [
+            {
+              "portIn": "Graph_0",
+              "portOut": "result",
+              "objIn": "iyk1z816l",
+              "objOut": "uaiqnanuc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "41eec5c7-c480-477a-be81-04c3efac8357",
+      "id": "0wcbkox5m",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4247.41229971625,
+          "y": -1747.9901186805812
+        },
+        "subPatch": "hs4t32vvi",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Size index",
+          "value": 1
+        },
+        {
+          "name": "Size",
+          "value": "Manual"
+        },
+        {
+          "name": "texture width",
+          "value": 512
+        },
+        {
+          "name": "texture height",
+          "value": 512
+        },
+        {
+          "name": "Auto Aspect",
+          "value": 1
+        },
+        {
+          "name": "filter index",
+          "value": 1
+        },
+        {
+          "name": "filter",
+          "value": "linear"
+        },
+        {
+          "name": "Wrap index",
+          "value": 1
+        },
+        {
+          "name": "Wrap",
+          "value": "Repeat"
+        },
+        {
+          "name": "MSAA index",
+          "value": 0
+        },
+        {
+          "name": "MSAA",
+          "value": "none"
+        },
+        {
+          "name": "Pixel Format index",
+          "value": 9
+        },
+        {
+          "name": "Pixel Format",
+          "value": "RGBA 16bit float"
+        },
+        {
+          "name": "Depth",
+          "value": 1
+        },
+        {
+          "name": "Clear",
+          "value": 1
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "trigger",
+          "links": [
+            {
+              "portIn": "Render",
+              "portOut": "trigger",
+              "objIn": "fd1qln3on",
+              "objOut": "0wcbkox5m"
+            }
+          ]
+        },
+        {
+          "name": "texture",
+          "links": [
+            {
+              "portIn": "innerIn_b0da9phl4",
+              "portOut": "texture",
+              "objIn": "o7b1t808b",
+              "objOut": "0wcbkox5m"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "cc8c3ede-7103-410b-849f-a645793cab39",
+      "id": "y8rctc45w",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4247.41229971625,
+          "y": -1311.072141125398
+        },
+        "subPatch": "hs4t32vvi",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "render",
+          "title": "Trigger"
+        },
+        {
+          "name": "Render Mesh",
+          "value": 1,
+          "title": "Render"
+        },
+        {
+          "name": "width",
+          "value": 2.2
+        },
+        {
+          "name": "height",
+          "value": 2.2
+        },
+        {
+          "name": "pivot x index",
+          "value": 1
+        },
+        {
+          "name": "pivot x",
+          "value": "center"
+        },
+        {
+          "name": "pivot y index",
+          "value": 1
+        },
+        {
+          "name": "pivot y",
+          "value": "center"
+        },
+        {
+          "name": "axis index",
+          "value": 0
+        },
+        {
+          "name": "axis",
+          "value": "xy"
+        },
+        {
+          "name": "Flip TexCoord X",
+          "value": 0
+        },
+        {
+          "name": "Flip TexCoord Y",
+          "value": 1
+        },
+        {
+          "name": "num columns",
+          "value": 1
+        },
+        {
+          "name": "num rows",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "opId": "1bf7c63e-e2c2-42e2-abb3-42235e7e24f0",
+      "id": "bm9r7xu8q",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4247.41229971625,
+          "y": -1427.4796251592468
+        },
+        "subPatch": "hs4t32vvi",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Reset Model Transform",
+          "value": 1
+        },
+        {
+          "name": "Reset View Transform",
+          "value": 1
+        },
+        {
+          "name": "Default View",
+          "value": 1
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "trigger",
+          "links": [
+            {
+              "portIn": "render",
+              "portOut": "trigger",
+              "objIn": "y8rctc45w",
+              "objOut": "bm9r7xu8q"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "ab1e0bd4-20c8-46eb-8f88-ba57b4ad2fa2",
+      "id": "vugi42apk",
+      "attribs": {},
+      "uiAttribs": {
+        "translate": {
+          "x": -4161.448414891587,
+          "y": -1996.8391301711383
+        },
+        "subPatch": "hs4t32vvi",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Next",
+          "links": [
+            {
+              "portIn": "render",
+              "portOut": "Next",
+              "objIn": "0wcbkox5m",
+              "objOut": "vugi42apk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "c4e4e933-136e-479e-8de8-0b35b75d9217",
+      "id": "1sjpdxkoc",
+      "attribs": {},
+      "uiAttribs": {
+        "subPatch": "hs4t32vvi",
+        "translate": {
+          "x": -3972.304093127421,
+          "y": -1931.152967468289
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "innerOut_pjt7yb40l",
+          "title": "color",
+          "links": [
+            {
+              "portIn": "color",
+              "portOut": "innerOut_pjt7yb40l",
+              "objIn": "uaiqnanuc",
+              "objOut": "1sjpdxkoc"
+            }
+          ]
+        },
+        {
+          "name": "innerOut_7gyv1w57r",
+          "value": 0,
+          "title": "Number Input"
+        }
+      ]
+    },
+    {
+      "opId": "02d45073-7936-4830-81ad-59a162febf1f",
+      "id": "o7b1t808b",
+      "attribs": {},
+      "uiAttribs": {
+        "subPatch": "hs4t32vvi",
+        "translate": {
+          "x": -3824.9980375666605,
+          "y": -1658.3737986716953
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "innerIn_b0da9phl4",
+          "title": "texture"
+        }
+      ]
+    },
+    {
+      "opId": "b4c93fde-85c6-4c7e-9962-a6463a84838b",
+      "id": "4k9u3ptxf",
+      "attribs": {},
+      "uiAttribs": {
+        "height": 200,
+        "width": 400,
+        "resizable": true,
+        "vizLayerMaxZoom": 3500,
+        "subPatch": "hs4t32vvi",
+        "translate": {
+          "x": -3744,
+          "y": -1240
+        },
+        "comment": " ",
+        "extendTitle": "Code Fragment",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "ZoomText",
+          "value": 0
+        },
+        {
+          "name": "Line Numbers",
+          "value": true
+        },
+        {
+          "name": "Whitespace",
+          "value": 0
+        },
+        {
+          "name": "Wrap lines",
+          "value": 1
+        },
+        {
+          "name": "Syntax index",
+          "value": 1
+        },
+        {
+          "name": "Syntax",
+          "value": "glsl"
+        },
+        {
+          "name": "Font Size",
+          "value": 10
+        },
+        {
+          "name": "Scroll",
+          "value": 0
+        },
+        {
+          "name": "Scroll to diagnose",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}
