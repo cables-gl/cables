@@ -1,0 +1,41 @@
+{
+    "id": "1e32b9d8-a540-44ca-a2c3-4179c0b0bbe5",
+    "created": 1796212534490,
+    "license": "MIT",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "message": "op created",
+            "type": "new op",
+            "author": "pandur",
+            "date": 1796212534502
+        },
+        {
+            "message": "Local.SubPatch1 renamed to Ops.Extension.ShaderGraph.Glsl.VizShaderGraph",
+            "type": "rename",
+            "author": "pandur",
+            "date": 1796286409126
+        }
+    ],
+    "coreLibs": [
+        "subpatchop"
+    ],
+    "layout": {
+        "portsIn": [
+            {
+                "type": 2,
+                "name": "pjt7yb40l",
+                "uititle": "color",
+                "objType": "sg_vec4"
+            }
+        ],
+        "portsOut": [
+            {
+                "type": 2,
+                "name": "b0da9phl4",
+                "uititle": "texture",
+                "objType": "texture"
+            }
+        ]
+    }
+}
