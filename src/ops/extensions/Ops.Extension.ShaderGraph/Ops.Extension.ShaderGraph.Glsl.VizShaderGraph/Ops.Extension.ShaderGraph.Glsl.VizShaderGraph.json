@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1796212534502
-        },
-        {
-            "message": "Local.SubPatch1 renamed to Ops.Extension.ShaderGraph.Glsl.VizShaderGraph",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1796286409126
         }
     ],
     "coreLibs": [
@@ -37,5 +31,11 @@
                 "objType": "texture"
             }
         ]
-    }
+    },
+    "isReleased": false,
+    "exampleProjectId": "Zxt5JC",
+    "docs": {
+        "ports": []
+    },
+    "summary": "Visualize any shadergraph node as a texture"
 }

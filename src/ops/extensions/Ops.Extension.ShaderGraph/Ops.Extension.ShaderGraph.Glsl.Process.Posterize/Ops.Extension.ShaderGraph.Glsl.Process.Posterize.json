@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1796208540557
-        },
-        {
-            "message": "Local.Posterize renamed to Ops.Extension.ShaderGraph.Glsl.Process.Posterize",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1796209032221
         }
     ],
     "layout": {
@@ -37,5 +31,10 @@
                 "objType": "sg_vec4"
             }
         ]
+    },
+    "isReleased": false,
+    "exampleProjectId": "Up1IEC",
+    "docs": {
+        "ports": []
     }
 }

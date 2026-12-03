@@ -88,14 +88,6 @@ inStart.onTriggered = function ()
 
     if (inZip.get()) zip = new JSZip();
 
-    if (!useCanvasSize.get())
-    {
-        oldSizeW = CABLES.patch.cgl.canvasWidth;
-        oldSizeH = CABLES.patch.cgl.canvasHeight;
-        op.patch.cgl.setSize(inWidth.get() / CABLES.patch.cgl.pixelDensity, inHeight.get() / CABLES.patch.cgl.pixelDensity);
-        op.patch.cgl.updateSize();
-    }
-
     if (numFrames == 0)
     {
         countFrames = 0;
@@ -141,6 +133,14 @@ function render()
 
     if (started)
     {
+        if (!useCanvasSize.get())
+        {
+            oldSizeW = CABLES.patch.cgl.canvasWidth;
+            oldSizeH = CABLES.patch.cgl.canvasHeight;
+            op.patch.cgl.setSize(inWidth.get() / CABLES.patch.cgl.pixelDensity, inHeight.get() / CABLES.patch.cgl.pixelDensity);
+            op.patch.cgl.updateSize();
+        }
+
         CABLES.internalNow = function ()
         {
             return time * 1000;

@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1796208027609
-        },
-        {
-            "message": "Local.PerlinNoise3d renamed to Ops.Extension.ShaderGraph.Glsl.Noise.PerlinNoise3d",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1796209056982
         }
     ],
     "layout": {
@@ -47,5 +41,10 @@
                 "objType": "sg_float"
             }
         ]
+    },
+    "isReleased": false,
+    "exampleProjectId": "7ZcGEC",
+    "docs": {
+        "ports": []
     }
 }

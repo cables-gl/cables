@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1796206620880
-        },
-        {
-            "message": "Local.Levels renamed to Ops.Extension.ShaderGraph.Glsl.Process.Levels",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1796209019474
         }
     ],
     "layout": {
@@ -62,5 +56,10 @@
                 "objType": "sg_vec4"
             }
         ]
+    },
+    "isReleased": false,
+    "exampleProjectId": "LSTGEC",
+    "docs": {
+        "ports": []
     }
 }
