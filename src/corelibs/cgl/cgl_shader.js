@@ -1328,7 +1328,7 @@ class CglShader extends CgShader
 
     _bindTextures()
     {
-        if (this._textureStackTex.length > this._cgl.maxTextureUnits - 1)
+        if (this._textureStackTex.length > this._cgl.maxTextureUnits)
         {
             this._log.warn("[shader._bindTextures] too many textures bound", this._textureStackTex.length + "/" + this._cgl.maxTextureUnits);
         }
