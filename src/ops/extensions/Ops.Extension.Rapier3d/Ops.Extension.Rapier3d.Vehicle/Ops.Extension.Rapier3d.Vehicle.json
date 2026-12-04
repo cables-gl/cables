@@ -204,7 +204,7 @@
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": false,
+    "isReleased": true,
     "exampleProjectId": "YXVrlB",
     "docs": {
         "ports": []

@@ -85,5 +85,10 @@
             "src": "shadergraph",
             "type": "corelib"
         }
-    ]
+    ],
+    "isReleased": false,
+    "exampleProjectId": "mAF3QC",
+    "docs": {
+        "ports": []
+    }
 }

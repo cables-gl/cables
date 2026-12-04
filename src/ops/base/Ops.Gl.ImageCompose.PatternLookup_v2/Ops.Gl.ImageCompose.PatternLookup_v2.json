@@ -71,11 +71,6 @@
     },
     "changelog": [
         {
-            "message": "Ops.User.pandur.PatternLookup renamed to Ops.Gl.TextureEffects.PatternLookup",
-            "author": "pandur",
-            "date": 1566733308555
-        },
-        {
             "message": "created as a new version of Ops.Gl.ImageCompose.PatternLookup",
             "type": "new op",
             "author": "pandur",
@@ -92,26 +87,13 @@
         "map",
         "tone"
     ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
-        "ports": [
-            {
-                "name": "render"
-            },
-            {
-                "name": "Multiplier"
-            },
-            {
-                "name": "Width"
-            },
-            {
-                "name": "Height"
-            }
-        ]
+        "ports": []
     },
     "coreLibs": [
         "cgl"
     ],
-    "license": "MIT"
+    "license": "MIT",
+    "isReleased": false,
+    "exampleProjectId": "DvW9LC"
 }
