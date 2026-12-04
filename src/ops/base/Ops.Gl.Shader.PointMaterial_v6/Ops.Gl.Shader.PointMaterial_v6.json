@@ -236,6 +236,12 @@
             "type": "bugfix",
             "author": "pandur",
             "date": 1773905500229
+        },
+        {
+            "message": "Fix problem with atlas rendering",
+            "type": "bugfix",
+            "author": "pandur",
+            "date": 1796394164056
         }
     ],
     "summary": "Draw all vertices as points / circles",
