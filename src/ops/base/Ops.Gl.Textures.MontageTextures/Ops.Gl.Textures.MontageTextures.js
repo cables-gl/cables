@@ -45,8 +45,9 @@ function initShader()
     if (tfilter.get() == "linear") filter = CGL.Texture.FILTER_LINEAR;
     if (tfilter.get() == "mipmap") filter = CGL.Texture.FILTER_MIPMAP;
 
-    if (tc)tc.dispose();
-    tc = new CGL.CopyTexture(cgl, "combinetextures", {
+    if (tc) tc.dispose();
+    tc = new CGL.CopyTexture(cgl, "combinetextures",
+    {
         "shader": attachments.rgbe2fp_frag,
         "isFloatingPointTexture": CGL.Texture.isPixelFormatFloat(inPixel.get()),
         "pixelFormat": inPixel.get(),
@@ -56,6 +57,7 @@ function initShader()
 
     tc.setSize(inWidth.get(), inHeight.get());
 
+    uniTextures = [];
     for (let i = 0; i < NUMTEXS; i++)
         uniTextures.push(new CGL.Uniform(tc.bgShader, "t", "tex" + i, i));
 
@@ -78,7 +80,7 @@ exec.onTriggered = () =>
 {
     if (needsUpdate && !op.patch.cgl.tempData.shadowPass)
     {
-        if (!tc)initShader();
+        if (!tc) initShader();
         tc.bgShader.popTextures();
 
         for (let i = 0; i < texPorts.length; i++)
