@@ -1,0 +1,89 @@
+{
+    "id": "5f7ee2d2-3970-46b7-b366-44dcd081d4e2",
+    "created": 1796389251445,
+    "license": "MIT",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Module",
+            "type": "new op",
+            "author": "pandur",
+            "date": 1796389251445,
+            "cloneOf": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94"
+        }
+    ],
+    "layout": {
+        "portsIn": [
+            {
+                "type": 5,
+                "name": "Code"
+            },
+            {
+                "type": 5,
+                "name": "Code Prepend"
+            },
+            {
+                "type": 2,
+                "name": "Graph_0",
+                "longPort": 2,
+                "group": "Graph"
+            },
+            {
+                "type": 2,
+                "name": "Graph_1",
+                "uititle": "add port",
+                "group": "Graph"
+            },
+            {
+                "type": 0,
+                "name": "Debug comments",
+                "subType": "boolean"
+            },
+            {
+                "type": 0,
+                "name": "Set Type Title",
+                "subType": "boolean"
+            },
+            {
+                "type": 0,
+                "name": "Show id",
+                "subType": "boolean"
+            }
+        ],
+        "portsOut": [
+            {
+                "type": 2,
+                "name": "Module",
+                "objType": "shadermodule"
+            },
+            {
+                "type": 5,
+                "name": "Final Code"
+            },
+            {
+                "type": 0,
+                "name": "Count Compiles",
+                "subType": "number"
+            }
+        ]
+    },
+    "summary": "GLSL code module for a shader graph",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "code",
+        "snippet",
+        "custom function",
+        "include",
+        "library",
+        "glsl code"
+    ],
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ]
+}
