@@ -20,11 +20,11 @@
             },
             {
                 "type": 5,
-                "name": "Filename"
+                "name": "Content String"
             },
             {
                 "type": 5,
-                "name": "Content String"
+                "name": "Filename"
             }
         ],
         "portsOut": []
