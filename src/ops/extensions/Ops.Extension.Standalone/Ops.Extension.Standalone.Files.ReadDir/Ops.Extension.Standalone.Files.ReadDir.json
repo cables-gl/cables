@@ -9,6 +9,18 @@
             "type": "new op",
             "author": "pandur",
             "date": 1724229085946
+        },
+        {
+            "message": "Option to ignore hidden files",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1796593083881
+        },
+        {
+            "message": "Option to output absolute patch for each file",
+            "type": "feature",
+            "author": "pandur",
+            "date": 1796593097812
         }
     ],
     "layout": {
@@ -16,6 +28,16 @@
             {
                 "type": 5,
                 "name": "Path"
+            },
+            {
+                "type": 0,
+                "name": "Absolute Paths",
+                "subType": "boolean"
+            },
+            {
+                "type": 0,
+                "name": "Ignore Hidden",
+                "subType": "boolean"
             },
             {
                 "type": 1,
