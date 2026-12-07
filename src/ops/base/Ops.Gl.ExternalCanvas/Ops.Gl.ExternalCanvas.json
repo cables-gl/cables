@@ -1,100 +1,109 @@
 {
-    "id": "7fdeec7a-43df-4e0c-bde5-d398b2151930",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1689248529267
+            "date": 1689248529267,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1712763041798,
             "message": "Clear background every frame",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1712763041798
+            "type": "improvement"
         },
         {
-            "message": "Add option to open with transparent background",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1773420621247
+            "date": 1773420621247,
+            "message": "Add option to open with transparent background",
+            "type": "improvement"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1689248551446,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HnG3fB",
+    "id": "7fdeec7a-43df-4e0c-bde5-d398b2151930",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Pos X",
-                "group": "Position",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Pos Y",
-                "group": "Position",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Width",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Height",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smoothing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Stretch",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Transparent background",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Title"
+                "name": "Title",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Open Window"
+                "name": "Open Window",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Fullscreen"
+                "name": "Fullscreen",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Close"
+                "name": "Close",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1689248551446,
+    "license": "MIT",
     "summary": "Open a new window that shows a copy of the patch canvas",
     "tags": [
         "popup",
@@ -104,14 +113,5 @@
         "fullscreen",
         "separate window",
         "output"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "HnG3fB",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

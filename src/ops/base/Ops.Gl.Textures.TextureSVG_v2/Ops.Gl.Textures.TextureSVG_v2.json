@@ -1,66 +1,16 @@
 {
-    "id": "e4f3d8f1-8a49-460a-896c-4d7adcda2494",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1599662324663
+            "date": 1599662324663,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
-    "created": 1599662335078,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "File"
-            },
-            {
-                "type": 0,
-                "name": "Texture width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Texture height",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Loaded",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Load a SVG image and convert to a texture of pixels",
-    "tags": [
-        "vector",
-        "svg",
-        "image",
-        "load",
-        "rasterize",
-        "logo",
-        "icon"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1599662335078,
     "docs": {
         "ports": [
             {
@@ -102,9 +52,59 @@
         ]
     },
     "exampleProjectId": "oqCKY6",
+    "id": "e4f3d8f1-8a49-460a-896c-4d7adcda2494",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "File",
+                "type": 5
+            },
+            {
+                "name": "Texture width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Texture height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Loaded",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Load a SVG image and convert to a texture of pixels",
+    "tags": [
+        "vector",
+        "svg",
+        "image",
+        "load",
+        "rasterize",
+        "logo",
+        "icon"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

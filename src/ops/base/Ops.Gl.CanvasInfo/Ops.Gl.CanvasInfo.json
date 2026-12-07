@@ -1,4 +1,73 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1550644352354,
+            "message": "new output: landscape - true if canvas width > height"
+        },
+        {
+            "author": "pandur",
+            "date": 1572939393002,
+            "message": "Ops.Gl.CanvasSize renamed to Ops.Gl.CanvasInfo"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1507289041073,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FcZRn6",
+    "id": "94e499e5-b4ee-4861-ab48-6ab5098b2cc3",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Pixel Unit index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pixel Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Aspect Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Landscape",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Canvas",
+                "type": 2
+            },
+            {
+                "name": "Canvas Parent",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "the size of the canvas in pixels, aspect ratio and pixel density",
     "tags": [
         "size",
@@ -11,74 +80,5 @@
         "retina",
         "screen size"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Pixel Unit index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Aspect Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Landscape",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Canvas"
-            },
-            {
-                "type": 2,
-                "name": "Canvas Parent"
-            }
-        ]
-    },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "94e499e5-b4ee-4861-ab48-6ab5098b2cc3",
-    "created": 1507289041073,
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "new output: landscape - true if canvas width > height",
-            "author": "pandur",
-            "date": 1550644352354
-        },
-        {
-            "message": "Ops.Gl.CanvasSize renamed to Ops.Gl.CanvasInfo",
-            "author": "pandur",
-            "date": 1572939393002
-        }
-    ],
-    "exampleProjectId": "FcZRn6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

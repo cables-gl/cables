@@ -1,22 +1,32 @@
 {
-    "id": "afa79294-aa9c-43bc-a49a-cade000a1de5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1593236674339
+            "date": 1593236674339,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1593236695284,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3LkNp6",
+    "id": "afa79294-aa9c-43bc-a49a-cade000a1de5",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsOut": [
             {
-                "type": "3",
-                "name": "Value"
+                "name": "Value",
+                "type": "3"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get a variable array",
     "tags": [
         "read",
@@ -27,17 +37,7 @@
         "receive",
         "array"
     ],
-    "issues": "",
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "vargetset"
-    ],
-    "exampleProjectId": "3LkNp6",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

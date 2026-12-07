@@ -1,110 +1,21 @@
 {
-    "id": "d1fce807-a626-433f-ba61-3f59149fe46e",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1586341642680
+            "date": 1586341642680,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.CubeMapMaterial_v2 renamed to Ops.Gl.CubeMap.CubeMapMaterial_v2",
             "author": "simod",
-            "date": 1586341845509
+            "date": 1586341845509,
+            "message": "Ops.User.cables.CubeMapMaterial_v2 renamed to Ops.Gl.CubeMap.CubeMapMaterial_v2"
         }
     ],
-    "authorName": "simod",
-    "created": 1586341651597,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "Cubemap"
-            },
-            {
-                "type": 0,
-                "name": "Use Reflection",
-                "group": "Appearance",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Blur",
-                "group": "Appearance",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation",
-                "group": "Transforms",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Flip X",
-                "group": "Transforms",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "group": "Transforms",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip Z",
-                "group": "Transforms",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Colorize",
-                "group": "Color",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "use a cubemap or equirectangular texture as a material",
-    "tags": [
-        "skybox",
-        "environment",
-        "reflection",
-        "equirectangular",
-        "hdr",
-        "panorama",
-        "360",
-        "sky"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1586341651597,
     "docs": {
         "ports": [
             {
@@ -162,9 +73,98 @@
         ]
     },
     "exampleProjectId": "u5y0Z5",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "d1fce807-a626-433f-ba61-3f59149fe46e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Cubemap",
+                "type": 2
+            },
+            {
+                "group": "Appearance",
+                "name": "Use Reflection",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Appearance",
+                "name": "Blur",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Transforms",
+                "name": "Rotation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Transforms",
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Transforms",
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Transforms",
+                "name": "Flip Z",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "Colorize",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "use a cubemap or equirectangular texture as a material",
+    "tags": [
+        "skybox",
+        "environment",
+        "reflection",
+        "equirectangular",
+        "hdr",
+        "panorama",
+        "360",
+        "sky"
+    ],
+    "youtubeids": []
 }

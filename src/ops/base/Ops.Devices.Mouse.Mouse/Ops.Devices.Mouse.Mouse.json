@@ -1,112 +1,16 @@
 {
-    "summary": "Get mouse coordinates and events",
-    "tags": [
-        "cursor",
-        "pointer",
-        "position",
-        "touch",
-        "xy",
-        "coordinates",
-        "hover",
-        "input",
-        "mouse move"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "relative",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "normalize",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "smoothSpeed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Area",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "multiply",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "flip y",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "right click prevent default",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "button down",
-                "subType": "boolean"
-            },
-            {
-                "type": "1",
-                "name": "click"
-            },
-            {
-                "type": "1",
-                "name": "Button Up"
-            },
-            {
-                "type": "1",
-                "name": "click right"
-            },
-            {
-                "type": "0",
-                "name": "mouseOver",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "button",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "0bf51f3e-3161-4cc5-aecf-6e9160089fd2",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1550863318111,
+            "message": "fixed: wrong coordinates when using HDPI displays"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512568997633,
     "docs": {
         "ports": [
@@ -144,18 +48,114 @@
             }
         ]
     },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "fixed: wrong coordinates when using HDPI displays",
-            "author": "pandur",
-            "date": 1550863318111
-        }
-    ],
     "exampleProjectId": "mDiCq6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "0bf51f3e-3161-4cc5-aecf-6e9160089fd2",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "relative",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "normalize",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "smooth",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "smoothSpeed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Area",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "multiply",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "flip y",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "right click prevent default",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "button down",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "click",
+                "type": "1"
+            },
+            {
+                "name": "Button Up",
+                "type": "1"
+            },
+            {
+                "name": "click right",
+                "type": "1"
+            },
+            {
+                "name": "mouseOver",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "button",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get mouse coordinates and events",
+    "tags": [
+        "cursor",
+        "pointer",
+        "position",
+        "touch",
+        "xy",
+        "coordinates",
+        "hover",
+        "input",
+        "mouse move"
+    ],
+    "youtubeid": ""
 }

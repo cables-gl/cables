@@ -1,27 +1,32 @@
 {
     "authorName": "tim",
-    "id": "c1e06d7c-0d60-43ad-b665-e9c4a1e6c30b",
     "created": 1792915818039,
+    "docs": {
+        "ports": []
+    },
+    "id": "c1e06d7c-0d60-43ad-b665-e9c4a1e6c30b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Minimum",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Outputs the minimum value since reset has been triggered",
     "tags": [
         "lowest",
@@ -29,10 +34,5 @@
         "record",
         "minimum",
         "trough"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

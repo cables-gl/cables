@@ -1,67 +1,36 @@
 {
-    "id": "9ae2598f-8b5a-4749-aff3-a507c9957225",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1643831572318
+            "date": 1643831572318,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.FreezeString renamed to Ops.Dev.FreezeString",
             "author": "pandur",
-            "date": 1644069266522
+            "date": 1644069266522,
+            "message": "Ops.User.pandur.FreezeString renamed to Ops.Dev.FreezeString"
         },
         {
-            "message": "Ops.Dev.FreezeString renamed to Ops.Values.FreezeString",
             "author": "pandur",
-            "date": 1644228530966
+            "date": 1644228530966,
+            "message": "Ops.Dev.FreezeString renamed to Ops.Values.FreezeString"
         },
         {
+            "author": "pandur",
+            "date": 1685949582614,
             "message": "Ops.Values.FreezeString renamed to Ops.Value.FreezeString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685949582614
+            "type": "rename"
         },
         {
-            "message": "Ops.Value.FreezeString renamed to Ops.String.FreezeString",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685949605036
+            "date": 1685949605036,
+            "message": "Ops.Value.FreezeString renamed to Ops.String.FreezeString",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 1,
-                "name": "Button"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Frozen String"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1643831677411,
-    "summary": "capture the current input and copy it to the output, even after a reload",
-    "tags": [
-        "hold",
-        "lock",
-        "keep",
-        "store",
-        "capture",
-        "snapshot",
-        "pause"
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -75,6 +44,37 @@
         ]
     },
     "exampleProjectId": "MuPepX",
+    "id": "9ae2598f-8b5a-4749-aff3-a507c9957225",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Button",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Frozen String",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "capture the current input and copy it to the output, even after a reload",
+    "tags": [
+        "hold",
+        "lock",
+        "keep",
+        "store",
+        "capture",
+        "snapshot",
+        "pause"
+    ],
+    "youtubeids": []
 }

@@ -1,93 +1,118 @@
 {
-    "id": "5251e50f-abaf-4ca3-a809-61f8ca58ec35",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1608577899421
+            "date": 1608577899421,
+            "message": "created op"
         },
         {
-            "message": " added lib: hands.js",
             "author": "pandur",
-            "date": 1608577918392
+            "date": 1608577918392,
+            "message": " added lib: hands.js"
         },
         {
-            "message": " added lib: camera_utils.js",
             "author": "pandur",
-            "date": 1608578877969
+            "date": 1608578877969,
+            "message": " added lib: camera_utils.js"
         },
         {
-            "message": "Ops.User.cables.MpHands renamed to Ops.Admin.Mediapipe.MpHands",
             "author": "pandur",
-            "date": 1608582896776
+            "date": 1608582896776,
+            "message": "Ops.User.cables.MpHands renamed to Ops.Admin.Mediapipe.MpHands"
         },
         {
-            "message": "Ops.Admin.Mediapipe.MpHands renamed to Ops.Libs.Mediapipe.MpHands",
             "author": "pandur",
-            "date": 1611052266069
+            "date": 1611052266069,
+            "message": "Ops.Admin.Mediapipe.MpHands renamed to Ops.Libs.Mediapipe.MpHands"
         },
         {
-            "message": "Ops.Libs.Mediapipe.MpHands renamed to Ops.Admin.Mediapipe.MpHands",
             "author": "stephan",
-            "date": 1613553560896
+            "date": 1613553560896,
+            "message": "Ops.Libs.Mediapipe.MpHands renamed to Ops.Admin.Mediapipe.MpHands"
         },
         {
-            "message": "Ops.Admin.Mediapipe.MpHands renamed to Ops.Dev.Mediapipe.MpHands",
             "author": "pandur",
-            "date": 1623913601812
+            "date": 1623913601812,
+            "message": "Ops.Admin.Mediapipe.MpHands renamed to Ops.Dev.Mediapipe.MpHands"
         },
         {
-            "message": "Ops.Dev.Mediapipe.MpHands renamed to Ops.Dev.Mediapipe.MpHandTracking",
             "author": "pandur",
-            "date": 1640255004460
+            "date": 1640255004460,
+            "message": "Ops.Dev.Mediapipe.MpHands renamed to Ops.Dev.Mediapipe.MpHandTracking"
         },
         {
-            "message": "Ops.Dev.Mediapipe.MpHandTracking renamed to Ops.Libs.Mediapipe.MpHandTracking",
             "author": "stephan",
-            "date": 1654013381206
+            "date": 1654013381206,
+            "message": "Ops.Dev.Mediapipe.MpHandTracking renamed to Ops.Libs.Mediapipe.MpHandTracking"
         },
         {
+            "author": "pandur",
+            "date": 1686915615795,
             "message": "Ops.Libs.Mediapipe.MpHandTracking renamed to Ops.Extension.Mediapipe.MpHandTracking",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686915615795
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1608577908279,
-    "libs": [
-        "mp_camera_utils.js"
+    "credits": [
+        {
+            "author": "Google",
+            "date": 1790182776103,
+            "licence": "Apache-2.0",
+            "title": "mediapipe",
+            "url": "https://developers.google.com/edge/mediapipe/solutions/guide",
+            "username": "stephan",
+            "version": ""
+        }
     ],
+    "dependencies": [
+        {
+            "src": "./mp_hands.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "a5xfp4",
+    "id": "5251e50f-abaf-4ca3-a809-61f8ca58ec35",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Min Confidence Detect",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min Confidence Tracking",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Found Hands",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "libs": [
+        "mp_camera_utils.js"
+    ],
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Libs.Mediapipe.MpHand",
+        "Ops.Libs.Mediapipe.MpHandCoordinate"
+    ],
     "summary": "Get hand data from mediapipe library, use with MpHand",
     "tags": [
         "mediapipe",
@@ -100,30 +125,5 @@
         "hand detection",
         "input",
         "touchless"
-    ],
-    "relatedops": [
-        "Ops.Libs.Mediapipe.MpHand",
-        "Ops.Libs.Mediapipe.MpHandCoordinate"
-    ],
-    "exampleProjectId": "a5xfp4",
-    "docs": {},
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./mp_hands.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "mediapipe",
-            "author": "Google",
-            "url": "https://developers.google.com/edge/mediapipe/solutions/guide",
-            "licence": "Apache-2.0",
-            "version": "",
-            "username": "stephan",
-            "date": 1790182776103
-        }
-    ],
-    "license": "MIT"
+    ]
 }

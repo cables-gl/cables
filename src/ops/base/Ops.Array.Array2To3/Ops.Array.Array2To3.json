@@ -1,32 +1,51 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "9854162e-d415-4300-a47b-173772b454e9",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560332616585,
+            "message": "Ops.Array.Array2xTo3x renamed to Ops.Array.Array2To3"
+        },
+        {
+            "author": "andro",
+            "date": 1565014778244,
+            "message": "Now reports an error if array length is not divisible by 2"
+        }
+    ],
     "created": 1513099458683,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xAg8P6",
+    "id": "9854162e-d415-4300-a47b-173772b454e9",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array2x"
+                "name": "Array2x",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array3x"
+                "name": "Array3x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Inserts zeroes every third item",
     "tags": [
         "convert",
@@ -35,24 +54,5 @@
         "expand",
         "stride"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Array.Array2xTo3x renamed to Ops.Array.Array2To3",
-            "author": "pandur",
-            "date": 1560332616585
-        },
-        {
-            "message": "Now reports an error if array length is not divisible by 2",
-            "author": "andro",
-            "date": 1565014778244
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "xAg8P6",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

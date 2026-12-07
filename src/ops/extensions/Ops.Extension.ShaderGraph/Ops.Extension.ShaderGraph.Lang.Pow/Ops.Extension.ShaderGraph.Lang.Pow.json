@@ -1,40 +1,51 @@
 {
-    "id": "0170326a-c108-4389-a8c8-7e08531d646c",
-    "created": 1786553619914,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786553619914
+            "date": 1786553619914,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786553619914,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qtmquA",
+    "id": "0170326a-c108-4389-a8c8-7e08531d646c",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "number 2",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Raise a number to a power",
     "tags": [
         "shader graph",
@@ -46,16 +57,5 @@
         "exponent",
         "square",
         "exponentiation"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "qtmquA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

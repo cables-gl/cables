@@ -1,38 +1,45 @@
 {
-    "id": "6dd90fb9-7f28-427f-acd8-589f21a906bb",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "Show information in extended title",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1773056256660
+            "date": 1773056256660,
+            "message": "Show information in extended title",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1556285686229,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "y-ZC0H",
+    "id": "6dd90fb9-7f28-427f-acd8-589f21a906bb",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Classname"
+                "name": "Classname",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Element passthrough"
+                "name": "Element passthrough",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "add or remove css class to/from a HTML element",
     "tags": [
         "toggle class",
@@ -43,12 +50,5 @@
         "css",
         "swap"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "y-ZC0H",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeid": ""
 }

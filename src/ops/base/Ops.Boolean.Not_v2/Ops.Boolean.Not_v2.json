@@ -1,23 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "b5b1960b-9de4-4300-9846-74cb44234be7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793369592144,
+            "message": "created as a new version of Ops.Boolean.Not",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793369631952,
+            "message": "New version: correct default output value",
+            "type": "bugfix"
+        }
+    ],
     "created": 1793369592143,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1dAfW2",
+    "id": "b5b1960b-9de4-4300-9846-74cb44234be7",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "result is false if input is true and vice versa (negate/toggle/switch/!=)",
     "tags": [
         "!",
@@ -27,24 +46,5 @@
         "opposite",
         "flip",
         "reverse"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1dAfW2",
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "created as a new version of Ops.Boolean.Not",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1793369592144
-        },
-        {
-            "message": "New version: correct default output value",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1793369631952
-        }
     ]
 }

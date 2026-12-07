@@ -1,66 +1,71 @@
 {
-    "id": "a67f915a-859a-4acd-ad74-faee42a1af47",
-    "created": 1738922133823,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1738922133823
+            "date": 1738922133823,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1738922133823,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Tem67C",
+    "id": "a67f915a-859a-4acd-ad74-faee42a1af47",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Blur",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Contrast",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Brightness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hue",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Saturate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Sepia",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set CSS backdrop filter like blur, contrast, brightness, saturation",
     "tags": [
         "blur",
@@ -69,10 +74,5 @@
         "blur behind",
         "css",
         "filter"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Tem67C",
-    "isReleased": true
+    ]
 }

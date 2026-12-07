@@ -1,36 +1,52 @@
 {
     "authorName": "pandur",
-    "id": "8b1fa9c9-0c4d-41b6-9c4f-8f4b633a9d7f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1548415008544,
+            "message": "code cleanup"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519811624556,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aSB6On",
+    "id": "8b1fa9c9-0c4d-41b6-9c4f-8f4b633a9d7f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "scale xyz of viewmatrix",
     "tags": [
         "scale",
@@ -39,21 +55,5 @@
         "camera",
         "zoom",
         "resize"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup",
-            "author": "pandur",
-            "date": 1548415008544
-        }
-    ],
-    "exampleProjectId": "aSB6On",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

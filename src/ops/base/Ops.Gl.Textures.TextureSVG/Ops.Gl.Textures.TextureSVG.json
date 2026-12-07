@@ -1,44 +1,54 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1508247676380,
+    "exampleProjectId": "oqCKY6",
+    "id": "ecd162d1-615e-4d97-8376-9edbbc51aee1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "file",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "texture width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "texture height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "texture"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Loaded",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Load a SVG image and convert to pixel texture",
     "tags": [
         "vector",
@@ -48,15 +58,5 @@
         "rasterize",
         "logo",
         "icon"
-    ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "ecd162d1-615e-4d97-8376-9edbbc51aee1",
-    "created": 1508247676380,
-    "exampleProjectId": "oqCKY6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,48 +1,53 @@
 {
-    "id": "b2d4d0df-aa1a-47e6-93d4-63c5d878e1ab",
-    "created": 1751890385328,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1751890385356
+            "date": 1751890385356,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1751890385328,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "shtaz1",
+    "id": "b2d4d0df-aa1a-47e6-93d4-63c5d878e1ab",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Numbers",
                     "Strings"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Reverse",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Sort an array of objects by the values of a key",
     "tags": [
         "json",
@@ -51,10 +56,5 @@
         "key",
         "objects",
         "rank"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "shtaz1",
-    "isReleased": true
+    ]
 }

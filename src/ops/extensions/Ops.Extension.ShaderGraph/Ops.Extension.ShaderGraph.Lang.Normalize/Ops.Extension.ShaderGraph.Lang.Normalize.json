@@ -1,35 +1,46 @@
 {
-    "id": "79c1f902-5139-4afa-b7d7-fec5449a7380",
-    "created": 1788080200257,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1788080200258
+            "date": 1788080200258,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788080200257,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qC3suA",
+    "id": "79c1f902-5139-4afa-b7d7-fec5449a7380",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "x",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Normalize a vector to length 1",
     "tags": [
         "shader graph",
@@ -40,16 +51,5 @@
         "unit vector",
         "length 1",
         "direction"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "qC3suA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

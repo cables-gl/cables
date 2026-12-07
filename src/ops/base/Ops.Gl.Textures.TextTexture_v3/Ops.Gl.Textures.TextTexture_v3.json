@@ -1,192 +1,16 @@
 {
-    "id": "970de71d-f29f-46ca-95a1-a2b53d6b4a7b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1588078521527
+            "date": 1588078521527,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1588078525311,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "5",
-                "name": "text"
-            },
-            {
-                "type": "5",
-                "name": "font",
-                "group": "Size"
-            },
-            {
-                "type": "0",
-                "name": "Maximize Size",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "fontSize",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "line distance",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Limit Lines",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "texture width",
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "texture height",
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "filter index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "filter",
-                "group": "Texture"
-            },
-            {
-                "type": "0",
-                "name": "Anisotropic index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "Anisotropic",
-                "group": "Texture"
-            },
-            {
-                "type": "0",
-                "name": "align index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "align",
-                "group": "Alignment"
-            },
-            {
-                "type": "0",
-                "name": "vertical align index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "vertical align",
-                "group": "Alignment"
-            },
-            {
-                "type": "0",
-                "name": "border",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Reuse Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Draw Mesh",
-                "group": "Rendering",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Scale Mesh",
-                "group": "Rendering",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Hard Edges",
-                "group": "Rendering",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Opacity",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            },
-            {
-                "type": "0",
-                "name": "Ratio",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "texture"
-            },
-            {
-                "type": "0",
-                "name": "Aspect",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generates a texture which reads Text",
-    "tags": [
-        "text",
-        "font",
-        "type",
-        "typography",
-        "label",
-        "letters",
-        "string",
-        "write"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "z1Qf9dE67-w"
-    ],
     "docs": {
         "ports": [
             {
@@ -244,9 +68,185 @@
         ]
     },
     "exampleProjectId": "RZsPWU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "970de71d-f29f-46ca-95a1-a2b53d6b4a7b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "text",
+                "type": "5"
+            },
+            {
+                "group": "Size",
+                "name": "font",
+                "type": "5"
+            },
+            {
+                "group": "Size",
+                "name": "Maximize Size",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "fontSize",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "line distance",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Limit Lines",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "texture width",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "texture height",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "filter",
+                "type": "5"
+            },
+            {
+                "name": "Anisotropic index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "Anisotropic",
+                "type": "5"
+            },
+            {
+                "name": "align index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Alignment",
+                "name": "align",
+                "type": "5"
+            },
+            {
+                "name": "vertical align index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Alignment",
+                "name": "vertical align",
+                "type": "5"
+            },
+            {
+                "name": "border",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Reuse Texture",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Rendering",
+                "name": "Draw Mesh",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Rendering",
+                "name": "Scale Mesh",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Rendering",
+                "name": "Hard Edges",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Opacity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            },
+            {
+                "name": "Ratio",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "texture",
+                "type": "2"
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generates a texture which reads Text",
+    "tags": [
+        "text",
+        "font",
+        "type",
+        "typography",
+        "label",
+        "letters",
+        "string",
+        "write"
+    ],
+    "youtubeids": [
+        "z1Qf9dE67-w"
+    ]
 }

@@ -1,46 +1,53 @@
 {
-    "id": "54a96c97-9d3a-4a4b-93f0-dbc766436193",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1610634340065,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fixed -1 to 1 mapping",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1744022351425
+            "date": 1744022351425,
+            "message": "fixed -1 to 1 mapping",
+            "type": "bugfix"
         },
         {
-            "message": "fixed 0-1 and -1 to 1 ranges were swapped",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1751898355560
+            "date": 1751898355560,
+            "message": "fixed 0-1 and -1 to 1 ranges were swapped",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1751898167834,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "omZrLu",
+    "id": "54a96c97-9d3a-4a4b-93f0-dbc766436193",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array1x"
+                "name": "Array1x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Format index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "AB",
                     "ABC",
                     "ABCD"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "A index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Input",
                     "index",
@@ -48,12 +55,12 @@
                     "-1-1",
                     "0",
                     "1"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "B index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Input",
                     "index",
@@ -61,12 +68,12 @@
                     "-1-1",
                     "0",
                     "1"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "C index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Input",
                     "index",
@@ -74,12 +81,12 @@
                     "-1-1",
                     "0",
                     "1"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "D index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Input",
                     "index",
@@ -87,27 +94,27 @@
                     "-1-1",
                     "0",
                     "1"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array3x"
+                "name": "Array3x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "convert an array1 to array2,3,4 by choosing content for new axis",
     "tags": [
         "convert",
@@ -118,12 +125,5 @@
         "array3",
         "array4"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "omZrLu",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

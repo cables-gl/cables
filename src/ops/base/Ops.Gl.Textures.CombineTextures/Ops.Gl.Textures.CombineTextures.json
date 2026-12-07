@@ -1,51 +1,59 @@
 {
-    "id": "5f33dd4a-a553-4f0f-b3b1-66a80cd240a7",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "cloned op from Ops.Dev.TextureToCoordinateGrid",
             "author": "pandur",
             "date": 1643798809254,
+            "message": "cloned op from Ops.Dev.TextureToCoordinateGrid",
             "type": "new op"
         },
         {
-            "message": "added anisotropic filtering option",
-            "type": "feature",
             "author": "pandur",
             "date": 1794586345309,
+            "message": "added anisotropic filtering option",
+            "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/7344"
         },
         {
-            "message": "fixed pixel format not being applied",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1794586345876
+            "date": 1794586345876,
+            "message": "fixed pixel format not being applied",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1643798809254,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "yZJ2WW",
+    "id": "5f33dd4a-a553-4f0f-b3b1-66a80cd240a7",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "nearest",
                     "linear",
                     "mipmap"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "0",
                     "1",
@@ -53,22 +61,22 @@
                     "4",
                     "8",
                     "16"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pixel Format index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Biggest",
                     "Smallest",
@@ -76,158 +84,158 @@
                     "G",
                     "B",
                     "A"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 2,
+                "group": "Red",
                 "name": "R",
-                "group": "Red",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Red",
                 "name": "R Source index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B",
                     "A"
-                ],
-                "group": "Red",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Red",
                 "name": "R Value index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Source",
                     "Invert"
-                ],
-                "group": "Red",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Red",
                 "name": "R Default",
-                "group": "Red",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Green",
                 "name": "G",
-                "group": "Green",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Green",
                 "name": "G Source index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B",
                     "A"
-                ],
-                "group": "Green",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Green",
                 "name": "G Value index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Source",
                     "Invert"
-                ],
-                "group": "Green",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Green",
                 "name": "G Default",
-                "group": "Green",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Blue",
                 "name": "B",
-                "group": "Blue",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Blue",
                 "name": "B Source index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B",
                     "A"
-                ],
-                "group": "Blue",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Blue",
                 "name": "B Value index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Source",
                     "Invert"
-                ],
-                "group": "Blue",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Blue",
                 "name": "B Default",
-                "group": "Blue",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "A",
                 "group": "Alpha",
-                "objType": "texture"
+                "name": "A",
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Alpha",
                 "name": "A Source index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B",
                     "A"
-                ],
-                "group": "Alpha",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Alpha",
                 "name": "A Value index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Source",
                     "Invert"
-                ],
-                "group": "Alpha",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
-                "name": "A Default",
                 "group": "Alpha",
-                "subType": "number"
+                "name": "A Default",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "combine multiple textures into one by copying colorchannels",
     "tags": [
         "merge",
@@ -238,13 +246,5 @@
         "compose",
         "combine channels"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "yZJ2WW",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

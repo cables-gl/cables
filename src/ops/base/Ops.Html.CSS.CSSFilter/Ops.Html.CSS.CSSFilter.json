@@ -1,26 +1,40 @@
 {
     "authorName": "pandur",
-    "id": "33befabf-7eef-45f6-869f-30e0e4f44739",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1730274020282,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
     "created": 1537780664530,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xpfcbo",
+    "id": "33befabf-7eef-45f6-869f-30e0e4f44739",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "method index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "set css filter to html element (blur/opacity/contrast)",
     "tags": [
         "blur",
@@ -31,19 +45,5 @@
         "filter",
         "css effects",
         "sepia"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "xpfcbo",
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1730274020282
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

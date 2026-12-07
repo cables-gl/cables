@@ -1,4 +1,13 @@
 {
+    "authorName": "pandur",
+    "created": 1518592471557,
+    "docs": {
+        "ports": []
+    },
+    "id": "6069e8fe-6cf5-4be6-be38-4d46056ec9f7",
+    "isReleased": true,
+    "layout": {},
+    "license": "MIT",
     "summary": "Automatically starts the timeline playback when opening patch",
     "tags": [
         "start",
@@ -8,14 +17,5 @@
         "automatic",
         "startup"
     ],
-    "layout": {},
-    "updated": 1519734786204,
-    "authorName": "pandur",
-    "id": "6069e8fe-6cf5-4be6-be38-4d46056ec9f7",
-    "created": 1518592471557,
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519734786204
 }

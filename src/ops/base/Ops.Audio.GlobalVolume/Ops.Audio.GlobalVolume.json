@@ -1,26 +1,30 @@
 {
-    "id": "8c1b6b22-d28c-4e28-9058-96ff2bcc0d54",
-    "created": 1776418598723,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1776418598723
+            "date": 1776418598723,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1776418598723,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "yrLHrn",
+    "id": "8c1b6b22-d28c-4e28-9058-96ff2bcc0d54",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Volume",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Adjusts the volume of all audio ops",
     "tags": [
         "master volume",
@@ -29,9 +33,5 @@
         "gain",
         "all audio",
         "level"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "yrLHrn"
+    ]
 }

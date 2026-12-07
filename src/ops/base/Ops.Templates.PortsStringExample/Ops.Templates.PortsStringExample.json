@@ -1,26 +1,26 @@
 {
     "authorName": "andro",
-    "id": "3d387694-022f-431f-b25e-636c6d666518",
     "created": 1537174067400,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "String in"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "String out"
-            }
-        ]
-    },
-    "summary": "Is a template for creating String ports",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "rWJICn",
+    "id": "3d387694-022f-431f-b25e-636c6d666518",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String in",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String out",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is a template for creating String ports"
 }

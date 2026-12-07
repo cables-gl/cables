@@ -1,34 +1,39 @@
 {
-    "id": "23f10beb-e186-4f10-ac83-a9cf8045c548",
-    "created": 1774001470089,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1774001470090
+            "date": 1774001470090,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1774001470089,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ACN2yn",
+    "id": "23f10beb-e186-4f10-ac83-a9cf8045c548",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Anim"
+                "name": "Anim",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Time"
+                "name": "Time",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Values"
+                "name": "Values",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get data of an animation as arrays",
     "tags": [
         "keyframes",
@@ -38,10 +43,5 @@
         "export",
         "curve data",
         "arrays"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "exampleProjectId": "ACN2yn"
+    ]
 }

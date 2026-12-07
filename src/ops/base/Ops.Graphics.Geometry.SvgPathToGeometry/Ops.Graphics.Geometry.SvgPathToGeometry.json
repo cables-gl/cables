@@ -1,63 +1,74 @@
 {
-    "id": "47ac6cff-af76-4ba0-b2e3-4334109f96cd",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1647416911262
+            "date": 1647416911262,
+            "message": "created op"
         },
         {
-            "message": " added lib: earcut.js",
             "author": "pandur",
-            "date": 1647417096569
+            "date": 1647417096569,
+            "message": " added lib: earcut.js"
         },
         {
-            "message": "Ops.User.pandur.SvgPathToMesh renamed to Ops.Dev.SvgPathToMesh",
             "author": "pandur",
-            "date": 1647448101899
+            "date": 1647448101899,
+            "message": "Ops.User.pandur.SvgPathToMesh renamed to Ops.Dev.SvgPathToMesh"
         },
         {
-            "message": "Ops.Dev.SvgPathToMesh renamed to Ops.Gl.Geometry.SvgPathToGeometry",
             "author": "pandur",
-            "date": 1653287610699
+            "date": 1653287610699,
+            "message": "Ops.Dev.SvgPathToMesh renamed to Ops.Gl.Geometry.SvgPathToGeometry"
         },
         {
+            "author": "pandur",
+            "date": 1685951197694,
             "message": "Ops.Gl.Geometry.SvgPathToGeometry renamed to Ops.Graphics.Geometry.SvgPathToGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951197694
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1647416958593,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Cp5VS3",
+    "id": "47ac6cff-af76-4ba0-b2e3-4334109f96cd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "SVG Path"
+                "name": "SVG Path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Bezier Stepsize",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rescale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1647416958593,
     "libs": [
         "earcut.js"
     ],
+    "license": "MIT",
     "summary": "Generate a SVG path string of a string using an opentype font",
     "tags": [
         "vector",
@@ -69,16 +80,5 @@
         "path",
         "glyph"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "Cp5VS3",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

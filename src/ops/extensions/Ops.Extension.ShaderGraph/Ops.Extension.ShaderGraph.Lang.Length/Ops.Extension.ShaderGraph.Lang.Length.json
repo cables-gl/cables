@@ -1,35 +1,46 @@
 {
-    "id": "4e5b7ce4-4e7e-4853-b441-b638d53257e1",
-    "created": 1786542546139,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786542546140
+            "date": 1786542546140,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786542546139,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "58PruA",
+    "id": "4e5b7ce4-4e7e-4853-b441-b638d53257e1",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Length of a vector",
     "tags": [
         "shader graph",
@@ -41,16 +52,5 @@
         "norm",
         "vector length",
         "size"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "58PruA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

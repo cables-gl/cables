@@ -1,7 +1,51 @@
 {
-    "id": "aa44a0e9-b9fe-4eed-93a3-38e41a91b623",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708698463821,
+            "message": "Added option to activate/deactivate style",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1717747150791,
+            "message": "added nesting parameter",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1730273985618,
+            "message": "Ops.Html.CSS_v3 renamed to Ops.Html.CSS.CSS_v3",
+            "type": "rename"
+        }
+    ],
     "created": 1717747087681,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "z_3M4y",
+    "id": "aa44a0e9-b9fe-4eed-93a3-38e41a91b623",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "css code",
+                "type": 5
+            },
+            {
+                "name": "Nesting Parent",
+                "type": 5
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
     "summary": "Define a custom CSS stylesheet",
     "tags": [
         "stylesheet",
@@ -11,49 +55,5 @@
         "code",
         "styling",
         "rules"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "css code"
-            },
-            {
-                "type": 5,
-                "name": "Nesting Parent"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": []
-    },
-    "changelog": [
-        {
-            "message": "Added option to activate/deactivate style",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1708698463821
-        },
-        {
-            "message": "added nesting parameter",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1717747150791
-        },
-        {
-            "message": "Ops.Html.CSS_v3 renamed to Ops.Html.CSS.CSS_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730273985618
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "z_3M4y",
-    "isReleased": true
+    ]
 }

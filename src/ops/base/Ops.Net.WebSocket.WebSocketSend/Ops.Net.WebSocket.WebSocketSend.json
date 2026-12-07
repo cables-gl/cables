@@ -1,36 +1,50 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1660809267338,
+            "message": "add type to connection input port"
+        }
+    ],
+    "created": 1558014390255,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gu7DBo",
+    "id": "071149e8-5ac5-43dd-a052-e32dbd80cae2",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Connection",
-                "objType": "Websocket"
+                "objType": "Websocket",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Send"
+                "name": "Send",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Send String",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Sent",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "071149e8-5ac5-43dd-a052-e32dbd80cae2",
-    "created": 1558014390255,
+    "license": "MIT",
     "summary": "send an object to a websocket connection",
     "tags": [
         "realtime",
@@ -43,19 +57,5 @@
         "messaging",
         "osc"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gu7DBo",
-    "changelog": [
-        {
-            "message": "add type to connection input port",
-            "author": "stephan",
-            "date": 1660809267338
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

@@ -1,8 +1,29 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "856de8cf-b8d1-4668-b8ff-80c68bc73ddd",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567670124470,
+            "message": "Ops.Gl.OnResize renamed to Ops.Gl.TriggerOnCanvasResize"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511515392015,
+    "id": "856de8cf-b8d1-4668-b8ff-80c68bc73ddd",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Resized",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "will trigger when canvas was resized",
     "tags": [
         "resize",
@@ -12,26 +33,5 @@
         "listener",
         "onresize",
         "responsive"
-    ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Resized"
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.OnResize renamed to Ops.Gl.TriggerOnCanvasResize",
-            "author": "pandur",
-            "date": 1567670124470
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

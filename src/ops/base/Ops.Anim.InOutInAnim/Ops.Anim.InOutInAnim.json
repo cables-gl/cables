@@ -1,80 +1,99 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1716823191623,
+            "message": "fixed crash when duration was 0",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1510654829404,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HwVRrT",
+    "id": "ae46d30d-9ea6-417b-968b-e7b5726afdde",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "In Anim",
                 "name": "Duration In",
-                "group": "In Anim",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "In Anim",
                 "name": "Easing In index",
-                "group": "In Anim",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "In Anim",
                 "name": "Value In",
-                "group": "In Anim",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hold duration",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Out Anim",
                 "name": "Duration Out",
-                "group": "Out Anim",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Out Anim",
                 "name": "Easing Out index",
-                "group": "Out Anim",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Out Anim",
                 "name": "Value Out",
-                "group": "Out Anim",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Start"
+                "name": "Start",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Started"
+                "name": "Started",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Middle"
+                "name": "Middle",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "finished"
+                "name": "finished",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Animates after a trigger from 1 to 0 to 1",
     "tags": [
         "pulse",
@@ -83,24 +102,5 @@
         "bounce",
         "flash",
         "envelope"
-    ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "ae46d30d-9ea6-417b-968b-e7b5726afdde",
-    "created": 1510654829404,
-    "exampleProjectId": "HwVRrT",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "fixed crash when duration was 0",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1716823191623
-        }
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

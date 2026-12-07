@@ -1,34 +1,40 @@
 {
-    "id": "f851f199-3da9-4eaf-976b-21a7bf3f10c4",
-    "created": 1711548913182,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1711548913226
+            "date": 1711548913226,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1711548913182,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MMS2O8",
+    "id": "f851f199-3da9-4eaf-976b-21a7bf3f10c4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Reverse",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "sort each line of a string alphabetically ",
     "tags": [
         "order",
@@ -37,11 +43,5 @@
         "sorting",
         "lines",
         "az"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "MMS2O8",
-    "isReleased": true
+    ]
 }

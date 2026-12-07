@@ -1,57 +1,6 @@
 {
-    "id": "502083f2-8ade-4cb5-b1c5-e5b60eb3255f",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "array 0"
-            },
-            {
-                "type": 0,
-                "name": "Comparison mode index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Number for comparison",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "value if true",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "value if false",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array result"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Performs logical comparison operations on a single array of numbers",
-    "tags": [
-        "compare",
-        "greater",
-        "less",
-        "equal",
-        "boolean",
-        "test",
-        "condition",
-        "mask"
-    ],
-    "issues": "",
-    "youtubeids": [],
+    "authorName": "andro",
+    "created": 1560432521791,
     "docs": {
         "ports": [
             {
@@ -72,9 +21,60 @@
             }
         ]
     },
-    "authorName": "andro",
-    "created": 1560432521791,
     "exampleProjectId": "D3DmbJ",
+    "id": "502083f2-8ade-4cb5-b1c5-e5b60eb3255f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "array 0",
+                "type": 3
+            },
+            {
+                "name": "Comparison mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Number for comparison",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value if true",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value if false",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array result",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Performs logical comparison operations on a single array of numbers",
+    "tags": [
+        "compare",
+        "greater",
+        "less",
+        "equal",
+        "boolean",
+        "test",
+        "condition",
+        "mask"
+    ],
+    "youtubeids": []
 }

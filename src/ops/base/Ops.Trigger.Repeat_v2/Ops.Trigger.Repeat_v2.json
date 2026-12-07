@@ -1,47 +1,59 @@
 {
-    "id": "a4deea80-db97-478f-ad1a-5ee30f2f47cc",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1572343023205
+            "date": 1572343023205,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1572343026896,
+    "docs": {
+        "ports": [
+            {
+                "name": "Repeats",
+                "text": "How often the loop should be executed"
+            }
+        ]
+    },
+    "exampleProjectId": "VFAfgg",
+    "id": "a4deea80-db97-478f-ad1a-5ee30f2f47cc",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Repeats",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Direction index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Forward",
                     "Backward"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Triggers all ops below x times (for loop / while)",
     "tags": [
         "loop",
@@ -52,20 +64,8 @@
         "while",
         "cycle"
     ],
-    "issues": "",
     "youtubeids": [
         "jiOLZaMUH78",
         "DW9U5tv1GHM"
-    ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Repeats",
-                "text": "How often the loop should be executed"
-            }
-        ]
-    },
-    "exampleProjectId": "VFAfgg",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

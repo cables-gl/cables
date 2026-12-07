@@ -1,40 +1,46 @@
 {
-    "id": "0faae4e6-d203-460a-aa2b-232208716fc0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1559919671089,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fixed wrong default value",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1753104714121
+            "date": 1753104714121,
+            "message": "fixed wrong default value",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1753104613920,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Nx2zci",
+    "id": "0faae4e6-d203-460a-aa2b-232208716fc0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String 1"
+                "name": "String 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 2"
+                "name": "String 2",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "check if content of two strings is the same",
     "tags": [
         "compare",
@@ -44,11 +50,5 @@
         "test",
         "match",
         "bool"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "Nx2zci",
-    "isReleased": true
+    ]
 }

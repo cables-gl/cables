@@ -1,40 +1,40 @@
 {
-    "id": "73b39264-94f1-40b3-98ad-add0b82c95e9",
-    "created": 1723127837092,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1723127837134,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1723127837134
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1740560641986,
             "message": "Patch.PbNT81d.SubPatch3 renamed to Ops.Patch.PAh3NTD.SubPatch32",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1740560641986
+            "type": "rename"
         },
         {
-            "message": "Patch.PAh3NTD.SubPatch32 renamed to Ops.Extension.Testing.ShaderEffects7",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732815574
+            "date": 1740732815574,
+            "message": "Patch.PAh3NTD.SubPatch32 renamed to Ops.Extension.Testing.ShaderEffects7",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1723127837092,
+    "id": "73b39264-94f1-40b3-98ad-add0b82c95e9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "o41up594i",
+                "type": 1,
                 "uititle": "Trigger In"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

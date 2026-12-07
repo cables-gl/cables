@@ -1,30 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "title"
-            },
-            {
-                "type": "5",
-                "name": "text"
-            }
-        ]
-    },
-    "summary": "Displays a comment in the patch area",
-    "tags": [
-        "note",
-        "text",
-        "annotation",
-        "documentation",
-        "label",
-        "remark",
-        "description",
-        "patch notes"
-    ],
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "9de0c04f-666b-47cd-9722-a8cf36ab4720",
     "created": 1514548240987,
     "docs": {
         "ports": [
@@ -38,8 +14,32 @@
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
+    "id": "9de0c04f-666b-47cd-9722-a8cf36ab4720",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "title",
+                "type": "5"
+            },
+            {
+                "name": "text",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Displays a comment in the patch area",
+    "tags": [
+        "note",
+        "text",
+        "annotation",
+        "documentation",
+        "label",
+        "remark",
+        "description",
+        "patch notes"
+    ],
+    "youtubeid": ""
 }

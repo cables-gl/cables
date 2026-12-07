@@ -1,72 +1,82 @@
 {
-    "id": "b4608e38-cc48-4748-a640-d653f53fc950",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1614623586659
+            "date": 1614623586659,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.GltfSineAnim renamed to Ops.Gl.GLTF.GltfNodeSineAnim",
             "author": "pandur",
-            "date": 1614625830664
+            "date": 1614625830664,
+            "message": "Ops.User.pandur.GltfSineAnim renamed to Ops.Gl.GLTF.GltfNodeSineAnim"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1614623660974,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "w1SPcI",
+    "id": "b4608e38-cc48-4748-a640-d653f53fc950",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Filter"
+                "name": "Filter",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Amplitude",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "sine animate gltf nodes by a filter",
     "tags": [
         "wiggle",
@@ -77,15 +87,5 @@
         "procedural animation",
         "bob"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "w1SPcI",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

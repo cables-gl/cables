@@ -1,35 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "bool 1",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 2",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Outputs `true` if both input values are `true` (boolean)",
-    "tags": [
-        "&&",
-        "both",
-        "all",
-        "logic",
-        "logical and",
-        "conjunction",
-        "gate"
-    ],
+    "authorName": "pandur",
+    "created": 1542698826538,
     "docs": {
         "ports": [
             {
@@ -46,10 +17,39 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "c26e6ce0-8047-44bb-9bc8-5a4f911ed8ad",
-    "created": 1542698826538,
     "exampleProjectId": "_B91Ms",
+    "id": "c26e6ce0-8047-44bb-9bc8-5a4f911ed8ad",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "bool 1",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 2",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs `true` if both input values are `true` (boolean)",
+    "tags": [
+        "&&",
+        "both",
+        "all",
+        "logic",
+        "logical and",
+        "conjunction",
+        "gate"
+    ]
 }

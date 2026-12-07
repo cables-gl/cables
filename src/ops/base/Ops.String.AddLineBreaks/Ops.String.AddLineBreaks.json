@@ -1,33 +1,41 @@
 {
-    "id": "9746be6e-bf86-4a5f-86d9-d3b1c26d7f28",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1585122285914
+            "date": 1585122285914,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1585122519426,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4f-D16",
+    "id": "9746be6e-bf86-4a5f-86d9-d3b1c26d7f28",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Max Characters per Line",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Insert a line break in a string of words",
     "tags": [
         "newline",
@@ -37,13 +45,5 @@
         "split lines",
         "\\n"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "4f-D16",
-    "caniusequery": "",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

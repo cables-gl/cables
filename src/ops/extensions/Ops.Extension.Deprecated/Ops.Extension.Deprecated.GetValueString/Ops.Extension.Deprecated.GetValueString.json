@@ -1,28 +1,28 @@
 {
     "authorName": "pandur",
-    "id": "a1307fb3-a370-4d94-8aa9-a61decc525d0",
+    "changelog": [],
     "created": 1538418849286,
+    "id": "a1307fb3-a370-4d94-8aa9-a61decc525d0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "3",
-                "name": "Array"
+                "name": "Array",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
     "license": "MIT"
 }

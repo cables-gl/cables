@@ -1,40 +1,40 @@
 {
-    "id": "26f1614f-c097-4514-9604-842034c1f60e",
-    "created": 1716903428541,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716903428578,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716903428578
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716903429190,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716903429190
+            "type": ""
         },
         {
-            "message": "Extension.Testing.IteratePixelformats renamed to Ops.Extension.Testing.Textures_IteratePixelformats",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732521513
+            "date": 1740732521513,
+            "message": "Extension.Testing.IteratePixelformats renamed to Ops.Extension.Testing.Textures_IteratePixelformats",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716903428541,
+    "id": "26f1614f-c097-4514-9604-842034c1f60e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "8rdpwhakn",
+                "type": 1,
                 "uititle": "exe"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

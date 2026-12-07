@@ -1,27 +1,36 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "34f8a78c-7648-4431-97c9-1ad681dd3ae1",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1506697987362,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gLrrJV",
+    "id": "34f8a78c-7648-4431-97c9-1ad681dd3ae1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Max",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "only draw the first X vertices of a mesh",
     "tags": [
         "reveal",
@@ -31,14 +40,5 @@
         "count",
         "animate in",
         "growing"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gLrrJV",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

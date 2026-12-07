@@ -1,55 +1,63 @@
 {
     "authorName": "pandur",
-    "id": "c3b2d0c9-0aa5-4605-948a-a53784fa8f1a",
-    "created": 1519813558455,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 3",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "values"
-            }
-        ]
-    },
-    "summary": "Set three values at position index in an array",
-    "tags": [
-        "write",
-        "replace",
-        "set",
-        "xyz",
-        "index",
-        "modify",
-        "assign"
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1558951998685,
+            "message": "code cleanup ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1560416384486,
+            "message": "Ops.Array.ArraySetValue3x renamed to Ops.Array.SetNumbersArray3"
+        },
+        {
+            "author": "andro",
+            "date": 1560506082726,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506087485,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506090817,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506091192,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506091524,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506091772,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506091996,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "andro",
+            "date": 1560506092257,
+            "message": "fixed - float values on the index are now converted to integers"
+        },
+        {
+            "author": "pandur",
+            "date": 1560506136993,
+            "message": "aaa"
+        }
     ],
+    "created": 1519813558455,
     "docs": {
         "ports": [
             {
@@ -82,66 +90,58 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "code cleanup ports",
-            "author": "andro",
-            "date": 1558951998685
-        },
-        {
-            "message": "Ops.Array.ArraySetValue3x renamed to Ops.Array.SetNumbersArray3",
-            "author": "pandur",
-            "date": 1560416384486
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506082726
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506087485
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506090817
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506091192
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506091524
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506091772
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506091996
-        },
-        {
-            "message": "fixed - float values on the index are now converted to integers",
-            "author": "andro",
-            "date": 1560506092257
-        },
-        {
-            "message": "aaa",
-            "author": "pandur",
-            "date": 1560506136993
-        }
-    ],
     "exampleProjectId": "El3nlJ",
+    "id": "c3b2d0c9-0aa5-4605-948a-a53784fa8f1a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            },
+            {
+                "name": "index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 3",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "values",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set three values at position index in an array",
+    "tags": [
+        "write",
+        "replace",
+        "set",
+        "xyz",
+        "index",
+        "modify",
+        "assign"
+    ],
+    "youtubeids": []
 }

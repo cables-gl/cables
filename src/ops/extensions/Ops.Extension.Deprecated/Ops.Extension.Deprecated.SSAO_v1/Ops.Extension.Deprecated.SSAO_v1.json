@@ -1,92 +1,92 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1632208845684,
+            "message": "Ops.Gl.TextureEffects.SSAO2 renamed to Ops.Gl.TextureEffects.SSAO"
+        },
+        {
+            "author": "pandur",
+            "date": 1694675729161,
+            "message": "Ops.Gl.TextureEffects.SSAO renamed to Ops.Deprecated.Gl.TextureEffects.SSAO_v1",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510089517558,
+    "credits": [
+        {
+            "author": "Martins Upitis",
+            "title": "SSAO Shader",
+            "url": "http://devlog-martinsh.blogspot.com"
+        }
+    ],
+    "exampleProjectId": "4d2t4d",
+    "id": "76d2dafc-aaf9-48ca-8b24-ee18492fba80",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "depth texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Frustum Near",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Frustum Far",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Samples",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Ao Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Ao Clamp",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Luminance Influence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Enable noise",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise amount",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "summary": "screen space ambient occlusion",
-    "credits": [
-        {
-            "title": "SSAO Shader",
-            "author": "Martins Upitis",
-            "url": "http://devlog-martinsh.blogspot.com"
-        }
-    ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "76d2dafc-aaf9-48ca-8b24-ee18492fba80",
-    "created": 1510089517558,
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.SSAO2 renamed to Ops.Gl.TextureEffects.SSAO",
-            "author": "pandur",
-            "date": 1632208845684
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.SSAO renamed to Ops.Deprecated.Gl.TextureEffects.SSAO_v1",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694675729161
-        }
-    ],
-    "exampleProjectId": "4d2t4d",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "screen space ambient occlusion"
 }

@@ -1,43 +1,51 @@
 {
-    "id": "a3425fda-2c3c-42a4-b943-122d0a9b3c7e",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1660476722081
+            "date": 1660476722081,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ArrayChunkDuplicate renamed to Ops.Array.ArrayChunkDuplicate",
             "author": "pandur",
-            "date": 1660552116288
+            "date": 1660552116288,
+            "message": "Ops.User.pandur.ArrayChunkDuplicate renamed to Ops.Array.ArrayChunkDuplicate"
         }
     ],
-    "authorName": "pandur",
     "created": 1660476806978,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Vu22bf",
+    "id": "a3425fda-2c3c-42a4-b943-122d0a9b3c7e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Chunk Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeats",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Repeat chunks of an array multiple times",
     "tags": [
         "repeat",
@@ -47,13 +55,5 @@
         "pattern",
         "loop"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "Vu22bf",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

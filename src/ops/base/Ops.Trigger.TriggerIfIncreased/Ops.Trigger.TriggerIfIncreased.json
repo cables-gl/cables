@@ -1,41 +1,13 @@
 {
-    "id": "bc820891-48c7-4287-9b5e-4196e192741b",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1595510263075
+            "date": 1595510263075,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1595510287906,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            }
-        ]
-    },
-    "summary": "Outputs a trigger if the value of a number increases",
-    "tags": [
-        "rising",
-        "grow",
-        "higher",
-        "bigger",
-        "change",
-        "detect",
-        "increase"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -49,6 +21,34 @@
         ]
     },
     "exampleProjectId": "AFiCfe",
+    "id": "bc820891-48c7-4287-9b5e-4196e192741b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs a trigger if the value of a number increases",
+    "tags": [
+        "rising",
+        "grow",
+        "higher",
+        "bigger",
+        "change",
+        "detect",
+        "increase"
+    ],
+    "youtubeids": []
 }

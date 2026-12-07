@@ -1,39 +1,39 @@
 {
-    "id": "24a9062d-380c-4690-8fe7-6703787fa94c",
     "authorName": "pandur",
     "created": 1542700406454,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "rvAW7i",
+    "id": "24a9062d-380c-4690-8fe7-6703787fa94c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Value 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Result will be the smaller number of the inputs",
     "tags": [
         "smaller",
         "minimum",
         "lowest",
         "smaller of two"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "rvAW7i",
-    "isReleased": true
+    ]
 }

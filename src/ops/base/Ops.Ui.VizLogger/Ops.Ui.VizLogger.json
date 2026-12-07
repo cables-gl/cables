@@ -1,49 +1,57 @@
 {
-    "id": "22b731fe-bc97-42fe-a550-92cf0cedb133",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1645174841480,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Performance optimization with very long lines",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1720786632421
+            "date": 1720786632421,
+            "message": "Performance optimization with very long lines",
+            "type": "improvement"
         },
         {
-            "message": "Colors and time display",
-            "type": "feature",
             "author": "pandur",
-            "date": 1790237457082
+            "date": 1790237457082,
+            "message": "Colors and time display",
+            "type": "feature"
         }
     ],
+    "created": 1645174874478,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "-4pkq4",
+    "id": "22b731fe-bc97-42fe-a550-92cf0cedb133",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Clear"
+                "name": "Clear",
+                "type": 1
             }
         ],
         "portsOut": []
     },
-    "authorName": "pandur",
-    "created": 1645174874478,
+    "license": "MIT",
     "summary": "Log changes of input values line by line, use like a logfile for debugging",
     "tags": [
         "log",
@@ -56,13 +64,5 @@
         "text log",
         "monitor"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "-4pkq4",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

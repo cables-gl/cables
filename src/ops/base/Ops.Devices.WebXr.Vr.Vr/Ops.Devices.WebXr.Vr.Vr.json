@@ -1,148 +1,153 @@
 {
-    "id": "884b3def-9bb3-422a-8e1c-c85dcc346f5e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1655205733018,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1769530114260,
             "message": "Toggle between immersion AR and VR, choose AR to have a pass through mode on supporting headsets, like quest 3",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1769530114260
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1769592362782,
             "message": "Better positioning of VR camera, much more exact overlaying when rendering nearby objects",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1769592362782
+            "type": "improvement"
         },
         {
-            "message": "Now automatically uses local-floor reference space if available, 0,0,0 is then always attached to your real world floor",
-            "type": "feature",
             "author": "pandur",
-            "date": 1769596342728
+            "date": 1769596342728,
+            "message": "Now automatically uses local-floor reference space if available, 0,0,0 is then always attached to your real world floor",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1655205808747,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "IzKYx5",
+    "id": "884b3def-9bb3-422a-8e1c-c85dcc346f5e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Mainloop"
+                "name": "Mainloop",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Start"
+                "name": "Start",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Stop"
+                "name": "Stop",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Immersion index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "VR",
                     "AR"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
-                "name": "Show Button",
                 "group": "Startbutton",
-                "subType": "boolean"
+                "name": "Show Button",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Startbutton",
                 "name": "Button Style",
-                "group": "Startbutton"
+                "type": 5
             },
             {
-                "type": 0,
-                "name": "Render to texture",
                 "group": "Texture",
-                "subType": "boolean"
+                "name": "Render to texture",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Shader",
-                "objType": "shader"
+                "objType": "shader",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "MSAA index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "none",
                     "2x",
                     "4x",
                     "8x"
-                ],
-                "group": "Texture",
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Render After Eyes"
+                "name": "Render After Eyes",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Viewer Pose"
+                "name": "Viewer Pose",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Eye Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Local Floor Ref",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "VR Support",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Matrix"
+                "name": "Matrix",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "In Session",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Ms per eye"
+                "name": "Ms per eye",
+                "type": 3
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture Depth",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
-    "exampleProjectId": "IzKYx5",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "rendering on webxr virtual reality immersive devices",
     "tags": [
         "virtual reality",
@@ -155,10 +160,5 @@
         "ar",
         "xr",
         "goggles"
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,62 +1,69 @@
 {
-    "id": "e62f7f4c-7436-437e-8451-6bc3c28545f7",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "option to log loading events to the dev tools console for debugging",
             "author": "pandur",
             "date": 1617722412332,
+            "message": "option to log loading events to the dev tools console for debugging",
             "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1617722414517,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5FQ08W",
+    "id": "e62f7f4c-7436-437e-8451-6bc3c28545f7",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Play Timeline",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Console Logging",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Finished Initial Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Jobs"
+                "name": "Jobs",
+                "type": 3
             },
             {
-                "type": 1,
-                "name": "Trigger Loading Finished "
+                "name": "Trigger Loading Finished ",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "trigger events / get information about asset-loading status",
     "tags": [
         "loading",
@@ -68,12 +75,5 @@
         "finished",
         "ready"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "5FQ08W",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

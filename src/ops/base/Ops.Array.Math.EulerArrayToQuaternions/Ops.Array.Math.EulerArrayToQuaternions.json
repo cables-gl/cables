@@ -1,31 +1,38 @@
 {
-    "id": "e78ebace-3e13-4b97-9bf1-7e026d5259df",
-    "created": 1769211073039,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1769211073073
+            "date": 1769211073073,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "cloneOf": "e86ec524-b3fc-4e0f-9489-c48091c23178",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1769211073039,
+    "docs": {
+        "ports": []
+    },
+    "id": "e78ebace-3e13-4b97-9bf1-7e026d5259df",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Euler Array"
+                "name": "Euler Array",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Quaternions"
+                "name": "Quaternions",
+                "type": 3
             }
         ]
     },
-    "cloneOf": "e86ec524-b3fc-4e0f-9489-c48091c23178",
+    "license": "MIT",
     "summary": "convert an array3 of euler rotations to an array4 of quaternions",
     "tags": [
         "rotation",
@@ -34,12 +41,5 @@
         "convert",
         "orientation",
         "slerp"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

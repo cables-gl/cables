@@ -1,36 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "What index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "b0fbc366-09a8-4695-87b3-5946210bf722",
-    "created": 1513100341975,
-    "summary": "Sort 3D points by a selected X, Y, or Z component",
-    "tags": [
-        "order",
-        "xyz",
-        "points",
-        "rank",
-        "sorting",
-        "axis"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335792598,
+            "message": "Ops.Array.Array3xSort renamed to Ops.Array.SortArray3"
+        }
     ],
+    "created": 1513100341975,
     "docs": {
         "ports": [
             {
@@ -47,14 +25,36 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.Array3xSort renamed to Ops.Array.SortArray3",
-            "author": "pandur",
-            "date": 1560335792598
-        }
-    ],
     "exampleProjectId": "QS8qVJ",
+    "id": "b0fbc366-09a8-4695-87b3-5946210bf722",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "What index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Sort 3D points by a selected X, Y, or Z component",
+    "tags": [
+        "order",
+        "xyz",
+        "points",
+        "rank",
+        "sorting",
+        "axis"
+    ]
 }

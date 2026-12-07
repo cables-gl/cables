@@ -1,32 +1,32 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Multiplies an audio signal and a number",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Signal"
-            },
-            {
-                "type": "0",
-                "name": "Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "a673ccab-569a-4ab0-865f-7b3db94851c9",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "a673ccab-569a-4ab0-865f-7b3db94851c9",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Signal",
+                "type": "2"
+            },
+            {
+                "name": "Value",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Multiplies an audio signal and a number"
 }

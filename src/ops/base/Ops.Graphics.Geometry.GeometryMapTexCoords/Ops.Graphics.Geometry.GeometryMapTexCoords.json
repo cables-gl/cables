@@ -1,47 +1,48 @@
 {
-    "id": "99139f1e-1a83-4bde-bfe6-6b4caf062a21",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1773064265313
+            "date": 1773064265313,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Axis index",
-                "values": [
-                    "XY",
-                    "XZ",
-                    "YZ"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result Geometry",
-                "objType": "geometry"
-            }
-        ]
-    },
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1773064265313,
     "docs": {
         "ports": []
     },
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "99139f1e-1a83-4bde-bfe6-6b4caf062a21",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "XY",
+                    "XZ",
+                    "YZ"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Geometry",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
     "summary": "Simple method to generate texture coordinates from object vertex coordinates",
     "tags": [
@@ -52,6 +53,5 @@
         "projection",
         "planar",
         "generate uvs"
-    ],
-    "isReleased": true
+    ]
 }

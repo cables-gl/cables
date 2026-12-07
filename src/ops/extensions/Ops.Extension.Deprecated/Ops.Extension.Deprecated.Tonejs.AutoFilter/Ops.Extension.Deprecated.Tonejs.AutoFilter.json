@@ -1,48 +1,48 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Filter with a Lfo connected to the filter cutoff frequency",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "4",
-                "name": "Depth"
-            },
-            {
-                "type": "4",
-                "name": "Frequency"
-            },
-            {
-                "type": "0",
-                "name": "Type"
-            },
-            {
-                "type": "0",
-                "name": "Octaves"
-            },
-            {
-                "type": "4",
-                "name": "Wet"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "c7989c98-5a09-4b15-b896-c83795b01435",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "c7989c98-5a09-4b15-b896-c83795b01435",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Depth",
+                "type": "4"
+            },
+            {
+                "name": "Frequency",
+                "type": "4"
+            },
+            {
+                "name": "Type",
+                "type": "0"
+            },
+            {
+                "name": "Octaves",
+                "type": "0"
+            },
+            {
+                "name": "Wet",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Filter with a Lfo connected to the filter cutoff frequency"
 }

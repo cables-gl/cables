@@ -1,4 +1,75 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1788434737480,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793797981806,
+            "message": "Show heavy events for debugging",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1788434737479,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "phTYCu",
+    "id": "828a93eb-5837-4aa4-808e-bde07ad83369",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "data index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "data2 index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "data3 index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Measure Memory",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Measure GPU",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Data",
+                "type": 2
+            },
+            {
+                "name": "Log Heavy events",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Show WebGl Performance Statistics",
     "tags": [
         "fps",
@@ -10,76 +81,5 @@
         "drawcalls",
         "benchmark",
         "speed"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "data index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "data2 index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "data3 index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Measure Memory",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Measure GPU",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Data"
-            },
-            {
-                "type": 5,
-                "name": "Log Heavy events"
-            }
-        ]
-    },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "828a93eb-5837-4aa4-808e-bde07ad83369",
-    "created": 1788434737479,
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1788434737480
-        },
-        {
-            "message": "Show heavy events for debugging",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1793797981806
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "phTYCu"
+    ]
 }

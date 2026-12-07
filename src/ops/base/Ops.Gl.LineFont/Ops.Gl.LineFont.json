@@ -1,39 +1,48 @@
 {
     "authorName": "pandur",
-    "id": "580146e1-eb24-451f-b05d-0c7cfec8d8e6",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518352089459,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1JzPLu",
+    "id": "580146e1-eb24-451f-b05d-0c7cfec8d8e6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Text",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Letter Spacing",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Line Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "align index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "5",
-                "name": "align"
+                "name": "align",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "A Simple way to write text on the screen.",
     "tags": [
         "text",
@@ -44,14 +53,5 @@
         "typography",
         "plotter"
     ],
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1JzPLu",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

@@ -1,32 +1,48 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "8b0a635c-83f0-4d95-9b9c-1b5ca55c6724",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685951036497,
+            "message": "Ops.Gl.Geometry.SortGeometryAxis renamed to Ops.Graphics.Geometry.SortGeometryAxis",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511860038889,
+    "docs": {
+        "ports": []
+    },
+    "id": "8b0a635c-83f0-4d95-9b9c-1b5ca55c6724",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Sort index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Reverse",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "sort geometry triangles by position ",
     "tags": [
         "order triangles",
@@ -35,21 +51,5 @@
         "painter",
         "sorting",
         "axis"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.SortGeometryAxis renamed to Ops.Graphics.Geometry.SortGeometryAxis",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951036497
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

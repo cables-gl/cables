@@ -1,66 +1,16 @@
 {
     "authorName": "pandur",
-    "id": "f05f45fe-f3d2-4d99-b1b7-dfae7005382a",
-    "created": 1566732295899,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "Multiplier"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.PatternLookup renamed to Ops.Gl.TextureEffects.PatternLookup",
             "author": "pandur",
-            "date": 1566733308555
+            "date": 1566733308555,
+            "message": "Ops.User.pandur.PatternLookup renamed to Ops.Gl.TextureEffects.PatternLookup"
         }
     ],
-    "summary": "map a pattern to value levels of your texture",
-    "tags": [
-        "pattern",
-        "levels",
-        "halftone",
-        "hatching",
-        "threshold",
-        "map",
-        "tone"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1566732295899,
     "docs": {
         "ports": [
             {
@@ -82,9 +32,59 @@
         ]
     },
     "exampleProjectId": "lj31ZO",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "f05f45fe-f3d2-4d99-b1b7-dfae7005382a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Multiplier",
+                "type": "2"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "map a pattern to value levels of your texture",
+    "tags": [
+        "pattern",
+        "levels",
+        "halftone",
+        "hatching",
+        "threshold",
+        "map",
+        "tone"
+    ],
+    "youtubeids": []
 }

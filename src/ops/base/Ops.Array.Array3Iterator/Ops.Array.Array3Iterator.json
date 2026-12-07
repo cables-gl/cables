@@ -1,61 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Step",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 3",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "3f7db864-7409-418f-8c03-b2c966c050b3",
-    "created": 1513865904150,
-    "summary": "Iterate over an array in steps of three and outputs three values",
-    "tags": [
-        "loop",
-        "foreach",
-        "for each",
-        "xyz",
-        "vec3",
-        "points",
-        "repeat"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560412256168,
+            "message": "Ops.Array.ArrayIterator3x renamed to Ops.Array.IteratorArray3"
+        }
     ],
+    "created": 1513865904150,
     "docs": {
         "ports": [
             {
@@ -92,15 +45,62 @@
             }
         ]
     },
-    "youtubeid": "63UbYklOZ3c",
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayIterator3x renamed to Ops.Array.IteratorArray3",
-            "author": "pandur",
-            "date": 1560412256168
-        }
-    ],
     "exampleProjectId": "Ubwk3u",
+    "id": "3f7db864-7409-418f-8c03-b2c966c050b3",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Step",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 3",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Iterate over an array in steps of three and outputs three values",
+    "tags": [
+        "loop",
+        "foreach",
+        "for each",
+        "xyz",
+        "vec3",
+        "points",
+        "repeat"
+    ],
+    "youtubeid": "63UbYklOZ3c"
 }

@@ -1,61 +1,69 @@
 {
-    "id": "d5a7e3b8-a900-4090-8e2d-9544118bccf3",
-    "created": 1726833905711,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1726833905712
+            "date": 1726833905712,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.ColorTexture renamed to Ops.Extension.WebGpu.ColorTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375199371
+            "date": 1744375199371,
+            "message": "Extension.WebGpu.Dev.ColorTexture renamed to Ops.Extension.WebGpu.ColorTexture",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "cgp"
+    ],
+    "created": 1726833905711,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "13IW3I",
+    "id": "d5a7e3b8-a900-4090-8e2d-9544118bccf3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture_out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "A texture containing only one color",
     "tags": [
         "webgpu",
@@ -66,13 +74,5 @@
         "single color",
         "swatch",
         "texture"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "13IW3I",
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    ]
 }

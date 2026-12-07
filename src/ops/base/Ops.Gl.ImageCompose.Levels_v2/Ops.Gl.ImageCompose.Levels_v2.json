@@ -1,47 +1,79 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650881312915,
+            "message": "cloned op from Ops.Gl.TextureEffects.Levels"
+        },
+        {
+            "author": "pandur",
+            "date": 1650881463729,
+            "message": "Ops.User.pandur.LevelsV2 renamed to Ops.Dev.LevelsV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1653286391160,
+            "message": "Ops.Dev.LevelsV2 renamed to Ops.Gl.TextureEffects.Levels_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855225014,
+            "message": "Ops.Gl.TextureEffects.Levels_v2 renamed to Ops.Gl.ImageCompose.Levels_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650881312915,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "F8M9W6",
+    "id": "cf49063c-a010-4e2b-add6-f8dea50392b5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "In Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Midpoint",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "In Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Out Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Out Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "cf49063c-a010-4e2b-add6-f8dea50392b5",
-    "created": 1650881312915,
+    "license": "MIT",
     "summary": "adjust levels to correct the tonal range of an image ",
     "tags": [
         "tonal range",
@@ -50,37 +82,5 @@
         "white point",
         "curves",
         "contrast"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "F8M9W6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Levels",
-            "author": "pandur",
-            "date": 1650881312915
-        },
-        {
-            "message": "Ops.User.pandur.LevelsV2 renamed to Ops.Dev.LevelsV2",
-            "author": "pandur",
-            "date": 1650881463729
-        },
-        {
-            "message": "Ops.Dev.LevelsV2 renamed to Ops.Gl.TextureEffects.Levels_v2",
-            "author": "pandur",
-            "date": 1653286391160
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Levels_v2 renamed to Ops.Gl.ImageCompose.Levels_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855225014
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

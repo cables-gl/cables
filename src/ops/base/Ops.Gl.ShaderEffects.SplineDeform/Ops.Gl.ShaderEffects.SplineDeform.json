@@ -1,35 +1,56 @@
 {
     "authorName": "pandur",
-    "id": "a9464e80-6958-4846-8cae-9cdae608a2ad",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559038681553,
+            "message": "code cleanup - ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1610524201832,
+            "message": "Ops.Exp.Gl.SplineDeform renamed to Ops.Gl.ShaderEffects.SplineDeform"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1515604228291,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "F-UNZ4",
+    "id": "a9464e80-6958-4846-8cae-9cdae608a2ad",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "offset",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "3",
-                "name": "Points"
+                "name": "Points",
+                "type": "3"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Deform a mesh along a spline",
     "tags": [
         "curve",
@@ -38,26 +59,5 @@
         "tube",
         "warp",
         "path deform"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup - ports",
-            "author": "andro",
-            "date": 1559038681553
-        },
-        {
-            "message": "Ops.Exp.Gl.SplineDeform renamed to Ops.Gl.ShaderEffects.SplineDeform",
-            "author": "pandur",
-            "date": 1610524201832
-        }
-    ],
-    "exampleProjectId": "F-UNZ4",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

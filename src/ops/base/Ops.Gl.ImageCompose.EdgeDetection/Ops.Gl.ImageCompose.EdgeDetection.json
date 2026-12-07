@@ -1,28 +1,48 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855693127,
+            "message": "Ops.Gl.TextureEffects.EdgeDetection renamed to Ops.Gl.ImageCompose.EdgeDetection",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540919979853,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dK8td8",
+    "id": "bada465b-5dfb-4cfd-a5c6-13096506c1bf",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "amount",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Mul Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw only the edges of an image",
     "tags": [
         "outline",
@@ -32,25 +52,5 @@
         "line art",
         "toon"
     ],
-    "docs": {
-        "ports": []
-    },
-    "updated": 1544217777058,
-    "authorName": "pandur",
-    "id": "bada465b-5dfb-4cfd-a5c6-13096506c1bf",
-    "created": 1540919979853,
-    "exampleProjectId": "dK8td8",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.EdgeDetection renamed to Ops.Gl.ImageCompose.EdgeDetection",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855693127
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1544217777058
 }

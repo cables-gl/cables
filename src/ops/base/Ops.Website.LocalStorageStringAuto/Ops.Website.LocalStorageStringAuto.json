@@ -1,41 +1,15 @@
 {
-    "id": "705426fb-1777-4ec8-9e31-50ab83f83aa6",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "f908fc2e-70b6-4ca4-8afd-4302b35ff570",
             "date": 1793975647161,
-            "cloneOf": "f908fc2e-70b6-4ca4-8afd-4302b35ff570"
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1793975647160,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Stored String"
-            }
-        ]
-    },
-    "summary": "Store and retrieve a string in browser local storage without any setup",
-    "tags": [
-        "browser storage",
-        "persist",
-        "save",
-        "remember",
-        "settings",
-        "localstorage",
-        "text",
-        "store"
-    ],
     "docs": {
         "ports": [
             {
@@ -48,6 +22,32 @@
             }
         ]
     },
+    "id": "705426fb-1777-4ec8-9e31-50ab83f83aa6",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Stored String",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": false
+    "summary": "Store and retrieve a string in browser local storage without any setup",
+    "tags": [
+        "browser storage",
+        "persist",
+        "save",
+        "remember",
+        "settings",
+        "localstorage",
+        "text",
+        "store"
+    ]
 }

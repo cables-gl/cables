@@ -1,55 +1,16 @@
 {
-    "summary": "Plays back audio files",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Volume",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "File",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Play"
-            },
-            {
-                "type": "1",
-                "name": "Pause"
-            },
-            {
-                "type": "1",
-                "name": "Rewind"
-            },
-            {
-                "type": "0",
-                "name": "Seek Position (Seconds)",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Jump To Seek Position"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            },
-            {
-                "type": "0",
-                "name": "Duration",
-                "subType": "number"
-            }
-        ]
-    },
-    "updated": 1525702961820,
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "6bf8a173-a9f9-48d8-b23a-76380dfbe4c5",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1610524288625,
+            "message": "Ops.WebAudio.MediaPlayer renamed to Ops.Deprecated.WebAudio.MediaPlayer"
+        }
+    ],
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1510742549751,
     "docs": {
         "ports": [
@@ -91,17 +52,56 @@
             }
         ]
     },
-    "libs": [],
-    "changelog": [
-        {
-            "message": "Ops.WebAudio.MediaPlayer renamed to Ops.Deprecated.WebAudio.MediaPlayer",
-            "author": "pandur",
-            "date": 1610524288625
-        }
-    ],
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "6bf8a173-a9f9-48d8-b23a-76380dfbe4c5",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Volume",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Play",
+                "type": "1"
+            },
+            {
+                "name": "Pause",
+                "type": "1"
+            },
+            {
+                "name": "Rewind",
+                "type": "1"
+            },
+            {
+                "name": "Seek Position (Seconds)",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Jump To Seek Position",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [],
+    "license": "MIT",
+    "summary": "Plays back audio files",
+    "updated": 1525702961820
 }

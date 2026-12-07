@@ -1,121 +1,18 @@
 {
-    "id": "7b8d0c2e-4b6a-4d2a-8b8a-9c7f6e5d4a3b",
     "authorName": "Uuoocl",
-    "created": 1736417000000,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "group": "Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Refresh Sources",
-                "group": "Source"
-            },
-            {
-                "type": 1,
-                "name": "Update Size",
-                "group": "Source"
-            },
-            {
-                "type": 0,
-                "name": "Source index",
-                "group": "Source",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "group": "Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "FPS",
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Requested Width",
-                "group": "Source",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Requested Height",
-                "group": "Source",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Show HTML Element",
-                "group": "Video Element",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "CSS",
-                "group": "Video Element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Available",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size Height",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Error"
-            },
-            {
-                "type": 2,
-                "name": "HTML Element"
-            }
-        ]
-    },
-    "summary": "Capture desktop windows or screens as a texture DesktopTexture",
-    "tags": [
-        "screen capture",
-        "desktop",
-        "window capture",
-        "screenshot",
-        "display",
-        "record screen",
-        "desktop duplication"
+    "changelog": [
+        {
+            "author": "Uuoocl",
+            "date": 1771498594000,
+            "message": "op created",
+            "type": "new op"
+        }
     ],
+    "coreLibs": [
+        "cgl",
+        "standalone_electron"
+    ],
+    "created": 1736417000000,
     "docs": {
         "ports": [
             {
@@ -168,18 +65,121 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl",
-        "standalone_electron"
-    ],
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "Uuoocl",
-            "date": 1771498594000
-        }
-    ],
+    "id": "7b8d0c2e-4b6a-4d2a-8b8a-9c7f6e5d4a3b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Texture",
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Source",
+                "name": "Refresh Sources",
+                "type": 1
+            },
+            {
+                "group": "Source",
+                "name": "Update Size",
+                "type": 1
+            },
+            {
+                "group": "Source",
+                "name": "Source index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture",
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture",
+                "name": "FPS",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Source",
+                "name": "Requested Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Source",
+                "name": "Requested Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Video Element",
+                "name": "Show HTML Element",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Video Element",
+                "name": "CSS",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Available",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Size Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Size Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Error",
+                "type": 5
+            },
+            {
+                "name": "HTML Element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Capture desktop windows or screens as a texture DesktopTexture",
+    "tags": [
+        "screen capture",
+        "desktop",
+        "window capture",
+        "screenshot",
+        "display",
+        "record screen",
+        "desktop duplication"
+    ]
 }

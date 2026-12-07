@@ -1,57 +1,61 @@
 {
-    "id": "8b32eb8a-aa3f-4d40-a8b4-31e29bce02b8",
-    "created": 1739452208857,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1739452208857
+            "date": 1739452208857,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1739452208857,
+    "docs": {
+        "ports": []
+    },
+    "id": "8b32eb8a-aa3f-4d40-a8b4-31e29bce02b8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Margin",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Margin Top",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Margin Bottom",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Margin Left",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Margin Right",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set CSS margins of a html element",
     "tags": [
         "spacing",
@@ -59,9 +63,5 @@
         "css",
         "box model",
         "gap"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

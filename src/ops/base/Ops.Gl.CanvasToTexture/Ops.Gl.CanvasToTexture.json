@@ -1,46 +1,69 @@
 {
     "authorName": "_LJ_",
-    "id": "2fbada6b-70fa-4b43-87db-8b0d9293990b",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1713787642100,
+            "message": "Added workaround for detecting correct size of video elements",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1713787664221,
+            "message": "Add trigger input to force an update of the texture, needed for video elements",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1530791106422,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QjlEo-",
+    "id": "2fbada6b-70fa-4b43-87db-8b0d9293990b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "canvas"
+                "name": "canvas",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Force Update"
+                "name": "Force Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Use a 2D canvas or video frame as a texture",
     "tags": [
         "2d canvas",
@@ -49,28 +72,5 @@
         "texture",
         "upload",
         "drawing"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "QjlEo-",
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "Added workaround for detecting correct size of video elements",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1713787642100
-        },
-        {
-            "message": "Add trigger input to force an update of the texture, needed for video elements",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1713787664221
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,44 +1,57 @@
 {
     "authorName": "tim",
-    "id": "67323640-c377-4949-aa5f-3e2b54278fa4",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567672473987,
+            "message": "Ops.Array.ArrayPushValue3x renamed to Ops.Array.Array3PushNumbers"
+        }
+    ],
     "created": 1516711143659,
+    "docs": {
+        "ports": []
+    },
+    "id": "67323640-c377-4949-aa5f-3e2b54278fa4",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Execute"
+                "name": "Execute",
+                "type": "1"
             },
             {
-                "type": "3",
-                "name": "Array"
+                "name": "Array",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "Value 1",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Value 2",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Value 3",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "3",
-                "name": "Result Array"
+                "name": "Result Array",
+                "type": "3"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Push three numbers to the end of an array (was ArrayPushValue3x)",
     "tags": [
         "append",
@@ -49,18 +62,5 @@
         "vec3",
         "extend"
     ],
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayPushValue3x renamed to Ops.Array.Array3PushNumbers",
-            "author": "pandur",
-            "date": 1567672473987
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

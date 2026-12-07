@@ -1,28 +1,28 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "An audio signal",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "1cb3cb59-ea59-4c14-9b53-73d4f75813c1",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "1cb3cb59-ea59-4c14-9b53-73d4f75813c1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "An audio signal"
 }

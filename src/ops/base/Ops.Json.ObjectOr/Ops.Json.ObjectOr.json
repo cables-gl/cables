@@ -1,49 +1,54 @@
 {
     "authorName": "pandur",
-    "id": "98c9a790-c018-466a-9c36-7afd0d2a8826",
     "created": 1520335781652,
+    "docs": {
+        "ports": []
+    },
+    "id": "98c9a790-c018-466a-9c36-7afd0d2a8826",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object 1"
+                "name": "Object 1",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 2"
+                "name": "Object 2",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 3"
+                "name": "Object 3",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 4"
+                "name": "Object 4",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 5"
+                "name": "Object 5",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 6"
+                "name": "Object 6",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 7"
+                "name": "Object 7",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 8"
+                "name": "Object 8",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "result is first connected valid object",
     "tags": [
         "fallback",
@@ -52,10 +57,5 @@
         "default",
         "select",
         "or"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

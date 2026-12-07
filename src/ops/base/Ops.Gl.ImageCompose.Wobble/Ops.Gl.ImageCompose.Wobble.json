@@ -1,86 +1,27 @@
 {
-    "id": "c349f178-eb83-4753-829e-c9a50b7f459c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1552591453971
+            "date": 1552591453971,
+            "message": "created op"
         },
         {
-            "message": "added mask texture input",
             "author": "pandur",
-            "date": 1565603054167
+            "date": 1565603054167,
+            "message": "added mask texture input"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Wobble renamed to Ops.Gl.ImageCompose.Wobble",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855785639
+            "date": 1701855785639,
+            "message": "Ops.Gl.TextureEffects.Wobble renamed to Ops.Gl.ImageCompose.Wobble",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
-    "created": 1552591458848,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "SpeedX",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "SpeedY",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "RepeatX",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "RepeatY",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
-    "summary": "waving wobble motion effect",
-    "tags": [
-        "wave",
-        "ripple",
-        "distort",
-        "wavy",
-        "jelly",
-        "water",
-        "warp"
+    "coreLibs": [
+        "cgl"
     ],
-    "youtubeid": "",
-    "issues": "",
+    "created": 1552591458848,
     "docs": {
         "ports": [
             {
@@ -118,9 +59,68 @@
         ]
     },
     "exampleProjectId": "wpgXXG",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "c349f178-eb83-4753-829e-c9a50b7f459c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "SpeedX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "SpeedY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "RepeatX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "RepeatY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "waving wobble motion effect",
+    "tags": [
+        "wave",
+        "ripple",
+        "distort",
+        "wavy",
+        "jelly",
+        "water",
+        "warp"
+    ],
+    "youtubeid": ""
 }

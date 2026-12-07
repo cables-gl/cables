@@ -1,67 +1,20 @@
 {
-    "summary": "Maps a value from one range into another.",
-    "tags": [
-        "remap",
-        "scale",
-        "range",
-        "convert",
-        "normalize",
-        "linear map",
-        "rescale"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "old min",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "old max",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "new min",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "new max",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Easing index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Clamp",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "2617b407-60a0-4ff6-b4a7-18136cfa7817",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1704977985405,
+            "message": "adjusted default values",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1706885722609,
+            "message": "added option to turn off clamping, so values can be bigger then the specified min/max input range",
+            "type": "feature"
+        }
+    ],
     "created": 1511163241689,
     "docs": {
         "ports": [
@@ -91,24 +44,71 @@
             }
         ]
     },
+    "exampleProjectId": "YFIVGc",
+    "id": "2617b407-60a0-4ff6-b4a7-18136cfa7817",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Input Range",
+                "name": "old min",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Input Range",
+                "name": "old max",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Output Range",
+                "name": "new min",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Output Range",
+                "name": "new max",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Easing index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Clamp",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Maps a value from one range into another.",
+    "tags": [
+        "remap",
+        "scale",
+        "range",
+        "convert",
+        "normalize",
+        "linear map",
+        "rescale"
+    ],
     "youtubeids": [
         "5VmIC1xA4EU"
-    ],
-    "exampleProjectId": "YFIVGc",
-    "changelog": [
-        {
-            "message": "adjusted default values",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1704977985405
-        },
-        {
-            "message": "added option to turn off clamping, so values can be bigger then the specified min/max input range",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1706885722609
-        }
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

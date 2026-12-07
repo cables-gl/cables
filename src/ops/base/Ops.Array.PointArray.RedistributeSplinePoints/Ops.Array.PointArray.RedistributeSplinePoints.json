@@ -1,40 +1,46 @@
 {
-    "id": "f17bae71-6047-49ea-af17-f7690e6e4d36",
     "authorName": "pandur",
     "created": 1544389546763,
+    "docs": {
+        "ports": []
+    },
+    "id": "f17bae71-6047-49ea-af17-f7690e6e4d36",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array3x"
+                "name": "Array3x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Points",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Calculate"
+                "name": "Calculate",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Normalized",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Spline Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Recalculate a spline / change number of points of a spline",
     "tags": [
         "resample",
@@ -45,11 +51,5 @@
         "equidistant",
         "path"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

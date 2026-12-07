@@ -1,42 +1,49 @@
 {
     "authorName": "pandur",
-    "id": "55e502d6-0360-41aa-9c84-deb9f9e0be24",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1562068752993,
+            "message": "Ops.User.pandur.Ops.Sidebar.SidebarVariables renamed to Ops.Sidebar.SidebarVariables"
+        },
+        {
+            "author": "stephan",
+            "date": 1643888145467,
+            "message": "react properly to disconnecting parent"
+        }
+    ],
     "created": 1562067587433,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "H2kYgL",
+    "id": "55e502d6-0360-41aa-9c84-deb9f9e0be24",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "link"
+                "name": "link",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Id",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "update"
+                "name": "update",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "childs"
+                "name": "childs",
+                "type": "2"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Ops.Sidebar.SidebarVariables renamed to Ops.Sidebar.SidebarVariables",
-            "author": "pandur",
-            "date": 1562068752993
-        },
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888145467
-        }
-    ],
+    "license": "MIT",
     "summary": "show values of all variables in a sidebar",
     "tags": [
         "debug",
@@ -47,12 +54,5 @@
         "gui",
         "list"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "H2kYgL",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,38 +1,42 @@
 {
-    "id": "0eb48a27-6fe8-4900-93d8-de68bde44ffb",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1692282546573
+            "date": 1692282546573,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.PUlcN_D.ObjectMerge renamed to Ops.Json.ObjectMerge",
-            "type": "rename",
             "author": "pandur",
-            "date": 1692282744562
+            "date": 1692282744562,
+            "message": "Ops.Patch.PUlcN_D.ObjectMerge renamed to Ops.Json.ObjectMerge",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1692282588865,
+    "docs": {},
+    "exampleProjectId": "LNJHeG",
+    "id": "0eb48a27-6fe8-4900-93d8-de68bde44ffb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object 1"
+                "name": "Object 1",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object 2"
+                "name": "Object 2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Object Result"
+                "name": "Object Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Merge the keys and values of two objects",
     "tags": [
         "combine",
@@ -42,9 +46,5 @@
         "json",
         "union",
         "overwrite"
-    ],
-    "docs": {},
-    "exampleProjectId": "LNJHeG",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

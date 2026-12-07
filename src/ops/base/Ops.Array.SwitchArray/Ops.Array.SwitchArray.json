@@ -1,72 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "3fab881c-c2cf-42a0-9c42-2d8edfd93f57",
     "created": 1535465590797,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 3,
-                "name": "Array 0"
-            },
-            {
-                "type": 3,
-                "name": "Array 1"
-            },
-            {
-                "type": 3,
-                "name": "Array 2"
-            },
-            {
-                "type": 3,
-                "name": "Array 3"
-            },
-            {
-                "type": 3,
-                "name": "Array 4"
-            },
-            {
-                "type": 3,
-                "name": "Array 5"
-            },
-            {
-                "type": 3,
-                "name": "Array 6"
-            },
-            {
-                "type": 3,
-                "name": "Array 7"
-            },
-            {
-                "type": 3,
-                "name": "Array 8"
-            },
-            {
-                "type": 3,
-                "name": "Array 9"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Switch between multiple arrays",
-    "tags": [
-        "select",
-        "choose",
-        "multiplexer",
-        "mux",
-        "pick",
-        "index",
-        "route"
-    ],
     "docs": {
         "ports": [
             {
@@ -119,10 +53,76 @@
             }
         ]
     },
+    "exampleProjectId": "4J2o8i",
+    "id": "3fab881c-c2cf-42a0-9c42-2d8edfd93f57",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Array 0",
+                "type": 3
+            },
+            {
+                "name": "Array 1",
+                "type": 3
+            },
+            {
+                "name": "Array 2",
+                "type": 3
+            },
+            {
+                "name": "Array 3",
+                "type": 3
+            },
+            {
+                "name": "Array 4",
+                "type": 3
+            },
+            {
+                "name": "Array 5",
+                "type": 3
+            },
+            {
+                "name": "Array 6",
+                "type": 3
+            },
+            {
+                "name": "Array 7",
+                "type": 3
+            },
+            {
+                "name": "Array 8",
+                "type": 3
+            },
+            {
+                "name": "Array 9",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Switch between multiple arrays",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "route"
+    ],
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "4J2o8i",
-    "isReleased": true
+    ]
 }

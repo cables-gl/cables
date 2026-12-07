@@ -1,81 +1,119 @@
 {
-    "id": "81a807c3-f814-4815-a43c-5914c223faf4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1643638670612,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Don't crash on wrong fileformat, show exception error message in op params",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1741096172275
+            "date": 1741096172275,
+            "message": "Don't crash on wrong fileformat, show exception error message in op params",
+            "type": "improvement"
         },
         {
-            "message": "Better compatibility with .EXR files from blender",
-            "type": "improvement",
             "author": "pandur",
             "date": 1789989584490,
+            "message": "Better compatibility with .EXR files from blender",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8593"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1643638688319,
+    "credits": [
+        {
+            "author": "Arjun Barrett",
+            "date": 1790181605656,
+            "licence": "MIT",
+            "title": "fflate",
+            "url": "https://github.com/101arrowz/fflate",
+            "username": "stephan",
+            "version": "v0.7.3"
+        },
+        {
+            "author": "three.js",
+            "date": 1790181776599,
+            "licence": "MIT",
+            "title": "exrloader",
+            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/loaders/EXRLoader.js",
+            "username": "stephan",
+            "version": "Jan 2022"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./fflate.js",
+            "type": "commonjs"
+        },
+        {
+            "export": "EXR",
+            "src": "./exrloader.js",
+            "type": "module"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "zHxXMW",
+    "id": "81a807c3-f814-4815-a43c-5914c223faf4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "EXR File"
+                "name": "EXR File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Remove Alpha",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Nearest",
                     "Linear"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Channels"
+                "name": "Channels",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "load .exr floating point texture files",
     "tags": [
         "openexr",
@@ -84,43 +122,5 @@
         "high dynamic range",
         "image",
         "load"
-    ],
-    "docs": {},
-    "exampleProjectId": "zHxXMW",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./fflate.js",
-            "type": "commonjs"
-        },
-        {
-            "src": "./exrloader.js",
-            "type": "module",
-            "export": "EXR"
-        }
-    ],
-    "credits": [
-        {
-            "title": "fflate",
-            "author": "Arjun Barrett",
-            "url": "https://github.com/101arrowz/fflate",
-            "licence": "MIT",
-            "version": "v0.7.3",
-            "username": "stephan",
-            "date": 1790181605656
-        },
-        {
-            "title": "exrloader",
-            "author": "three.js",
-            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/loaders/EXRLoader.js",
-            "licence": "MIT",
-            "version": "Jan 2022",
-            "username": "stephan",
-            "date": 1790181776599
-        }
     ]
 }

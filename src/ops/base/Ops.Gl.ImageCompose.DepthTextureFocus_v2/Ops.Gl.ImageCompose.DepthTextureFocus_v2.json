@@ -1,71 +1,16 @@
 {
-    "id": "f84ac22e-664e-4ff1-b23f-539ac1f5c67e",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1604500515710
+            "date": 1604500515710,
+            "message": "created op"
         }
     ],
-    "authorName": "simod",
-    "created": 1604500536347,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "Depth Texture"
-            },
-            {
-                "type": "0",
-                "name": "Focus",
-                "group": "Focus Settings",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "group": "Focus Settings",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Invert",
-                "group": "Focus Settings",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "nearplane",
-                "group": "Frustum",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "farplane",
-                "group": "Frustum",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "draws a gradient from white to black back to white over distance of the scene (DOF, depth of field)",
-    "tags": [
-        "depth of field",
-        "dof",
-        "focus",
-        "focal",
-        "blur mask",
-        "depth"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1604500536347,
     "docs": {
         "ports": [
             {
@@ -103,9 +48,64 @@
         ]
     },
     "exampleProjectId": "6Z8zJm",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "f84ac22e-664e-4ff1-b23f-539ac1f5c67e",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Depth Texture",
+                "type": "2"
+            },
+            {
+                "group": "Focus Settings",
+                "name": "Focus",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Focus Settings",
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Focus Settings",
+                "name": "Invert",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Frustum",
+                "name": "nearplane",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Frustum",
+                "name": "farplane",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draws a gradient from white to black back to white over distance of the scene (DOF, depth of field)",
+    "tags": [
+        "depth of field",
+        "dof",
+        "focus",
+        "focal",
+        "blur mask",
+        "depth"
+    ]
 }

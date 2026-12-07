@@ -1,42 +1,59 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701856261260,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510252944606,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MVFoT6",
+    "id": "10d3c769-9a7f-4bd3-a849-7354d3e5f7f0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "offset",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "10d3c769-9a7f-4bd3-a849-7354d3e5f7f0",
-    "created": 1510252944606,
+    "license": "MIT",
     "summary": "mirroring image effect",
     "tags": [
         "reflect",
@@ -44,22 +61,5 @@
         "flip",
         "kaleidoscope",
         "mirrored"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "MVFoT6",
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1701856261260
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

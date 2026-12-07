@@ -1,9 +1,20 @@
 {
-    "updated": 1521128413392,
     "authorName": "tim",
-    "id": "1b52e2b7-b3a4-400e-9a97-1b27ce80deed",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1721042736459,
+            "message": "op was deprecated",
+            "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1721042751001,
+            "message": "renamed Ops.Debug.Trace to Ops.Extension.Deprecated.Trace",
+            "type": "rename"
+        }
+    ],
     "created": 1521128413396,
-    "summary": "Outputs a stack trace to the console",
     "docs": {
         "ports": [
             {
@@ -12,28 +23,17 @@
             }
         ]
     },
+    "id": "1b52e2b7-b3a4-400e-9a97-1b27ce80deed",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Trace"
+                "name": "Trace",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op was deprecated",
-            "author": "pandur",
-            "date": 1721042736459,
-            "type": "deprecation"
-        },
-        {
-            "message": "renamed Ops.Debug.Trace to Ops.Extension.Deprecated.Trace",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1721042751001
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Outputs a stack trace to the console",
+    "updated": 1521128413392
 }

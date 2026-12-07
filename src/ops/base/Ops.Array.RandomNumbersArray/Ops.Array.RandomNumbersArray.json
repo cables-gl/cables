@@ -1,56 +1,13 @@
 {
-    "summary": "Generate an Array of Random Numbers (was: randomArray)",
-    "tags": [
-        "random",
-        "rand",
-        "noise",
-        "seed",
-        "dice",
-        "generate",
-        "white noise"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560416516313,
+            "message": "Ops.Array.RandomArray renamed to Ops.Array.RandomNumbersArray"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "numValues",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "random seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Integer",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "values"
-            },
-            {
-                "type": "0",
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
+    "created": 1523828151005,
     "docs": {
         "ports": [
             {
@@ -75,19 +32,62 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "4620a278-2f57-48d9-bbb6-db027adfd14b",
-    "created": 1523828151005,
-    "changelog": [
-        {
-            "message": "Ops.Array.RandomArray renamed to Ops.Array.RandomNumbersArray",
-            "author": "pandur",
-            "date": 1560416516313
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "hW4mlJ",
+    "id": "4620a278-2f57-48d9-bbb6-db027adfd14b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "numValues",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Min",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Max",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "random seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "values",
+                "type": "3"
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate an Array of Random Numbers (was: randomArray)",
+    "tags": [
+        "random",
+        "rand",
+        "noise",
+        "seed",
+        "dice",
+        "generate",
+        "white noise"
+    ],
+    "youtubeids": []
 }

@@ -1,46 +1,46 @@
 {
-    "id": "933a4917-e05a-4ba0-935e-6dffbd346f5f",
-    "created": 1757676064910,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1757676064911
+            "date": 1757676064911,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op Dev.CssPropertyStringVar was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1793783588727
+            "date": 1793783588727,
+            "message": "op Dev.CssPropertyStringVar was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1757676064910,
+    "id": "933a4917-e05a-4ba0-935e-6dffbd346f5f",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
+                "group": "Element",
                 "name": "Element",
-                "group": "Element"
+                "type": 2
             },
             {
-                "type": 5,
+                "group": "Attributes",
                 "name": "Property",
-                "group": "Attributes"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Attributes",
                 "name": "Value",
-                "group": "Attributes"
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

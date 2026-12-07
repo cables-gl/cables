@@ -1,21 +1,49 @@
 {
     "authorName": "pandur",
-    "id": "ed36e5ad-457b-4ac6-a929-11b66951cb6c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1599290609650,
+            "message": " added core lib: cgl_shadermodifier"
+        },
+        {
+            "author": "pandur",
+            "date": 1600088767922,
+            "message": "Ops.User.pandur.VertexDisplace4 renamed to Ops.Admin.VertexDisplacementMapNew"
+        },
+        {
+            "author": "pandur",
+            "date": 1613547051220,
+            "message": "Ops.Admin.VertexDisplacementMapNew renamed to Ops.Gl.ShaderEffects.VertexDisplacementMap_v4"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1599289640017,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aSWlLu",
+    "id": "ed36e5ad-457b-4ac6-a929-11b66951cb6c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Extrude",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Norm",
                     "Tang",
@@ -24,40 +52,41 @@
                     "*",
                     "+",
                     "/"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "XYZ",
                     "XY",
                     "X",
                     "Y",
                     "Z"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Coordinates index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Tex Coords",
                     "Mesh XY",
                     "Mesh XZ"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 2,
-                "name": "Texture",
                 "group": "Input",
-                "objType": "texture"
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Channel index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Luminance",
                     "R",
@@ -65,119 +94,97 @@
                     "B",
                     "A",
                     "RGB"
-                ],
-                "group": "Input",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Flip index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "X",
                     "Y",
                     "XY"
-                ],
-                "group": "Input",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Range index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "0-1",
                     "1-0",
                     "Normalized"
-                ],
-                "group": "Input",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Offset X",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Offset Y",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Scale",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Calc Normals",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normal Axis index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
                     "Z"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Colorize",
                 "name": "Discard Zero Values",
-                "group": "Colorize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Colorize",
                 "name": "colorize",
-                "group": "Colorize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Colorize",
                 "name": "Colorize Min",
-                "group": "Colorize",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Colorize Max",
                 "group": "Colorize",
-                "subType": "number"
+                "name": "Colorize Max",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": " added core lib: cgl_shadermodifier",
-            "author": "pandur",
-            "date": 1599290609650
-        },
-        {
-            "message": "Ops.User.pandur.VertexDisplace4 renamed to Ops.Admin.VertexDisplacementMapNew",
-            "author": "pandur",
-            "date": 1600088767922
-        },
-        {
-            "message": "Ops.Admin.VertexDisplacementMapNew renamed to Ops.Gl.ShaderEffects.VertexDisplacementMap_v4",
-            "author": "pandur",
-            "date": 1613547051220
-        }
-    ],
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
+    "license": "MIT",
     "summary": "Displace the vertices of a mesh with the pixels brightness values from a texture",
     "tags": [
         "heightmap",
@@ -188,14 +195,7 @@
         "texture driven",
         "elevation"
     ],
-    "issues": "",
     "youtubeids": [
         "a56wk9Xm9dY"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "aSWlLu",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

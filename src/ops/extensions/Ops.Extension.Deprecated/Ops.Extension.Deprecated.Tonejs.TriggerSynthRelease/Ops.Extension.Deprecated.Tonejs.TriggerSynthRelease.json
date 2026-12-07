@@ -1,28 +1,28 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Triggers the Release-part of a Synth ADSR",
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
+    "changelog": [],
     "id": "1dd44592-b4fe-4503-b469-2f5ecf81dcd5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Synth"
+                "name": "Synth",
+                "type": "2"
             },
             {
-                "type": "1",
-                "name": "Trigger Arrack"
+                "name": "Trigger Arrack",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Time"
+                "name": "Time",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Triggers the Release-part of a Synth ADSR"
 }

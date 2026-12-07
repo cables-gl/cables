@@ -1,50 +1,50 @@
 {
-    "id": "1120acf4-d891-4e27-a25f-83771c6fbcf4",
-    "created": 1796208027598,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796208027609
+            "date": 1796208027609,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1796208027598,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7ZcGEC",
+    "id": "1120acf4-d891-4e27-a25f-83771c6fbcf4",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "position",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "scale",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "min",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "max",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "isReleased": false,
-    "exampleProjectId": "7ZcGEC",
-    "docs": {
-        "ports": []
-    }
+    "license": "MIT"
 }

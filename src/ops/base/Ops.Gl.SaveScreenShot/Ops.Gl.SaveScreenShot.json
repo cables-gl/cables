@@ -1,43 +1,48 @@
 {
-    "updated": 1522054884543,
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "7eb9a1ec-daf2-445c-a364-0bffa626a84b",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511447490540,
+    "exampleProjectId": "OB0Qmi",
+    "id": "7eb9a1ec-daf2-445c-a364-0bffa626a84b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Screenshot"
+                "name": "Screenshot",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Filename",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Use Canvas Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Finished"
+                "name": "Finished",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "download the current screen content as png file",
     "tags": [
         "screenshot",
@@ -48,10 +53,5 @@
         "save image",
         "print screen"
     ],
-    "exampleProjectId": "OB0Qmi",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1522054884543
 }

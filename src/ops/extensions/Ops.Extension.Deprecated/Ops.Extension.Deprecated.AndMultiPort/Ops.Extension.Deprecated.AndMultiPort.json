@@ -1,53 +1,53 @@
 {
-    "id": "48ce57c0-9c06-4e6e-a95b-a1aad28d5dc0",
-    "created": 1762781802774,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1762781802774,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1762781802774
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1762782584482,
             "message": "Patch.Pmrnfc1.AndMultiPort renamed to Ops.Boolean.AndMultiPort",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1762782584482
+            "type": "rename"
         },
         {
-            "message": "op Boolean.AndMultiPort was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1774013006134
+            "date": 1774013006134,
+            "message": "op Boolean.AndMultiPort was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1762781802774,
+    "id": "48ce57c0-9c06-4e6e-a95b-a1aad28d5dc0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
-                "name": "Booleans_0",
-                "longPort": 2,
                 "group": "Booleans",
-                "subType": "boolean"
+                "longPort": 2,
+                "name": "Booleans_0",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Booleans_1",
-                "uititle": "add port",
                 "group": "Booleans",
-                "subType": "boolean"
+                "name": "Booleans_1",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Outputs `true` if all input values are `true` (boolean)",
-    "isReleased": true
+    "license": "MIT",
+    "summary": "Outputs `true` if all input values are `true` (boolean)"
 }

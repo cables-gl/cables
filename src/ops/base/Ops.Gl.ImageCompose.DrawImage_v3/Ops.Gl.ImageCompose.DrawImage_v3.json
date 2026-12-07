@@ -1,158 +1,168 @@
 {
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "Ops.User.pandur.DrawImage3 renamed to Ops.Exp.DrawImageTranspFix",
             "author": "pandur",
-            "date": 1600110938609
+            "date": 1600110938609,
+            "message": "Ops.User.pandur.DrawImage3 renamed to Ops.Exp.DrawImageTranspFix"
         },
         {
-            "message": "Ops.Exp.DrawImageTranspFix renamed to Ops.Gl.TextureEffects.DrawImage_v3",
             "author": "pandur",
-            "date": 1605553880825
+            "date": 1605553880825,
+            "message": "Ops.Exp.DrawImageTranspFix renamed to Ops.Gl.TextureEffects.DrawImage_v3"
         },
         {
+            "author": "pandur",
+            "date": 1701854605067,
             "message": "Ops.Gl.TextureEffects.DrawImage_v3 renamed to Ops.Gl.ImageCompose.DrawImage_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854605067
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
-    "id": "8f6b2f15-fcb0-4597-90c0-e5173f2969fe",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1605553827470,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "k6ttde",
+    "id": "8f6b2f15-fcb0-4597-90c0-e5173f2969fe",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "blendMode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Image",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Premultiplied",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Alpha Mask",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "removeAlphaSrc",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Mask",
                 "name": "Mask",
-                "group": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Mask",
                 "name": "Mask Src index",
-                "group": "Mask",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Mask",
                 "name": "Invert alpha channel",
-                "group": "Mask",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Aspect Ratio",
                 "name": "Aspect Ratio",
-                "group": "Aspect Ratio",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Aspect Ratio",
                 "name": "Stretch Axis index",
-                "group": "Aspect Ratio",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Aspect Ratio",
                 "name": "Position",
-                "group": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Aspect Ratio",
                 "name": "Crop",
-                "group": "Aspect Ratio",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flip x",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flip y",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Transform",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clip Repeat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draws an image into a composition",
     "tags": [
         "image",
@@ -165,15 +175,5 @@
         "texture",
         "logo"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "k6ttde",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

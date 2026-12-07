@@ -1,37 +1,18 @@
 {
-    "id": "77193bdc-9769-41da-95e1-51afcaad0274",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550741037882
+            "date": 1550741037882,
+            "message": "created op"
         },
         {
-            "message": "Ops.String.StringOld2New renamed to Ops.Deprecated.String.StringOld2New",
             "author": "pandur",
-            "date": 1671008102496
+            "date": 1671008102496,
+            "message": "Ops.String.StringOld2New renamed to Ops.Deprecated.String.StringOld2New"
         }
     ],
-    "authorName": "pandur",
     "created": 1550741044364,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "String",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "temporary string port converter",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -44,6 +25,25 @@
             }
         ]
     },
+    "id": "77193bdc-9769-41da-95e1-51afcaad0274",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "temporary string port converter",
+    "youtubeid": ""
 }

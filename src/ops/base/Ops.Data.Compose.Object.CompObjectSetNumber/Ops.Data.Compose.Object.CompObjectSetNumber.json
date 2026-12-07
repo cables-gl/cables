@@ -1,37 +1,43 @@
 {
-    "id": "58a75bf7-6828-4190-a205-3b8037bc24d4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1680618712710
+            "date": 1680618712710,
+            "message": "created op"
         }
     ],
+    "created": 1680618732493,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Theojz",
+    "id": "58a75bf7-6828-4190-a205-3b8037bc24d4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1680618732493,
+    "license": "MIT",
     "summary": "set number as object property",
     "tags": [
         "property",
@@ -42,11 +48,5 @@
         "json",
         "compose",
         "value"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Theojz",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

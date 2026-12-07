@@ -1,38 +1,44 @@
 {
-    "id": "32a301bb-a59b-41a6-9d87-4a58592b6675",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1752472050560
+            "date": 1752472050560,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1752472050560,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "w63Au1",
+    "id": "32a301bb-a59b-41a6-9d87-4a58592b6675",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "set number at key in an object",
     "tags": [
         "write",
@@ -43,11 +49,5 @@
         "json",
         "store",
         "boolean"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "w63Au1",
-    "isReleased": true
+    ]
 }

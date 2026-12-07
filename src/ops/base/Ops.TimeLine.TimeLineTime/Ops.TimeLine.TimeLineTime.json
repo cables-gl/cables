@@ -1,4 +1,27 @@
 {
+    "authorName": "pandur",
+    "created": 1541051831546,
+    "docs": {
+        "ports": [
+            {
+                "name": "time",
+                "text": "The current time of the timeline (in seconds)"
+            }
+        ]
+    },
+    "id": "3ab26f26-a12a-4c48-9411-20591a5f569d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Returns the current time of the timeline",
     "tags": [
         "seconds",
@@ -8,28 +31,5 @@
         "position",
         "read",
         "playhead"
-    ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            }
-        ]
-    },
-    "docs": {
-        "ports": [
-            {
-                "name": "time",
-                "text": "The current time of the timeline (in seconds)"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "3ab26f26-a12a-4c48-9411-20591a5f569d",
-    "created": 1541051831546,
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,99 +1,106 @@
 {
     "authorName": "pandur",
-    "id": "f6240484-56b5-4bb8-92e6-ead30431771a",
-    "created": 1595496761094,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blendmode index",
-                "values": [
-                    "Sub",
-                    "Add",
-                    "Mul",
-                    "Alpha"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "WorldSpace",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2",
             "author": "pandur",
-            "date": 1595498625438
+            "date": 1595498625438,
+            "message": "Ops.User.pandur.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1596015921285
+            "date": 1596015921285,
+            "message": " added core lib: cgl_shadermodifier"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
+    "created": 1595496761094,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "V7rjQ6",
+    "id": "f6240484-56b5-4bb8-92e6-ead30431771a",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blendmode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Sub",
+                    "Add",
+                    "Mul",
+                    "Alpha"
+                ]
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "3d space noise for mesh materials",
     "tags": [
         "3d noise",
@@ -104,12 +111,5 @@
         "procedural",
         "noise"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "V7rjQ6",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

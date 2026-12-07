@@ -1,62 +1,69 @@
 {
-    "id": "30979dbb-f4e7-4b1e-8e10-80c2ca4a3f88",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579793461800
+            "date": 1579793461800,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1579793476885,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "W_z9bI",
+    "id": "30979dbb-f4e7-4b1e-8e10-80c2ca4a3f88",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "random seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Value Range",
                 "name": "Min",
-                "group": "Value Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Value Range",
                 "name": "Max",
-                "group": "Value Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Integer",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "simple way to get random numbers without using arrays",
     "tags": [
         "random",
@@ -66,14 +73,7 @@
         "chance",
         "noise"
     ],
-    "issues": "",
     "youtubeids": [
         "ASp7LEqZUIE"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "W_z9bI",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

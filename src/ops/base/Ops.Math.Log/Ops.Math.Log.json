@@ -1,27 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Calculates the logarithm of Number",
-    "tags": [
-        "logarithm",
-        "ln",
-        "log10",
-        "exponent"
-    ],
+    "authorName": "pandur",
+    "created": 1541050999644,
     "docs": {
         "ports": [
             {
@@ -34,10 +13,31 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "2BZbSy",
     "id": "7440b1ca-71d9-42a3-a927-d7b45b8857f9",
-    "created": 1541050999644,
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "exampleProjectId": "2BZbSy"
+    "summary": "Calculates the logarithm of Number",
+    "tags": [
+        "logarithm",
+        "ln",
+        "log10",
+        "exponent"
+    ]
 }

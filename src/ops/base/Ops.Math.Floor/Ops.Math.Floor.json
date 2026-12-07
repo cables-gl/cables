@@ -1,26 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "returns the largest integer less than or equal to a given number",
-    "tags": [
-        "round down",
-        "integer",
-        "truncate"
-    ],
+    "authorName": "pandur",
+    "created": 1540980206914,
     "docs": {
         "ports": [
             {
@@ -29,10 +9,30 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "0c77617c-b688-4b55-addf-2cbcaabf98af",
-    "created": 1540980206914,
     "exampleProjectId": "nPvVW2",
+    "id": "0c77617c-b688-4b55-addf-2cbcaabf98af",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "returns the largest integer less than or equal to a given number",
+    "tags": [
+        "round down",
+        "integer",
+        "truncate"
+    ]
 }

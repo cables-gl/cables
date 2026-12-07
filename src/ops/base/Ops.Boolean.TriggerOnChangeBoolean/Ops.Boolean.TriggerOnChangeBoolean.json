@@ -1,38 +1,7 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "dba19c07-e3c4-4971-a991-c9e6212ca1c8",
     "created": 1512038541068,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "True"
-            },
-            {
-                "type": 1,
-                "name": "False"
-            }
-        ]
-    },
-    "summary": "Triggers when boolean value has changed",
-    "tags": [
-        "change",
-        "detect",
-        "edge",
-        "event",
-        "flip",
-        "toggle",
-        "onchange",
-        "listener"
-    ],
     "docs": {
         "ports": [
             {
@@ -49,7 +18,38 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "UWCvS8",
-    "isReleased": true
+    "id": "dba19c07-e3c4-4971-a991-c9e6212ca1c8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "True",
+                "type": 1
+            },
+            {
+                "name": "False",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers when boolean value has changed",
+    "tags": [
+        "change",
+        "detect",
+        "edge",
+        "event",
+        "flip",
+        "toggle",
+        "onchange",
+        "listener"
+    ]
 }

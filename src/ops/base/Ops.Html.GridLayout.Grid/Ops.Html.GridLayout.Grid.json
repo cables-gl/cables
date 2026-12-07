@@ -1,128 +1,132 @@
 {
-    "id": "80e40741-9cbf-4c64-aeed-317c1e116c6d",
-    "created": 1754121655158,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1754121655159
+            "date": 1754121655159,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Output new element when updating styles",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1773074069129
+            "date": 1773074069129,
+            "message": "Output new element when updating styles",
+            "type": "bugfix"
         }
     ],
+    "cloneOf": "ec739a7c-f20b-4d16-8ee2-6474cf0d9e1c",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1754121655158,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9dYN7T",
+    "id": "80e40741-9cbf-4c64-aeed-317c1e116c6d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Columns",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Columns",
                     "Rows"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Gap",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gap Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Show Helper",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Cell Size",
+                "longPort": 5,
                 "name": "Cell Size_0",
-                "longPort": 5,
-                "group": "Cell Size"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Cell Size",
                 "name": "Cell Size_1",
-                "group": "Cell Size"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Cell Size",
                 "name": "Cell Size_2",
-                "group": "Cell Size"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Cell Size",
                 "name": "Cell Size_3",
-                "group": "Cell Size"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Cell Size",
                 "name": "Cell Size_4",
-                "group": "Cell Size"
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Childs_0",
+                "group": "Childs",
                 "longPort": 5,
-                "group": "Childs"
+                "name": "Childs_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_1",
-                "group": "Childs"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_2",
-                "group": "Childs"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_3",
-                "group": "Childs"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_4",
-                "group": "Childs"
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             }
         ]
     },
-    "cloneOf": "ec739a7c-f20b-4d16-8ee2-6474cf0d9e1c",
-    "exampleProjectId": "9dYN7T",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Arrange HTML elements in grids, create grids by combining rows and columns",
     "tags": [
         "css grid",
@@ -133,9 +137,5 @@
         "responsive",
         "gallery",
         "tiles"
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

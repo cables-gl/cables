@@ -1,52 +1,21 @@
 {
-    "id": "313ebceb-fa16-4400-aa2b-20859614c7c6",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1601997483978
+            "date": 1601997483978,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.PanningNode renamed to Ops.WebAudio.AudioPanner",
             "author": "simod",
-            "date": 1602000296248
+            "date": 1602000296248,
+            "message": "Ops.User.simod.PanningNode renamed to Ops.WebAudio.AudioPanner"
         }
     ],
-    "authorName": "simod",
-    "created": 1601997494173,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "audio in",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Pan",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "audio out",
-                "objType": "audioNode"
-            }
-        ]
-    },
-    "summary": "stereo pan an audio signal from left to right",
-    "tags": [
-        "stereo",
-        "left right",
-        "pan",
-        "balance",
-        "spatial",
-        "position",
-        "placement"
+    "coreLibs": [
+        "webaudio"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1601997494173,
     "docs": {
         "ports": [
             {
@@ -64,9 +33,40 @@
         ]
     },
     "exampleProjectId": "iNue_j",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "313ebceb-fa16-4400-aa2b-20859614c7c6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "audio in",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Pan",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "objType": "audioNode",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "stereo pan an audio signal from left to right",
+    "tags": [
+        "stereo",
+        "left right",
+        "pan",
+        "balance",
+        "spatial",
+        "position",
+        "placement"
+    ],
+    "youtubeids": []
 }

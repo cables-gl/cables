@@ -1,38 +1,38 @@
 {
+    "authorName": "pandur",
+    "created": 1542700332610,
+    "docs": {
+        "ports": []
+    },
+    "id": "ad6f54bd-6dbd-4fa0-aa8b-5854231a5fc9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Minimum",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Result will be the smaller number of the inputs",
     "tags": [
         "smaller",
         "minimum",
         "lowest",
         "smaller of two"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "ad6f54bd-6dbd-4fa0-aa8b-5854231a5fc9",
-    "created": 1542700332610,
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

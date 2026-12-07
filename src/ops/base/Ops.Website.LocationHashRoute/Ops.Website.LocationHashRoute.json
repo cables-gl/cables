@@ -1,65 +1,26 @@
 {
-    "id": "1e76f92b-1eed-4575-96e1-fcff6ed08c04",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
             "date": 1615306114394,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fix crash when using misformed route, show error",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1680075922063
+            "date": 1680075922063,
+            "message": "fix crash when using misformed route, show error",
+            "type": "bugfix"
         },
         {
-            "message": "properly set port value when loading patch",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1680075941188
+            "date": 1680075941188,
+            "message": "properly set port value when loading patch",
+            "type": "bugfix"
         }
     ],
-    "authorName": "stephan",
     "created": 1615306259654,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Route"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Values"
-            },
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 0,
-                "name": "Matching",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "gives updated information about window.location.hash",
-    "tags": [
-        "url hash",
-        "anchor",
-        "routing",
-        "navigation",
-        "deep link",
-        "#",
-        "window.location",
-        "spa"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "hUdHnFtBTNU"
-    ],
     "docs": {
         "ports": [
             {
@@ -77,6 +38,45 @@
         ]
     },
     "exampleProjectId": "EfiWpG",
+    "id": "1e76f92b-1eed-4575-96e1-fcff6ed08c04",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Route",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Values",
+                "type": 2
+            },
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Matching",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "gives updated information about window.location.hash",
+    "tags": [
+        "url hash",
+        "anchor",
+        "routing",
+        "navigation",
+        "deep link",
+        "#",
+        "window.location",
+        "spa"
+    ],
+    "youtubeids": [
+        "hUdHnFtBTNU"
+    ]
 }

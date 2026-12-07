@@ -1,35 +1,14 @@
 {
     "authorName": "stephan",
-    "id": "6a5a6674-9247-47ea-b9e1-0438ca07529a",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1722852300703,
+            "message": "op Ops.Array.SortArrayObjectsByKey was deprecated",
+            "type": "deprecation"
+        }
+    ],
     "created": 1572452000369,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array to sort"
-            },
-            {
-                "type": 5,
-                "name": "Sort property"
-            },
-            {
-                "type": 0,
-                "name": "Sorting mode index",
-                "values": [
-                    "Sort ascending",
-                    "Sort descending"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Sorted array"
-            }
-        ]
-    },
-    "summary": "sort an array of objects by value of object properties",
     "docs": {
         "ports": [
             {
@@ -47,14 +26,35 @@
         ]
     },
     "exampleProjectId": "uDYWrU",
+    "id": "6a5a6674-9247-47ea-b9e1-0438ca07529a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array to sort",
+                "type": 3
+            },
+            {
+                "name": "Sort property",
+                "type": 5
+            },
+            {
+                "name": "Sorting mode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Sort ascending",
+                    "Sort descending"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Sorted array",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "op Ops.Array.SortArrayObjectsByKey was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1722852300703
-        }
-    ],
-    "isReleased": true
+    "summary": "sort an array of objects by value of object properties"
 }

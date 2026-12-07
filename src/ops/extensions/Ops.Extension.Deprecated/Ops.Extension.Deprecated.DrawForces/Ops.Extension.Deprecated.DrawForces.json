@@ -1,46 +1,46 @@
 {
     "authorName": "pandur",
-    "id": "5584b472-ebe0-4ae7-b1d3-66f1edbb2602",
-    "created": 1558014365980,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "exec"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "next"
-            },
-            {
-                "type": "0",
-                "name": "Index",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Attraction",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Range",
-                "subType": "number"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.Gl2.ForceField.DrawForces renamed to Ops.Deprecated.Gl2.ForceField.DrawForces",
             "author": "pandur",
-            "date": 1587376164056
+            "date": 1587376164056,
+            "message": "Ops.Gl2.ForceField.DrawForces renamed to Ops.Deprecated.Gl2.ForceField.DrawForces"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1558014365980,
+    "id": "5584b472-ebe0-4ae7-b1d3-66f1edbb2602",
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exec",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": "1"
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Attraction",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Range",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
     "license": "MIT"
 }

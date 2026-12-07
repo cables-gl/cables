@@ -1,47 +1,54 @@
 {
-    "id": "e72fbd80-f9c7-4572-8b6d-a485ef474b74",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550903088033
+            "date": 1550903088033,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1550903110452,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9UM2YG",
+    "id": "e72fbd80-f9c7-4572-8b6d-a485ef474b74",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Host"
+                "name": "Host",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Hash"
+                "name": "Hash",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Pathname"
+                "name": "Pathname",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Protocol"
+                "name": "Protocol",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Port"
+                "name": "Port",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Hash Changed"
+                "name": "Hash Changed",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Information about the current URL",
     "tags": [
         "address",
@@ -53,12 +60,5 @@
         "domain",
         "window.location"
     ],
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "youtubeids": [],
-    "exampleProjectId": "9UM2YG",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

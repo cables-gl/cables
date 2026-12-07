@@ -1,45 +1,51 @@
 {
-    "id": "be18afda-378b-4a57-a0f5-cec152c6ad41",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1698315272477,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added \"active\" toggle, op only copies the object while this is checked",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1793790372017
+            "date": 1793790372017,
+            "message": "Added \"active\" toggle, op only copies the object while this is checked",
+            "type": "improvement"
         }
     ],
+    "created": 1698315329826,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xJCXJK",
+    "id": "be18afda-378b-4a57-a0f5-cec152c6ad41",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Input"
+                "name": "Input",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Output"
+                "name": "Output",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1698315329826,
+    "license": "MIT",
     "summary": "Creates a copy of a JSON object",
     "tags": [
         "clone",
@@ -47,11 +53,5 @@
         "deep copy",
         "json",
         "snapshot"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "xJCXJK",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

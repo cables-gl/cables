@@ -1,103 +1,103 @@
 {
-    "libs": [
-        "bodymovin.js"
-    ],
     "author": "5a0fe67d9641cedb39929853",
     "authorName": "pandur",
-    "id": "03716ff8-71e7-4a51-bf65-fa74f9fbc1b2",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560783174788,
+            "message": "Ops.Bodymovin.Player renamed to Ops.Lottie.Player"
+        },
+        {
+            "author": "pandur",
+            "date": 1655965653433,
+            "message": "Ops.Lottie.Player renamed to Ops.Deprecated.Lottie.Player"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511019535921,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "03716ff8-71e7-4a51-bf65-fa74f9fbc1b2",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "file",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "play",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "filter",
-                "subType": "select box"
+                "subType": "select box",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "wrap",
-                "subType": "select box"
+                "subType": "select box",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "texture width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "texture height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scale",
-                "subType": "select box"
+                "subType": "select box",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "rewind"
+                "name": "rewind",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "speed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "frame",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "libs": [
+        "bodymovin.js"
+    ],
+    "license": "MIT",
     "summary": "play/render a Lottie animation to a texture",
-    "changelog": [
-        {
-            "message": "Ops.Bodymovin.Player renamed to Ops.Lottie.Player",
-            "author": "pandur",
-            "date": 1560783174788
-        },
-        {
-            "message": "Ops.Lottie.Player renamed to Ops.Deprecated.Lottie.Player",
-            "author": "pandur",
-            "date": 1655965653433
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

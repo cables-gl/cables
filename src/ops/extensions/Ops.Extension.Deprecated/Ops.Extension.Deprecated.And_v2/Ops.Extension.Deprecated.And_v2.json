@@ -1,26 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "bool 1",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 2",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Outputs `true` if both input values are `true` (boolean)",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1762279415078,
+            "message": "op Boolean.And_v2 was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "created": 1762279361620,
     "docs": {
         "ports": [
             {
@@ -37,18 +25,30 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "71b0adce-1b47-4b38-a900-d295476d6130",
-    "created": 1762279361620,
     "exampleProjectId": "_B91Ms",
-    "changelog": [
-        {
-            "message": "op Boolean.And_v2 was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1762279415078
-        }
-    ],
+    "id": "71b0adce-1b47-4b38-a900-d295476d6130",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "bool 1",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 2",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs `true` if both input values are `true` (boolean)"
 }

@@ -1,122 +1,37 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Area size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Source index",
-                "group": "Influence",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Strength",
-                "group": "Influence",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Smoothstep",
-                "group": "Influence",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Min Size Original",
-                "group": "Influence",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clamp size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clamp min",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Clamp max",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Z",
-                "group": "Position",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "3b7c5601-881a-4748-91d1-aea4c7c1bf67",
-    "created": 1652965261715,
     "changelog": [
         {
-            "message": "Ops.User.pandur.AreaScaler_v2 renamed to Ops.Gl.ShaderEffects.AreaScaler_v2",
             "author": "pandur",
-            "date": 1573743399666
+            "date": 1573743399666,
+            "message": "Ops.User.pandur.AreaScaler_v2 renamed to Ops.Gl.ShaderEffects.AreaScaler_v2"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.AreaScaler_v2",
             "author": "pandur",
-            "date": 1652965261715
+            "date": 1652965261715,
+            "message": "cloned op from Ops.Gl.ShaderEffects.AreaScaler_v2"
         },
         {
-            "message": "Ops.User.pandur.AreaScaler_v3 renamed to Ops.Gl.ShaderEffects.AreaScaler_v3",
             "author": "pandur",
-            "date": 1652966431210
+            "date": 1652966431210,
+            "message": "Ops.User.pandur.AreaScaler_v3 renamed to Ops.Gl.ShaderEffects.AreaScaler_v3"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "stephan",
-            "date": 1656919291974
+            "date": 1656919291974,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "added shadermodifier corelib",
             "author": "stephan",
-            "date": 1656919365516
+            "date": 1656919365516,
+            "message": "added shadermodifier corelib"
         }
     ],
-    "summary": "Scales the size of meshes within the area of influence",
-    "tags": [
-        "grow",
-        "shrink",
-        "magnify",
-        "local scale",
-        "bulge",
-        "volume",
-        "vertex"
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1652965261715,
     "docs": {
         "ports": [
             {
@@ -174,10 +89,95 @@
         ]
     },
     "exampleProjectId": "LXN7D-",
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
+    "id": "3b7c5601-881a-4748-91d1-aea4c7c1bf67",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Area size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Influence",
+                "name": "Source index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Influence",
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Influence",
+                "name": "Smoothstep",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Influence",
+                "name": "Min Size Original",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clamp size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clamp min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Clamp max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Scales the size of meshes within the area of influence",
+    "tags": [
+        "grow",
+        "shrink",
+        "magnify",
+        "local scale",
+        "bulge",
+        "volume",
+        "vertex"
+    ],
+    "youtubeids": []
 }

@@ -1,81 +1,99 @@
 {
     "authorName": "pandur",
-    "id": "cc0e941c-6f03-4c40-8cc2-8cecaac2e059",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855265149,
+            "message": "Ops.Gl.TextureEffects.Noise.WorleyNoise renamed to Ops.Gl.ImageCompose.Noise.WorleyNoise",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1526401949949,
+    "credits": [
+        {
+            "author": "Stefan Gustavson",
+            "licence": "MIT",
+            "title": "Worley Noise",
+            "url": "https://thebookofshaders.com/edit.php#12/2d-cnoise-2x2x2.frag"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "sivDJd",
+    "id": "cc0e941c-6f03-4c40-8cc2-8cecaac2e059",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "RangeA",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "RangeB",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Tileable",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "credits": [
-        {
-            "title": "Worley Noise",
-            "author": "Stefan Gustavson",
-            "url": "https://thebookofshaders.com/edit.php#12/2d-cnoise-2x2x2.frag",
-            "licence": "MIT"
-        }
-    ],
+    "license": "MIT",
     "summary": "Worley noise",
     "tags": [
         "cellular",
@@ -85,23 +103,5 @@
         "procedural",
         "distance"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "sivDJd",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Noise.WorleyNoise renamed to Ops.Gl.ImageCompose.Noise.WorleyNoise",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855265149
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

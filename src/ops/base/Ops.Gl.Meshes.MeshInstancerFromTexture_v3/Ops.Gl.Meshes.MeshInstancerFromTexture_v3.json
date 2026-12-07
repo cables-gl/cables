@@ -1,211 +1,86 @@
 {
-    "id": "bf24bfd5-61be-4590-a34a-d3fcdcf543be",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1573749960932
+            "date": 1573749960932,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v3",
             "author": "cables",
-            "date": 1573754593215
+            "date": 1573754593215,
+            "message": "Ops.User.cables.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v3"
         },
         {
-            "message": "Ops.Gl.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v4",
             "author": "pandur",
-            "date": 1595496283122
+            "date": 1595496283122,
+            "message": "Ops.Gl.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v4"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1595510032968
+            "date": 1595510032968,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "cloned op from Ops.Gl.MeshInstancer_v4",
             "author": "pandur",
-            "date": 1614580916143
+            "date": 1614580916143,
+            "message": "cloned op from Ops.Gl.MeshInstancer_v4"
         },
         {
-            "message": "Ops.User.pandur.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1614583095180
+            "date": 1614583095180,
+            "message": "Ops.User.pandur.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture"
         },
         {
-            "message": "Ops.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1628066474823
+            "date": 1628066474823,
+            "message": "Ops.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture"
         },
         {
-            "message": "cloned op from Ops.Dev.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1635875723902
+            "date": 1635875723902,
+            "message": "cloned op from Ops.Dev.Gl.Meshes.MeshInstancerFromTexture"
         },
         {
-            "message": "Ops.User.pandur.MeshInstancerFromTexture2 renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture_v2",
             "author": "pandur",
-            "date": 1635878441688
+            "date": 1635878441688,
+            "message": "Ops.User.pandur.MeshInstancerFromTexture2 renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture_v2"
         },
         {
-            "message": "Ops.Dev.Gl.Meshes.MeshInstancerFromTexture_v2 renamed to Ops.Gl.Meshes.MeshInstancerFromTexture_v2",
             "author": "pandur",
-            "date": 1644228890076
+            "date": 1644228890076,
+            "message": "Ops.Dev.Gl.Meshes.MeshInstancerFromTexture_v2 renamed to Ops.Gl.Meshes.MeshInstancerFromTexture_v2"
         },
         {
-            "message": "cloned op from Ops.Gl.Meshes.MeshInstancerFromTexture_v2",
             "author": "pandur",
-            "date": 1675785124584
+            "date": 1675785124584,
+            "message": "cloned op from Ops.Gl.Meshes.MeshInstancerFromTexture_v2"
         },
         {
+            "author": "pandur",
+            "date": 1675785973179,
             "message": "Ops.User.pandur.MeshInstancerFromTexture3 renamed to Ops.Gl.Meshes.MeshInstancerFromTexture_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1675785973179
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1707988967571,
             "message": "Added options for billboarding",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1707988967571
+            "type": "feature"
         },
         {
-            "message": "Fix bug not rendering correctly on the first frame",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1723112532793
+            "date": 1723112532793,
+            "message": "Fix bug not rendering correctly on the first frame",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1675785124583,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Limit Instances",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Num Instances",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Billboarding index",
-                "values": [
-                    "Off",
-                    "Spherical",
-                    "Cylindrical"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Position Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Rotation Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Rotation index",
-                "values": [
-                    "Euler",
-                    "Normal",
-                    "Quaternion"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Scale Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Color Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "TexCoord Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Color Texture Blendmode index",
-                "values": [
-                    "Multiply",
-                    "Add",
-                    "Normal"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Ignore Alpha Less Than",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Pos X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Pos Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Pos Z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Draw the same mesh multiple times on the GPU",
-    "tags": [
-        "instancing",
-        "instances",
-        "copies",
-        "clone",
-        "particles",
-        "gpu",
-        "repeat",
-        "many"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "PrkdnENo8wQ"
-    ],
     "docs": {
         "ports": [
             {
@@ -226,12 +101,137 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
     "exampleProjectId": "H3cEpX",
-    "caniusequery": "",
+    "id": "bf24bfd5-61be-4590-a34a-d3fcdcf543be",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Limit Instances",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Num Instances",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Billboarding index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Off",
+                    "Spherical",
+                    "Cylindrical"
+                ]
+            },
+            {
+                "name": "Position Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Rotation Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Rotation index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Euler",
+                    "Normal",
+                    "Quaternion"
+                ]
+            },
+            {
+                "name": "Scale Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Color Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "TexCoord Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Color Texture Blendmode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Multiply",
+                    "Add",
+                    "Normal"
+                ]
+            },
+            {
+                "name": "Ignore Alpha Less Than",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Pos Z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Num",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Draw the same mesh multiple times on the GPU",
+    "tags": [
+        "instancing",
+        "instances",
+        "copies",
+        "clone",
+        "particles",
+        "gpu",
+        "repeat",
+        "many"
+    ],
+    "youtubeids": [
+        "PrkdnENo8wQ"
+    ]
 }

@@ -1,4 +1,115 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1645190583290,
+            "message": "cloned op from Ops.Gl.TextureEffects.RGBMath"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1645190583290,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "UJvMbk",
+    "id": "0a069281-e7a1-43a4-a74a-101026df6a29",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Position",
+                "name": "Translate",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Scale",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Scale X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Scale Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Scale Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotate",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotation X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotation Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotation Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "transform RGB values interpreted as XYZ coordinates",
     "tags": [
         "xyz",
@@ -8,116 +119,5 @@
         "transform",
         "positions"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Translate",
-                "group": "Position",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "group": "Scale",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Scale X",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale Y",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale Z",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "group": "Rotation",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Rotation X",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation Y",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation Z",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "0a069281-e7a1-43a4-a74a-101026df6a29",
-    "created": 1645190583290,
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.RGBMath",
-            "author": "pandur",
-            "date": 1645190583290
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "UJvMbk",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

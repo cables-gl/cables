@@ -1,72 +1,79 @@
 {
-    "id": "c8e7abab-2f37-4ca7-b92a-72cd314ed300",
-    "created": 1741789417337,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1741789417337
+            "date": 1741789417337,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1741789417337,
+    "docs": {
+        "ports": []
+    },
+    "id": "c8e7abab-2f37-4ca7-b92a-72cd314ed300",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Texture"
+                "name": "Texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Format index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "PNG",
                     "JPEG",
                     "WEBP"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Quality",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Output dataUrl",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Binary Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Base64 string"
+                "name": "Base64 string",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create an image file from a canvas",
     "tags": [
         "export",
@@ -77,12 +84,5 @@
         "save image",
         "encode",
         "convert"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

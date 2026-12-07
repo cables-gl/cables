@@ -1,31 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "612727c2-b2e5-446c-99bb-7e30132f2ff6",
     "created": 1518717928149,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Calculates the power of Euler’s number",
-    "tags": [
-        "exponent",
-        "euler",
-        "e",
-        "power",
-        "exponential"
-    ],
     "docs": {
         "ports": [
             {
@@ -38,7 +13,32 @@
             }
         ]
     },
+    "exampleProjectId": "Dw0FTy",
+    "id": "612727c2-b2e5-446c-99bb-7e30132f2ff6",
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "exampleProjectId": "Dw0FTy"
+    "summary": "Calculates the power of Euler’s number",
+    "tags": [
+        "exponent",
+        "euler",
+        "e",
+        "power",
+        "exponential"
+    ]
 }

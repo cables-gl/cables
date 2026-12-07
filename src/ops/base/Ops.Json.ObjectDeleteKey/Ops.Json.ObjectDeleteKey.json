@@ -1,33 +1,39 @@
 {
-    "id": "57a80386-b565-4915-a365-61b2dccf5ccc",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
             "author": "pandur",
             "date": 1692282851977,
+            "message": "op created",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1692282851977,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "piMxeG",
+    "id": "57a80386-b565-4915-a365-61b2dccf5ccc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Object Result"
+                "name": "Object Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Remove a Property from an Object by Key",
     "tags": [
         "remove",
@@ -37,11 +43,5 @@
         "key",
         "drop",
         "json"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "piMxeG",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

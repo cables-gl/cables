@@ -1,64 +1,17 @@
 {
     "authorName": "andro",
-    "id": "1ea17de7-adad-4053-943a-4874bccf54e9",
-    "created": 1549533492983,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Amount of points",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Sphere size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Random seed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Random distance from sphere",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Distribution index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array out"
-            },
-            {
-                "type": 0,
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generate a point field mapped to the surface of a sphere",
-    "tags": [
-        "ball",
-        "globe",
-        "surface",
-        "random",
-        "scatter",
-        "cloud",
-        "sphere"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854363458,
+            "message": "Ops.Points.PointsSphereRandom renamed to Ops.Array.PointArray.PointsSphereRandom",
+            "type": "rename"
+        }
     ],
-    "youtubeid": "",
-    "issues": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1549533492983,
     "docs": {
         "ports": [
             {
@@ -88,17 +41,64 @@
         ]
     },
     "exampleProjectId": "yBeQUy",
-    "changelog": [
-        {
-            "message": "Ops.Points.PointsSphereRandom renamed to Ops.Array.PointArray.PointsSphereRandom",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854363458
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "1ea17de7-adad-4053-943a-4874bccf54e9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Amount of points",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Sphere size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Random seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Random distance from sphere",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Distribution index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": 3
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate a point field mapped to the surface of a sphere",
+    "tags": [
+        "ball",
+        "globe",
+        "surface",
+        "random",
+        "scatter",
+        "cloud",
+        "sphere"
+    ],
+    "youtubeid": ""
 }

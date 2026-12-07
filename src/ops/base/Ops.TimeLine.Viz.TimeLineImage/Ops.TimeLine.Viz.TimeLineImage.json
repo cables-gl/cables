@@ -1,45 +1,53 @@
 {
-    "id": "524b4a3a-0a40-4600-9071-d5a14f926aa8",
-    "created": 1759147891212,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1759147891213
+            "date": 1759147891213,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1759147891212,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1DD6A1",
+    "id": "524b4a3a-0a40-4600-9071-d5a14f926aa8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "slot",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Opacity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Start",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "End",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Display an image on the timeline",
     "tags": [
         "thumbnail",
@@ -50,15 +58,7 @@
         "preview",
         "display"
     ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1DD6A1",
     "youtubeids": [
         "BYQ1Ecy-wsU"
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

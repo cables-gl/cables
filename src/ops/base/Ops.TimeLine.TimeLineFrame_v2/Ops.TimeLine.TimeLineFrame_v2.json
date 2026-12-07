@@ -1,4 +1,31 @@
 {
+    "author": "59db805b08bab26e1ab7a0f2",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771237839080,
+            "message": "New Version v2: Using timeline config FPS for frame calculation from timeline time",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1771237759891,
+    "docs": {
+        "ports": []
+    },
+    "id": "25b988c0-7459-49fb-98ee-16eead9b0a08",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Returns the current frame number of the timeline",
     "tags": [
         "frame number",
@@ -7,32 +34,5 @@
         "read",
         "time",
         "counter"
-    ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            }
-        ]
-    },
-    "author": "59db805b08bab26e1ab7a0f2",
-    "authorName": "pandur",
-    "id": "25b988c0-7459-49fb-98ee-16eead9b0a08",
-    "created": 1771237759891,
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "New Version v2: Using timeline config FPS for frame calculation from timeline time",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1771237839080
-        }
-    ],
-    "isReleased": true
+    ]
 }

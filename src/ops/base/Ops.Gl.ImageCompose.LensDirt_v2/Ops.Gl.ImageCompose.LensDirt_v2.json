@@ -1,112 +1,37 @@
 {
-    "id": "a04156f6-f636-430f-810e-9cb27199ceeb",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1575997748747
+            "date": 1575997748747,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.LensDirt",
             "author": "pandur",
-            "date": 1651742759265
+            "date": 1651742759265,
+            "message": "cloned op from Ops.Gl.TextureEffects.LensDirt"
         },
         {
-            "message": "Ops.User.pandur.LensDirt renamed to Ops.Dev.LensDirtV2",
             "author": "pandur",
-            "date": 1651742849799
+            "date": 1651742849799,
+            "message": "Ops.User.pandur.LensDirt renamed to Ops.Dev.LensDirtV2"
         },
         {
-            "message": "Ops.Dev.LensDirtV2 renamed to Ops.Gl.TextureEffects.LensDirt_v2",
             "author": "pandur",
-            "date": 1653286989130
+            "date": 1653286989130,
+            "message": "Ops.Dev.LensDirtV2 renamed to Ops.Gl.TextureEffects.LensDirt_v2"
         },
         {
+            "author": "pandur",
+            "date": 1701856278857,
             "message": "Ops.Gl.TextureEffects.LensDirt_v2 renamed to Ops.Gl.ImageCompose.LensDirt_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856278857
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
-    "created": 1651742759264,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Offset X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Zoom",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Iterations",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Spot edge",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gamma",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Creates a lens dirt like texture",
-    "tags": [
-        "dirty lens",
-        "bloom",
-        "smudge",
-        "dust",
-        "camera"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1651742759264,
     "docs": {
         "ports": [
             {
@@ -156,9 +81,84 @@
         ]
     },
     "exampleProjectId": "vwgWMX",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a04156f6-f636-430f-810e-9cb27199ceeb",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Zoom",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Iterations",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Seed",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Spot edge",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gamma",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a lens dirt like texture",
+    "tags": [
+        "dirty lens",
+        "bloom",
+        "smudge",
+        "dust",
+        "camera"
+    ],
+    "youtubeids": []
 }

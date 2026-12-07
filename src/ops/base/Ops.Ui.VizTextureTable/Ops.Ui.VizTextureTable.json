@@ -1,55 +1,67 @@
 {
-    "id": "0e5cde34-35cd-440d-b8cd-f78e1b5b7722",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1644848363183,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1671034973117,
             "message": "performance optimized: only read pixels that will be shown / update less often",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1671034973117
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1671034980836,
             "message": "start at top left pixel of texture",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034980836
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1708512581387,
             "message": "Add row parameter to scroll through texture rows",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1708512581387
+            "type": "feature"
         },
         {
-            "message": "show coordinates of each pixel color table row",
-            "type": "improvement",
             "author": "pandur",
             "date": 1717428609798,
+            "message": "show coordinates of each pixel color table row",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/7358"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl_pixelreader",
+        "cgl"
+    ],
     "created": 1645188318557,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "kp6oq4",
+    "id": "0e5cde34-35cd-440d-b8cd-f78e1b5b7722",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Row Start",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Show pixel colors of connected texture as a table, useful for debugging",
     "tags": [
         "pixels",
@@ -61,17 +73,5 @@
         "read",
         "data view"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "kp6oq4",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl_pixelreader",
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

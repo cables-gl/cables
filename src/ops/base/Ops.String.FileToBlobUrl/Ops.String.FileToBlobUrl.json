@@ -1,61 +1,61 @@
 {
-    "id": "3f059ee2-89ad-4b79-adc4-f6290c6a7ceb",
-    "created": 1792582692464,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1792582692476
+            "date": 1792582692476,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1792582692464,
+    "id": "3f059ee2-89ad-4b79-adc4-f6290c6a7ceb",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Reload"
+                "name": "Reload",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Add Cachebuster",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Blob Url"
+                "name": "Blob Url",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Mime Type"
+                "name": "Mime Type",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Size Bytes",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Loaded"
+                "name": "Loaded",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Load a file and output a blob URL, MIME type, and size in bytes.",
     "tags": [
         "load",

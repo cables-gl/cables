@@ -1,41 +1,65 @@
 {
     "authorName": "pandur",
-    "id": "1c3fb776-fe52-4f4b-84a9-832e5a57f0fd",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1647266078375,
+            "message": "new version: v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1647442062066,
+            "message": "added area-input, enable/disable and key-name output",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518868364510,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lmGgPZ",
+    "id": "1c3fb776-fe52-4f4b-84a9-832e5a57f0fd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Prevent Default",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Enabled",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "On Press"
+                "name": "On Press",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Key Code",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Triggers when a key is pressed",
     "tags": [
         "keyboard",
@@ -47,29 +71,5 @@
         "button",
         "type"
     ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "lmGgPZ",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "new version: v2",
-            "author": "stephan",
-            "date": 1647266078375
-        },
-        {
-            "message": "added area-input, enable/disable and key-name output",
-            "author": "stephan",
-            "date": 1647442062066,
-            "type": "improvement"
-        }
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

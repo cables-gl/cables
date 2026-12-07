@@ -1,40 +1,51 @@
 {
-    "id": "b7320929-d870-48ad-8230-f51ac3233b3e",
-    "created": 1788079992288,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1788079992288
+            "date": 1788079992288,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788079992288,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "82HquA",
+    "id": "b7320929-d870-48ad-8230-f51ac3233b3e",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "x",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "y",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Larger of two values",
     "tags": [
         "shader graph",
@@ -45,16 +56,5 @@
         "larger",
         "maximum",
         "highest"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "82HquA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

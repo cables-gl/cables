@@ -1,73 +1,6 @@
 {
     "authorName": "simod",
-    "id": "2b13bc7b-c1bd-4319-9c85-86a81a6e2354",
     "created": 1550071006329,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event In",
-                "group": "MIDI"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel index",
-                "group": "MIDI",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "NRPN Index",
-                "group": "NRPN",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Normalize index",
-                "group": "NRPN",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "learn"
-            },
-            {
-                "type": 1,
-                "name": "clear"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "MIDI Event Out"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "NRPN Index Out",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "NRPN Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "read NRPN value from controller",
-    "tags": [
-        "controller",
-        "high resolution",
-        "14 bit",
-        "parameter number",
-        "midi controller",
-        "knob"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -113,6 +46,73 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
+    "id": "2b13bc7b-c1bd-4319-9c85-86a81a6e2354",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "MIDI Event In",
+                "type": 2
+            },
+            {
+                "group": "MIDI",
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "NRPN",
+                "name": "NRPN Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "NRPN",
+                "name": "Normalize index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "learn",
+                "type": 1
+            },
+            {
+                "name": "clear",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "NRPN Index Out",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "NRPN Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "read NRPN value from controller",
+    "tags": [
+        "controller",
+        "high resolution",
+        "14 bit",
+        "parameter number",
+        "midi controller",
+        "knob"
+    ],
+    "youtubeids": []
 }

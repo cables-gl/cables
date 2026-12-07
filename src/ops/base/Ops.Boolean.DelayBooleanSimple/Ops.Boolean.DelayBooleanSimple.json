@@ -1,30 +1,53 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1613050107456,
+            "message": "cloned op from Ops.Value.DelayedValueSimple",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1701852283589,
+            "message": "Ops.Value.DelayBooleanSimple renamed to Ops.Boolean.DelayBooleanSimple",
+            "type": "rename"
+        }
+    ],
+    "created": 1613050107456,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VBa0ft",
+    "id": "4516be54-9077-490f-a094-83696b9011ba",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Delay True",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Delay False",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Out Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Delay the input/output of a boolean by x seconds",
     "tags": [
         "wait",
@@ -34,28 +57,5 @@
         "postpone",
         "timer",
         "hold"
-    ],
-    "authorName": "pandur",
-    "id": "4516be54-9077-490f-a094-83696b9011ba",
-    "created": 1613050107456,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Value.DelayedValueSimple",
-            "author": "pandur",
-            "date": 1613050107456,
-            "type": "new"
-        },
-        {
-            "message": "Ops.Value.DelayBooleanSimple renamed to Ops.Boolean.DelayBooleanSimple",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852283589
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "VBa0ft",
-    "isReleased": true
+    ]
 }

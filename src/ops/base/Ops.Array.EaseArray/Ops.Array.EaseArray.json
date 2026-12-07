@@ -1,48 +1,56 @@
 {
-    "id": "3bda237e-819a-43d8-9fb8-0f32bd3f7cc8",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1655191326971
+            "date": 1655191326971,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.EaseArray renamed to Ops.Array.EaseArray",
             "author": "pandur",
-            "date": 1655191703248
+            "date": 1655191703248,
+            "message": "Ops.User.pandur.EaseArray renamed to Ops.Array.EaseArray"
         }
     ],
-    "authorName": "pandur",
     "created": 1655191351855,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Mbwkf6",
+    "id": "3bda237e-819a-43d8-9fb8-0f32bd3f7cc8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Easing index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result Array"
+                "name": "Result Array",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Apply easing curve to numbers in an array",
     "tags": [
         "easing",
@@ -52,13 +60,5 @@
         "interpolate",
         "animation"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "Mbwkf6",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,128 +1,136 @@
 {
-    "id": "7331692b-1e5a-4b1e-8c6d-4dc006daac0e",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1642868426174
+            "date": 1642868426174,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_texturecopy",
             "author": "pandur",
-            "date": 1642868439042
+            "date": 1642868439042,
+            "message": " added core lib: cgl_texturecopy"
         },
         {
-            "message": " added core lib: cgl_copytexture",
             "author": "pandur",
-            "date": 1642869069922
+            "date": 1642869069922,
+            "message": " added core lib: cgl_copytexture"
         },
         {
-            "message": "Ops.User.pandur.Rgbe2HdrTexture renamed to Ops.Dev.Rgbe2HdrTexture",
             "author": "pandur",
-            "date": 1642869809458
+            "date": 1642869809458,
+            "message": "Ops.User.pandur.Rgbe2HdrTexture renamed to Ops.Dev.Rgbe2HdrTexture"
         },
         {
-            "message": "Ops.Dev.Rgbe2HdrTexture renamed to Ops.Gl.Textures.RgbeToHdrTexture",
             "author": "pandur",
-            "date": 1644228758190
+            "date": 1644228758190,
+            "message": "Ops.Dev.Rgbe2HdrTexture renamed to Ops.Gl.Textures.RgbeToHdrTexture"
         },
         {
-            "message": "Ops.Gl.Textures.RgbeToHdrTexture renamed to Ops.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1654583702527
+            "date": 1654583702527,
+            "message": "Ops.Gl.Textures.RgbeToHdrTexture renamed to Ops.Gl.Textures.RgbeToFloat32Texture"
         },
         {
-            "message": "Ops.Gl.Textures.RgbeToFloat32Texture renamed to Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1654584335564
+            "date": 1654584335564,
+            "message": "Ops.Gl.Textures.RgbeToFloat32Texture renamed to Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture"
         },
         {
-            "message": "cloned op from Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1673434160072
+            "date": 1673434160072,
+            "message": "cloned op from Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture"
         },
         {
+            "author": "pandur",
+            "date": 1673436349528,
             "message": "Ops.User.pandur.SSAO3 renamed to Ops.Dev.SSAO3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1673436349528
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.SSAO3 renamed to Ops.Gl.Textures.SSAO",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694617670088
+            "date": 1694617670088,
+            "message": "Ops.Dev.SSAO3 renamed to Ops.Gl.Textures.SSAO",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1673434160072,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qt0JiG",
+    "id": "7331692b-1e5a-4b1e-8c6d-4dc006daac0e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Depth Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "SSAO",
                 "name": "Radius",
-                "group": "SSAO",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "SSAO",
                 "name": "Max Dist",
-                "group": "SSAO",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Begin",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "End",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Strength",
                 "name": "Strength",
-                "group": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Strength",
                 "name": "Base",
-                "group": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "SSAO",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "screen space ambient occlusion from depth texture",
     "tags": [
         "ambient occlusion",
@@ -133,13 +141,5 @@
         "post processing",
         "shading"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qt0JiG",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

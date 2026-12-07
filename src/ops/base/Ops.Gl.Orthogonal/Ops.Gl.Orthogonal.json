@@ -1,4 +1,57 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540976901749,
+    "exampleProjectId": "94Aycg",
+    "id": "6095c9fb-8080-4b08-835b-87b73ccd1b65",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "left",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "right",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "bottom",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "top",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "frustum near",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "frustum far",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "orthogonal projection / objects in distance don't appear smaller (isometric)",
     "tags": [
         "orthographic",
@@ -9,58 +62,5 @@
         "no perspective",
         "parallel"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "left",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "right",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "bottom",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "top",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "frustum near",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "frustum far",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "updated": 1541805244958,
-    "authorName": "pandur",
-    "id": "6095c9fb-8080-4b08-835b-87b73ccd1b65",
-    "created": 1540976901749,
-    "exampleProjectId": "94Aycg",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1541805244958
 }

@@ -1,69 +1,90 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650374368024,
+            "message": "cloned op from Ops.Gl.TextureEffects.Color"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650374368022,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "AnqmT6",
+    "id": "6dada2b7-da7c-47ee-87a9-a12e87055208",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Mask Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "fill image using a color (overlay)",
     "tags": [
         "fill",
@@ -73,26 +94,5 @@
         "flat color",
         "background"
     ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "6dada2b7-da7c-47ee-87a9-a12e87055208",
-    "created": 1650374368022,
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "AnqmT6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Color",
-            "author": "pandur",
-            "date": 1650374368024
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,25 +1,33 @@
 {
+    "authorName": "pandur",
+    "created": 1540919909532,
+    "docs": {
+        "ports": []
+    },
+    "id": "4dd3cc55-eebc-4187-9d4e-2e053a956fab",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "number1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "number2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "result",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "result is true if number1 and number2 are equal",
     "tags": [
         "same",
@@ -29,13 +37,5 @@
         "test",
         "condition",
         "bool"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "4dd3cc55-eebc-4187-9d4e-2e053a956fab",
-    "created": 1540919909532,
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,64 +1,64 @@
 {
-    "id": "98952348-5ec8-4a80-a074-2cb981cc1aee",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663334933749
+            "date": 1663334933749,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663687938919
+            "date": 1663687938919,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_texCoord renamed to Ops.ShaderGraph.TexCoord",
             "author": "pandur",
-            "date": 1663737951752
+            "date": 1663737951752,
+            "message": "Ops.User.pandur.SG_texCoord renamed to Ops.ShaderGraph.TexCoord"
         },
         {
-            "message": "Ops.ShaderGraph.TexCoord renamed to Ops.Graphics.ShaderGraph.TexCoord",
             "author": "pandur",
-            "date": 1666255768597
+            "date": 1666255768597,
+            "message": "Ops.ShaderGraph.TexCoord renamed to Ops.Graphics.ShaderGraph.TexCoord"
         },
         {
-            "message": "Ops.Graphics.ShaderGraph.TexCoord renamed to Ops.Dev.ShaderGraph.TexCoord",
             "author": "pandur",
-            "date": 1666790473057
+            "date": 1666790473057,
+            "message": "Ops.Graphics.ShaderGraph.TexCoord renamed to Ops.Dev.ShaderGraph.TexCoord"
         },
         {
-            "message": "Ops.Dev.ShaderGraph.TexCoord renamed to Ops.Dev.Gl.ShaderGraph.TexCoord",
             "author": "pandur",
-            "date": 1667289317728
+            "date": 1667289317728,
+            "message": "Ops.Dev.ShaderGraph.TexCoord renamed to Ops.Dev.Gl.ShaderGraph.TexCoord"
         },
         {
+            "author": "pandur",
+            "date": 1679661936500,
             "message": "Ops.Dev.Gl.ShaderGraph.TexCoord renamed to Ops.Team.ShaderGraph.TexCoord",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679661936500
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.TexCoord was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536640221
+            "date": 1786536640221,
+            "message": "op Team.ShaderGraph.TexCoord was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1663334950659,
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "texCoord",
-                "objType": "sg_vec2"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1663334950659,
+    "id": "98952348-5ec8-4a80-a074-2cb981cc1aee",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "texCoord",
+                "objType": "sg_vec2",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

@@ -1,57 +1,74 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855879865,
+            "message": "Ops.Gl.TextureEffects.Vignette renamed to Ops.Gl.ImageCompose.Vignette",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1508866208695,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WDPlT6",
+    "id": "358e95af-bab4-4ef2-8b47-bb482577ca9b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Amount",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "sharp",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Aspect",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "358e95af-bab4-4ef2-8b47-bb482577ca9b",
-    "created": 1508866208695,
+    "license": "MIT",
     "summary": "simulating an old camera effect of fading away the edges of the image",
     "tags": [
         "dark corners",
@@ -61,22 +78,5 @@
         "lens",
         "spotlight",
         "frame"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "WDPlT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Vignette renamed to Ops.Gl.ImageCompose.Vignette",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855879865
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

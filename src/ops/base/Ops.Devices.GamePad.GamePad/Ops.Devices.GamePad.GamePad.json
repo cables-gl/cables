@@ -1,4 +1,96 @@
 {
+    "authorName": "pandur",
+    "created": 1519815830794,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XHK7NH",
+    "id": "3acf39ed-53cc-45eb-8516-43319839d457",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "GamePad Data",
+                "type": 2
+            },
+            {
+                "name": "Analog to Digital",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "ID",
+                "type": 5
+            },
+            {
+                "name": "Axes",
+                "type": 3
+            },
+            {
+                "name": "Pad Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pad Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pad Up",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pad Down",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button 1",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button 2",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button 3",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button 4",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Left Shoulder",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Left Shoulder Bottom",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right Shoulder",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right Shoulder Bottom",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Outputs the button states of a gamepad",
     "tags": [
         "controller",
@@ -9,97 +101,5 @@
         "input",
         "game controller",
         "joystick"
-    ],
-    "authorName": "pandur",
-    "id": "3acf39ed-53cc-45eb-8516-43319839d457",
-    "created": 1519815830794,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "GamePad Data"
-            },
-            {
-                "type": 0,
-                "name": "Analog to Digital",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "ID"
-            },
-            {
-                "type": 3,
-                "name": "Axes"
-            },
-            {
-                "type": 0,
-                "name": "Pad Left",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pad Right",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pad Up",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pad Down",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button 1",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button 2",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button 3",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button 4",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Left Shoulder",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Left Shoulder Bottom",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right Shoulder",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right Shoulder Bottom",
-                "subType": "number"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "XHK7NH",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,81 +1,86 @@
 {
-    "id": "d57433b7-7662-4ae3-8016-e09414705f77",
-    "created": 1720601721314,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720601721348
+            "date": 1720601721348,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Html.ElementCssShadow renamed to Ops.Html.CSS.ElementCssShadow",
-            "type": "rename",
             "author": "pandur",
-            "date": 1730274150796
+            "date": 1730274150796,
+            "message": "Ops.Html.ElementCssShadow renamed to Ops.Html.CSS.ElementCssShadow",
+            "type": "rename"
         }
     ],
+    "created": 1720601721314,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jcjuii",
+    "id": "d57433b7-7662-4ae3-8016-e09414705f77",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "drop filter",
                     "box",
                     "text"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Blur",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Add a CSS shadow or glow to an HTML element",
     "tags": [
         "drop shadow",
@@ -84,10 +89,5 @@
         "text shadow",
         "css",
         "depth"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "jcjuii",
-    "isReleased": true
+    ]
 }

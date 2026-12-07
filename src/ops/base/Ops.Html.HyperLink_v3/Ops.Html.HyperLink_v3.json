@@ -1,80 +1,86 @@
 {
-    "id": "b328a1d1-1cfd-4192-b0f2-91f26d284a1a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1556293017309,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1741792089689,
             "message": "Choose between different methods to go to a URL, window.open, document.location or a anchor link",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1741792089689
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1741792108999,
             "message": "Added option to choose the target frame",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1741792108999
+            "type": "feature"
         },
         {
-            "message": "Add input for rel attribute",
-            "type": "feature",
             "author": "pandur",
-            "date": 1741792124088
+            "date": 1741792124088,
+            "message": "Add input for rel attribute",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1741791263322,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ilts7O",
+    "id": "b328a1d1-1cfd-4192-b0f2-91f26d284a1a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Open"
+                "name": "Open",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Method index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "anchor",
                     "document.location",
                     "window.open"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Target index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "_blank",
                     "_self",
                     "_parent",
                     "_top",
                     "frame name"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Frame Name"
+                "name": "Frame Name",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Win Specs"
+                "name": "Win Specs",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "rel Attribute"
+                "name": "rel Attribute",
+                "type": 5
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Opens a URL in the current window or another target.",
     "tags": [
         "url",
@@ -86,11 +92,5 @@
         "website",
         "a tag",
         "redirect"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ilts7O",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

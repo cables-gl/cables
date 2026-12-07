@@ -1,51 +1,22 @@
 {
     "authorName": "pandur",
-    "created": 1684941790516,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Use JPEG",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Output dataUrl",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Base64 string"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Converts a texture into a base-64 image string",
-    "tags": [
-        "encode",
-        "export",
-        "data url",
-        "image string",
-        "save",
-        "png",
-        "convert",
-        "base64"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1684941790516,
+            "message": "cloned op from Ops.Gl.Textures.TextureToBase64"
+        },
+        {
+            "author": "pandur",
+            "date": 1684941850017,
+            "message": "Ops.Patch.Pg2VScx.TextureToBase64_2 renamed to Ops.Gl.Textures.TextureToBase64_v2",
+            "type": "rename"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1684941790516,
     "docs": {
         "ports": [
             {
@@ -74,26 +45,55 @@
             }
         ]
     },
-    "id": "604ac818-1efe-4e37-954d-ab6345984c93",
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "dNuMWr",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Textures.TextureToBase64",
-            "author": "pandur",
-            "date": 1684941790516
-        },
-        {
-            "message": "Ops.Patch.Pg2VScx.TextureToBase64_2 renamed to Ops.Gl.Textures.TextureToBase64_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1684941850017
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "604ac818-1efe-4e37-954d-ab6345984c93",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Use JPEG",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Output dataUrl",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Base64 string",
+                "type": 5
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a texture into a base-64 image string",
+    "tags": [
+        "encode",
+        "export",
+        "data url",
+        "image string",
+        "save",
+        "png",
+        "convert",
+        "base64"
+    ],
+    "youtubeids": []
 }

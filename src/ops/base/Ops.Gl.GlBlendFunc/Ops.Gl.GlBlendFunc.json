@@ -1,54 +1,63 @@
 {
-    "id": "77300f2f-15ea-4110-a4a7-27eff42c7750",
-    "created": 1710869016975,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1710869016977
+            "date": 1710869016977,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1710869016975,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "24qZz7",
+    "id": "77300f2f-15ea-4110-a4a7-27eff42c7750",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Src RGB index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Dst RGB index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Src Alpha index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Dst Alpha index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Blend Equation index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set OpenGL blend functions directly",
     "tags": [
         "blending",
@@ -57,14 +66,5 @@
         "alpha",
         "compositing",
         "webgl"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "24qZz7",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

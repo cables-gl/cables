@@ -1,35 +1,46 @@
 {
-    "id": "6770482b-8c66-42cc-a100-2c226cd904c1",
-    "created": 1786434225533,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786434225533
+            "date": 1786434225533,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786434225533,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "rjkpuA",
+    "id": "6770482b-8c66-42cc-a100-2c226cd904c1",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Sine",
     "tags": [
         "shader graph",
@@ -41,16 +52,5 @@
         "trigonometry",
         "wave",
         "oscillate"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "rjkpuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

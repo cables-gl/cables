@@ -1,64 +1,64 @@
 {
-    "updated": 1516031615531,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "b8c67b59-3cef-48d4-905a-85a934701aff",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560334265760,
+            "message": "Ops.Devices.Midi.MidiEvent renamed to Ops.Deprecated.Devices.Midi.MidiEvent"
+        }
+    ],
     "created": 1515015811182,
+    "docs": {
+        "ports": []
+    },
+    "id": "b8c67b59-3cef-48d4-905a-85a934701aff",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event Input"
+                "name": "Event Input",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Event Output"
+                "name": "Event Output",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Device"
+                "name": "Device",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Note"
+                "name": "Note",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Velocity"
+                "name": "Velocity",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Channel"
+                "name": "Channel",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Cmd"
+                "name": "Cmd",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Type"
+                "name": "Type",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Event Received"
+                "name": "Event Received",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "midi event data",
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.MidiEvent renamed to Ops.Deprecated.Devices.Midi.MidiEvent",
-            "author": "pandur",
-            "date": 1560334265760
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1516031615531,
+    "youtubeid": ""
 }

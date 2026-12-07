@@ -1,48 +1,17 @@
 {
-    "summary": "Draw a triangle",
-    "tags": [
-        "tri",
-        "polygon",
-        "wedge",
-        "arrow",
-        "delta",
-        "shape"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1686919927743,
+            "message": "cloned op from Ops.Gl.Meshes.Triangle",
+            "type": "new"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            }
-        ]
-    },
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1686919927743,
     "docs": {
         "ports": [
             {
@@ -67,21 +36,52 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "ef522d4a-9712-4063-8a99-c6b409f26456",
-    "created": 1686919927743,
     "exampleProjectId": "RnNiQ6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Meshes.Triangle",
-            "author": "pandur",
-            "date": 1686919927743,
-            "type": "new"
-        }
-    ],
+    "id": "ef522d4a-9712-4063-8a99-c6b409f26456",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Draw a triangle",
+    "tags": [
+        "tri",
+        "polygon",
+        "wedge",
+        "arrow",
+        "delta",
+        "shape"
+    ]
 }

@@ -1,108 +1,45 @@
 {
-    "id": "8b959bfc-0708-4f72-beb6-152ac735e91d",
-    "created": 1768317822655,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1720885489958,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1720885489958
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1768319801510,
             "message": "Updated to new version of rapier, v0.19.3",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1768319801510
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1790668694871,
             "message": "Updated rapier to NPM 0.21, which is rapier probably 0.36",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1790668694871
+            "type": "improvement"
         },
         {
-            "message": "Added simple debug renderer toggle",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1791663269062
+            "date": 1791663269062,
+            "message": "Added simple debug renderer toggle",
+            "type": "improvement"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 0,
-                "name": "Debug",
-                "group": "Debug",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Render Debug",
-                "group": "Debug",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Debug Opacity",
-                "group": "Debug",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gravity X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gravity Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gravity Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Simulate times",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 3,
-                "name": "Debug Splines"
-            },
-            {
-                "type": 3,
-                "name": "Debug Colors"
-            },
-            {
-                "type": 5,
-                "name": "Version"
-            }
-        ]
-    },
-    "exampleProjectId": "X5GdGx",
-    "docs": {
-        "ports": []
-    },
     "coreLibs": [
         "cgl"
+    ],
+    "created": 1768317822655,
+    "credits": [
+        {
+            "author": "dimforge",
+            "date": 1790667972055,
+            "licence": "Apache-2.0",
+            "title": "Rapier 3d",
+            "url": "https://rapier.rs",
+            "username": "pandur",
+            "version": "NPM 0.21"
+        }
     ],
     "dependencies": [
         {
@@ -110,6 +47,81 @@
             "type": "commonjs"
         }
     ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "X5GdGx",
+    "id": "8b959bfc-0708-4f72-beb6-152ac735e91d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "group": "Debug",
+                "name": "Debug",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Debug",
+                "name": "Render Debug",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Debug",
+                "name": "Debug Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gravity X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gravity Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gravity Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Simulate times",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Debug Splines",
+                "type": 3
+            },
+            {
+                "name": "Debug Colors",
+                "type": 3
+            },
+            {
+                "name": "Version",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Physics simulation world ",
     "tags": [
         "rapier",
@@ -122,17 +134,5 @@
         "step",
         "collision world",
         "start"
-    ],
-    "isReleased": true,
-    "credits": [
-        {
-            "title": "Rapier 3d",
-            "author": "dimforge",
-            "url": "https://rapier.rs",
-            "licence": "Apache-2.0",
-            "version": "NPM 0.21",
-            "username": "pandur",
-            "date": 1790667972055
-        }
     ]
 }

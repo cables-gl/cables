@@ -1,4 +1,24 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "created": 1504977085843,
+    "id": "da57104c-9411-4400-868d-3771fc792ad0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Convert a number to a string",
     "tags": [
         "convert",
@@ -8,25 +28,5 @@
         "to text",
         "cast"
     ],
-    "updated": 1504977094540,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "da57104c-9411-4400-868d-3771fc792ad0",
-    "created": 1504977085843,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1504977094540
 }

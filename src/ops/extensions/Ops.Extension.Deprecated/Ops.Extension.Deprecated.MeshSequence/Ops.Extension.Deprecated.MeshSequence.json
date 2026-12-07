@@ -1,77 +1,77 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "a9ba3a67-233e-46cb-9c29-fc7b38956b45",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559045526956,
+            "message": "code cleanup - ports and onChange Calls"
+        },
+        {
+            "author": "pandur",
+            "date": 1654584203668,
+            "message": "Ops.Gl.MeshSequence renamed to Ops.Deprecated.Gl.MeshSequence"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511953165312,
+    "exampleProjectId": "oeE8Qd",
+    "id": "a9ba3a67-233e-46cb-9c29-fc7b38956b45",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "file",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "frame",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "smooth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Render",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num Frames",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Frame Name",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Geometry A"
+                "name": "Geometry A",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Geometry B"
+                "name": "Geometry B",
+                "type": 2
             }
         ]
     },
-    "summary": "morph between a series of meshes",
-    "changelog": [
-        {
-            "message": "code cleanup - ports and onChange Calls",
-            "author": "andro",
-            "date": 1559045526956
-        },
-        {
-            "message": "Ops.Gl.MeshSequence renamed to Ops.Deprecated.Gl.MeshSequence",
-            "author": "pandur",
-            "date": 1654584203668
-        }
-    ],
-    "exampleProjectId": "oeE8Qd",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "morph between a series of meshes"
 }

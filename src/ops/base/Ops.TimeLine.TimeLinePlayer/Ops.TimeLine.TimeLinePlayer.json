@@ -1,82 +1,14 @@
 {
-    "id": "97e57613-6a51-41cf-9de5-fe3dbc2c69b2",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
             "date": 1566304253144,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "andro",
     "created": 1566304281410,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Play"
-            },
-            {
-                "type": 1,
-                "name": "Pause"
-            },
-            {
-                "type": 1,
-                "name": "rewind"
-            },
-            {
-                "type": 0,
-                "name": "Set current time",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "play trigger"
-            },
-            {
-                "type": 1,
-                "name": "pause trigger"
-            },
-            {
-                "type": 1,
-                "name": "rewind trigger"
-            },
-            {
-                "type": 0,
-                "name": "is Playing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "set time (seconds)",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "current time",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "current frame",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Player controls for the timeline",
-    "tags": [
-        "transport",
-        "controls",
-        "play pause",
-        "media player",
-        "scrubber",
-        "ui",
-        "seek"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -125,6 +57,74 @@
             }
         ]
     },
+    "id": "97e57613-6a51-41cf-9de5-fe3dbc2c69b2",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Play",
+                "type": 1
+            },
+            {
+                "name": "Pause",
+                "type": 1
+            },
+            {
+                "name": "rewind",
+                "type": 1
+            },
+            {
+                "name": "Set current time",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "play trigger",
+                "type": 1
+            },
+            {
+                "name": "pause trigger",
+                "type": 1
+            },
+            {
+                "name": "rewind trigger",
+                "type": 1
+            },
+            {
+                "name": "is Playing",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "set time (seconds)",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "current time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "current frame",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Player controls for the timeline",
+    "tags": [
+        "transport",
+        "controls",
+        "play pause",
+        "media player",
+        "scrubber",
+        "ui",
+        "seek"
+    ],
+    "youtubeids": []
 }

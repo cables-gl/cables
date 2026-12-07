@@ -1,53 +1,74 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855926336,
+            "message": "Ops.Gl.TextureEffects.Interlace renamed to Ops.Gl.ImageCompose.Interlace",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510252271241,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MCpnT6",
+    "id": "3cd69d5b-6c05-4522-9551-52458f99421a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "amount",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Lumi Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X or Y",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Line Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Displacement",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Add",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scroll",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Tv scanlines effect",
     "tags": [
         "scanlines",
@@ -56,26 +77,5 @@
         "retro",
         "lines",
         "monitor"
-    ],
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "3cd69d5b-6c05-4522-9551-52458f99421a",
-    "created": 1510252271241,
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "MCpnT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Interlace renamed to Ops.Gl.ImageCompose.Interlace",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855926336
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

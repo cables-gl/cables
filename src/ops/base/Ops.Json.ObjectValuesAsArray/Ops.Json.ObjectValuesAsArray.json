@@ -1,34 +1,41 @@
 {
-    "id": "32ff73f5-7947-42b0-83fa-e079af7beb5c",
+    "authorName": "kikohs",
     "changelog": [
         {
-            "message": "created op",
             "author": "kikohs",
             "date": 1623827070535,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "kikohs",
     "created": 1623827076879,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "bIQ8cI",
+    "id": "32ff73f5-7947-42b0-83fa-e079af7beb5c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Values"
+                "name": "Values",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "extract all object values as an array",
     "tags": [
         "values",
@@ -38,12 +45,5 @@
         "json",
         "enumerate"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "bIQ8cI",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

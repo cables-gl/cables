@@ -1,21 +1,37 @@
 {
     "authorName": "pandur",
-    "id": "98875f07-5dfa-4dfa-921c-de317cdc357e",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701856310343,
+            "message": "Ops.Gl.TextureEffects.RemoveAlpha renamed to Ops.Gl.ImageCompose.RemoveAlpha",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519837607041,
+    "docs": {
+        "ports": []
+    },
+    "id": "98875f07-5dfa-4dfa-921c-de317cdc357e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Remove alpha information from image",
     "tags": [
         "opaque",
@@ -23,21 +39,5 @@
         "transparency",
         "solid",
         "background"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.RemoveAlpha renamed to Ops.Gl.ImageCompose.RemoveAlpha",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856310343
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

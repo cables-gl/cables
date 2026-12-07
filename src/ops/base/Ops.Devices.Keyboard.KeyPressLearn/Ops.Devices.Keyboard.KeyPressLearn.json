@@ -1,71 +1,25 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "key code",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "canvas only",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Mod Key index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Enabled",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Prevent Default",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "learn"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "on press"
-            },
-            {
-                "type": 1,
-                "name": "on release"
-            },
-            {
-                "type": 0,
-                "name": "Pressed",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Key"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f069c0db-4051-4eae-989e-6ef7953787fd",
-    "created": 1510680311876,
-    "summary": "Triggers when certain key is pressed or released",
-    "tags": [
-        "keyboard",
-        "key down",
-        "key up",
-        "hotkey",
-        "shortcut",
-        "assign key",
-        "learn",
-        "press release"
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1647444317354,
+            "message": "added key-name to extended title and outport",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1791731498087,
+            "message": "Force release of key when exiting a pointerlock, this prevents hanging keys which are not pressed anymore",
+            "type": "improvement"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510680311876,
     "docs": {
         "ports": [
             {
@@ -98,27 +52,73 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added key-name to extended title and outport",
-            "author": "stephan",
-            "date": 1647444317354,
-            "type": "improvement"
-        },
-        {
-            "message": "Force release of key when exiting a pointerlock, this prevents hanging keys which are not pressed anymore",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1791731498087
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "exampleProjectId": "ZRY-x3",
+    "id": "f069c0db-4051-4eae-989e-6ef7953787fd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "key code",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "canvas only",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Mod Key index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Enabled",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Prevent Default",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "learn",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "on press",
+                "type": 1
+            },
+            {
+                "name": "on release",
+                "type": 1
+            },
+            {
+                "name": "Pressed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Key",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Triggers when certain key is pressed or released",
+    "tags": [
+        "keyboard",
+        "key down",
+        "key up",
+        "hotkey",
+        "shortcut",
+        "assign key",
+        "learn",
+        "press release"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

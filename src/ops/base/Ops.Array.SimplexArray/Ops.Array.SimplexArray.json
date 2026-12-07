@@ -1,60 +1,18 @@
 {
-    "id": "094af2fe-c511-4c89-b384-4cc7c4c7b626",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1562317109974
+            "date": 1562317109974,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1562317126233,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array in X "
-            },
-            {
-                "type": 3,
-                "name": "Array time"
-            },
-            {
-                "type": 0,
-                "name": "Time in Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Seed 0-1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array out"
-            },
-            {
-                "type": 0,
-                "name": "Array length out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Create an array filled with Simplex noise values (Range: -1, 1)",
-    "tags": [
-        "noise",
-        "random",
-        "organic",
-        "smooth",
-        "procedural",
-        "wiggle"
+    "dependencies": [
+        {
+            "src": "b1a19b32-4ccd-4bce-a37d-e386e53dfc1c",
+            "type": "op"
+        }
     ],
     "docs": {
         "ports": [
@@ -85,12 +43,54 @@
         ]
     },
     "exampleProjectId": "rNAlhL",
-    "license": "MIT",
+    "id": "094af2fe-c511-4c89-b384-4cc7c4c7b626",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "b1a19b32-4ccd-4bce-a37d-e386e53dfc1c",
-            "type": "op"
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array in X ",
+                "type": 3
+            },
+            {
+                "name": "Array time",
+                "type": 3
+            },
+            {
+                "name": "Time in Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Seed 0-1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": 3
+            },
+            {
+                "name": "Array length out",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create an array filled with Simplex noise values (Range: -1, 1)",
+    "tags": [
+        "noise",
+        "random",
+        "organic",
+        "smooth",
+        "procedural",
+        "wiggle"
     ]
 }

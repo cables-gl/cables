@@ -1,98 +1,98 @@
 {
-    "id": "b541feca-00bf-4e62-8f78-e435a3be1693",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663334994692
+            "date": 1663334994692,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.SG_Uniform renamed to Ops.User.pandur.SG_UniformVec4",
             "author": "pandur",
-            "date": 1663567314833
+            "date": 1663567314833,
+            "message": "Ops.User.pandur.SG_Uniform renamed to Ops.User.pandur.SG_UniformVec4"
         },
         {
-            "message": "Ops.User.pandur.SG_UniformVec4 renamed to Ops.Gl.ShaderGraph.Vec4",
             "author": "pandur",
-            "date": 1663743280774
+            "date": 1663743280774,
+            "message": "Ops.User.pandur.SG_UniformVec4 renamed to Ops.Gl.ShaderGraph.Vec4"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.Vec4 renamed to Ops.Gl.ShaderGraph.InputVec4",
             "author": "pandur",
-            "date": 1663763777482
+            "date": 1663763777482,
+            "message": "Ops.Gl.ShaderGraph.Vec4 renamed to Ops.Gl.ShaderGraph.InputVec4"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderGraph.InputVec4",
             "author": "pandur",
-            "date": 1663763806217
+            "date": 1663763806217,
+            "message": "cloned op from Ops.Gl.ShaderGraph.InputVec4"
         },
         {
-            "message": "Ops.User.pandur.SG_color renamed to Ops.Gl.ShaderGraph.InputColor",
             "author": "pandur",
-            "date": 1663763910019
+            "date": 1663763910019,
+            "message": "Ops.User.pandur.SG_color renamed to Ops.Gl.ShaderGraph.InputColor"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.InputColor renamed to Ops.Dev.Gl.ShaderGraph.InputColor",
             "author": "pandur",
-            "date": 1666621302913
+            "date": 1666621302913,
+            "message": "Ops.Gl.ShaderGraph.InputColor renamed to Ops.Dev.Gl.ShaderGraph.InputColor"
         },
         {
+            "author": "pandur",
+            "date": 1679585014356,
             "message": "Ops.Dev.Gl.ShaderGraph.InputColor renamed to Ops.Team.ShaderGraph.InputColor",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679585014356
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.InputColor was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536479297
+            "date": 1786536479297,
+            "message": "op Team.ShaderGraph.InputColor was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1663763806216,
+    "id": "b541feca-00bf-4e62-8f78-e435a3be1693",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "vec4",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
     "license": "MIT"
 }

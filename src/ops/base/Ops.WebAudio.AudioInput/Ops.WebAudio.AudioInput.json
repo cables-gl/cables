@@ -1,39 +1,11 @@
 {
-    "summary": "Access to the microphone",
-    "tags": [
-        "microphone",
-        "mic",
-        "line in",
-        "record",
-        "live audio",
-        "sound input",
-        "getusermedia"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Start"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "audio out"
-            },
-            {
-                "type": "0",
-                "name": "Listening",
-                "subType": "boolean"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a9f43b57-5bf7-4158-963f-d5cf30f83558",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1513608940511,
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -51,10 +23,38 @@
         ]
     },
     "exampleProjectId": "xjHACp",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "a9f43b57-5bf7-4158-963f-d5cf30f83558",
     "isReleased": true,
-    "changelog": [],
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Start",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "type": "2"
+            },
+            {
+                "name": "Listening",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Access to the microphone",
+    "tags": [
+        "microphone",
+        "mic",
+        "line in",
+        "record",
+        "live audio",
+        "sound input",
+        "getusermedia"
+    ],
+    "youtubeid": ""
 }

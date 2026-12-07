@@ -1,93 +1,98 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1724933669734,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1724933669731,
+    "credits": [
+        {
+            "author": "inigo quilez",
+            "licence": "MIT",
+            "title": "Gabor Noise",
+            "url": "https://www.shadertoy.com/view/clGyWm"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PWDdQm",
+    "id": "e5096f56-aa29-400e-803d-99b18237b104",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
-                "name": "Blend Mode index",
                 "group": "Blending",
-                "subType": "integer"
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "On"
-                ],
-                "group": "Blending",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channels index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B",
                     "RGB"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Phase",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "e5096f56-aa29-400e-803d-99b18237b104",
-    "created": 1724933669731,
-    "docs": {
-        "ports": []
-    },
-    "credits": [
-        {
-            "title": "Gabor Noise",
-            "author": "inigo quilez",
-            "url": "https://www.shadertoy.com/view/clGyWm",
-            "licence": "MIT"
-        }
-    ],
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1724933669734
-        }
-    ],
     "license": "MIT",
     "summary": "Render \"gabor noise\" into a texture",
     "tags": [
@@ -96,10 +101,5 @@
         "stripes",
         "pattern",
         "texture"
-    ],
-    "exampleProjectId": "PWDdQm",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

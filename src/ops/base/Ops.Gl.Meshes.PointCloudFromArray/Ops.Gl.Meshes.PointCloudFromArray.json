@@ -1,71 +1,27 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 3,
-                "name": "Array",
-                "uititle": "Positions"
-            },
-            {
-                "type": 0,
-                "name": "Num Points",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Scramble Texcoords",
-                "group": "Texture Coordinates",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "group": "Texture Coordinates",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Coordinates",
-                "uititle": "Texture Coordinates",
-                "group": "Texture Coordinates"
-            },
-            {
-                "type": 3,
-                "name": "Point sizes"
-            },
-            {
-                "type": 3,
-                "name": "Vertex Colors"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger out"
-            },
-            {
-                "type": 2,
-                "name": "Geometry"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "0a6d9c6f-6459-45ca-88ad-268a1f7304db",
-    "created": 1505232018932,
-    "summary": "visualize an array of coordinates as points",
-    "tags": [
-        "points",
-        "particles",
-        "dots",
-        "vertices",
-        "scatter",
-        "cloud"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561042923889,
+            "message": "added vertex color support"
+        },
+        {
+            "author": "pandur",
+            "date": 1628066492278,
+            "message": "Ops.Gl.Meshes.PointCloudFromArray renamed to Ops.Dev.Gl.Meshes.PointCloudFromArray"
+        },
+        {
+            "author": "pandur",
+            "date": 1628232921767,
+            "message": "Ops.Dev.Gl.Meshes.PointCloudFromArray renamed to Ops.Gl.Meshes.PointCloudFromArray"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1505232018932,
     "docs": {
         "ports": [
             {
@@ -102,42 +58,86 @@
             }
         ]
     },
+    "exampleProjectId": "v8G4Wz",
+    "id": "0a6d9c6f-6459-45ca-88ad-268a1f7304db",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Array",
+                "type": 3,
+                "uititle": "Positions"
+            },
+            {
+                "name": "Num Points",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture Coordinates",
+                "name": "Scramble Texcoords",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture Coordinates",
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Coordinates",
+                "name": "Coordinates",
+                "type": 3,
+                "uititle": "Texture Coordinates"
+            },
+            {
+                "name": "Point sizes",
+                "type": 3
+            },
+            {
+                "name": "Vertex Colors",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "visualize an array of coordinates as points",
+    "tags": [
+        "points",
+        "particles",
+        "dots",
+        "vertices",
+        "scatter",
+        "cloud"
+    ],
     "todos": [
         {
-            "message": "improved performance by rebuilding mesh less often",
             "author": "pandur",
-            "id": "decb1b63-7f07-4dab-a96a-8f6d7936ed67",
             "date": 1560669928210,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1699349836088
-        }
-    ],
-    "changelog": [
-        {
-            "message": "added vertex color support",
-            "author": "pandur",
-            "date": 1561042923889
-        },
-        {
-            "message": "Ops.Gl.Meshes.PointCloudFromArray renamed to Ops.Dev.Gl.Meshes.PointCloudFromArray",
-            "author": "pandur",
-            "date": 1628066492278
-        },
-        {
-            "message": "Ops.Dev.Gl.Meshes.PointCloudFromArray renamed to Ops.Gl.Meshes.PointCloudFromArray",
-            "author": "pandur",
-            "date": 1628232921767
+            "deletedDate": 1699349836088,
+            "id": "decb1b63-7f07-4dab-a96a-8f6d7936ed67",
+            "message": "improved performance by rebuilding mesh less often"
         }
     ],
     "youtubeids": [
         "tFM2Ixf-ixs"
-    ],
-    "exampleProjectId": "v8G4Wz",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

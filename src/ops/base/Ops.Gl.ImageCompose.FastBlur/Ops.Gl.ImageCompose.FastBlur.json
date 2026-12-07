@@ -1,74 +1,22 @@
 {
     "authorName": "pandur",
-    "id": "720ca148-dcf7-433b-bb1f-edbfb7433c6c",
-    "created": 1535692186523,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Clamp",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Mask Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "direction index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "direction",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.Deprecated.Gl.TextureEffects.FastBlur renamed to Ops.Gl.TextureEffects.FastBlur",
             "author": "pandur",
-            "date": 1573490089072
+            "date": 1573490089072,
+            "message": "Ops.Deprecated.Gl.TextureEffects.FastBlur renamed to Ops.Gl.TextureEffects.FastBlur"
         },
         {
-            "message": "Ops.Gl.TextureEffects.FastBlur renamed to Ops.Gl.ImageCompose.FastBlur",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701854640421
+            "date": 1701854640421,
+            "message": "Ops.Gl.TextureEffects.FastBlur renamed to Ops.Gl.ImageCompose.FastBlur",
+            "type": "rename"
         }
     ],
-    "summary": "Blurs a texture  - cheap and fast",
-    "tags": [
-        "gaussian",
-        "soften",
-        "smooth",
-        "quick blur",
-        "glow"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1535692186523,
     "docs": {
         "ports": [
             {
@@ -93,9 +41,61 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "720ca148-dcf7-433b-bb1f-edbfb7433c6c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Clamp",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Mask Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "direction index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "direction",
+                "subType": "string",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Blurs a texture  - cheap and fast",
+    "tags": [
+        "gaussian",
+        "soften",
+        "smooth",
+        "quick blur",
+        "glow"
+    ],
+    "youtubeids": []
 }

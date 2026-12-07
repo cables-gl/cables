@@ -1,51 +1,51 @@
 {
-    "summary": "Outputs a musical scale array (major, minor, ...)",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1613549219812,
+            "message": "Ops.WebAudio.Scale.ScaleArray renamed to Ops.Deprecated.WebAudio.Scale.ScaleArray"
+        }
+    ],
+    "created": 1542058134821,
+    "id": "ee6e1d9c-f831-47c2-8fe6-d4c9bbcc8107",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Base Tone",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Scale Type",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Append Octave",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Octave",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Include High Base Tone",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Scale Array"
+                "name": "Scale Array",
+                "type": "3"
             }
         ]
     },
-    "updated": 1542058140376,
-    "authorName": "pandur",
-    "id": "ee6e1d9c-f831-47c2-8fe6-d4c9bbcc8107",
-    "created": 1542058134821,
-    "changelog": [
-        {
-            "message": "Ops.WebAudio.Scale.ScaleArray renamed to Ops.Deprecated.WebAudio.Scale.ScaleArray",
-            "author": "pandur",
-            "date": 1613549219812
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Outputs a musical scale array (major, minor, ...)",
+    "updated": 1542058140376
 }

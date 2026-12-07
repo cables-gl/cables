@@ -1,43 +1,56 @@
 {
     "authorName": "pandur",
-    "id": "8cb69d73-3e0e-4785-b4cc-499c8372d03c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567671715697,
+            "message": "Ops.Math.Random2 renamed to Ops.Math.TriggerRandomNumber"
+        }
+    ],
     "created": 1520585294413,
+    "docs": {
+        "ports": []
+    },
+    "id": "8cb69d73-3e0e-4785-b4cc-499c8372d03c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Generate"
+                "name": "Generate",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Value Range",
                 "name": "min",
-                "group": "Value Range",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Value Range",
                 "name": "max",
-                "group": "Value Range",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Integer",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "next"
+                "name": "next",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "generate random number between min and max (was: random2)",
     "tags": [
         "random",
@@ -47,18 +60,5 @@
         "chance",
         "range"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Math.Random2 renamed to Ops.Math.TriggerRandomNumber",
-            "author": "pandur",
-            "date": 1567671715697
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

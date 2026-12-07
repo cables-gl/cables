@@ -1,65 +1,65 @@
 {
-    "id": "d1929eb8-8839-4d4b-ba3d-7d53a4c17813",
-    "created": 1720508423655,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1720508423690,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1720508423690
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1762955955615,
             "message": "fix bug when it was not readding the child again when parent changed\t",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1762955955615
+            "type": "bugfix"
         },
         {
-            "message": "op Html.ElementChildsMultiPort was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1773222043033
+            "date": 1773222043033,
+            "message": "op Html.ElementChildsMultiPort was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1720508423655,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "zC9iWh",
+    "id": "d1929eb8-8839-4d4b-ba3d-7d53a4c17813",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Parent",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Childs_0",
+                "group": "Childs",
                 "longPort": 2,
-                "group": "Childs"
+                "name": "Childs_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_1",
-                "uititle": "add port",
-                "group": "Childs"
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Parent Out",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "summary": "add child elements to another HTML Element",
-    "exampleProjectId": "zC9iWh",
-    "isReleased": true
+    "license": "MIT",
+    "summary": "add child elements to another HTML Element"
 }

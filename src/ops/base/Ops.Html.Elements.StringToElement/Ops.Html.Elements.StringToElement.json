@@ -1,50 +1,14 @@
 {
-    "id": "f392f127-1aa4-40dc-829c-2cbc504342f0",
-    "created": 1768912064452,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1768912064478
+            "date": 1768912064478,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Input"
-            },
-            {
-                "type": 0,
-                "name": "Type index",
-                "values": [
-                    "text/html",
-                    "text/xml"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "convert html/xml string input to an element",
-    "tags": [
-        "parse",
-        "html string",
-        "markup",
-        "create from string",
-        "innerhtml",
-        "dom",
-        "svg"
-    ],
+    "created": 1768912064452,
     "docs": {
         "ports": [
             {
@@ -54,5 +18,41 @@
         ]
     },
     "exampleProjectId": "Bo1JW8",
-    "isReleased": true
+    "id": "f392f127-1aa4-40dc-829c-2cbc504342f0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input",
+                "type": 5
+            },
+            {
+                "name": "Type index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "text/html",
+                    "text/xml"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "convert html/xml string input to an element",
+    "tags": [
+        "parse",
+        "html string",
+        "markup",
+        "create from string",
+        "innerhtml",
+        "dom",
+        "svg"
+    ]
 }

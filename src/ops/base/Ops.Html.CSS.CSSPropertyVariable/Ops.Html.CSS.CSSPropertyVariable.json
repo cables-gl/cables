@@ -1,54 +1,14 @@
 {
-    "id": "575eb608-58b2-4a9c-86f5-7e56c4176172",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1771600376841
+            "date": 1771600376841,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1771600376841,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "group": "Element"
-            },
-            {
-                "type": 5,
-                "name": "Property",
-                "group": "Attributes"
-            },
-            {
-                "type": 5,
-                "name": "Variable name",
-                "group": "Attributes"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "HTML Element"
-            }
-        ]
-    },
-    "summary": "Use a CSS variable in a css property of an element",
-    "tags": [
-        "style",
-        "css",
-        "custom property",
-        "var()",
-        "variable",
-        "element style"
-    ],
     "docs": {
         "ports": [
             {
@@ -61,6 +21,46 @@
             }
         ]
     },
+    "id": "575eb608-58b2-4a9c-86f5-7e56c4176172",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Element",
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "group": "Attributes",
+                "name": "Property",
+                "type": 5
+            },
+            {
+                "group": "Attributes",
+                "name": "Variable name",
+                "type": 5
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML Element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Use a CSS variable in a css property of an element",
+    "tags": [
+        "style",
+        "css",
+        "custom property",
+        "var()",
+        "variable",
+        "element style"
+    ]
 }

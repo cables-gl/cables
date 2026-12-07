@@ -1,49 +1,58 @@
 {
-    "id": "e80dca16-b44a-49e5-9b95-bb31c63c0e6e",
-    "created": 1787646508652,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787646508652
+            "date": 1787646508652,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787646508652,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "e80dca16-b44a-49e5-9b95-bb31c63c0e6e",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Buffer"
+                "name": "Buffer",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "read",
                     "read_write",
                     "InOut Flip"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Storage",
-                "objType": "sg_Particle"
+                "objType": "sg_Particle",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Out Buffer"
+                "name": "Out Buffer",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Bind an array as a storage buffer",
     "tags": [
         "wgsl",
@@ -55,14 +64,5 @@
         "binding",
         "compute",
         "gpu data"
-    ],
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

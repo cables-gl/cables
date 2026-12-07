@@ -1,14 +1,62 @@
 {
-    "id": "6b7f9561-6faf-4df7-ac3b-64235dded700",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587710036528
+            "date": 1587710036528,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1587710105864,
+    "docs": {
+        "ports": []
+    },
+    "id": "6b7f9561-6faf-4df7-ac3b-64235dded700",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String 1",
+                "type": 5
+            },
+            {
+                "name": "String 2",
+                "type": 5
+            },
+            {
+                "name": "String 3",
+                "type": 5
+            },
+            {
+                "name": "String 4",
+                "type": 5
+            },
+            {
+                "name": "String 5",
+                "type": 5
+            },
+            {
+                "name": "String 6",
+                "type": 5
+            },
+            {
+                "name": "String 7",
+                "type": 5
+            },
+            {
+                "name": "String 8",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "outputs the first valid string",
     "tags": [
         "select",
@@ -19,53 +67,5 @@
         "fallback",
         "or"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String 1"
-            },
-            {
-                "type": 5,
-                "name": "String 2"
-            },
-            {
-                "type": 5,
-                "name": "String 3"
-            },
-            {
-                "type": 5,
-                "name": "String 4"
-            },
-            {
-                "type": 5,
-                "name": "String 5"
-            },
-            {
-                "type": 5,
-                "name": "String 6"
-            },
-            {
-                "type": 5,
-                "name": "String 7"
-            },
-            {
-                "type": 5,
-                "name": "String 8"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

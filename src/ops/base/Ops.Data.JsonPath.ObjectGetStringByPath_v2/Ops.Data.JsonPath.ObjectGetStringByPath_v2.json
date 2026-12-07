@@ -1,49 +1,38 @@
 {
     "authorName": "stephan",
-    "id": "3f5167c5-5875-4a73-9e4b-443219c48c43",
-    "created": 1751295651333,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object"
-            },
-            {
-                "type": 5,
-                "name": "Path"
-            },
-            {
-                "type": 0,
-                "name": "Output path if missing",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Output"
-            },
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Finds a string at a position in an object defined by path",
-    "tags": [
-        "query",
-        "jsonpath",
-        "nested",
-        "lookup",
-        "get",
-        "text",
-        "path",
-        "access",
-        "dot notation"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1736843486845,
+            "message": "wrong path is not an error anymore, but a warning",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1736850845190,
+            "message": "change errorlevels, show hint when no path provided",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1747829069910,
+            "message": "show full path in extended title",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1751295864685,
+            "message": "output empty string when not found",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1771923627566,
+            "message": "fix \"found\" output port",
+            "type": "bugfix"
+        }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1751295651333,
     "docs": {
         "ports": [
             {
@@ -61,38 +50,49 @@
         ]
     },
     "exampleProjectId": "eJIqln",
+    "id": "3f5167c5-5875-4a73-9e4b-443219c48c43",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object",
+                "type": 2
+            },
+            {
+                "name": "Path",
+                "type": 5
+            },
+            {
+                "name": "Output path if missing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Output",
+                "type": 5
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "wrong path is not an error anymore, but a warning",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1736843486845
-        },
-        {
-            "message": "change errorlevels, show hint when no path provided",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1736850845190
-        },
-        {
-            "message": "show full path in extended title",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1747829069910
-        },
-        {
-            "message": "output empty string when not found",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1751295864685
-        },
-        {
-            "message": "fix \"found\" output port",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1771923627566
-        }
+    "summary": "Finds a string at a position in an object defined by path",
+    "tags": [
+        "query",
+        "jsonpath",
+        "nested",
+        "lookup",
+        "get",
+        "text",
+        "path",
+        "access",
+        "dot notation"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

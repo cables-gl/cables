@@ -1,144 +1,41 @@
 {
-    "id": "62dcb5c0-7036-4318-803e-a8117ce70691",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1553685665389,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1741190241037,
             "message": "Added option to reverse/flip pixel data",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1741190241037
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1770031626926,
             "message": "Fixed bug where animated textures would be deleted before being used",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1770031626926
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1791790295481,
             "message": "Fix bug where pixelformat did not always change to selected value",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1791790295481
+            "type": "bugfix"
         },
         {
-            "message": "Fix texture problem with 16bit textures (now works correctly in all ops)",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1791898519359
+            "date": 1791898519359,
+            "message": "Fix texture problem with 16bit textures (now works correctly in all ops)",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
-    "created": 1676027271196,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            },
-            {
-                "type": 0,
-                "name": "Source Structure index",
-                "values": [
-                    "MONO",
-                    "RGB",
-                    "RGBA"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "values": [
-                    "Manual",
-                    "Square",
-                    "Row",
-                    "Column"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Fill Up",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "values": [
-                    "nearest",
-                    "linear",
-                    "mipmap"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Texture out",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Tex Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Tex Height",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "create a texture from an array of number values",
-    "tags": [
-        "data texture",
-        "array to image",
-        "pixels",
-        "convert",
-        "values",
-        "float texture"
+    "coreLibs": [
+        "cgl"
     ],
-    "youtubeid": "",
-    "issues": "",
+    "created": 1676027271196,
     "docs": {
         "ports": [
             {
@@ -168,9 +65,112 @@
         ]
     },
     "exampleProjectId": "cOlh_C",
+    "id": "62dcb5c0-7036-4318-803e-a8117ce70691",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            },
+            {
+                "name": "Source Structure index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "MONO",
+                    "RGB",
+                    "RGBA"
+                ]
+            },
+            {
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Manual",
+                    "Square",
+                    "Row",
+                    "Column"
+                ]
+            },
+            {
+                "name": "width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Fill Up",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pixel Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear",
+                    "mipmap"
+                ]
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Texture out",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Tex Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Tex Height",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "create a texture from an array of number values",
+    "tags": [
+        "data texture",
+        "array to image",
+        "pixels",
+        "convert",
+        "values",
+        "float texture"
     ],
-    "isReleased": true
+    "youtubeid": ""
 }

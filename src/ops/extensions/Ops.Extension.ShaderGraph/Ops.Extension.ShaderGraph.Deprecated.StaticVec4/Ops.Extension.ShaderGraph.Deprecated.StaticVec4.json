@@ -1,112 +1,112 @@
 {
-    "id": "b5203cf3-8b1d-46b1-893c-b85d7475e706",
-    "created": 1786693162762,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786440227951,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786440227951
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786539117109,
             "message": "Extension.MiniGpu.Sg.Var renamed to Ops.Extension.ShaderGraph.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539117109
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539281115,
             "message": "Extension.ShaderGraph.Var renamed to Ops.Extension.ShaderGraph.Lang.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539281115
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786541704905,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786541704905
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786693162764,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786693162764
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786693213820,
             "message": "Extension.ShaderGraph.Lang.StaticVec2 renamed to Ops.Extension.ShaderGraph.Lang.StaticVec4",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786693213820
+            "type": "rename"
         },
         {
-            "message": "op Extension.ShaderGraph.Lang.StaticVec4 was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1788271511334
+            "date": 1788271511334,
+            "message": "op Extension.ShaderGraph.Lang.StaticVec4 was deprecated",
+            "type": "deprecation"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "x",
-                "subType": "number",
-                "objType": "sg_vec4"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "subType": "number",
-                "objType": "sg_float"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "subType": "number",
-                "objType": "sg_float"
-            },
-            {
-                "type": 0,
-                "name": "w",
-                "subType": "number",
-                "objType": "sg_float"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "result",
-                "objType": "sg_vec4"
-            }
-        ]
-    },
     "coreLibs": [
         "shadergraph"
     ],
+    "created": 1786693162762,
     "dependencies": [
         {
             "src": "shadergraph",
             "type": "corelib"
         }
-    ]
+    ],
+    "id": "b5203cf3-8b1d-46b1-893c-b85d7475e706",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "x",
+                "objType": "sg_vec4",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "objType": "sg_float",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "z",
+                "objType": "sg_float",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "w",
+                "objType": "sg_float",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec4",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT"
 }

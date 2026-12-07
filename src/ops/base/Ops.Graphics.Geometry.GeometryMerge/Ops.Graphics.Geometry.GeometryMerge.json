@@ -1,35 +1,49 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f915eaab-92df-495e-84ed-500ec301b6f7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685950827377,
+            "message": "Ops.Gl.Geometry.GeometryMerge renamed to Ops.Graphics.Geometry.GeometryMerge",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1514901298206,
+    "exampleProjectId": "3rCDz6",
+    "id": "f915eaab-92df-495e-84ed-500ec301b6f7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Geometry 2"
+                "name": "Geometry 2",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Merge"
+                "name": "Merge",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "merge two geometries to one",
     "tags": [
         "combine",
@@ -39,19 +53,5 @@
         "concatenate",
         "two meshes",
         "attach"
-    ],
-    "exampleProjectId": "3rCDz6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.GeometryMerge renamed to Ops.Graphics.Geometry.GeometryMerge",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950827377
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

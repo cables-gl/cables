@@ -1,48 +1,10 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "1f89ba0e-e7eb-46d7-8c66-7814b7c528b9",
-    "created": 1511163184473,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Translate objects (move / position in 3D space)",
-    "tags": [
-        "move",
-        "position",
-        "offset",
-        "location",
-        "shift",
-        "place",
-        "transform",
-        "xyz"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1511163184473,
     "docs": {
         "ports": [
             {
@@ -67,10 +29,48 @@
             }
         ]
     },
-    "youtubeid": "",
+    "id": "1f89ba0e-e7eb-46d7-8c66-7814b7c528b9",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Translate objects (move / position in 3D space)",
+    "tags": [
+        "move",
+        "position",
+        "offset",
+        "location",
+        "shift",
+        "place",
+        "transform",
+        "xyz"
     ],
-    "isReleased": true
+    "youtubeid": ""
 }

@@ -1,47 +1,56 @@
 {
-    "id": "1f5defea-f055-40dd-8381-831ed1eb2299",
-    "created": 1715418524298,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1715418524301
+            "date": 1715418524301,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1715418524298,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "bg73Qc",
+    "id": "1f5defea-f055-40dd-8381-831ed1eb2299",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Has Hit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Hit Body Name"
+                "name": "Hit Body Name",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "test one body against all bodies in the world",
     "tags": [
         "collision",
@@ -50,14 +59,5 @@
         "query",
         "bodies",
         "check"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "bg73Qc",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,77 +1,104 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855961496,
+            "message": "Ops.Gl.TextureEffects.ImageCompose renamed to Ops.Gl.ImageCompose.ImageCompose",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1505424175620,
+    "credits": [
+        {
+            "author": "Romain Dura",
+            "licence": "Public Domain",
+            "title": "Photoshop math GLSL shaders",
+            "url": "https://mouaif.wordpress.com/2009/01/05/photoshop-math-with-glsl-shaders/"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "id": "5c04608d-1e42-4e36-be00-1be4a81fc309",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Texture Size",
                 "name": "use viewport size",
-                "group": "Texture Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Size",
                 "name": "width",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Size",
                 "name": "height",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "5",
+                "group": "Texture Settings",
                 "name": "filter",
-                "group": "Texture Settings"
+                "type": "5"
             },
             {
-                "type": "0",
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Settings",
                 "name": "wrap",
-                "group": "Texture Settings",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Settings",
                 "name": "HDR",
-                "group": "Texture Settings",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Background Alpha",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "texture_out"
+                "name": "texture_out",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Compose Images and effects as layers to generate new Images",
     "tags": [
         "composition",
@@ -84,32 +111,5 @@
         "2d",
         "start"
     ],
-    "credits": [
-        {
-            "title": "Photoshop math GLSL shaders",
-            "author": "Romain Dura",
-            "url": "https://mouaif.wordpress.com/2009/01/05/photoshop-math-with-glsl-shaders/",
-            "licence": "Public Domain"
-        }
-    ],
-    "authorName": "pandur",
-    "id": "5c04608d-1e42-4e36-be00-1be4a81fc309",
-    "created": 1505424175620,
-    "youtubeid": "ZZKdaQw1bMo",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.ImageCompose renamed to Ops.Gl.ImageCompose.ImageCompose",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855961496
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "ZZKdaQw1bMo"
 }

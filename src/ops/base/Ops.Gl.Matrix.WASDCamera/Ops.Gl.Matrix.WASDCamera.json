@@ -1,63 +1,76 @@
 {
+    "author": "58dabd06a0d7ec8d1a982e66",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1509795315530,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "oLCaao",
+    "id": "977aa8eb-ec74-4821-b976-50829de2a2cf",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "posX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posZ",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "rotX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "rotY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "isLocked",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posZ",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "camera controller like in a FPS game, move with WASD keys",
     "tags": [
         "fps",
@@ -70,18 +83,5 @@
         "game camera",
         "controls"
     ],
-    "author": "58dabd06a0d7ec8d1a982e66",
-    "authorName": "pandur",
-    "id": "977aa8eb-ec74-4821-b976-50829de2a2cf",
-    "created": 1509795315530,
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "exampleProjectId": "oLCaao",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

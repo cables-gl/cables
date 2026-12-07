@@ -1,4 +1,94 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1777295605973,
+            "message": "Only trigger mouseUp outputs when down was pressed while active was true",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1507284375026,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cLtJLO",
+    "id": "c7e5e545-c8a1-4fef-85c2-45422b947f0d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Click Left",
+                "type": 1
+            },
+            {
+                "name": "Click Right",
+                "type": 1
+            },
+            {
+                "name": "Double Click",
+                "type": 1
+            },
+            {
+                "name": "Button pressed Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button pressed Middle",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Button pressed Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Mouse Down Left",
+                "type": 1
+            },
+            {
+                "name": "Mouse Down Middle",
+                "type": 1
+            },
+            {
+                "name": "Mouse Down Right",
+                "type": 1
+            },
+            {
+                "name": "Mouse Up Left",
+                "type": 1
+            },
+            {
+                "name": "Mouse Up Middle",
+                "type": 1
+            },
+            {
+                "name": "Mouse Up Right",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Get the state of mouse buttons",
     "tags": [
         "click",
@@ -10,95 +100,5 @@
         "mouse down",
         "button state"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Click Left"
-            },
-            {
-                "type": 1,
-                "name": "Click Right"
-            },
-            {
-                "type": 1,
-                "name": "Double Click"
-            },
-            {
-                "type": 0,
-                "name": "Button pressed Left",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button pressed Middle",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Button pressed Right",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Down Left"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Down Middle"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Down Right"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Up Left"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Up Middle"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Up Right"
-            }
-        ]
-    },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "c7e5e545-c8a1-4fef-85c2-45422b947f0d",
-    "created": 1507284375026,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "caniusequery": "",
-    "exampleProjectId": "cLtJLO",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "Only trigger mouseUp outputs when down was pressed while active was true",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1777295605973
-        }
-    ]
+    "youtubeids": []
 }

@@ -1,33 +1,35 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1719846530202,
+            "message": "",
+            "type": "new"
+        }
+    ],
+    "created": 1717676916134,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "CLMeDg",
+    "id": "c9b14538-bcd7-4559-9f61-c0d5a96b0ba8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Array In"
+                "name": "Array In",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Array Out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "c9b14538-bcd7-4559-9f61-c0d5a96b0ba8",
-    "created": 1717676916134,
-    "changelog": [
-        {
-            "message": "",
-            "type": "new",
-            "author": "pandur",
-            "date": 1719846530202
-        }
-    ],
     "license": "MIT",
     "summary": "Patchfield cable routing helper for object cables",
     "tags": [
@@ -39,7 +41,5 @@
         "patch layout",
         "waypoint",
         "helper"
-    ],
-    "exampleProjectId": "CLMeDg",
-    "isReleased": true
+    ]
 }

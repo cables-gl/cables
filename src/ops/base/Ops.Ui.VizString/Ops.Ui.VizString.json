@@ -1,117 +1,123 @@
 {
-    "id": "b4c93fde-85c6-4c7e-9962-a6463a84838b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1663497260224,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1671034698050,
             "message": "added scroll slider / performance optimization for very long strings",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1671034698050
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1671034812499,
             "message": "visualize there is more content to scroll to by fading out the first/last line",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1671034812499
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1714486822488,
             "message": "Added options to text-wrap to the bounds of the oprator",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1714486822488
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1714486826698,
             "message": "white space param to visualize linebreaks,spaces and tabs",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1714486826698
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1741686439258,
             "message": "Show connected port name as extended title",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1741686439258
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1787637638863,
             "message": "automatically will enable linenumbers and syntax highlighting, when connected port uses \"editorSyntax\" uiAttrib",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1787637638863
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1787835807805,
             "message": "Show diagnostics errors as red lines",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1787835807805
+            "type": "feature"
         },
         {
-            "message": "Line numbers start at 1, no longer at 0, as this is the default in most editors",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1787835850666
+            "date": 1787835850666,
+            "message": "Line numbers start at 1, no longer at 0, as this is the default in most editors",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1663497279735,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "tRmy5f",
+    "id": "b4c93fde-85c6-4c7e-9962-a6463a84838b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "ZoomText",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Line Numbers",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Whitespace",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Wrap lines",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Syntax index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Font Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scroll",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scroll to diagnose",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Passthrough String"
+                "name": "Passthrough String",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Displays long input string on the patchfield",
     "tags": [
         "text",
@@ -122,11 +128,5 @@
         "show",
         "multi line",
         "long text"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "tRmy5f",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

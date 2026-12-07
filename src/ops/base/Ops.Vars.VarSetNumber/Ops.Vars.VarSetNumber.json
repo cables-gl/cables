@@ -1,13 +1,35 @@
 {
-    "layout": {
-        "portsIn": [
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560418435802,
+            "message": "Ops.Vars.SetVariable renamed to Ops.Vars.VarSetNumber"
+        }
+    ],
+    "created": 1519228504479,
+    "docs": {
+        "ports": [
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "number"
+                "text": "Number in"
             }
         ]
     },
+    "exampleProjectId": "1tfFT6",
+    "id": "b0190d08-82f6-45b2-bc0c-b70a3257ea92",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "set a variable number",
     "tags": [
         "write",
@@ -19,29 +41,7 @@
         "value",
         "save"
     ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Value",
-                "text": "Number in"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "b0190d08-82f6-45b2-bc0c-b70a3257ea92",
-    "created": 1519228504479,
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Vars.SetVariable renamed to Ops.Vars.VarSetNumber",
-            "author": "pandur",
-            "date": 1560418435802
-        }
-    ],
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "exampleProjectId": "1tfFT6",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

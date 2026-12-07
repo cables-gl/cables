@@ -1,63 +1,80 @@
 {
     "authorName": "pandur",
-    "id": "7fa95a3b-9ba2-4b5b-aee9-819bbde70bab",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855518394,
+            "message": "Ops.Gl.TextureEffects.Noise.PixelNoise renamed to Ops.Gl.ImageCompose.Noise.PixelNoise",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1524157719214,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "pdjoOb",
+    "id": "7fa95a3b-9ba2-4b5b-aee9-819bbde70bab",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "RGB",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "pixelated noise ",
     "tags": [
         "random",
@@ -66,22 +83,5 @@
         "grain",
         "dirt",
         "noise"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "pdjoOb",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Noise.PixelNoise renamed to Ops.Gl.ImageCompose.Noise.PixelNoise",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855518394
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,57 +1,64 @@
 {
-    "id": "87d78a59-c8d4-4269-a3f8-af273741aae4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1622527751528
+            "date": 1622527751528,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.User.pandur.sidebartabs",
             "author": "pandur",
-            "date": 1622529549185
+            "date": 1622529549185,
+            "message": "cloned op from Ops.User.pandur.sidebartabs"
         },
         {
-            "message": "Ops.User.pandur.SideBarStyle renamed to Ops.Sidebar.SideBarStyle",
             "author": "pandur",
-            "date": 1622531294836
+            "date": 1622531294836,
+            "message": "Ops.User.pandur.SideBarStyle renamed to Ops.Sidebar.SideBarStyle"
         },
         {
-            "message": "react properly to disconnecting parent",
             "author": "stephan",
-            "date": 1643888127921
+            "date": 1643888127921,
+            "message": "react properly to disconnecting parent"
         }
     ],
-    "authorName": "pandur",
     "created": 1622529549185,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "o1fXgI",
+    "id": "87d78a59-c8d4-4269-a3f8-af273741aae4",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Round Corners",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Special Color"
+                "name": "Special Color",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "adjust appearance of sidebar",
     "tags": [
         "theme",
@@ -64,12 +71,5 @@
         "gui",
         "customize"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "o1fXgI",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

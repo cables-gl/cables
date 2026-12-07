@@ -1,62 +1,15 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "image",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "farplane",
-                "group": "Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "nearplane",
-                "group": "Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "draw the content of a depth texture",
-    "tags": [
-        "z-buffer",
-        "zbuffer",
-        "depth map",
-        "depth",
-        "distance"
-    ],
     "authorName": "pandur",
-    "id": "5958fbb8-fb78-4de2-85dc-5eb289f652cb",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1654596517300,
+            "message": "cloned op from Ops.Gl.TextureEffects.DepthTexture"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1654596517300,
     "docs": {
         "ports": [
@@ -66,18 +19,65 @@
             }
         ]
     },
-    "youtubeid": "EzV5CRAMyTA",
     "exampleProjectId": "tmLbW6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.DepthTexture",
-            "author": "pandur",
-            "date": 1654596517300
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "5958fbb8-fb78-4de2-85dc-5eb289f652cb",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "image",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frustum",
+                "name": "farplane",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frustum",
+                "name": "nearplane",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draw the content of a depth texture",
+    "tags": [
+        "z-buffer",
+        "zbuffer",
+        "depth map",
+        "depth",
+        "distance"
+    ],
+    "youtubeid": "EzV5CRAMyTA"
 }

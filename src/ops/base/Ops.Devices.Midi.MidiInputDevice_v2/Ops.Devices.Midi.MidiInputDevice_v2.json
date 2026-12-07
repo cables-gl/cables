@@ -1,64 +1,45 @@
 {
     "authorName": "simod",
-    "id": "484b3a00-41b7-4e3f-8a99-a1b32a764eff",
-    "created": 1549387018997,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Device index",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Learn"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Event"
-            },
-            {
-                "type": 2,
-                "name": "Note"
-            },
-            {
-                "type": 2,
-                "name": "CC"
-            },
-            {
-                "type": 2,
-                "name": "NRPN"
-            },
-            {
-                "type": 2,
-                "name": "Program Change"
-            },
-            {
-                "type": 2,
-                "name": "Clock"
-            },
-            {
-                "type": 0,
-                "name": "Device Found",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "connect to MIDI device output port",
-    "tags": [
-        "midi in",
-        "controller",
-        "keyboard",
-        "connect",
-        "device",
-        "input",
-        "port",
-        "usb"
+    "caniusequery": "Web MIDI API",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1722842048728,
+            "message": "Workaround browser does not return midi access: try again many times ",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1731928066909,
+            "message": "reduced loglevel when device connection errors",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1763632214685,
+            "message": " fix \"op not found\" when in learning mode ",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1765284460334,
+            "message": "Refresh list when a new device connects",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1795536253722,
+            "message": "added Device Found output",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1795536502509,
+            "message": "learn button will also set the device,not only create value ops",
+            "type": "improvement"
+        }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1549387018997,
     "docs": {
         "ports": [
             {
@@ -91,46 +72,65 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Workaround browser does not return midi access: try again many times ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1722842048728
-        },
-        {
-            "message": "reduced loglevel when device connection errors",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1731928066909
-        },
-        {
-            "message": " fix \"op not found\" when in learning mode ",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1763632214685
-        },
-        {
-            "message": "Refresh list when a new device connects",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1765284460334
-        },
-        {
-            "message": "added Device Found output",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1795536253722
-        },
-        {
-            "message": "learn button will also set the device,not only create value ops",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1795536502509
-        }
-    ],
-    "caniusequery": "Web MIDI API",
     "exampleProjectId": "dfF3DI",
+    "id": "484b3a00-41b7-4e3f-8a99-a1b32a764eff",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Device index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Learn",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Event",
+                "type": 2
+            },
+            {
+                "name": "Note",
+                "type": 2
+            },
+            {
+                "name": "CC",
+                "type": 2
+            },
+            {
+                "name": "NRPN",
+                "type": 2
+            },
+            {
+                "name": "Program Change",
+                "type": 2
+            },
+            {
+                "name": "Clock",
+                "type": 2
+            },
+            {
+                "name": "Device Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "connect to MIDI device output port",
+    "tags": [
+        "midi in",
+        "controller",
+        "keyboard",
+        "connect",
+        "device",
+        "input",
+        "port",
+        "usb"
+    ],
+    "youtubeids": []
 }

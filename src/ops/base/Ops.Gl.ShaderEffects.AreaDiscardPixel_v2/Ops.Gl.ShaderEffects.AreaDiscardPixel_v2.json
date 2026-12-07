@@ -1,106 +1,117 @@
 {
     "authorName": "pandur",
-    "id": "0d39986b-c594-44d5-815d-c46a280fe16c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596031345309,
+            "message": "Ops.User.pandur.AreaDiscarPixel2 renamed to Ops.Gl.ShaderEffects.AreaDiscardPixel_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1600251246126,
+            "message": " added core lib: cgl_shadermodifier"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1596031051954,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GQiw18",
+    "id": "0d39986b-c594-44d5-815d-c46a280fe16c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Area",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Size",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Size X",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Size Y",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Size Z",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Repeat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Repeat Distance",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "x",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "z",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "WorldSpace",
                 "group": "Position",
-                "subType": "boolean"
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.AreaDiscarPixel2 renamed to Ops.Gl.ShaderEffects.AreaDiscardPixel_v2",
-            "author": "pandur",
-            "date": 1596031345309
-        },
-        {
-            "message": " added core lib: cgl_shadermodifier",
-            "author": "pandur",
-            "date": 1600251246126
-        }
-    ],
+    "license": "MIT",
     "summary": "do not draw pixels inside a defined 3d area",
     "tags": [
         "cut",
@@ -113,16 +124,5 @@
         "discard",
         "area"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "exampleProjectId": "GQiw18",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

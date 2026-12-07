@@ -1,4 +1,68 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1606808243671,
+            "message": "Op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793719992483,
+            "message": "Fix and handling for iOS",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8836"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1554973647512,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dZ8wQ0",
+    "id": "c213a5b4-6a47-425a-9457-ae0b14c88e9a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Request Permission",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Window Orientation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Supported",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Error Message",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Gyroscope motionsensor camera",
     "tags": [
         "gyroscope",
@@ -10,69 +74,5 @@
         "phone",
         "tilt",
         "orientation"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 1,
-                "name": "Request Permission"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Window Orientation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Supported",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Error Message"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "c213a5b4-6a47-425a-9457-ae0b14c88e9a",
-    "created": 1554973647512,
-    "changelog": [
-        {
-            "message": "Op created",
-            "author": "pandur",
-            "date": 1606808243671,
-            "type": "new op"
-        },
-        {
-            "message": "Fix and handling for iOS",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1793719992483,
-            "url": "https://github.com/cables-gl/cables/issues/8836"
-        }
-    ],
-    "exampleProjectId": "dZ8wQ0",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

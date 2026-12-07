@@ -1,105 +1,126 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1680075893549,
+            "message": "respect \"normalize\" setting for finger 2, add \"force\" output for finger 2",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1504871697605,
+    "docs": {
+        "ports": [
+            {
+                "name": "Flip Y",
+                "text": "Only applies to Finger1"
+            }
+        ]
+    },
+    "id": "cedffacf-0f09-4342-bd21-540bd9c8037d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Disable Scaling",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Disable Scroll",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "HDPI Coordinates",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Area index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Canvas",
                     "Document"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Normalize Coordinates",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flip Y",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Touched",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fingers",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 1 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 1 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 1 Force",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 2 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 2 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Finger 2 Force",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Events"
+                "name": "Events",
+                "type": 3
             },
             {
-                "type": 1,
-                "name": "Touch Start"
+                "name": "Touch Start",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Touch End"
+                "name": "Touch End",
+                "type": 1
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "cedffacf-0f09-4342-bd21-540bd9c8037d",
-    "created": 1504871697605,
+    "license": "MIT",
     "summary": "touch screen input: e.g. position of fingers ",
     "tags": [
         "fingers",
@@ -110,26 +131,5 @@
         "phone",
         "tablet",
         "pointer"
-    ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Flip Y",
-                "text": "Only applies to Finger1"
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "respect \"normalize\" setting for finger 2, add \"force\" output for finger 2",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1680075893549
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

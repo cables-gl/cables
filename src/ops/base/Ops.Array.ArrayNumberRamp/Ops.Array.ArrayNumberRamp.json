@@ -1,47 +1,52 @@
 {
-    "id": "75c726d6-7cc5-48e0-b4ec-7b6af6802fd9",
-    "created": 1728549843326,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1728549843370
+            "date": 1728549843370,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Patch.Pwv67Xp.ArrayRamp renamed to Ops.Array.ArrayNumberRamp",
-            "type": "rename",
             "author": "pandur",
-            "date": 1728550251321
+            "date": 1728550251321,
+            "message": "Ops.Patch.Pwv67Xp.ArrayRamp renamed to Ops.Array.ArrayNumberRamp",
+            "type": "rename"
         }
     ],
+    "created": 1728549843326,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "2gGmvs",
+    "id": "75c726d6-7cc5-48e0-b4ec-7b6af6802fd9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Start Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "End Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Entries",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create an array that contains X numbers between start and end values",
     "tags": [
         "range",
@@ -52,10 +57,5 @@
         "steps",
         "series",
         "indices"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "2gGmvs",
-    "isReleased": true
+    ]
 }

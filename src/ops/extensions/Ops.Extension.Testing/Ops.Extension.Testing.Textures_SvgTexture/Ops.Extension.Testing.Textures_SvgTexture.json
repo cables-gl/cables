@@ -1,45 +1,45 @@
 {
-    "id": "62f15fa7-6e50-4f8d-acdf-02753bcb5788",
-    "created": 1716890341133,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716890341175,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716890341175
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716890341905,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716890341905
+            "type": ""
         },
         {
-            "message": "Extension.Testing.SvgTexture renamed to Ops.Extension.Testing.Textures_SvgTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732482890
+            "date": 1740732482890,
+            "message": "Extension.Testing.SvgTexture renamed to Ops.Extension.Testing.Textures_SvgTexture",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716890341133,
+    "id": "62f15fa7-6e50-4f8d-acdf-02753bcb5788",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "m57hn1hvy",
+                "type": 1,
                 "uititle": "render"
             },
             {
-                "type": 5,
                 "name": "q7rod63s1",
+                "type": 5,
                 "uititle": "File"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

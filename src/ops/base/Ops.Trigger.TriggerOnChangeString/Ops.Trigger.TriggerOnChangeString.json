@@ -1,42 +1,13 @@
 {
-    "id": "319d07e0-5cbe-4bc1-89fb-a934fd41b0c4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1557471942484
+            "date": 1557471942484,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1557471953670,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "triggers when string has changed",
-    "tags": [
-        "change",
-        "detect",
-        "event",
-        "onchange",
-        "listener",
-        "update",
-        "text changed"
-    ],
     "docs": {
         "ports": [
             {
@@ -53,7 +24,36 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "ohxBci",
-    "isReleased": true
+    "id": "319d07e0-5cbe-4bc1-89fb-a934fd41b0c4",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers when string has changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "text changed"
+    ]
 }

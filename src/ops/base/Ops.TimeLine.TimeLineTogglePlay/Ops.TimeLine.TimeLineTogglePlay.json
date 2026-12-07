@@ -1,14 +1,29 @@
 {
-    "id": "930c6f38-9271-4021-a58b-14dcfc5763b2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1564783883358
+            "date": 1564783883358,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1564783928413,
+    "docs": {
+        "ports": []
+    },
+    "id": "930c6f38-9271-4021-a58b-14dcfc5763b2",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Play",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "toggle between timeline playing and being paused",
     "tags": [
         "play pause",
@@ -17,20 +32,5 @@
         "toggle",
         "spacebar"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Play",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,68 +1,96 @@
 {
+    "author": "59db805b08bab26e1ab7a0f2",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1652079766271,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1657276183967,
+            "message": "set shaderdefines on op load"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1652079766270,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "TgoiV6",
+    "id": "a1452720-dc08-4195-983b-7949aac33055",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Input Range",
                 "name": "Old Min",
-                "group": "Input Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input Range",
                 "name": "Old Max",
-                "group": "Input Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Output Range",
                 "name": "New Min",
-                "group": "Output Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Output Range",
                 "name": "New Max",
-                "group": "Output Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Output Range",
                 "name": "Clamp",
-                "group": "Output Range",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "R",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Map the range of color number values to another",
     "tags": [
         "remap",
@@ -71,33 +99,5 @@
         "scale values",
         "normalize"
     ],
-    "author": "59db805b08bab26e1ab7a0f2",
-    "authorName": "pandur",
-    "id": "a1452720-dc08-4195-983b-7949aac33055",
-    "created": 1652079766270,
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "TgoiV6",
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1652079766271,
-            "type": "new op"
-        },
-        {
-            "message": "set shaderdefines on op load",
-            "author": "stephan",
-            "date": 1657276183967
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

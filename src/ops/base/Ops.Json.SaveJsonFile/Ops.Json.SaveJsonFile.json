@@ -1,7 +1,29 @@
 {
     "authorName": "pandur",
-    "id": "04596a28-9563-4f42-8756-2d2a831baa60",
     "created": 1520424090381,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J0c008",
+    "id": "04596a28-9563-4f42-8756-2d2a831baa60",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "download",
+                "type": "1"
+            },
+            {
+                "name": "Filename",
+                "type": "5"
+            },
+            {
+                "name": "Object",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "save/download an object as json file",
     "tags": [
         "download",
@@ -11,27 +33,5 @@
         "file",
         "json",
         "store"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "download"
-            },
-            {
-                "type": "5",
-                "name": "Filename"
-            },
-            {
-                "type": "2",
-                "name": "Object"
-            }
-        ]
-    },
-    "exampleProjectId": "J0c008",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,46 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "81204fcc-c416-4948-9cba-2218763db4fc",
     "created": 1576853657478,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "3",
-                "name": "array"
-            },
-            {
-                "type": "0",
-                "name": "Format index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "Format"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "arrayOut"
-            },
-            {
-                "type": "0",
-                "name": "Array Length Out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Filter an array for duplicate items and returns all unique items in a new array",
-    "tags": [
-        "duplicates",
-        "distinct",
-        "dedupe",
-        "remove duplicates",
-        "set",
-        "filter"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -66,6 +26,46 @@
         ]
     },
     "exampleProjectId": "vIQlS-",
+    "id": "81204fcc-c416-4948-9cba-2218763db4fc",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "array",
+                "type": "3"
+            },
+            {
+                "name": "Format index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Format",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "arrayOut",
+                "type": "3"
+            },
+            {
+                "name": "Array Length Out",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Filter an array for duplicate items and returns all unique items in a new array",
+    "tags": [
+        "duplicates",
+        "distinct",
+        "dedupe",
+        "remove duplicates",
+        "set",
+        "filter"
+    ],
+    "youtubeids": []
 }

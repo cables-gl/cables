@@ -1,24 +1,37 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "a95ef5bc-560d-435d-84a0-2fc134af4adf",
+    "caniusequery": "",
     "created": 1519810978746,
+    "docs": {
+        "ports": [
+            {
+                "name": "Midi Value",
+                "text": "The MIDI Value you want to convert to a note-string, e.g. `80`"
+            }
+        ]
+    },
+    "exampleProjectId": "",
+    "id": "a95ef5bc-560d-435d-84a0-2fc134af4adf",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Midi Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Note",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Converts a MIDI value to a note string",
     "tags": [
         "note name",
@@ -30,18 +43,5 @@
         "label",
         "midi number"
     ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Midi Value",
-                "text": "The MIDI Value you want to convert to a note-string, e.g. `80`"
-            }
-        ]
-    },
-    "exampleProjectId": "",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

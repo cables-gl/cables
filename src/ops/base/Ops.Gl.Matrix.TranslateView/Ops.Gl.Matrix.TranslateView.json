@@ -1,36 +1,44 @@
 {
     "authorName": "pandur",
-    "id": "b15472e2-b895-4dde-95c3-239fa5e08afc",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517221883316,
+    "docs": {
+        "ports": []
+    },
+    "id": "b15472e2-b895-4dde-95c3-239fa5e08afc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "translate the view/camera matrix",
     "tags": [
         "move camera",
@@ -38,13 +46,5 @@
         "view offset",
         "pan",
         "dolly"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,72 +1,83 @@
 {
-    "id": "5f7ee2d2-3970-46b7-b366-44dcd081d4e2",
-    "created": 1796389251445,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Module",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94",
             "date": 1796389251445,
-            "cloneOf": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Module",
+            "type": "new op"
         }
     ],
+    "created": 1796389251445,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "mAF3QC",
+    "id": "5f7ee2d2-3970-46b7-b366-44dcd081d4e2",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Code"
+                "name": "Code",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Code Prepend"
+                "name": "Code Prepend",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Graph_0",
+                "group": "Graph",
                 "longPort": 2,
-                "group": "Graph"
+                "name": "Graph_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Graph",
                 "name": "Graph_1",
-                "uititle": "add port",
-                "group": "Graph"
+                "type": 2,
+                "uititle": "add port"
             },
             {
-                "type": 0,
                 "name": "Debug comments",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Set Type Title",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Show id",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Module",
-                "objType": "shadermodule"
+                "objType": "shadermodule",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Final Code"
+                "name": "Final Code",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Count Compiles",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "GLSL code module for a shader graph",
     "tags": [
         "shader graph",
@@ -79,16 +90,5 @@
         "include",
         "library",
         "glsl code"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "mAF3QC",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

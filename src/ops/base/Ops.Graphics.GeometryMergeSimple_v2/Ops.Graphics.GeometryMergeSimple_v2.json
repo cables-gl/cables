@@ -1,35 +1,58 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1694677414136,
+            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1772448362836,
+            "message": "new version v2: multiport op instead of only two meshes",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1772276061004,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4gsNve",
+    "id": "862d2929-41db-42a5-869c-79ef09010150",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Strings_0",
+                "group": "Strings",
                 "longPort": 3,
-                "group": "Strings"
+                "name": "Strings_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Strings",
                 "name": "Strings_1",
-                "group": "Strings"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Strings",
                 "name": "Strings_2",
-                "uititle": "add port",
-                "group": "Strings"
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "862d2929-41db-42a5-869c-79ef09010150",
-    "created": 1772276061004,
+    "license": "MIT",
     "summary": "merge multiple geometries into one",
     "tags": [
         "combine",
@@ -39,28 +62,5 @@
         "concatenate",
         "many meshes",
         "attach"
-    ],
-    "exampleProjectId": "4gsNve",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694677414136
-        },
-        {
-            "message": "new version v2: multiport op instead of only two meshes",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1772448362836
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

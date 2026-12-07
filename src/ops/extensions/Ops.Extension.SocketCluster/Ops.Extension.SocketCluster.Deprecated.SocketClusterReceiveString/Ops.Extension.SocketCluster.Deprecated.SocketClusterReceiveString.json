@@ -1,35 +1,13 @@
 {
     "authorName": "stephan",
-    "id": "076b7b0f-49e0-4301-9b2b-94b60f832994",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1671003524521,
+            "message": "Ops.Net.SocketCluster.SocketClusterRecieveString renamed to Ops.Extension.SocketCluster.SocketClusterRecieveString"
+        }
+    ],
     "created": 1584698283221,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": "5",
-                "name": "topic"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "data"
-            },
-            {
-                "type": "5",
-                "name": "client id"
-            },
-            {
-                "type": "1",
-                "name": "received"
-            }
-        ]
-    },
-    "summary": "receives string from the socketcluster socket/topic",
     "docs": {
         "ports": [
             {
@@ -54,13 +32,35 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Net.SocketCluster.SocketClusterRecieveString renamed to Ops.Extension.SocketCluster.SocketClusterRecieveString",
-            "author": "stephan",
-            "date": 1671003524521
-        }
-    ],
+    "id": "076b7b0f-49e0-4301-9b2b-94b60f832994",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "socket",
+                "objType": "socketcluster",
+                "type": "2"
+            },
+            {
+                "name": "topic",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "data",
+                "type": "5"
+            },
+            {
+                "name": "client id",
+                "type": "5"
+            },
+            {
+                "name": "received",
+                "type": "1"
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "receives string from the socketcluster socket/topic"
 }

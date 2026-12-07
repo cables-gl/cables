@@ -1,114 +1,124 @@
 {
     "authorName": "pandur",
-    "id": "dcd60899-34e5-4504-802a-90bba2c3a63e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587104858014,
+            "message": "Ops.User.pandur.ColorArea2 renamed to Ops.Gl.ShaderEffects.ColorArea_v2"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1582532653633,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0Ti2gT",
+    "id": "dcd60899-34e5-4504-802a-90bba2c3a63e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Area",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Amount",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Falloff",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Blend  index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "5",
+                "group": "Color",
                 "name": "Blend ",
-                "group": "Color"
+                "type": "5"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "x",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "z",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Size X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "WorldSpace",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.ColorArea2 renamed to Ops.Gl.ShaderEffects.ColorArea_v2",
-            "author": "pandur",
-            "date": 1587104858014
-        }
-    ],
+    "license": "MIT",
     "summary": "colorize all meshes around current position",
     "tags": [
         "tint",
@@ -119,17 +129,7 @@
         "highlight",
         "influence"
     ],
-    "issues": "",
     "youtubeids": [
         "cUU0fNw3rEg"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "0Ti2gT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

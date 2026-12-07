@@ -1,94 +1,99 @@
 {
-    "id": "6061a9d6-f914-4790-9336-3b2c2a924845",
-    "created": 1723566813058,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1723566813059,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1723566813059
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1738922831714,
             "message": "fixed css opacity/alpha values ",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1738922831714
+            "type": "bugfix"
         },
         {
-            "message": "only remove styles from element with style property",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1768917628316
+            "date": 1768917628316,
+            "message": "only remove styles from element with style property",
+            "type": "bugfix"
         }
     ],
+    "created": 1723566813058,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KmnVEm",
+    "id": "6061a9d6-f914-4790-9336-3b2c2a924845",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Set Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Set Background",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Background Color R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Background Color G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Background Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Background Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set text and background colors of an HTML element",
     "tags": [
         "text color",
@@ -97,10 +102,5 @@
         "bg color",
         "css",
         "colour"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "KmnVEm",
-    "isReleased": true
+    ]
 }

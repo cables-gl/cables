@@ -1,59 +1,64 @@
 {
-    "id": "8a03b765-271f-4554-aa32-e78eb2170b93",
-    "created": 1771607867801,
-    "license": "MIT",
     "authorName": "60hz",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "60hz",
-            "date": 1771607867801
+            "date": 1771607867801,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "webaudio"
+    ],
+    "created": 1771607867801,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MuwFKb",
+    "id": "8a03b765-271f-4554-aa32-e78eb2170b93",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Audio In",
-                "objType": "audioNode"
+                "objType": "audioNode",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Resolution index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smoothing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Color"
+                "name": "Color",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Curve style",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Display Grid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Audio Out",
-                "objType": "audioNode"
+                "objType": "audioNode",
+                "type": 2
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Visualize an audionode object spectrum",
     "tags": [
         "fft",
@@ -64,10 +69,5 @@
         "equalizer",
         "spectrum",
         "bars"
-    ],
-    "coreLibs": [
-        "webaudio"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "MuwFKb"
+    ]
 }

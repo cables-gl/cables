@@ -1,43 +1,47 @@
 {
-    "id": "fd6da32a-642f-41e2-a47b-579b87d9fcd2",
-    "created": 1765895307868,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1765895307869
+            "date": 1765895307869,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1765895307868,
+    "docs": {
+        "ports": []
+    },
+    "id": "fd6da32a-642f-41e2-a47b-579b87d9fcd2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Title"
+                "name": "Title",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Open"
+                "name": "Open",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Debug what happens when a trigger happens",
     "tags": [
         "breakpoint",
@@ -55,9 +59,5 @@
         "",
         "",
         ""
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

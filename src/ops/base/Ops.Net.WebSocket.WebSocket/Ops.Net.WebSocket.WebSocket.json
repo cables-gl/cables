@@ -1,35 +1,41 @@
 {
+    "authorName": "pandur",
+    "created": 1524496393613,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gu7DBo",
+    "id": "d45aca4c-1c62-4261-80b3-d338a3203bf6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "URL",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Connected",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Connection"
+                "name": "Connection",
+                "type": "2"
             },
             {
-                "type": "1",
-                "name": "Received Data"
+                "name": "Received Data",
+                "type": "1"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "d45aca4c-1c62-4261-80b3-d338a3203bf6",
-    "created": 1524496393613,
+    "license": "MIT",
     "summary": "create a websocket connection and receive data from it",
     "tags": [
         "realtime",
@@ -42,11 +48,5 @@
         "ws",
         "messaging",
         "osc"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gu7DBo",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

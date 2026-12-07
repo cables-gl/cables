@@ -1,245 +1,251 @@
 {
-    "id": "13bdac27-5da7-4311-890b-6a7e49d72040",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1615390291299
+            "date": 1615390291299,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.RouteTriggerString renamed to Ops.Trigger.RouteTriggerString",
             "author": "pandur",
-            "date": 1615390841610
+            "date": 1615390841610,
+            "message": "Ops.User.pandur.RouteTriggerString renamed to Ops.Trigger.RouteTriggerString"
         },
         {
-            "message": "cloned op from Ops.Trigger.RouteTriggerString",
             "author": "pandur",
-            "date": 1700757356299
+            "date": 1700757356299,
+            "message": "cloned op from Ops.Trigger.RouteTriggerString"
         },
         {
+            "author": "pandur",
+            "date": 1700757450126,
             "message": "Ops.Patch.PWnb2ZL.RouteTriggerString2 renamed to Ops.Trigger.RouteTriggerString_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1700757450126
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1700757356299,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "8uTjhI",
+    "id": "13bdac27-5da7-4311-890b-6a7e49d72040",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Switch Value"
+                "name": "Switch Value",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 0"
+                "name": "String 0",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 1"
+                "name": "String 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 2"
+                "name": "String 2",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 3"
+                "name": "String 3",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 4"
+                "name": "String 4",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 5"
+                "name": "String 5",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 6"
+                "name": "String 6",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 7"
+                "name": "String 7",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 8"
+                "name": "String 8",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 9"
+                "name": "String 9",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 10"
+                "name": "String 10",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 11"
+                "name": "String 11",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 12"
+                "name": "String 12",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 13"
+                "name": "String 13",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 14"
+                "name": "String 14",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 15"
+                "name": "String 15",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 16"
+                "name": "String 16",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 17"
+                "name": "String 17",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 18"
+                "name": "String 18",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 19"
+                "name": "String 19",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 20"
+                "name": "String 20",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 21"
+                "name": "String 21",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 22"
+                "name": "String 22",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 23"
+                "name": "String 23",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next Trigger"
+                "name": "Next Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Switched Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Trigger 0"
+                "name": "Trigger 0",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 1"
+                "name": "Trigger 1",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 2"
+                "name": "Trigger 2",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 3"
+                "name": "Trigger 3",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 4"
+                "name": "Trigger 4",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 5"
+                "name": "Trigger 5",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 6"
+                "name": "Trigger 6",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 7"
+                "name": "Trigger 7",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 8"
+                "name": "Trigger 8",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 9"
+                "name": "Trigger 9",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 10"
+                "name": "Trigger 10",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 11"
+                "name": "Trigger 11",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 12"
+                "name": "Trigger 12",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 13"
+                "name": "Trigger 13",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 14"
+                "name": "Trigger 14",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 15"
+                "name": "Trigger 15",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 16"
+                "name": "Trigger 16",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 17"
+                "name": "Trigger 17",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 18"
+                "name": "Trigger 18",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 19"
+                "name": "Trigger 19",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 20"
+                "name": "Trigger 20",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 21"
+                "name": "Trigger 21",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 22"
+                "name": "Trigger 22",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger 23"
+                "name": "Trigger 23",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "route trigger output by string",
     "tags": [
         "switch",
@@ -250,11 +256,5 @@
         "split",
         "name",
         "match"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "8uTjhI",
-    "isReleased": true
+    ]
 }

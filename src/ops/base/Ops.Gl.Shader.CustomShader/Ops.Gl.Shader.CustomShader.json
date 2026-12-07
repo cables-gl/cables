@@ -1,37 +1,54 @@
 {
     "authorName": "pandur",
-    "id": "86565630-2092-4d16-b177-ffb1d4040f4e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1558002044484,
+            "message": "Now parses uniforms from source code, uniforms don't disappear when not in use"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1526300707715,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "86565630-2092-4d16-b177-ffb1d4040f4e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Source Code",
                 "name": "fragment",
-                "group": "Source Code",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "vertex",
                 "group": "Source Code",
-                "subType": "number"
+                "name": "vertex",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Shader"
+                "name": "Shader",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "write your own shader",
     "tags": [
         "glsl",
@@ -43,24 +60,7 @@
         "material",
         "webgl"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Now parses uniforms from source code, uniforms don't disappear when not in use",
-            "author": "pandur",
-            "date": 1558002044484
-        }
-    ],
-    "issues": "",
     "youtubeids": [
         "Zfhn8xSM0SE"
-    ],
-    "exampleProjectId": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

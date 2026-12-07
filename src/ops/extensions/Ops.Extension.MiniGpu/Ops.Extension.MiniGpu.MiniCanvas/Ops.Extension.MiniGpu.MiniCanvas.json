@@ -1,45 +1,45 @@
 {
-    "id": "1fde240f-2a5f-4bfc-bdf3-28dd6747f225",
-    "created": 1766495266462,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1766495266463
+            "date": 1766495266463,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "minigpu"
+    ],
+    "created": 1766495266462,
+    "id": "1fde240f-2a5f-4bfc-bdf3-28dd6747f225",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Canvas",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
-    "isReleased": true,
-    "coreLibs": [
-        "minigpu"
-    ],
+    "license": "MIT",
     "summary": "WebGPU canvas, reports whether WebGPU is supported",
     "tags": [
         "webgpu",

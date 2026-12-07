@@ -1,88 +1,38 @@
 {
     "authorName": "simod",
-    "id": "b248a588-81cc-47af-a65b-36509abd2888",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671034735622,
+            "message": "learned input parameter are transfered to remote viewer",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1671034753335,
+            "message": "refresh parameter when changing notes etc.",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1671034758646,
+            "message": "fixed an infitnite loop problem",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1736416409907,
+            "message": "fix error when learning note",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1751873727267,
+            "message": "fixed problem displaying of notes",
+            "type": "bugfix"
+        }
+    ],
     "created": 1553163854704,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event",
-                "group": "MIDI"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel index",
-                "group": "MIDI",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Note Start index",
-                "group": "Notes",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Note End index",
-                "group": "Notes",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Normalize Velocity index",
-                "group": "Notes",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "learn"
-            },
-            {
-                "type": 1,
-                "name": "reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Event"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "Current Note",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Velocity",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gate",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Only read a range of notes (e.g. C1 to C2)",
-    "tags": [
-        "range",
-        "key range",
-        "split",
-        "zone",
-        "select notes",
-        "keyboard",
-        "limit"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "eDlaFD_d5lc",
-        "x0mjo8XStzA"
-    ],
     "docs": {
         "ports": [
             {
@@ -136,38 +86,88 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
-    "changelog": [
-        {
-            "message": "learned input parameter are transfered to remote viewer",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034735622
-        },
-        {
-            "message": "refresh parameter when changing notes etc.",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1671034753335
-        },
-        {
-            "message": "fixed an infitnite loop problem",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034758646
-        },
-        {
-            "message": "fix error when learning note",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1736416409907
-        },
-        {
-            "message": "fixed problem displaying of notes",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1751873727267
-        }
-    ],
+    "id": "b248a588-81cc-47af-a65b-36509abd2888",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "MIDI Event",
+                "type": 2
+            },
+            {
+                "group": "MIDI",
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Notes",
+                "name": "Note Start index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Notes",
+                "name": "Note End index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Notes",
+                "name": "Normalize Velocity index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "learn",
+                "type": 1
+            },
+            {
+                "name": "reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Event",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Current Note",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Velocity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gate",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Only read a range of notes (e.g. C1 to C2)",
+    "tags": [
+        "range",
+        "key range",
+        "split",
+        "zone",
+        "select notes",
+        "keyboard",
+        "limit"
+    ],
+    "youtubeids": [
+        "eDlaFD_d5lc",
+        "x0mjo8XStzA"
+    ]
 }

@@ -1,108 +1,113 @@
 {
-    "id": "398dc4c6-9d9b-4983-8cc1-a07c6807281f",
-    "created": 1708358895732,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1708358895781
+            "date": 1708358895781,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1708358895732,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "uWCEAy",
+    "id": "398dc4c6-9d9b-4983-8cc1-a07c6807281f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "LineWidth",
                 "group": "Line",
-                "subType": "number"
+                "name": "LineWidth",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Line",
                 "name": "Cap index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "butt",
                     "round",
                     "square"
-                ],
-                "group": "Line",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Line",
                 "name": "Join index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "miter",
                     "round",
                     "bevel"
-                ],
-                "group": "Line",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Line",
                 "name": "Miter Limit",
-                "group": "Line",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Dash",
                 "name": "Dashed",
-                "group": "Dash",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Dash",
                 "name": "Dash Length",
-                "group": "Dash",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Dash",
                 "name": "Gap Length",
-                "group": "Dash",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Dash Offset",
                 "group": "Dash",
-                "subType": "number"
+                "name": "Dash Offset",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
@@ -117,10 +122,5 @@
         "dash",
         "color",
         "pen"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "uWCEAy",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

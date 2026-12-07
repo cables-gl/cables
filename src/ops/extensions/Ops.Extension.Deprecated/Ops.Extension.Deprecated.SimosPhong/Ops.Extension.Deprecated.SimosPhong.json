@@ -1,166 +1,166 @@
 {
-    "id": "c88b306a-bc7f-4444-84ed-4ceb89b25f70",
+    "authorName": "cables",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1568112273016
+            "date": 1568112273016,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.SimosPhong renamed to Ops.Admin.SimosPhong",
             "author": "cables",
-            "date": 1568304295612
+            "date": 1568304295612,
+            "message": "Ops.User.cables.SimosPhong renamed to Ops.Admin.SimosPhong"
         },
         {
-            "message": "Ops.Admin.SimosPhong renamed to Ops.Deprecated.SimosPhong",
             "author": "pandur",
-            "date": 1571928702378
+            "date": 1571928702378,
+            "message": "Ops.Admin.SimosPhong renamed to Ops.Deprecated.SimosPhong"
         },
         {
+            "author": "pandur",
+            "date": 1724836761277,
             "message": "op Ops.Deprecated.SimosPhong was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1724836761277
+            "type": "deprecation"
         }
     ],
-    "authorName": "cables",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1568112287940,
+    "id": "c88b306a-bc7f-4444-84ed-4ceb89b25f70",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Trigger In"
+                "name": "Trigger In",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "R",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "G",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "B",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "A",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Specular",
                 "name": "Shininess",
-                "group": "Specular",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Specular",
                 "name": "Specular Coefficient",
-                "group": "Specular",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Light Options",
                 "name": "Blinn Reflection Model",
-                "group": "Light Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Light Options",
                 "name": "Energy Conservation",
-                "group": "Light Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Light Options",
                 "name": "Double Sided Material",
-                "group": "Light Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "2",
+                "group": "Textures",
                 "name": "Diffuse Texture",
-                "group": "Textures"
+                "type": "2"
             },
             {
-                "type": "2",
+                "group": "Textures",
                 "name": "Specular Texture",
-                "group": "Textures"
+                "type": "2"
             },
             {
-                "type": "2",
+                "group": "Textures",
                 "name": "Normal Map",
-                "group": "Textures"
+                "type": "2"
             },
             {
-                "type": "2",
+                "group": "Textures",
                 "name": "AO Texture",
-                "group": "Textures"
+                "type": "2"
             },
             {
-                "type": "0",
+                "group": "Texture Transforms",
                 "name": "Colorize Texture",
-                "group": "Texture Transforms",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transforms",
                 "name": "Diffuse Repeat X",
-                "group": "Texture Transforms",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transforms",
                 "name": "Diffuse Repeat Y",
-                "group": "Texture Transforms",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transforms",
                 "name": "Texture Offset X",
-                "group": "Texture Transforms",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transforms",
                 "name": "Texture Offset Y",
-                "group": "Texture Transforms",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Normal Map Intensity",
                 "group": "Texture Transforms",
-                "subType": "number"
+                "name": "Normal Map Intensity",
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger Out"
+                "name": "Trigger Out",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "NUM_LIGHTS",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Shader"
+                "name": "Shader",
+                "type": "2"
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
     "license": "MIT"
 }

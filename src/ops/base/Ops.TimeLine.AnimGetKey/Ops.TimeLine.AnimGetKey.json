@@ -1,46 +1,51 @@
 {
-    "id": "0d56fe8d-26ba-4f67-88c9-5133df22e991",
-    "created": 1760529392103,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1760529392104
+            "date": 1760529392104,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1760529392103,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gXgDz1",
+    "id": "0d56fe8d-26ba-4f67-88c9-5133df22e991",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Anim"
+                "name": "Anim",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Key Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Key Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get data from a single key in an animation",
     "tags": [
         "keyframe",
@@ -49,10 +54,5 @@
         "value",
         "single key",
         "curve data"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gXgDz1",
-    "isReleased": true
+    ]
 }

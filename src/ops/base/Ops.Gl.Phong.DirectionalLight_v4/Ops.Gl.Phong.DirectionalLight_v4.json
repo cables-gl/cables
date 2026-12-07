@@ -1,117 +1,21 @@
 {
     "authorName": "simod",
-    "id": "f602a6b3-d345-4c6c-8241-335d24f7381a",
-    "created": 1569922936819,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger In"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "group": "Direction",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "group": "Direction",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Z",
-                "group": "Direction",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular R",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular G",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular B",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Intensity",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Radius",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Falloff",
-                "group": "Light Attributes",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.simod.DirectionalLight_v2 renamed to Ops.Admin.DirectionalLight_v2",
             "author": "simod",
-            "date": 1570629976106
+            "date": 1570629976106,
+            "message": "Ops.User.simod.DirectionalLight_v2 renamed to Ops.Admin.DirectionalLight_v2"
         },
         {
-            "message": "Ops.Admin.DirectionalLight_v2 renamed to Ops.Gl.Phong.DirectionalLight_v4",
             "author": "pandur",
-            "date": 1572940975419
+            "date": 1572940975419,
+            "message": "Ops.Admin.DirectionalLight_v2 renamed to Ops.Gl.Phong.DirectionalLight_v4"
         }
     ],
-    "summary": "directional light for phong shading",
-    "tags": [
-        "sun",
-        "sunlight",
-        "parallel light",
-        "shadows",
-        "lighting",
-        "distant light",
-        "day"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1569922936819,
     "docs": {
         "ports": [
             {
@@ -173,9 +77,105 @@
         ]
     },
     "exampleProjectId": "nEWpXU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "f602a6b3-d345-4c6c-8241-335d24f7381a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": "1"
+            },
+            {
+                "group": "Direction",
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Direction",
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Direction",
+                "name": "Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Radius",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Falloff",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "directional light for phong shading",
+    "tags": [
+        "sun",
+        "sunlight",
+        "parallel light",
+        "shadows",
+        "lighting",
+        "distant light",
+        "day"
+    ],
+    "youtubeids": []
 }

@@ -1,20 +1,26 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a02b3bbe-eace-4a2e-b02b-1bf1e398d78a",
     "created": 1505194546932,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "oNMzci",
+    "id": "a02b3bbe-eace-4a2e-b02b-1bf1e398d78a",
+    "isReleased": true,
     "layout": {
         "portsOut": [
             {
-                "type": 2,
-                "name": "Cookie"
+                "name": "Cookie",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Cookie String"
+                "name": "Cookie String",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "cookie of the current website as object",
     "tags": [
         "storage",
@@ -25,11 +31,5 @@
         "preferences",
         "persist",
         "tracking"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "oNMzci",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

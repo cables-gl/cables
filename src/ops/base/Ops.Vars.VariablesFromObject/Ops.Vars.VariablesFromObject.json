@@ -1,39 +1,14 @@
 {
-    "id": "d8f88a5a-b919-4386-b634-c066f9b02868",
-    "created": 1771502650335,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1771502650335
+            "date": 1771502650335,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 2,
-                "name": "Variables"
-            }
-        ]
-    },
-    "summary": "Set existing variables to values in an object",
-    "tags": [
-        "bulk set",
-        "import",
-        "json",
-        "load",
-        "restore",
-        "write many",
-        "apply"
-    ],
-    "exampleProjectId": "UDuPFb",
+    "created": 1771502650335,
     "docs": {
         "ports": [
             {
@@ -46,5 +21,30 @@
             }
         ]
     },
-    "isReleased": true
+    "exampleProjectId": "UDuPFb",
+    "id": "d8f88a5a-b919-4386-b634-c066f9b02868",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Variables",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set existing variables to values in an object",
+    "tags": [
+        "bulk set",
+        "import",
+        "json",
+        "load",
+        "restore",
+        "write many",
+        "apply"
+    ]
 }

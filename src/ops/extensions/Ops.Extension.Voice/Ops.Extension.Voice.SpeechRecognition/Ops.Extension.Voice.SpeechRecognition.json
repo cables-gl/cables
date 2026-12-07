@@ -1,49 +1,83 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1788341027103,
+            "message": "Only start when active is true",
+            "type": "improvement",
+            "url": "https://github.com/cables-gl/cables/issues/8275"
+        },
+        {
+            "author": "pandur",
+            "date": 1788341038862,
+            "message": "Show recognition errors in UI",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1791910903381,
+            "message": "Fix starting and stopping",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1791911090258,
+            "message": "Improve support status output and show UI error",
+            "type": "improvement"
+        }
+    ],
+    "created": 1537933698978,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9p7kw4",
+    "id": "e7ccd7a9-54e9-4637-b8cb-011708dfc0dd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Language"
+                "name": "Language",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Start"
+                "name": "Start",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Confidence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "New Result"
+                "name": "New Result",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Started",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "e7ccd7a9-54e9-4637-b8cb-011708dfc0dd",
-    "created": 1537933698978,
+    "license": "MIT",
     "summary": "speech to text recognition",
     "tags": [
         "speech to text",
@@ -55,39 +89,5 @@
         "stt",
         "listen"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "9p7kw4",
-    "changelog": [
-        {
-            "message": "Only start when active is true",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1788341027103,
-            "url": "https://github.com/cables-gl/cables/issues/8275"
-        },
-        {
-            "message": "Show recognition errors in UI",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1788341038862
-        },
-        {
-            "message": "Fix starting and stopping",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1791910903381
-        },
-        {
-            "message": "Improve support status output and show UI error",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1791911090258
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

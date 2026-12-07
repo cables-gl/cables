@@ -1,29 +1,6 @@
 {
     "authorName": "andro",
-    "id": "f3629406-f393-4b2d-970e-cf47a0c5ca75",
     "created": 1549532668282,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "In"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Converts array contents to absolute values - converts all negative numbers to positive numbers",
-    "tags": [
-        "absolute",
-        "positive",
-        "magnitude",
-        "remove sign"
-    ],
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -36,8 +13,31 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "Jdij7z",
+    "id": "f3629406-f393-4b2d-970e-cf47a0c5ca75",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts array contents to absolute values - converts all negative numbers to positive numbers",
+    "tags": [
+        "absolute",
+        "positive",
+        "magnitude",
+        "remove sign"
+    ],
+    "youtubeids": []
 }

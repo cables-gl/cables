@@ -1,72 +1,20 @@
 {
-    "id": "5677b5b5-753a-4fbf-9e91-64c81ec68a2f",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1563449317441,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "fix bugs with NaN values",
             "author": "pandur",
             "date": 1643616950027,
+            "message": "fix bugs with NaN values",
             "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1563449330030,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Inc factor",
-                "uititle": "Inc/Dec factor",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dec factor",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Smooths out jumps in values (AverageInterpolation)",
-    "tags": [
-        "average",
-        "ease",
-        "damping",
-        "lowpass",
-        "lag",
-        "inertia",
-        "filter",
-        "interpolate",
-        "slew"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "00Rvb749wrc"
-    ],
     "docs": {
         "ports": [
             {
@@ -100,6 +48,58 @@
         ]
     },
     "exampleProjectId": "c9gqda",
+    "id": "5677b5b5-753a-4fbf-9e91-64c81ec68a2f",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Inc factor",
+                "subType": "number",
+                "type": 0,
+                "uititle": "Inc/Dec factor"
+            },
+            {
+                "name": "Dec factor",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Smooths out jumps in values (AverageInterpolation)",
+    "tags": [
+        "average",
+        "ease",
+        "damping",
+        "lowpass",
+        "lag",
+        "inertia",
+        "filter",
+        "interpolate",
+        "slew"
+    ],
+    "youtubeids": [
+        "00Rvb749wrc"
+    ]
 }

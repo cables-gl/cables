@@ -1,132 +1,132 @@
 {
-    "id": "14fb5b5b-2a4e-419d-a15b-f20d41cf663b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1596026344766,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1596026347078,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Loading Task",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Loading Indicator",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Warning",
-                "group": "Warnings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Error",
-                "group": "Warnings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Hint",
-                "group": "Warnings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Extend Title",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Not Working",
-                "group": "Warnings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Slider",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gradient",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Resizable",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "greyout",
-                "group": "Greyout",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "this will greyout",
-                "group": "Greyout",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "op.log()",
-                "group": "Logging"
-            },
-            {
-                "type": 1,
-                "name": "op.logWarn()",
-                "group": "Logging"
-            },
-            {
-                "type": 1,
-                "name": "op.logError()",
-                "group": "Logging"
-            },
-            {
-                "type": 1,
-                "name": "Open Prompt",
-                "group": "Modal"
-            },
-            {
-                "type": 1,
-                "name": "Open Modal",
-                "group": "Modal"
-            },
-            {
-                "type": 1,
-                "name": "Open new Tab"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Something",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "UI indicators example op",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "RUUacI",
+    "id": "14fb5b5b-2a4e-419d-a15b-f20d41cf663b",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Loading Task",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Loading Indicator",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Warnings",
+                "name": "Warning",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Warnings",
+                "name": "Error",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Warnings",
+                "name": "Hint",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Extend Title",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Warnings",
+                "name": "Not Working",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Slider",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gradient",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Resizable",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "group": "Greyout",
+                "name": "greyout",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Greyout",
+                "name": "this will greyout",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Logging",
+                "name": "op.log()",
+                "type": 1
+            },
+            {
+                "group": "Logging",
+                "name": "op.logWarn()",
+                "type": 1
+            },
+            {
+                "group": "Logging",
+                "name": "op.logError()",
+                "type": 1
+            },
+            {
+                "group": "Modal",
+                "name": "Open Prompt",
+                "type": 1
+            },
+            {
+                "group": "Modal",
+                "name": "Open Modal",
+                "type": 1
+            },
+            {
+                "name": "Open new Tab",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Something",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "UI indicators example op",
+    "youtubeids": []
 }

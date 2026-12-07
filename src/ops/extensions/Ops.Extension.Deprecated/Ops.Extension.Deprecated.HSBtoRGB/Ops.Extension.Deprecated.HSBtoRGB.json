@@ -1,41 +1,14 @@
 {
-    "summary": "Converts a color from HSB to RGB (conversion, HSV, HSL, colour, mode)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Hue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Saturation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Brightness",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "number"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1730274327656,
+            "message": "op Ops.Color.HSBtoRGB was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "created": 1519751015581,
     "docs": {
         "ports": [
             {
@@ -64,22 +37,49 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "4DKhBP",
     "id": "909ee871-b0f3-477f-bee2-d0ab40bb5804",
-    "created": 1519751015581,
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Hue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Saturation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Brightness",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a color from HSB to RGB (conversion, HSV, HSL, colour, mode)",
     "youtubeids": [
         "9fYk6I9-U1Y"
-    ],
-    "exampleProjectId": "4DKhBP",
-    "changelog": [
-        {
-            "message": "op Ops.Color.HSBtoRGB was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1730274327656
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,107 +1,114 @@
 {
-    "id": "c4ed075b-c897-4788-9cc0-2df638671f67",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1555057855316
+            "date": 1555057855316,
+            "message": "created op"
         },
         {
-            "message": " added lib: lottie.js",
             "author": "stephan",
-            "date": 1626104391335
+            "date": 1626104391335,
+            "message": " added lib: lottie.js"
         },
         {
-            "message": "Ops.Lottie.LottieSVGPlayer renamed to Ops.Libs.Lottie.LottieSVGPlayer",
             "author": "pandur",
-            "date": 1655965703061
+            "date": 1655965703061,
+            "message": "Ops.Lottie.LottieSVGPlayer renamed to Ops.Libs.Lottie.LottieSVGPlayer"
         },
         {
+            "author": "pandur",
+            "date": 1686915348039,
             "message": "Ops.Libs.Lottie.LottieSVGPlayer renamed to Ops.Extension.Lottie.LottieSVGPlayer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686915348039
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1555057857873,
-    "libs": [
-        "lottie.js"
-    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3ezRZH",
+    "id": "c4ed075b-c897-4788-9cc0-2df638671f67",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "JSON Data"
+                "name": "JSON Data",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Timing",
                 "name": "Play Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Auto",
                     "Frame"
-                ],
-                "group": "Timing",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Timing",
                 "name": "Render Frame",
-                "group": "Timing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Timing",
                 "name": "Loop",
-                "group": "Timing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Timing",
                 "name": "Play",
-                "group": "Timing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Timing",
                 "name": "Play Backward",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
                 "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
                 "name": "Rewind",
-                "group": "Timing"
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Completed",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Total Frames",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "libs": [
+        "lottie.js"
+    ],
+    "license": "MIT",
     "summary": "Play Bodymovin/Lottie animations as SVG in a HTML element",
     "tags": [
         "after effects",
@@ -112,12 +119,5 @@
         "motion graphics",
         "play"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "3ezRZH",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

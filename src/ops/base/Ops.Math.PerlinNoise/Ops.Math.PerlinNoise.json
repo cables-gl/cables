@@ -1,55 +1,14 @@
 {
-    "libs": [
-        "perlin.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "outputs a perlin noise value like random ",
-    "tags": [
-        "noise",
-        "random",
-        "organic",
-        "smooth",
-        "procedural",
-        "wiggle"
-    ],
+    "authorName": "pandur",
+    "created": 1542700181620,
     "credits": [
         {
-            "title": "Perlin Noise Library",
             "author": "Stefan Gustavson / josephg",
-            "url": "https://github.com/josephg/noisejs/blob/master/perlin.js",
-            "licence": "Public Domain"
+            "licence": "Public Domain",
+            "title": "Perlin Noise Library",
+            "url": "https://github.com/josephg/noisejs/blob/master/perlin.js"
         }
     ],
-    "authorName": "pandur",
-    "id": "4e69926a-b0e4-4eaf-988b-00c044976d04",
-    "created": 1542700181620,
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -71,6 +30,47 @@
         ]
     },
     "exampleProjectId": "gOCdhL",
+    "id": "4e69926a-b0e4-4eaf-988b-00c044976d04",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "perlin.js"
+    ],
+    "license": "MIT",
+    "summary": "outputs a perlin noise value like random ",
+    "tags": [
+        "noise",
+        "random",
+        "organic",
+        "smooth",
+        "procedural",
+        "wiggle"
+    ],
+    "youtubeids": []
 }

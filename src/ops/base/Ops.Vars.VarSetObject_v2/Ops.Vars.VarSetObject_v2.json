@@ -1,27 +1,34 @@
 {
-    "id": "c7608375-5b45-4bca-87ef-d0c5e970779a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1593236765771,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1593236784303,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0pVTp6",
+    "id": "c7608375-5b45-4bca-87ef-d0c5e970779a",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Value"
+                "name": "Value",
+                "type": 2
             }
         ],
         "portsOut": []
     },
-    "coreLibs": [
-        "vargetset"
-    ],
+    "license": "MIT",
     "summary": "Set a variable object",
     "tags": [
         "write",
@@ -33,14 +40,7 @@
         "json",
         "save"
     ],
-    "issues": "",
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "0pVTp6",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

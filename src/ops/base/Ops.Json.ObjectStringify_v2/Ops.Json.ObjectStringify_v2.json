@@ -1,31 +1,47 @@
 {
-    "id": "89fc70ea-2350-4a0e-9a24-4efca10cced6",
     "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1770226461832,
+            "message": "Show a warning if the connected object port does not contain an object",
+            "type": "improvement"
+        }
+    ],
     "created": 1543048614948,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7X58nR",
+    "id": "89fc70ea-2350-4a0e-9a24-4efca10cced6",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Beautify",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert object to string",
     "tags": [
         "json to string",
@@ -36,21 +52,5 @@
         "convert",
         "stringify"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "7X58nR",
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "Show a warning if the connected object port does not contain an object",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1770226461832
-        }
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

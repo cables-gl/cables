@@ -1,75 +1,83 @@
 {
-    "id": "13c54eb4-60ef-4b9c-8425-d52a431f5c87",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1621835175710,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Graph is sampled based on canvas framerate, not UI target framerate, so the curve now has the same shape , even when UI is slowed down on purpose",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1792049869366
+            "date": 1792049869366,
+            "message": "Graph is sampled based on canvas framerate, not UI target framerate, so the curve now has the same shape , even when UI is slowed down on purpose",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1621835195647,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4D2DnR",
+    "id": "13c54eb4-60ef-4b9c-8425-d52a431f5c87",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 3",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 4",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 5",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 6",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 7",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 8",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fill Graph",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Displays graphs for the numbers on the input port in the patchfield",
     "tags": [
         "plot",
@@ -82,15 +90,7 @@
         "number graph",
         "scope"
     ],
-    "issues": "",
     "youtubeids": [
         "-1vMiU6BcDg"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "4D2DnR",
-    "caniusequery": "",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

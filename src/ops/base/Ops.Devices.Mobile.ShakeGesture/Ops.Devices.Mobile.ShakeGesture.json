@@ -1,40 +1,46 @@
 {
-    "id": "7b32f8ad-ff4a-4634-927b-ede9955e3b53",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1554108320990
+            "date": 1554108320990,
+            "message": "created op"
         },
         {
-            "message": "Ops.Device.Mobile.ShakeGesture renamed to Ops.Devices.Mobile.ShakeGesture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701851505351
+            "date": 1701851505351,
+            "message": "Ops.Device.Mobile.ShakeGesture renamed to Ops.Devices.Mobile.ShakeGesture",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1554108323765,
+    "docs": {
+        "ports": []
+    },
+    "id": "7b32f8ad-ff4a-4634-927b-ede9955e3b53",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Acceleration X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Reads the accelerometer data from a mobile device",
     "tags": [
         "shake",
@@ -45,11 +51,5 @@
         "jolt",
         "shaking"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

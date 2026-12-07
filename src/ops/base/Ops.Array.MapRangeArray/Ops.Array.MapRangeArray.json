@@ -1,62 +1,6 @@
 {
     "authorName": "stephan",
-    "id": "20f921bf-adc2-45fb-b387-834af4f5e19b",
     "created": 1572450648277,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "array"
-            },
-            {
-                "type": 0,
-                "name": "old min",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "old max",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "new min",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "new max",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Easing index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "result"
-            }
-        ]
-    },
-    "summary": "Remap array values from an input range to an output range with optional easing",
-    "tags": [
-        "remap",
-        "scale",
-        "normalize",
-        "rescale",
-        "convert range",
-        "linear map"
-    ],
-    "youtubeids": [
-        "SKYXdzHYwdI"
-    ],
     "docs": {
         "ports": [
             {
@@ -86,6 +30,62 @@
         ]
     },
     "exampleProjectId": "ZQI6sU",
+    "id": "20f921bf-adc2-45fb-b387-834af4f5e19b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "array",
+                "type": 3
+            },
+            {
+                "group": "Input Range",
+                "name": "old min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input Range",
+                "name": "old max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output Range",
+                "name": "new min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output Range",
+                "name": "new max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Easing index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Remap array values from an input range to an output range with optional easing",
+    "tags": [
+        "remap",
+        "scale",
+        "normalize",
+        "rescale",
+        "convert range",
+        "linear map"
+    ],
+    "youtubeids": [
+        "SKYXdzHYwdI"
+    ]
 }

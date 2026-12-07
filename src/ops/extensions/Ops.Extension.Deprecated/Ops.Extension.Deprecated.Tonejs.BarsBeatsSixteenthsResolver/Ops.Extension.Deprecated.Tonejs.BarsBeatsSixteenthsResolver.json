@@ -1,33 +1,33 @@
 {
+    "authorName": "pandur",
+    "changelog": [],
+    "id": "a6edee3a-64c5-4a8c-9994-c77c9e868025",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "Bars Beats Sixteenth"
+                "name": "Bars Beats Sixteenth",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Bars"
+                "name": "Bars",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Beats"
+                "name": "Beats",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Sixteenth"
+                "name": "Sixteenth",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Sixteenth Precise"
+                "name": "Sixteenth Precise",
+                "type": "0"
             }
         ]
     },
-    "id": "a6edee3a-64c5-4a8c-9994-c77c9e868025",
-    "authorName": "pandur",
-    "changelog": [],
-    "isReleased": true,
     "license": "MIT"
 }

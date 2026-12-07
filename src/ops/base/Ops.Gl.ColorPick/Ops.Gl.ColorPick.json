@@ -1,56 +1,9 @@
 {
-    "summary": "pick a color at x,y coordinates of canvas",
-    "tags": [
-        "color picker",
-        "sample",
-        "read pixel",
-        "eyedropper",
-        "readpixels",
-        "canvas color"
-    ],
     "authorName": "pandur",
-    "id": "12de35ad-3f76-496c-9585-b77a87530de3",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518872255395,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "a",
-                "subType": "number"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -83,12 +36,59 @@
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
     "exampleProjectId": "YEjkgg",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "12de35ad-3f76-496c-9585-b77a87530de3",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "pick a color at x,y coordinates of canvas",
+    "tags": [
+        "color picker",
+        "sample",
+        "read pixel",
+        "eyedropper",
+        "readpixels",
+        "canvas color"
+    ],
+    "youtubeid": ""
 }

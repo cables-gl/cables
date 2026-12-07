@@ -1,31 +1,38 @@
 {
-    "id": "38f79614-b0de-4960-8da5-2827e7f43415",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1629721776435,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added delete button: removes area without deleting operators inside",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1728639202911
+            "date": 1728639202911,
+            "message": "Added delete button: removes area without deleting operators inside",
+            "type": "improvement"
         },
         {
-            "message": "Set correct position after undo, hide ports ",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1790065124247
+            "date": 1790065124247,
+            "message": "Set correct position after undo, hide ports ",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1629721822424,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ozgnnR",
+    "id": "38f79614-b0de-4960-8da5-2827e7f43415",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Organize and group your patch operators",
     "tags": [
         "group",
@@ -39,14 +46,7 @@
         "patch comment",
         "rectangle"
     ],
-    "issues": "",
     "youtubeids": [
         "-1vMiU6BcDg"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ozgnnR",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

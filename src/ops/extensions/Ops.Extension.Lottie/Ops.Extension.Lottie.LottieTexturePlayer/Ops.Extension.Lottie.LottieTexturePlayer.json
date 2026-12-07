@@ -1,111 +1,121 @@
 {
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": " added lib: lottie_canvas.min.js",
             "author": "pandur",
-            "date": 1581087097615
+            "date": 1581087097615,
+            "message": " added lib: lottie_canvas.min.js"
         },
         {
-            "message": "Ops.User.pandur.LottiePlayer2 renamed to Ops.Admin.LottieTexturePlayer",
             "author": "pandur",
-            "date": 1581088057174
+            "date": 1581088057174,
+            "message": "Ops.User.pandur.LottiePlayer2 renamed to Ops.Admin.LottieTexturePlayer"
         },
         {
-            "message": "Ops.Admin.LottieTexturePlayer renamed to Ops.Lottie.LottieTexturePlayer",
             "author": "pandur",
-            "date": 1587367524875
+            "date": 1587367524875,
+            "message": "Ops.Admin.LottieTexturePlayer renamed to Ops.Lottie.LottieTexturePlayer"
         },
         {
-            "message": " added lib: lottie.js",
             "author": "stephan",
-            "date": 1626104402127
+            "date": 1626104402127,
+            "message": " added lib: lottie.js"
         },
         {
-            "message": "Ops.Lottie.LottieTexturePlayer renamed to Ops.Libs.Lottie.LottieTexturePlayer",
             "author": "pandur",
-            "date": 1655965726685
+            "date": 1655965726685,
+            "message": "Ops.Lottie.LottieTexturePlayer renamed to Ops.Libs.Lottie.LottieTexturePlayer"
         },
         {
+            "author": "pandur",
+            "date": 1686915401040,
             "message": "Ops.Libs.Lottie.LottieTexturePlayer renamed to Ops.Extension.Lottie.LottieTexturePlayer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686915401040
+            "type": "rename"
         }
     ],
-    "libs": [
-        "lottie.js"
+    "coreLibs": [
+        "cgl"
     ],
-    "authorName": "pandur",
-    "id": "e9946c8c-afb8-4ab5-b534-3fe53ed45dcf",
     "created": 1581087518936,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7mG8w0",
+    "id": "e9946c8c-afb8-4ab5-b534-3fe53ed45dcf",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "play",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "texture width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "texture height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scale index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "rewind"
+                "name": "rewind",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "speed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "frame",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Total Frames",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "libs": [
+        "lottie.js"
+    ],
+    "license": "MIT",
     "summary": "Play a Lottie animation in a texture",
     "tags": [
         "after effects",
@@ -116,15 +126,5 @@
         "play",
         "texture"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "7mG8w0",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

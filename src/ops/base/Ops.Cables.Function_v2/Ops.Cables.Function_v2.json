@@ -1,57 +1,29 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Function Name"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 5,
-                "name": "Default Parameter 1"
-            },
-            {
-                "type": 5,
-                "name": "Default Parameter 2"
-            },
-            {
-                "type": 5,
-                "name": "Default Parameter 3"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 5,
-                "name": "Parameter 1"
-            },
-            {
-                "type": 5,
-                "name": "Parameter 2"
-            },
-            {
-                "type": 5,
-                "name": "Parameter 3"
-            }
-        ]
-    },
-    "summary": "trigger from external function when embedded into a website",
-    "tags": [
-        "javascript",
-        "external",
-        "embed",
-        "interop",
-        "call from js",
-        "api",
-        "integration",
-        "expose"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1616137341833,
+            "message": "cloned op from Ops.Patch.Function"
+        },
+        {
+            "author": "pandur",
+            "date": 1616137435220,
+            "message": "Ops.User.pandur.Function2 renamed to Ops.Patch.Function_v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1625485653120,
+            "message": "added parameter ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1678265578263,
+            "message": "Ops.Patch.Function_v2 renamed to Ops.Cables.Function_v2",
+            "type": "rename"
+        }
     ],
+    "created": 1616137341833,
     "docs": {
         "ports": [
             {
@@ -92,45 +64,73 @@
             }
         ]
     },
-    "authorName": "pandur",
     "id": "39043a11-1ae0-4568-93a7-ec1493df2662",
-    "created": 1616137341833,
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Function Name",
+                "type": 5
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Default Parameter 1",
+                "type": 5
+            },
+            {
+                "name": "Default Parameter 2",
+                "type": 5
+            },
+            {
+                "name": "Default Parameter 3",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Parameter 1",
+                "type": 5
+            },
+            {
+                "name": "Parameter 2",
+                "type": 5
+            },
+            {
+                "name": "Parameter 3",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger from external function when embedded into a website",
+    "tags": [
+        "javascript",
+        "external",
+        "embed",
+        "interop",
+        "call from js",
+        "api",
+        "integration",
+        "expose"
+    ],
     "todos": [
         {
-            "message": "needs new version with new string type input",
             "author": "pandur",
-            "id": "334b6761-9e53-4547-8e6b-cb668e3b6dea",
             "date": 1560257368945,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1625485633132
+            "deletedDate": 1625485633132,
+            "id": "334b6761-9e53-4547-8e6b-cb668e3b6dea",
+            "message": "needs new version with new string type input"
         }
     ],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Patch.Function",
-            "author": "pandur",
-            "date": 1616137341833
-        },
-        {
-            "message": "Ops.User.pandur.Function2 renamed to Ops.Patch.Function_v2",
-            "author": "pandur",
-            "date": 1616137435220
-        },
-        {
-            "message": "added parameter ports",
-            "author": "stephan",
-            "date": 1625485653120
-        },
-        {
-            "message": "Ops.Patch.Function_v2 renamed to Ops.Cables.Function_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678265578263
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

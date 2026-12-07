@@ -1,10 +1,10 @@
 {
-    "name": "Ops.Extension.TeachableMachines",
-    "summary": "Teachable Machines library by Google",
+    "description": "",
     "licence": {
         "name": "Apache License 2.0"
     },
     "license": "MIT",
-    "description": "",
+    "name": "Ops.Extension.TeachableMachines",
+    "summary": "Teachable Machines library by Google",
     "visibility": "unlisted"
 }

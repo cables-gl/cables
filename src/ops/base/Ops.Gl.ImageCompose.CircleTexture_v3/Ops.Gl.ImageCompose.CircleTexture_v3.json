@@ -1,134 +1,144 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567700120980,
+            "message": "Ops.User.pandur.Circle22 renamed to Ops.Gl.TextureEffects.Circle_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1572941333007,
+            "message": "Ops.Gl.TextureEffects.Circle_v2 renamed to Ops.Gl.TextureEffects.CircleTexture_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1606497805971,
+            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1606731339940,
+            "message": "Ops.User.pandur.MyCircleTexture3 renamed to Ops.Gl.TextureEffects.CircleTexture_v3"
+        },
+        {
+            "author": "pandur",
+            "date": 1644235715948,
+            "message": "Warn Overflow is disabled by default"
+        },
+        {
+            "author": "pandur",
+            "date": 1701854985710,
+            "message": "Ops.Gl.TextureEffects.CircleTexture_v3 renamed to Ops.Gl.ImageCompose.CircleTexture_v3",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1606497805971,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "asslT6",
+    "id": "8add97a6-07af-4325-b8a5-dece0a9ee4ef",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "size",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Inner",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Stretch",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Style",
                 "name": "fallOff index",
-                "group": "Style",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Style",
                 "name": "fade Out",
-                "group": "Style",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Style",
                 "name": "warn overflow",
-                "group": "Style",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Circle22 renamed to Ops.Gl.TextureEffects.Circle_v2",
-            "author": "pandur",
-            "date": 1567700120980
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Circle_v2 renamed to Ops.Gl.TextureEffects.CircleTexture_v2",
-            "author": "pandur",
-            "date": 1572941333007
-        },
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v2",
-            "author": "pandur",
-            "date": 1606497805971
-        },
-        {
-            "message": "Ops.User.pandur.MyCircleTexture3 renamed to Ops.Gl.TextureEffects.CircleTexture_v3",
-            "author": "pandur",
-            "date": 1606731339940
-        },
-        {
-            "message": "Warn Overflow is disabled by default",
-            "author": "pandur",
-            "date": 1644235715948
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.CircleTexture_v3 renamed to Ops.Gl.ImageCompose.CircleTexture_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854985710
-        }
-    ],
-    "authorName": "pandur",
-    "id": "8add97a6-07af-4325-b8a5-dece0a9ee4ef",
-    "created": 1606497805971,
+    "license": "MIT",
     "summary": "Draw 2d circle into texture",
     "tags": [
         "disc",
@@ -139,15 +149,5 @@
         "shape",
         "2d"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "asslT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

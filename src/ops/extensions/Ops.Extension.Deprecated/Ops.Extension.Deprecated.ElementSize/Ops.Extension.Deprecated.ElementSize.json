@@ -1,56 +1,16 @@
 {
-    "id": "fb23c251-a43e-4677-9d03-ccd512fee82e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1574152979661
+            "date": 1574152979661,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1574152992830,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Update"
-            },
-            {
-                "type": "0",
-                "name": "Position index",
-                "subType": "integer"
-            },
-            {
-                "type": "2",
-                "name": "Element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get size and position of a HTML element",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -84,9 +44,49 @@
         ]
     },
     "exampleProjectId": "ymwQ2W",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "fb23c251-a43e-4677-9d03-ccd512fee82e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": "1"
+            },
+            {
+                "name": "Position index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Element",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get size and position of a HTML element",
+    "youtubeids": []
 }

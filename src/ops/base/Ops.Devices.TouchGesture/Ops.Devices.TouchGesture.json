@@ -1,64 +1,87 @@
 {
     "authorName": "tim",
-    "id": "08c5d91e-32d2-4852-ac18-d4cae543dd37",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1520949138517,
+    "credits": [
+        {
+            "author": "Jorik Tangelder (Eight Media)",
+            "date": 1790247500751,
+            "licence": "MIT",
+            "title": "hammer.js",
+            "url": "https://hammerjs.github.io/",
+            "username": "stephan",
+            "version": "2.0.8"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./hammer.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "id": "08c5d91e-32d2-4852-ac18-d4cae543dd37",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Vertical Swipe",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Vertical Pan",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Press"
+                "name": "Press",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Press Up"
+                "name": "Press Up",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Pan Left"
+                "name": "Pan Left",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Pan Right"
+                "name": "Pan Right",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Swipe Left"
+                "name": "Swipe Left",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Swipe Right"
+                "name": "Swipe Right",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Swipe Up"
+                "name": "Swipe Up",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Swipe Down"
+                "name": "Swipe Down",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Event"
+                "name": "Event",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "detect touch gestures like swipe and pan",
     "tags": [
         "swipe",
@@ -69,28 +92,5 @@
         "multitouch",
         "phone",
         "flick"
-    ],
-    "docs": {},
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./hammer.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "hammer.js",
-            "author": "Jorik Tangelder (Eight Media)",
-            "url": "https://hammerjs.github.io/",
-            "licence": "MIT",
-            "version": "2.0.8",
-            "username": "stephan",
-            "date": 1790247500751
-        }
-    ],
-    "license": "MIT"
+    ]
 }

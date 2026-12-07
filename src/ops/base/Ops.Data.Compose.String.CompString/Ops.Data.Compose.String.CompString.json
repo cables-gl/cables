@@ -1,55 +1,61 @@
 {
-    "id": "a1fde819-2b8e-4520-8086-c08e00e0d2f7",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1689760361275,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added clear checkbox and trigger",
-            "type": "feature",
             "author": "pandur",
-            "date": 1752593903797
+            "date": 1752593903797,
+            "message": "Added clear checkbox and trigger",
+            "type": "feature"
         },
         {
-            "message": "Fix problem with buffer not being cleared when starting to compose",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1774860630760,
+            "message": "Fix problem with buffer not being cleared when starting to compose",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8193#issuecomment-4161263196"
         }
     ],
+    "created": 1689760384412,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GUpzJB",
+    "id": "a1fde819-2b8e-4520-8086-c08e00e0d2f7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1689760384412,
+    "license": "MIT",
     "summary": "Compose a string",
     "tags": [
         "build",
@@ -59,11 +65,5 @@
         "compose",
         "new string",
         "construct"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "GUpzJB",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,51 +1,67 @@
 {
-    "updated": 1541667135340,
     "authorName": "pandur",
-    "id": "d11b89b2-c2e3-4fcb-b4da-632d23b69075",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854551344,
+            "message": "Ops.Gl.TextureEffects.DepthTextureFocus renamed to Ops.Gl.ImageCompose.DepthTextureFocus",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1535108886705,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6Z8zJm",
+    "id": "d11b89b2-c2e3-4fcb-b4da-632d23b69075",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "image"
+                "name": "image",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "farplane",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "nearplane",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Center",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw a gradient mapped to depth buffer values",
     "tags": [
         "depth of field",
@@ -55,22 +71,6 @@
         "blur mask",
         "depth"
     ],
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "x2iQhsX7P9k",
-    "exampleProjectId": "6Z8zJm",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.DepthTextureFocus renamed to Ops.Gl.ImageCompose.DepthTextureFocus",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854551344
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1541667135340,
+    "youtubeid": "x2iQhsX7P9k"
 }

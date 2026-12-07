@@ -1,40 +1,51 @@
 {
-    "id": "bd87ddd8-5277-4e33-ab0f-4b5c7f3107f0",
-    "created": 1788080133108,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1788080133109
+            "date": 1788080133109,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788080133108,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "tMUruA",
+    "id": "bd87ddd8-5277-4e33-ab0f-4b5c7f3107f0",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "x",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "y",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Dot product of two vectors",
     "tags": [
         "shader graph",
@@ -48,16 +59,5 @@
         "similarity",
         "projection",
         "lighting"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "tMUruA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

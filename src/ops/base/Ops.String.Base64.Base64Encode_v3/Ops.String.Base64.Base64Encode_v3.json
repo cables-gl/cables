@@ -1,58 +1,31 @@
 {
     "authorName": "pandur",
-    "id": "4b30d030-68ec-4baa-bbdd-8fd4479b396c",
-    "created": 1724403805191,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 5,
-                "name": "MimeType"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Encodes a string as Base64",
-    "tags": [
-        "encode",
-        "base64",
-        "btoa",
-        "convert",
-        "binary"
-    ],
     "changelog": [
         {
-            "message": "cloned op from Ops.String.Base64Encode",
             "author": "stephan",
-            "date": 1621603158289
+            "date": 1621603158289,
+            "message": "cloned op from Ops.String.Base64Encode"
         },
         {
+            "author": "pandur",
+            "date": 1715960909179,
             "message": "Always output data url",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715960909179
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1715960934577,
             "message": "Add mime input port, e.g. \"image/svg+xml\" or \"image/jpeg\"",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715960934577
+            "type": "improvement"
         },
         {
-            "message": "new Version 3: Default value for mimetype input, when no mimetype is provided, the output is not a dataUrl",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1724404097812
+            "date": 1724404097812,
+            "message": "new Version 3: Default value for mimetype input, when no mimetype is provided, the output is not a dataUrl",
+            "type": "improvement"
         }
     ],
+    "created": 1724403805191,
     "docs": {
         "ports": [
             {
@@ -65,7 +38,34 @@
             }
         ]
     },
-    "license": "MIT",
+    "exampleProjectId": "twbTTy",
+    "id": "4b30d030-68ec-4baa-bbdd-8fd4479b396c",
     "isReleased": true,
-    "exampleProjectId": "twbTTy"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "MimeType",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Encodes a string as Base64",
+    "tags": [
+        "encode",
+        "base64",
+        "btoa",
+        "convert",
+        "binary"
+    ]
 }

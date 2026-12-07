@@ -1,75 +1,75 @@
 {
-    "id": "abc829a2-75fc-465f-be0d-47138381d986",
-    "created": 1750934158486,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1750934158486,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1750934158486
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1762241800445,
             "message": "TimeLine.AnimFromArray renamed to Ops.Dev.TimeLine.AnimFromArray",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1762241800445
+            "type": "rename"
         },
         {
-            "message": "op Dev.TimeLine.AnimFromArray was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1793803198964
+            "date": 1793803198964,
+            "message": "op Dev.TimeLine.AnimFromArray was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1750934158486,
+    "id": "abc829a2-75fc-465f-be0d-47138381d986",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Key Times"
+                "name": "Key Times",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Key Values"
+                "name": "Key Values",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Key Text"
+                "name": "Key Text",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "loop index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "Repeat",
                     "Mirror",
                     "Offset"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Anim",
-                "objType": "anim"
+                "objType": "anim",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Loop Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

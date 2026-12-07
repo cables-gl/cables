@@ -1,53 +1,56 @@
 {
-    "id": "8eeaab19-a215-4db1-b63e-5f8976cc8052",
-    "created": 1775139773013,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1775139773014
+            "date": 1775139773014,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Get ops in current patch that have a specific tag",
-            "type": "feature",
             "author": "pandur",
-            "date": 1777910367948
+            "date": 1777910367948,
+            "message": "Get ops in current patch that have a specific tag",
+            "type": "feature"
         }
     ],
+    "created": 1775139773013,
+    "docs": {
+        "ports": []
+    },
+    "id": "8eeaab19-a215-4db1-b63e-5f8976cc8052",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Ops"
+                "name": "Ops",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min Num Ops",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Get loading status of an array of ops",
     "tags": [
         "loading",
@@ -57,8 +60,5 @@
         "async",
         "status",
         "wait"
-    ],
-    "docs": {
-        "ports": []
-    }
+    ]
 }

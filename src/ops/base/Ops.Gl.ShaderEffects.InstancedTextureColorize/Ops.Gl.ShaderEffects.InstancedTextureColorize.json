@@ -1,83 +1,94 @@
 {
-    "id": "7a13a699-6a7f-4fd1-84bb-51dd6c13c820",
     "authorName": "pandur",
-    "created": 1603091811352,
     "changelog": [
         {
-            "message": "cloned op from Ops.User.pandur.VertexDisplaceInstanced",
             "author": "pandur",
-            "date": 1603091811352
+            "date": 1603091811352,
+            "message": "cloned op from Ops.User.pandur.VertexDisplaceInstanced"
         },
         {
-            "message": "Ops.User.pandur.TextureColorizeInstanced renamed to Ops.Gl.ShaderEffects.InstancedPerlinPosition.InstancedTextureColorize",
             "author": "pandur",
-            "date": 1603654370762
+            "date": 1603654370762,
+            "message": "Ops.User.pandur.TextureColorizeInstanced renamed to Ops.Gl.ShaderEffects.InstancedPerlinPosition.InstancedTextureColorize"
         },
         {
-            "message": "Ops.Gl.ShaderEffects.InstancedPerlinPosition.InstancedTextureColorize renamed to Ops.Gl.ShaderEffects.InstancedTextureColorize",
             "author": "pandur",
-            "date": 1603654447777
+            "date": 1603654447777,
+            "message": "Ops.Gl.ShaderEffects.InstancedPerlinPosition.InstancedTextureColorize renamed to Ops.Gl.ShaderEffects.InstancedTextureColorize"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1606212663091
+            "date": 1606212663091,
+            "message": " added core lib: cgl_shadermodifier"
         }
     ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1603091811352,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "yQJfFj",
+    "id": "7a13a699-6a7f-4fd1-84bb-51dd6c13c820",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clamp",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Debug Bounds",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Method index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "colorize instanced meshes using a texture",
     "tags": [
         "color",
@@ -86,16 +97,5 @@
         "tint",
         "per instance color"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "exampleProjectId": "yQJfFj",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

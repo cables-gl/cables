@@ -1,21 +1,41 @@
 {
     "authorName": "pandur",
-    "id": "eff161f2-6fe2-43a5-a884-af7e7a19a523",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560332798890,
+            "message": "Show entered text in the patchvield as resizable op",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1762783633912,
+            "message": "When the op is resized to the minimum height, show the string as extended title",
+            "type": "improvement"
+        }
+    ],
     "created": 1762184612545,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FXRsii",
+    "id": "eff161f2-6fe2-43a5-a884-af7e7a19a523",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "value"
+                "name": "value",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Stores and outputs a string value",
     "tags": [
         "text",
@@ -25,25 +45,5 @@
         "label",
         "word",
         "characters"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Show entered text in the patchvield as resizable op",
-            "author": "pandur",
-            "date": 1560332798890,
-            "type": "feature"
-        },
-        {
-            "message": "When the op is resized to the minimum height, show the string as extended title",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1762783633912
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "FXRsii",
-    "isReleased": true
+    ]
 }

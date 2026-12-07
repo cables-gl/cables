@@ -1,92 +1,92 @@
 {
-    "id": "4f9e78ea-88ea-4a7d-9da8-53f349a8dc6a",
-    "libs": [
-        "clmtrackr.js"
-    ],
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
-            "date": 1548867400749
+            "date": 1548867400749,
+            "message": "created op"
         }
     ],
-    "authorName": "stephan",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1548867428328,
+    "id": "4f9e78ea-88ea-4a7d-9da8-53f349a8dc6a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Press me"
+                "name": "Press me",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "texture"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Face Outline"
+                "name": "Face Outline",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Right Eyebrow"
+                "name": "Right Eyebrow",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Left Eyebrow"
+                "name": "Left Eyebrow",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Left Eye"
+                "name": "Left Eye",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Left Pupil"
+                "name": "Left Pupil",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Right Eye"
+                "name": "Right Eye",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Right Pupil"
+                "name": "Right Pupil",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Nose Line"
+                "name": "Nose Line",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Nose Shape"
+                "name": "Nose Shape",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Lips Outer"
+                "name": "Lips Outer",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Lips Inner"
+                "name": "Lips Inner",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Positions 2D"
+                "name": "Positions 2D",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "Score",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
+    "libs": [
+        "clmtrackr.js"
     ],
-    "isReleased": true,
     "license": "MIT"
 }

@@ -1,38 +1,6 @@
 {
     "authorName": "tim",
-    "id": "f5eaa284-2c01-4f1d-ab12-7f392bbbcadf",
     "created": 1517606773724,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 2,
-                "name": "Event In"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Event Out"
-            }
-        ]
-    },
-    "summary": "Prevents the default on a JavaScript event",
-    "tags": [
-        "cancel event",
-        "stop default",
-        "block",
-        "suppress",
-        "dom event"
-    ],
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -53,6 +21,38 @@
             }
         ]
     },
+    "id": "f5eaa284-2c01-4f1d-ab12-7f392bbbcadf",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Event In",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Event Out",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Prevents the default on a JavaScript event",
+    "tags": [
+        "cancel event",
+        "stop default",
+        "block",
+        "suppress",
+        "dom event"
+    ],
+    "youtubeid": ""
 }

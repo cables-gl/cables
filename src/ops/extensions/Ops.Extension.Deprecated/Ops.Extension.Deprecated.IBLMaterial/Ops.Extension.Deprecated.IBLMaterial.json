@@ -1,83 +1,83 @@
 {
-    "updated": 1534396655965,
     "authorName": "pandur",
-    "id": "1eff8b0d-77d4-4675-82ae-5073ec960672",
-    "created": 1519592565704,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "Cubemap"
-            },
-            {
-                "type": "2",
-                "name": "Reflection Cubemap"
-            },
-            {
-                "type": "0",
-                "name": "Flip Y",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Flip X",
-                "subType": "boolean"
-            },
-            {
-                "type": "2",
-                "name": "Roughness"
-            },
-            {
-                "type": "0",
-                "name": "Roughness Amount",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Reflection"
-            },
-            {
-                "type": "0",
-                "name": "Reflection Amount",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Normal"
-            },
-            {
-                "type": "2",
-                "name": "Diffuse"
-            },
-            {
-                "type": "2",
-                "name": "AO"
-            },
-            {
-                "type": "0",
-                "name": "SampleRotation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "2",
-                "name": "Shader"
-            }
-        ]
-    },
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519592565704,
+    "id": "1eff8b0d-77d4-4675-82ae-5073ec960672",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Cubemap",
+                "type": "2"
+            },
+            {
+                "name": "Reflection Cubemap",
+                "type": "2"
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Roughness",
+                "type": "2"
+            },
+            {
+                "name": "Roughness Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Reflection",
+                "type": "2"
+            },
+            {
+                "name": "Reflection Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Normal",
+                "type": "2"
+            },
+            {
+                "name": "Diffuse",
+                "type": "2"
+            },
+            {
+                "name": "AO",
+                "type": "2"
+            },
+            {
+                "name": "SampleRotation",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "Shader",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "updated": 1534396655965
 }

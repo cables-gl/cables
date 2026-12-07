@@ -1,112 +1,116 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1724937693022,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1724937693021,
+    "credits": [
+        {
+            "author": "inigo quilez",
+            "licence": "MIT",
+            "title": "Gabor Noise",
+            "url": "https://www.shadertoy.com/view/clGyWm"
+        },
+        {
+            "author": "ENDESGA",
+            "licence": "MIT",
+            "title": "SHARD NOISE",
+            "url": "https://www.shadertoy.com/view/dlKyWw"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GSZtvs",
+    "id": "b4ee2d01-4ec3-4152-827e-0ec9ddbb9ec2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
-                "name": "Blend Mode index",
                 "group": "Blending",
-                "subType": "integer"
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "On"
-                ],
-                "group": "Blending",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "sharpness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Round",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Harmonics index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "1",
                     "2",
                     "3",
                     "4",
                     "5"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "b4ee2d01-4ec3-4152-827e-0ec9ddbb9ec2",
-    "created": 1724937693021,
-    "docs": {
-        "ports": []
-    },
-    "credits": [
-        {
-            "title": "Gabor Noise",
-            "author": "inigo quilez",
-            "url": "https://www.shadertoy.com/view/clGyWm",
-            "licence": "MIT"
-        },
-        {
-            "title": "SHARD NOISE",
-            "author": "ENDESGA",
-            "url": "https://www.shadertoy.com/view/dlKyWw",
-            "licence": "MIT"
-        }
-    ],
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1724937693022
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "GSZtvs",
     "summary": "Render \"shard noise\" into a texture",
     "tags": [
         "shards",
@@ -115,9 +119,5 @@
         "broken glass",
         "procedural",
         "pattern"
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

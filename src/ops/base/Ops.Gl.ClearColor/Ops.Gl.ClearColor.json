@@ -1,56 +1,17 @@
 {
-    "summary": "Clear the render area to a background colour",
-    "tags": [
-        "background",
-        "backdrop",
-        "wipe",
-        "fill",
-        "clear screen",
-        "bg color",
-        "scene color"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Clear Depth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "19b441eb-9f63-4f35-ba08-b87841517c4d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1785402669959,
+            "message": "Added toggle to disable depth buffer clear",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1508774179924,
     "docs": {
         "ports": [
@@ -81,17 +42,56 @@
         ]
     },
     "exampleProjectId": "_UEjvr",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "19b441eb-9f63-4f35-ba08-b87841517c4d",
     "isReleased": true,
-    "changelog": [
-        {
-            "message": "Added toggle to disable depth buffer clear",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1785402669959
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Clear Depth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Clear the render area to a background colour",
+    "tags": [
+        "background",
+        "backdrop",
+        "wipe",
+        "fill",
+        "clear screen",
+        "bg color",
+        "scene color"
     ]
 }

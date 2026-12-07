@@ -1,71 +1,26 @@
 {
-    "id": "e943cddc-be72-46db-ae6a-fbd9608029d8",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "tim",
             "date": 1582126210630,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "add \"element\" mode",
-            "type": "rename",
             "author": "stephan",
-            "date": 1744018768896
+            "date": 1744018768896,
+            "message": "add \"element\" mode",
+            "type": "rename"
         },
         {
-            "message": "op Html.QuerySelector_v3 was deprecated (use Ops.Html.Elements.ElementQuery)",
             "author": "stephan",
             "date": 1769000063889,
+            "message": "op Html.QuerySelector_v3 was deprecated (use Ops.Html.Elements.ElementQuery)",
             "type": "deprecation"
         }
     ],
-    "authorName": "stephan",
     "created": 1743694966455,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 5,
-                "name": "Query"
-            },
-            {
-                "type": 0,
-                "name": "Mode index",
-                "values": [
-                    "document",
-                    "string input",
-                    "element"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Type index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Document"
-            },
-            {
-                "type": 2,
-                "name": "Input Element",
-                "objType": "element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Selects an element in the DOM",
     "docs": {
         "ports": [
             {
@@ -78,7 +33,52 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "C6z3GH",
-    "isReleased": true
+    "id": "e943cddc-be72-46db-ae6a-fbd9608029d8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Query",
+                "type": 5
+            },
+            {
+                "name": "Mode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "document",
+                    "string input",
+                    "element"
+                ]
+            },
+            {
+                "name": "Type index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Document",
+                "type": 5
+            },
+            {
+                "name": "Input Element",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Selects an element in the DOM"
 }

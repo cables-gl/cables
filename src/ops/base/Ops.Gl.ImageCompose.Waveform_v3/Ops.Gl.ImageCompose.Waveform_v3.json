@@ -1,142 +1,37 @@
 {
-    "id": "fce7d8bc-5a2e-49b8-8f55-8ab8784493d5",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1583497185593
+            "date": 1583497185593,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.Waveform_v2",
             "author": "pandur",
-            "date": 1650440285309
+            "date": 1650440285309,
+            "message": "cloned op from Ops.Gl.TextureEffects.Waveform_v2"
         },
         {
-            "message": "Ops.User.pandur.WaveformV3 renamed to Ops.Dev.WaveformV3",
             "author": "pandur",
-            "date": 1650440305629
+            "date": 1650440305629,
+            "message": "Ops.User.pandur.WaveformV3 renamed to Ops.Dev.WaveformV3"
         },
         {
-            "message": "Ops.Dev.WaveformV3 renamed to Ops.Gl.TextureEffects.Waveform_v3",
             "author": "pandur",
-            "date": 1653286061818
+            "date": 1653286061818,
+            "message": "Ops.Dev.WaveformV3 renamed to Ops.Gl.TextureEffects.Waveform_v3"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Waveform_v3 renamed to Ops.Gl.ImageCompose.Waveform_v3",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855800698
+            "date": 1701855800698,
+            "message": "Ops.Gl.TextureEffects.Waveform_v3 renamed to Ops.Gl.ImageCompose.Waveform_v3",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
-    "created": 1650440285308,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Waveform index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amplitude",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Line Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Line Glow",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "invert color",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Solid fill",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Offset X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Draw a sine, sawtooth, triangle, or square waveform with adjustable amplitude and frequency",
-    "tags": [
-        "sine",
-        "sawtooth",
-        "triangle",
-        "square",
-        "wave",
-        "oscillator",
-        "scope"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1650440285308,
     "docs": {
         "ports": [
             {
@@ -218,9 +113,114 @@
         ]
     },
     "exampleProjectId": "9aF_26",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "fce7d8bc-5a2e-49b8-8f55-8ab8784493d5",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Waveform index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Amplitude",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Line Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Line Glow",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "invert color",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Solid fill",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw a sine, sawtooth, triangle, or square waveform with adjustable amplitude and frequency",
+    "tags": [
+        "sine",
+        "sawtooth",
+        "triangle",
+        "square",
+        "wave",
+        "oscillator",
+        "scope"
+    ]
 }

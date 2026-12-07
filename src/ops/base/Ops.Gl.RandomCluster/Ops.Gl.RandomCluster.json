@@ -1,4 +1,111 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1516269330315,
+    "docs": {
+        "ports": [
+            {
+                "name": "random seed",
+                "text": "`0`: different every time"
+            }
+        ]
+    },
+    "exampleProjectId": "Ah6Rj6",
+    "id": "ca3bc984-e596-48fb-b53d-502eb13979b0",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "group": "Parameters",
+                "name": "num",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Parameters",
+                "name": "random seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Parameters",
+                "name": "round",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Area",
+                "name": "size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area",
+                "name": "scaleX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area",
+                "name": "scaleY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area",
+                "name": "scaleZ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotate X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotate Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rotate Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scroll X",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "rnd",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Transforms objects randomly in space",
     "tags": [
         "scatter",
@@ -10,114 +117,7 @@
         "instances",
         "cloud"
     ],
-    "authorName": "pandur",
-    "id": "ca3bc984-e596-48fb-b53d-502eb13979b0",
-    "created": 1516269330315,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "num",
-                "group": "Parameters",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "random seed",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "round",
-                "group": "Parameters",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "size",
-                "group": "Area",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scaleX",
-                "group": "Area",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scaleY",
-                "group": "Area",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scaleZ",
-                "group": "Area",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate X",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate Y",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate Z",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scroll X",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rnd",
-                "subType": "number"
-            }
-        ]
-    },
-    "docs": {
-        "ports": [
-            {
-                "name": "random seed",
-                "text": "`0`: different every time"
-            }
-        ]
-    },
-    "issues": "",
     "youtubeids": [
         "DW9U5tv1GHM"
-    ],
-    "exampleProjectId": "Ah6Rj6",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

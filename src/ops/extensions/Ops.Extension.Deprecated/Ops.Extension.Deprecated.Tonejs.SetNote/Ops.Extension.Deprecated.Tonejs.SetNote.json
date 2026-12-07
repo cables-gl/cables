@@ -1,28 +1,28 @@
 {
-    "libs": [
-        "tone.js"
-    ],
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
+    "changelog": [],
     "id": "581eadc6-2ac6-49b4-a574-5d6e57e1a6c8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Synth"
+                "name": "Synth",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Note"
+                "name": "Note",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Time"
+                "name": "Time",
+                "type": "0"
             }
         ]
     },
-    "summary": "Change current note of connected instrument",
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Change current note of connected instrument"
 }

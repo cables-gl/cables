@@ -1,63 +1,74 @@
 {
-    "id": "4037f04b-6d27-436f-b8b4-96efa1125324",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1647367948957,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Better normals",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1769448359635
+            "date": 1769448359635,
+            "message": "Better normals",
+            "type": "improvement"
         },
         {
-            "message": "Even better normals! Now it can have smooth normals",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1770225271155
+            "date": 1770225271155,
+            "message": "Even better normals! Now it can have smooth normals",
+            "type": "improvement"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1770225165933,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Cp5VS3",
+    "id": "4037f04b-6d27-436f-b8b4-96efa1125324",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Walls",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Top",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Bottom",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1770225165933,
+    "license": "MIT",
     "summary": "basic extrusion of flat geometry",
     "tags": [
         "extrusion",
@@ -68,16 +79,5 @@
         "pull",
         "shape to solid"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "Cp5VS3",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

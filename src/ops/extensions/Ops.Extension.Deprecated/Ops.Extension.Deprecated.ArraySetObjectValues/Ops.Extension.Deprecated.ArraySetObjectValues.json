@@ -1,44 +1,14 @@
 {
-    "id": "e79cf9be-9001-43ef-90f8-3281409a4c4e",
-    "created": 1715940539000,
     "authorName": "kikohs",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "kikohs",
-            "date": 1715940758357
+            "date": 1715940758357,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array of objects"
-            },
-            {
-                "type": 3,
-                "name": "Data per object"
-            },
-            {
-                "type": 5,
-                "name": "Key in each object"
-            },
-            {
-                "type": 0,
-                "name": "Copy Array",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Updated array"
-            }
-        ]
-    },
-    "summary": "Updates each object in an array with new data from a corresponding array, based on a specified key",
-    "license": "MIT",
+    "created": 1715940539000,
     "docs": {
         "ports": [
             {
@@ -63,5 +33,35 @@
             }
         ]
     },
-    "isReleased": true
+    "id": "e79cf9be-9001-43ef-90f8-3281409a4c4e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array of objects",
+                "type": 3
+            },
+            {
+                "name": "Data per object",
+                "type": 3
+            },
+            {
+                "name": "Key in each object",
+                "type": 5
+            },
+            {
+                "name": "Copy Array",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Updated array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Updates each object in an array with new data from a corresponding array, based on a specified key"
 }

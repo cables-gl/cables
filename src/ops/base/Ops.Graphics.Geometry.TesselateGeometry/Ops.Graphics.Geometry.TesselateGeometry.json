@@ -1,29 +1,46 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685950676757,
+            "message": "Ops.Gl.TesselateGeometry renamed to Ops.Graphics.Geometry.TesselateGeometry",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1515175859293,
+    "exampleProjectId": "gLrrJV",
+    "id": "eb3f0bd8-211c-4336-a3ad-fa31c50d705d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Iterations",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Vertices",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "create new triangles in a mesh (subdivide)",
     "tags": [
         "subdivide",
@@ -33,22 +50,5 @@
         "divide",
         "add detail",
         "subdivision"
-    ],
-    "authorName": "pandur",
-    "id": "eb3f0bd8-211c-4336-a3ad-fa31c50d705d",
-    "created": 1515175859293,
-    "exampleProjectId": "gLrrJV",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TesselateGeometry renamed to Ops.Graphics.Geometry.TesselateGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950676757
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,83 +1,92 @@
 {
-    "id": "7141c048-615e-47b5-9d8b-d0ceaad9bd79",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1590408417324
+            "date": 1590408417324,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.QuaternionCamera renamed to Ops.Gl.Matrix.QuaternionCamera",
             "author": "pandur",
-            "date": 1590516293771
+            "date": 1590516293771,
+            "message": "Ops.User.pandur.QuaternionCamera renamed to Ops.Gl.Matrix.QuaternionCamera"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1590408547203,
+    "docs": {
+        "ports": []
+    },
+    "id": "7141c048-615e-47b5-9d8b-d0ceaad9bd79",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "eyeX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "eyeY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "eyeZ",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "quatX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "quatY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "quatZ",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "quatW",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "upX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "upY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "upZ",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set up a camera, rotated by a quaternion",
     "tags": [
         "rotation",
@@ -87,14 +96,5 @@
         "view",
         "rotate camera"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

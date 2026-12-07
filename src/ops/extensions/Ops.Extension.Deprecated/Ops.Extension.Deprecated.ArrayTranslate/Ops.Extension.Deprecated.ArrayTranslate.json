@@ -1,52 +1,52 @@
 {
     "authorName": "pandur",
-    "id": "1371bc89-b4ac-4032-86e1-70ff2506665b",
-    "created": 1518542269087,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "iterate over an array3: translate to xyz, then trigger next op ",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
     "changelog": [
         {
-            "message": "Index output is now set correctly",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1714061497398
+            "date": 1714061497398,
+            "message": "Index output is now set correctly",
+            "type": "bugfix"
         },
         {
-            "message": "op was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1721042598669
+            "date": 1721042598669,
+            "message": "op was deprecated",
+            "type": "deprecation"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1518542269087,
+    "docs": {
+        "ports": []
+    },
+    "id": "1371bc89-b4ac-4032-86e1-70ff2506665b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "iterate over an array3: translate to xyz, then trigger next op ",
+    "youtubeid": ""
 }

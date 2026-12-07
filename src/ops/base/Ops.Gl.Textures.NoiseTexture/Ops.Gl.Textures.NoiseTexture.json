@@ -1,127 +1,151 @@
 {
-    "id": "b781bc6b-b2cf-44fe-80eb-a840e430d27d",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1716976668653,
+            "message": "Added random parameters for alpha channel",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1723124135500,
+            "message": "Texture creation will create a loading job and only run before rendering a frame",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1544452851096,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Lv4hay",
+    "id": "b781bc6b-b2cf-44fe-80eb-a840e430d27d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "nearest",
                     "linear"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pixel Format index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Integer",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channel R",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channel G",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channel B",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channel A",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Total Pixel",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Generate a random noise texture",
     "tags": [
         "random",
@@ -132,29 +156,5 @@
         "data",
         "seed"
     ],
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "youtubeids": [],
-    "exampleProjectId": "Lv4hay",
-    "changelog": [
-        {
-            "message": "Added random parameters for alpha channel",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1716976668653
-        },
-        {
-            "message": "Texture creation will create a loading job and only run before rendering a frame",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1723124135500
-        }
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

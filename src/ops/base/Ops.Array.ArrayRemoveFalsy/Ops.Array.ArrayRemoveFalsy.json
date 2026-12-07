@@ -1,35 +1,40 @@
 {
-    "id": "60cc4d7b-1a1b-4e38-8145-942fb8d9ca2f",
-    "created": 1737713973205,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1737713973240
+            "date": 1737713973240,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1737713973205,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "s6p6iO",
+    "id": "60cc4d7b-1a1b-4e38-8145-942fb8d9ca2f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Remove Falsy",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result Array"
+                "name": "Result Array",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Remove falsy items from an array",
     "tags": [
         "clean",
@@ -39,10 +44,5 @@
         "remove",
         "compact",
         "zero"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "s6p6iO",
-    "isReleased": true
+    ]
 }

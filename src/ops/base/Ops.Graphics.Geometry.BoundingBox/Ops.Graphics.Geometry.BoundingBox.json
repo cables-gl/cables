@@ -1,40 +1,46 @@
 {
-    "id": "73dc3511-7c1d-4e42-9e00-f86bc952058a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1594041582774,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1594041625407,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0i7kRy",
+    "id": "73dc3511-7c1d-4e42-9e00-f86bc952058a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Depth",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Bounding box of a given width, height and depth",
     "tags": [
         "bounds",
@@ -45,11 +51,5 @@
         "size",
         "wireframe cube",
         "volume"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "0i7kRy"
+    ]
 }

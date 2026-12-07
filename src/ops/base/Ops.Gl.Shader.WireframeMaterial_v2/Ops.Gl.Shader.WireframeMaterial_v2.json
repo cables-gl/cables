@@ -1,106 +1,38 @@
 {
     "authorName": "pandur",
-    "id": "a8dfa4ef-8d81-4408-91e2-76b997bd7bd9",
-    "created": 1684839527813,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "enable depth testing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Write to depth buffer",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "AntiAlias",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "diffuse r",
-                "group": "Color Wire",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "diffuse g",
-                "group": "Color Wire",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "diffuse b",
-                "group": "Color Wire",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "diffuse A",
-                "group": "Color Wire",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "fill",
-                "group": "Color Fill",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Fill R",
-                "group": "Color Fill",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fill G",
-                "group": "Color Fill",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fill B",
-                "group": "Color Fill",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fill A",
-                "group": "Color Fill",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Renders following meshes as wireframes",
-    "tags": [
-        "wireframe",
-        "wire",
-        "lines",
-        "edges",
-        "outline",
-        "mesh",
-        "grid",
-        "debug"
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559050588755,
+            "message": "code cleanup - ports ",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1790405868699,
+            "message": "Fix crash when using with VertexNumberLimit",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8467"
+        },
+        {
+            "author": "pandur",
+            "date": 1790406001232,
+            "message": "Changing alpha/opacity is no longer ignored when fill mode is off",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8543"
+        },
+        {
+            "author": "pandur",
+            "date": 1790406853241,
+            "message": "Fix wireframe material not working with meshinstancer",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8472"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1684839527813,
     "docs": {
         "ports": [
             {
@@ -121,41 +53,109 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "code cleanup - ports ",
-            "author": "andro",
-            "date": 1559050588755,
-            "type": "improvement"
-        },
-        {
-            "message": "Fix crash when using with VertexNumberLimit",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1790405868699,
-            "url": "https://github.com/cables-gl/cables/issues/8467"
-        },
-        {
-            "message": "Changing alpha/opacity is no longer ignored when fill mode is off",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1790406001232,
-            "url": "https://github.com/cables-gl/cables/issues/8543"
-        },
-        {
-            "message": "Fix wireframe material not working with meshinstancer",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1790406853241,
-            "url": "https://github.com/cables-gl/cables/issues/8472"
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "bRlSDe",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a8dfa4ef-8d81-4408-91e2-76b997bd7bd9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "enable depth testing",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Write to depth buffer",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "AntiAlias",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Wire",
+                "name": "diffuse r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Wire",
+                "name": "diffuse g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Wire",
+                "name": "diffuse b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Wire",
+                "name": "diffuse A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Fill",
+                "name": "fill",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color Fill",
+                "name": "Fill R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Fill",
+                "name": "Fill G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Fill",
+                "name": "Fill B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Fill",
+                "name": "Fill A",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Renders following meshes as wireframes",
+    "tags": [
+        "wireframe",
+        "wire",
+        "lines",
+        "edges",
+        "outline",
+        "mesh",
+        "grid",
+        "debug"
+    ],
+    "youtubeids": []
 }

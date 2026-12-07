@@ -1,44 +1,50 @@
 {
-    "id": "c0233dfa-ef4c-4451-b86e-3b2aadc8e9a5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1607441706495
+            "date": 1607441706495,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.MyRgbToHex renamed to Ops.Color.RgbToHex",
             "author": "pandur",
-            "date": 1607442172738
+            "date": 1607442172738,
+            "message": "Ops.User.pandur.MyRgbToHex renamed to Ops.Color.RgbToHex"
         }
     ],
-    "authorName": "pandur",
     "created": 1607441777367,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Up7r8i",
+    "id": "c0233dfa-ef4c-4451-b86e-3b2aadc8e9a5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "5",
-                "name": "Result"
+                "name": "Result",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "convert RGB float values to HEX color String",
     "tags": [
         "hex",
@@ -48,11 +54,5 @@
         "convert",
         "web color",
         "string"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Up7r8i",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

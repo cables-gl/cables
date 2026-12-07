@@ -1,39 +1,40 @@
 {
-    "updated": 1511653208394,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "e67d499a-ea0f-46c9-9668-08118cf577f2",
     "created": 1511644899044,
+    "id": "e67d499a-ea0f-46c9-9668-08118cf577f2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Exec"
+                "name": "Exec",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "String"
+                "name": "String",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Index"
+                "name": "Index",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Character"
+                "name": "Character",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Length"
+                "name": "Length",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "iterate over every character of a string",
     "tags": [
         "loop",
@@ -44,6 +45,5 @@
         "repeat",
         "iterate"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1511653208394
 }

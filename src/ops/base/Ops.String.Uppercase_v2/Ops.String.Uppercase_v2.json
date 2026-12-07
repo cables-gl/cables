@@ -1,26 +1,41 @@
 {
-    "id": "3f7e6ede-63b6-4262-9dcd-176b43374c4d",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1774264697857,
+            "message": "Added toggle for capitalize, only set the first character uppercase",
+            "type": "feature"
+        }
+    ],
     "created": 1543065730037,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "a8qVz6",
+    "id": "3f7e6ede-63b6-4262-9dcd-176b43374c4d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Capitalize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert all characters in a string to uppercase",
     "tags": [
         "capital letters",
@@ -31,20 +46,5 @@
         "caps",
         "upper case"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "a8qVz6",
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "Added toggle for capitalize, only set the first character uppercase",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1774264697857
-        }
-    ],
-    "isReleased": true
+    "youtubeid": ""
 }

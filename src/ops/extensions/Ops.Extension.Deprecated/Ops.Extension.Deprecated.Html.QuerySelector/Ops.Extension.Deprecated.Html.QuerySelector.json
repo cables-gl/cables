@@ -1,24 +1,14 @@
 {
     "authorName": "tim",
-    "id": "71203be9-df3e-4cfc-88c7-b1543d48d2dc",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1769000064967,
+            "message": "op Html.QuerySelector was deprecated (use Ops.Html.Elements.ElementQuery)",
+            "type": "deprecation"
+        }
+    ],
     "created": 1517615145961,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Query",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Element"
-            }
-        ]
-    },
-    "summary": "Selects an element in the DOM",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -32,14 +22,24 @@
         ]
     },
     "exampleProjectId": "HPRqIR",
-    "changelog": [
-        {
-            "message": "op Html.QuerySelector was deprecated (use Ops.Html.Elements.ElementQuery)",
-            "author": "stephan",
-            "date": 1769000064967,
-            "type": "deprecation"
-        }
-    ],
+    "id": "71203be9-df3e-4cfc-88c7-b1543d48d2dc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Query",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Selects an element in the DOM",
+    "youtubeid": ""
 }

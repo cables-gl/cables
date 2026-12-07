@@ -1,82 +1,82 @@
 {
-    "id": "236fb6ea-4e98-4039-b831-98dc2ff2844b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1660311308650
+            "date": 1660311308650,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.VizBranchProfiler renamed to Ops.Dev.VizBranchProfiler",
             "author": "pandur",
-            "date": 1660562134400
+            "date": 1660562134400,
+            "message": "Ops.User.pandur.VizBranchProfiler renamed to Ops.Dev.VizBranchProfiler"
         },
         {
+            "author": "pandur",
+            "date": 1794906343879,
             "message": "op Dev.VizBranchProfiler was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1794906343879
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "branchprofiler"
+    ],
     "created": 1660311352788,
+    "id": "236fb6ea-4e98-4039-b831-98dc2ff2844b",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Profiler Data"
+                "name": "Profiler Data",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Render index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Patch",
                     "Canvas",
                     "Both"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Canvas",
                 "name": "Width",
-                "group": "Canvas",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Canvas",
                 "name": "Height",
-                "group": "Canvas",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Expand elements",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Canvas",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Duration",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Data"
+                "name": "Data",
+                "type": 2
             }
         ]
     },
-    "license": "MIT",
-    "coreLibs": [
-        "branchprofiler"
-    ]
+    "license": "MIT"
 }

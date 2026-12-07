@@ -1,22 +1,28 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "d3408604-858c-4226-8d4c-1ef669956f35",
     "created": 1511161157222,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3F6DOe",
+    "id": "d3408604-858c-4226-8d4c-1ef669956f35",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "set time of timeline to 0 (rewind, restart)",
     "tags": [
         "restart",
@@ -25,11 +31,5 @@
         "beginning",
         "start over",
         "go to start"
-    ],
-    "exampleProjectId": "3F6DOe",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

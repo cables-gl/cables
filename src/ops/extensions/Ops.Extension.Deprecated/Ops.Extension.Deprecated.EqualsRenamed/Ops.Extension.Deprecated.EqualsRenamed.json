@@ -1,30 +1,30 @@
 {
-    "updated": 1524498730246,
     "authorName": "pandur",
-    "id": "10869c07-ecd5-47a5-b5bb-ba35276c66fd",
+    "changelog": [],
     "created": 1524498730250,
+    "id": "10869c07-ecd5-47a5-b5bb-ba35276c66fd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "number1",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "number2",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1524498730246
 }

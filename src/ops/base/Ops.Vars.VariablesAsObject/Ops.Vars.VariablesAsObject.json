@@ -1,33 +1,38 @@
 {
-    "id": "b8726368-9628-42e1-8d98-d88469c1c475",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1598445281301,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1598445427927,
+    "docs": {
+        "ports": []
+    },
+    "id": "b8726368-9628-42e1-8d98-d88469c1c475",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Filter Prefix"
+                "name": "Filter Prefix",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Outputs an object containing all variables",
     "tags": [
         "all variables",
@@ -37,10 +42,5 @@
         "debug",
         "inspect",
         "collect"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

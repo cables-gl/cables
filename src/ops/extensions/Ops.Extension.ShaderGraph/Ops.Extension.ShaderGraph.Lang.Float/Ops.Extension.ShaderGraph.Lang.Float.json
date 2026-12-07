@@ -1,90 +1,96 @@
 {
-    "id": "972954ed-d954-4815-8c41-a5a1e7721020",
-    "created": 1786541704904,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786440227951,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786440227951
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786539117109,
             "message": "Extension.MiniGpu.Sg.Var renamed to Ops.Extension.ShaderGraph.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539117109
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539281115,
             "message": "Extension.ShaderGraph.Var renamed to Ops.Extension.ShaderGraph.Lang.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539281115
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786541704905,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786541704905
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786711821800,
             "message": "Extension.ShaderGraph.Lang.StaticValue renamed to Ops.Extension.ShaderGraph.Lang.StaticFloat",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786711821800
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1788271504933,
             "message": "op Extension.ShaderGraph.Lang.StaticFloat was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1788271504933
+            "type": "deprecation"
         },
         {
-            "message": "Extension.ShaderGraph.Deprecated.StaticFloat renamed to Ops.Extension.ShaderGraph.Lang.Float",
-            "type": "rename",
             "author": "pandur",
-            "date": 1788271702531
+            "date": 1788271702531,
+            "message": "Extension.ShaderGraph.Deprecated.StaticFloat renamed to Ops.Extension.ShaderGraph.Lang.Float",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786541704904,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "972954ed-d954-4815-8c41-a5a1e7721020",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "value",
+                "objType": "sg_float",
                 "subType": "number",
-                "objType": "sg_float"
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Float value for a shader",
     "tags": [
         "shader graph",
@@ -96,11 +102,5 @@
         "value",
         "scalar",
         "literal"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

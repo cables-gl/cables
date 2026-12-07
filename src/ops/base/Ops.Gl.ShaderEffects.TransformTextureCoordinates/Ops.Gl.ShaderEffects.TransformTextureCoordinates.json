@@ -1,88 +1,100 @@
 {
     "authorName": "pandur",
-    "id": "54eeb750-1491-4fdf-bfd5-290e1b29bafd",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596029978529,
+            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3"
+        },
+        {
+            "author": "pandur",
+            "date": 1615314888700,
+            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3"
+        },
+        {
+            "author": "pandur",
+            "date": 1615315844236,
+            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex"
+        },
+        {
+            "author": "pandur",
+            "date": 1643617007326,
+            "message": "fix: can be stacked now"
+        },
+        {
+            "author": "pandur",
+            "date": 1652866606731,
+            "message": "cloned op from Ops.Gl.ShaderEffects.TransformVertex"
+        },
+        {
+            "author": "pandur",
+            "date": 1652867062756,
+            "message": "Ops.User.pandur.TransformTextureCoordinates renamed to Ops.Gl.ShaderEffects.TransformTextureCoordinates"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1652866606731,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "YzNrx8",
+    "id": "54eeb750-1491-4fdf-bfd5-290e1b29bafd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Translate X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeat X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeat Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flip X",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flip Y",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3",
-            "author": "pandur",
-            "date": 1596029978529
-        },
-        {
-            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3",
-            "author": "pandur",
-            "date": 1615314888700
-        },
-        {
-            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex",
-            "author": "pandur",
-            "date": 1615315844236
-        },
-        {
-            "message": "fix: can be stacked now",
-            "author": "pandur",
-            "date": 1643617007326
-        },
-        {
-            "message": "cloned op from Ops.Gl.ShaderEffects.TransformVertex",
-            "author": "pandur",
-            "date": 1652866606731
-        },
-        {
-            "message": "Ops.User.pandur.TransformTextureCoordinates renamed to Ops.Gl.ShaderEffects.TransformTextureCoordinates",
-            "author": "pandur",
-            "date": 1652867062756
-        }
-    ],
+    "license": "MIT",
     "summary": "Transform and repeat texture coordinates of a mesh via vertex shader",
     "tags": [
         "uv",
@@ -93,19 +105,7 @@
         "uv transform",
         "tiling"
     ],
-    "issues": "",
     "youtubeids": [
         "SaKWF6RnsyI"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "exampleProjectId": "YzNrx8",
-    "caniusequery": "",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,51 +1,56 @@
 {
-    "id": "cd84771e-af78-481e-a589-f38cb002abbb",
-    "created": 1725892278542,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1725892278542
+            "date": 1725892278542,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "treat relative paths as relative to patch dir",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1770825843302
+            "date": 1770825843302,
+            "message": "treat relative paths as relative to patch dir",
+            "type": "improvement"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1725892278542,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "M58UAs",
+    "id": "cd84771e-af78-481e-a589-f38cb002abbb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Default Path"
+                "name": "Default Path",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Select File"
+                "name": "Select File",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Resolved path"
+                "name": "Resolved path",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Choose a file on your hard drive",
     "tags": [
         "file picker",
@@ -54,10 +59,5 @@
         "choose file",
         "filesystem",
         "open"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "M58UAs",
-    "isReleased": true
+    ]
 }

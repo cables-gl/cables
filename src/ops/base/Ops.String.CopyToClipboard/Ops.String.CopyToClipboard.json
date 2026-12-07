@@ -1,38 +1,46 @@
 {
-    "id": "283c7eef-680b-45f2-880a-5d9f0762854b",
+    "authorName": "pandur",
+    "caniusequery": "writetext",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1649944759651
+            "date": 1649944759651,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.CopyToClipboard renamed to Ops.String.CopyToClipboard",
             "author": "pandur",
-            "date": 1649945032491
+            "date": 1649945032491,
+            "message": "Ops.User.pandur.CopyToClipboard renamed to Ops.String.CopyToClipboard"
         }
     ],
-    "authorName": "pandur",
     "created": 1649944786277,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Rquam4",
+    "id": "283c7eef-680b-45f2-880a-5d9f0762854b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Copy"
+                "name": "Copy",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Success",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Copy string to clipboard on trigger",
     "tags": [
         "copy",
@@ -41,13 +49,5 @@
         "share",
         "text"
     ],
-    "issues": "",
-    "caniusequery": "writetext",
-    "youtubeids": [],
-    "exampleProjectId": "Rquam4",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

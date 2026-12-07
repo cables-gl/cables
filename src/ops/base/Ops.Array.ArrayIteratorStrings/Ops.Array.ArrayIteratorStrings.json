@@ -1,40 +1,23 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exe"
-            },
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Value"
-            }
-        ]
-    },
-    "summary": "Loop over every element of an array",
-    "tags": [
-        "loop",
-        "foreach",
-        "for each",
-        "text",
-        "repeat",
-        "iterate"
+    "authorName": "stephan",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1613548255738,
+            "message": "Ops.Array.ArrayIterator renamed to Ops.Array.ArrayIteratorNumbers"
+        },
+        {
+            "author": "stephan",
+            "date": 1620740481047,
+            "message": "cloned op from Ops.Array.ArrayIteratorNumbers"
+        },
+        {
+            "author": "stephan",
+            "date": 1620741005753,
+            "message": "Ops.User.stephan.ArrayIteratorStrings renamed to Ops.Array.ArrayIteratorStrings"
+        }
     ],
+    "created": 1620740481047,
     "docs": {
         "ports": [
             {
@@ -59,29 +42,46 @@
             }
         ]
     },
-    "authorName": "stephan",
-    "id": "0f8ee026-e094-484d-8403-547c92293be9",
-    "created": 1620740481047,
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayIterator renamed to Ops.Array.ArrayIteratorNumbers",
-            "author": "pandur",
-            "date": 1613548255738
-        },
-        {
-            "message": "cloned op from Ops.Array.ArrayIteratorNumbers",
-            "author": "stephan",
-            "date": 1620740481047
-        },
-        {
-            "message": "Ops.User.stephan.ArrayIteratorStrings renamed to Ops.Array.ArrayIteratorStrings",
-            "author": "stephan",
-            "date": 1620741005753
-        }
-    ],
-    "youtubeids": [],
     "exampleProjectId": "53WCcI",
+    "id": "0f8ee026-e094-484d-8403-547c92293be9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exe",
+                "type": 1
+            },
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Loop over every element of an array",
+    "tags": [
+        "loop",
+        "foreach",
+        "for each",
+        "text",
+        "repeat",
+        "iterate"
+    ],
+    "youtubeids": []
 }

@@ -1,40 +1,40 @@
 {
-    "id": "6d12d909-bcbf-45cb-9361-a74c5de3b199",
-    "created": 1716289682986,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716289683030,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716289683030
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716289683400,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716289683400
+            "type": ""
         },
         {
-            "message": "Extension.Testing.GlFrontBackMaterial renamed to Ops.Extension.Testing.MaterialGlFrontBack",
-            "type": "rename",
             "author": "pandur",
-            "date": 1741267204998
+            "date": 1741267204998,
+            "message": "Extension.Testing.GlFrontBackMaterial renamed to Ops.Extension.Testing.MaterialGlFrontBack",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716289682986,
+    "id": "6d12d909-bcbf-45cb-9361-a74c5de3b199",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "d2yd0ra4y",
+                "type": 1,
                 "uititle": "render"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

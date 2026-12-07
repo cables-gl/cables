@@ -1,28 +1,34 @@
 {
-    "id": "545e7225-73b0-4d40-923b-4b39940403a8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1586424481505,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1586424511965,
+    "docs": {
+        "ports": []
+    },
+    "id": "545e7225-73b0-4d40-923b-4b39940403a8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "5",
-                "name": "String"
+                "name": "String",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Log incoming values to the console/dev tools",
     "tags": [
         "log",
@@ -34,11 +40,5 @@
         "messages",
         "inspect"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

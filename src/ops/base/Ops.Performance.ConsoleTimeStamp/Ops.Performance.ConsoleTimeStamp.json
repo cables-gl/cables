@@ -1,51 +1,51 @@
 {
-    "id": "25dbf51f-74d1-45dc-b582-17e576847b21",
-    "created": 1794835495849,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1794835495858
+            "date": 1794835495858,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "summary": "Show time used by child ops in the browser dev tools performance profiler",
+    "created": 1794835495849,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dZ8S8B",
+    "id": "25dbf51f-74d1-45dc-b582-17e576847b21",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Label"
+                "name": "Label",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Track"
+                "name": "Track",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Track Group"
+                "name": "Track Group",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Color index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "isReleased": false,
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "dZ8S8B"
+    "license": "MIT",
+    "summary": "Show time used by child ops in the browser dev tools performance profiler"
 }

@@ -1,79 +1,85 @@
 {
-    "id": "f1029550-d877-42da-9b1e-63a5163a0350",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "New version: Max pixel density / DPR to have better control over rendering on HDPI/retina screens, cleanup",
             "author": "pandur",
             "date": 1713354512152,
+            "message": "New version: Max pixel density / DPR to have better control over rendering on HDPI/retina screens, cleanup",
             "type": "feature"
         },
         {
-            "message": "added \"focus canvas\" option, which enables keyboard listen events without clicking the canvas, but will scroll to that element when embndded on a long website",
-            "type": "feature",
             "author": "pandur",
-            "date": 1751465708811
+            "date": 1751465708811,
+            "message": "added \"focus canvas\" option, which enables keyboard listen events without clicking the canvas, but will scroll to that element when embndded on a long website",
+            "type": "feature"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Max Pixel Density (DPR)",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "FPS Limit",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Reduce FPS unfocussed",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Transparent",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Focus canvas",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Density",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1701100597121,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "uZxfQc",
+    "id": "f1029550-d877-42da-9b1e-63a5163a0350",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Max Pixel Density (DPR)",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "FPS Limit",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Reduce FPS unfocussed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Transparent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Focus canvas",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pixel Density",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Trigger other ops once every frame to create smooth animations",
     "tags": [
         "start",
@@ -85,11 +91,5 @@
         "draw",
         "animation frame",
         "begin"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "uZxfQc",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

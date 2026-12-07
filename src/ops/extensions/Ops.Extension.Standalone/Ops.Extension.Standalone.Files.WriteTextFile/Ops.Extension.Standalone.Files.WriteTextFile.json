@@ -1,71 +1,76 @@
 {
-    "id": "b393fdac-6303-429f-829a-fe979254803e",
-    "created": 1724236835790,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1724236835790,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1724236835790
+            "type": "new op"
         },
         {
-            "message": "resolve relative paths to patch directory, add output port",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1770826137244
+            "date": 1770826137244,
+            "message": "resolve relative paths to patch directory, add output port",
+            "type": "improvement"
         },
         {
-            "message": "Auto write file when string changes",
-            "type": "feature",
             "author": "pandur",
-            "date": 1771743501824
+            "date": 1771743501824,
+            "message": "Auto write file when string changes",
+            "type": "feature"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724236835790,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PT9Aun",
+    "id": "b393fdac-6303-429f-829a-fe979254803e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Filename"
+                "name": "Filename",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Content"
+                "name": "Content",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Write"
+                "name": "Write",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Write on change",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Resolved path"
+                "name": "Resolved path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Has Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Write a string to a text file on the local file system",
     "tags": [
         "save",
@@ -75,10 +80,5 @@
         "export",
         "log",
         "filesystem"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PT9Aun",
-    "isReleased": true
+    ]
 }

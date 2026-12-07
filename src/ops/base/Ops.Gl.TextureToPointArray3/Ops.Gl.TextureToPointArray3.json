@@ -1,89 +1,99 @@
 {
-    "id": "93f03721-4b1e-4dee-aef9-7ef17c9cd6c1",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1602053082458,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added output for a color array of the filtered pixels",
-            "type": "feature",
             "author": "pandur",
-            "date": 1773132871128
+            "date": 1773132871128,
+            "message": "Added output for a color array of the filtered pixels",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1602053285517,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "U8IO1k",
+    "id": "93f03721-4b1e-4dee-aef9-7ef17c9cd6c1",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "update"
+                "name": "update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Center",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Threshold Remove",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z Multiply",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "texture"
+                "name": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Width",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Height",
                 "group": "Size",
-                "subType": "number"
+                "name": "Height",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Points"
+                "name": "Points",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Colors"
+                "name": "Colors",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total Points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "generate an array3 of grid positions from a texture",
     "tags": [
         "positions",
@@ -93,15 +103,5 @@
         "convert",
         "coordinates"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "U8IO1k",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

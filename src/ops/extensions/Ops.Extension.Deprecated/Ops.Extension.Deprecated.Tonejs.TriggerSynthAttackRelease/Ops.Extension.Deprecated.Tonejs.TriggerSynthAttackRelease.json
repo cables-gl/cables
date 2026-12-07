@@ -1,36 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Triggers the Attack-Release-part of a Synth ADSR",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Synth"
-            },
-            {
-                "type": "1",
-                "name": "Trigger Arrack Release"
-            },
-            {
-                "type": "0",
-                "name": "Note"
-            },
-            {
-                "type": "0",
-                "name": "Duration"
-            },
-            {
-                "type": "0",
-                "name": "Time"
-            },
-            {
-                "type": "0",
-                "name": "Velocity"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -60,11 +33,38 @@
         ]
     },
     "id": "666406e8-8a0f-4be9-998d-bb3fa61fee1b",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Synth",
+                "type": "2"
+            },
+            {
+                "name": "Trigger Arrack Release",
+                "type": "1"
+            },
+            {
+                "name": "Note",
+                "type": "0"
+            },
+            {
+                "name": "Duration",
+                "type": "0"
+            },
+            {
+                "name": "Time",
+                "type": "0"
+            },
+            {
+                "name": "Velocity",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Triggers the Attack-Release-part of a Synth ADSR"
 }

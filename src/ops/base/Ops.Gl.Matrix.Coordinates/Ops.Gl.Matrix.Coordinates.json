@@ -1,33 +1,43 @@
 {
+    "author": "58dabd06a0d7ec8d1a982e66",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1509796610323,
+    "exampleProjectId": "2AtI98",
+    "id": "390d0214-92a9-48e9-85b4-f3092ee9e043",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "current xyz coordinates (modelmatrix)",
     "tags": [
         "position",
@@ -36,15 +46,5 @@
         "model matrix",
         "location",
         "transform"
-    ],
-    "author": "58dabd06a0d7ec8d1a982e66",
-    "authorName": "pandur",
-    "id": "390d0214-92a9-48e9-85b4-f3092ee9e043",
-    "created": 1509796610323,
-    "exampleProjectId": "2AtI98",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

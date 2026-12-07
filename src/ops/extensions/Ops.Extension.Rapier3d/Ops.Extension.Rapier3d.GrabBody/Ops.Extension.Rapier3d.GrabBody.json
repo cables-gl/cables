@@ -1,130 +1,142 @@
 {
-    "id": "212f8905-88cd-49d8-9ef9-256a5aeffbc7",
-    "created": 1790779023191,
-    "license": "MIT",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1791975426398,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1790779023191,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KDuLeB",
+    "id": "212f8905-88cd-49d8-9ef9-256a5aeffbc7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Input index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Screen",
                     "3D"
-                ],
-                "group": "Input",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Screen X",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Screen Y",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Position X",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Position Y",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Position Z",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Reach",
-                "group": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Input",
                 "name": "Grab",
-                "group": "Input",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Filter Name"
+                "name": "Filter Name",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Grab Groups"
+                "name": "Grab Groups",
+                "type": 5
             },
             {
-                "type": 0,
-                "name": "Soft Body Grab Radius",
                 "group": "Soft Bodies",
-                "subType": "number"
+                "name": "Soft Body Grab Radius",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Rigid Bodies",
                 "name": "Spring Stiffness",
-                "group": "Rigid Bodies",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Rigid Bodies",
                 "name": "Spring Damping",
-                "group": "Rigid Bodies",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Grabbing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Grabbed Name"
+                "name": "Grabbed Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Grab a body and hold it",
     "tags": [
         "rapier",
@@ -137,17 +149,5 @@
         "interact",
         "move body",
         "spring"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1791975426398
-        }
-    ],
-    "exampleProjectId": "KDuLeB"
+    ]
 }

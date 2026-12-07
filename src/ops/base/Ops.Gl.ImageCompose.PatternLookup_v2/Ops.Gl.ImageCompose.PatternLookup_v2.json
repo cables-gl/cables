@@ -1,82 +1,91 @@
 {
     "authorName": "pandur",
-    "id": "306c9e80-7414-41ad-b6ce-e1c7855df3b7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796315888788,
+            "message": "created as a new version of Ops.Gl.ImageCompose.PatternLookup",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1796315888788,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DvW9LC",
+    "id": "306c9e80-7414-41ad-b6ce-e1c7855df3b7",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Atlas",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Grid",
                 "name": "Parts",
-                "group": "Grid",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Grid",
                 "name": "Columns",
-                "group": "Grid",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Grid",
                 "name": "Invert",
-                "group": "Grid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Grid",
                 "name": "Flip Atlas Y",
-                "group": "Grid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Grid",
                 "name": "Atlas Inset",
-                "group": "Grid",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Crossfade",
                 "group": "Grid",
-                "subType": "boolean"
+                "name": "Crossfade",
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "created as a new version of Ops.Gl.ImageCompose.PatternLookup",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1796315888788
-        }
-    ],
+    "license": "MIT",
     "summary": "map a pattern to value levels of your texture",
     "tags": [
         "pattern",
@@ -86,14 +95,5 @@
         "threshold",
         "map",
         "tone"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": false,
-    "exampleProjectId": "DvW9LC"
+    ]
 }

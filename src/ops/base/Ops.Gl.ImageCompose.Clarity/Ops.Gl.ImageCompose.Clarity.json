@@ -1,4 +1,39 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855527941,
+            "message": "Ops.Gl.TextureEffects.Clarity renamed to Ops.Gl.ImageCompose.Clarity",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1519812712350,
+    "id": "37d66c32-5594-4509-bba0-0ba2cbb706d8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "amount",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Increase contrast in midtones",
     "tags": [
         "midtones",
@@ -6,40 +41,5 @@
         "sharpen",
         "detail",
         "punch"
-    ],
-    "authorName": "pandur",
-    "id": "37d66c32-5594-4509-bba0-0ba2cbb706d8",
-    "created": 1519812712350,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "amount",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Clarity renamed to Ops.Gl.ImageCompose.Clarity",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855527941
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

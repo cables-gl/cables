@@ -1,4 +1,66 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1618244630693,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1618244630693,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FOpoxm",
+    "id": "9105dc83-9cb9-4a5e-9ec0-db641436dbe2",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Mask Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "modulo",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "modulo pixel color values",
     "tags": [
         "mod",
@@ -8,67 +70,5 @@
         "repeat",
         "math"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Mask Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "modulo",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "9105dc83-9cb9-4a5e-9ec0-db641436dbe2",
-    "created": 1618244630693,
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1618244630693,
-            "type": "new op"
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "FOpoxm",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

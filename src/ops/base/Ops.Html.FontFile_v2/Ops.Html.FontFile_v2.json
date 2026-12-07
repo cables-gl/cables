@@ -1,55 +1,65 @@
 {
-    "id": "68177370-116e-4c76-aef3-3b10d68e7227",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1582125861169,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added active toggle to completly unloaded a font, or even never load it in the first place",
-            "type": "feature",
             "author": "pandur",
-            "date": 1723027224789
+            "date": 1723027224789,
+            "message": "Added active toggle to completly unloaded a font, or even never load it in the first place",
+            "type": "feature"
         },
         {
-            "message": "add quotes around css url",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1740477666259
+            "date": 1740477666259,
+            "message": "add quotes around css url",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1582125874800,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xR9zIR",
+    "id": "68177370-116e-4c76-aef3-3b10d68e7227",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "file"
+                "name": "file",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "family"
+                "name": "family",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Loaded",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Loaded Trigger"
+                "name": "Loaded Trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Load a font file like .otf, .ttf, .woff via css",
     "tags": [
         "typeface",
@@ -62,26 +72,16 @@
         "typography",
         "custom font"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
     "todos": [
         {
-            "message": "catch error when font not loaded",
             "author": "pandur",
-            "id": "1c2356ef-c435-485a-a9aa-849e50b95bd2",
             "date": 1605426341004,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1699373784244
+            "deletedDate": 1699373784244,
+            "id": "1c2356ef-c435-485a-a9aa-849e50b95bd2",
+            "message": "catch error when font not loaded"
         }
     ],
-    "exampleProjectId": "xR9zIR",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

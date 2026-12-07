@@ -1,66 +1,32 @@
 {
-    "id": "d3b12819-e966-4976-8379-ae90eb29bc08",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1616136138477,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "New Version v3: seed is applied on load and the output updates when seed or scale change",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1793367503460
+            "date": 1793367503460,
+            "message": "New Version v3: seed is applied on load and the output updates when seed or scale change",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1793367368465,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "outputs a perlin noise value like random ",
-    "tags": [
-        "noise",
-        "random",
-        "organic",
-        "smooth",
-        "procedural",
-        "wiggle"
+    "credits": [
+        {
+            "author": "Stefan Gustavson / josephg",
+            "date": 1790244256014,
+            "licence": "Public Domain",
+            "title": "Perlin Noise Library",
+            "url": "https://github.com/josephg/noisejs",
+            "username": "stephan",
+            "version": "2012-03-09"
+        }
     ],
+    "dependencies": [],
     "docs": {
         "ports": [
             {
@@ -90,17 +56,51 @@
         ]
     },
     "exampleProjectId": "gOCdhL",
-    "dependencies": [],
-    "credits": [
-        {
-            "title": "Perlin Noise Library",
-            "author": "Stefan Gustavson / josephg",
-            "url": "https://github.com/josephg/noisejs",
-            "licence": "Public Domain",
-            "version": "2012-03-09",
-            "username": "stephan",
-            "date": 1790244256014
-        }
-    ],
-    "license": "MIT"
+    "id": "d3b12819-e966-4976-8379-ae90eb29bc08",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "outputs a perlin noise value like random ",
+    "tags": [
+        "noise",
+        "random",
+        "organic",
+        "smooth",
+        "procedural",
+        "wiggle"
+    ]
 }

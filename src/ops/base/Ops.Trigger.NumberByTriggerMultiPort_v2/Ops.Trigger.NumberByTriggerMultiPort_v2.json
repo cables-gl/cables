@@ -1,42 +1,48 @@
 {
-    "id": "c683258b-0b25-40e3-a43a-ae73c1f968fd",
-    "created": 1765447227109,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716804979762
+            "date": 1716804979762,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1765447227109,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ubuysh",
+    "id": "c683258b-0b25-40e3-a43a-ae73c1f968fd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger_0",
+                "group": "Trigger",
                 "longPort": 2,
-                "group": "Trigger"
+                "name": "Trigger_0",
+                "type": 1
             },
             {
-                "type": 1,
+                "group": "Trigger",
                 "name": "Trigger_1",
-                "uititle": "add port",
-                "group": "Trigger"
+                "type": 1,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Number Triggered",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "output a number by triggering an index port ",
     "tags": [
         "hold",
@@ -46,11 +52,5 @@
         "last triggered",
         "index",
         "many inputs"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ubuysh",
-    "isReleased": true
+    ]
 }

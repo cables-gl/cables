@@ -1,78 +1,96 @@
 {
     "authorName": "andro",
-    "id": "a55eea17-efb8-4418-bcf9-7fefeecf40e5",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855305403,
+            "message": "Ops.Gl.TextureEffects.Noise.GlitchNoise renamed to Ops.Gl.ImageCompose.Noise.GlitchNoise",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541692839518,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cknm0r",
+    "id": "a55eea17-efb8-4418-bcf9-7fefeecf40e5",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "frequency",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Block size small x",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Block size small y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Block size large x",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Block size large y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Scroll X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Scroll Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Creates a black and white glitched texture to use for displacement",
     "tags": [
         "glitch",
@@ -82,23 +100,5 @@
         "distortion",
         "corrupt"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "cknm0r",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Noise.GlitchNoise renamed to Ops.Gl.ImageCompose.Noise.GlitchNoise",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855305403
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

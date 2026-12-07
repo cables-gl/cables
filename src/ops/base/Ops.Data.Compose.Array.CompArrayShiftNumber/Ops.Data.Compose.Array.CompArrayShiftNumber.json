@@ -1,57 +1,62 @@
 {
-    "id": "ae75461e-9656-4b32-a5a7-eb4352bac2c3",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1680618017737
+            "date": 1680618017737,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1680626291275,
             "message": "Ops.Team.CreateOps.Dev.CreateArrayShiftNumber renamed to Ops.Team.CompOps.Dev.CompArrayShiftNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680626291275
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1686661447190,
             "message": "Ops.Team.CompOps.Dev.CompArrayShiftNumber renamed to Ops.Team.CompOps.CompArrayShiftNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686661447190
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1687167273544,
             "message": "Ops.Team.CompOps.CompArrayShiftNumber renamed to Ops.Data.Compose.CompArrayShiftNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687167273544
+            "type": "rename"
         },
         {
-            "message": "Ops.Data.Compose.CompArrayShiftNumber renamed to Ops.Data.Compose.Array.CompArrayShiftNumber",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706776208902
+            "date": 1706776208902,
+            "message": "Ops.Data.Compose.CompArrayShiftNumber renamed to Ops.Data.Compose.Array.CompArrayShiftNumber",
+            "type": "rename"
         }
     ],
+    "created": 1680618025319,
+    "docs": {
+        "ports": []
+    },
+    "id": "ae75461e-9656-4b32-a5a7-eb4352bac2c3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1680618025319,
+    "license": "MIT",
     "summary": "shift/remove the first number from an array",
     "tags": [
         "remove first",
@@ -61,10 +66,5 @@
         "take out",
         "array",
         "compose"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

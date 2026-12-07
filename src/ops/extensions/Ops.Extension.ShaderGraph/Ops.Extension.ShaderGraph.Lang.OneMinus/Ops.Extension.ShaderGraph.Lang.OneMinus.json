@@ -1,35 +1,46 @@
 {
-    "id": "2fa6b4cc-7be6-4f2a-8d9b-698084a32fe0",
-    "created": 1786554020593,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786554020594
+            "date": 1786554020594,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786554020593,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "oDEpuA",
+    "id": "2fa6b4cc-7be6-4f2a-8d9b-698084a32fe0",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "One minus a number",
     "tags": [
         "shader graph",
@@ -41,16 +52,5 @@
         "1-x",
         "complement",
         "reverse"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "oDEpuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

@@ -1,33 +1,40 @@
 {
-    "id": "4fbfc71e-1429-439f-8591-ad35961252ed",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1593237008001
+            "date": 1593237008001,
+            "message": "created op"
         },
         {
-            "message": "Removed a workaround by setting the texture to empty texture in between changes",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1789392311076
+            "date": 1789392311076,
+            "message": "Removed a workaround by setting the texture to empty texture in between changes",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
-    "created": 1593237012176,
     "coreLibs": [
         "vargetset"
     ],
+    "created": 1593237012176,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lkS998",
+    "id": "4fbfc71e-1429-439f-8591-ad35961252ed",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Value",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "set a texture variable",
     "tags": [
         "write",
@@ -39,12 +46,5 @@
         "image",
         "save"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "lkS998",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

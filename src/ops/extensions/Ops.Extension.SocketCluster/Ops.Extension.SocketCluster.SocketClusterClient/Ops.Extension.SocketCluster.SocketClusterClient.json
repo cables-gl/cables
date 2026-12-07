@@ -1,110 +1,23 @@
 {
-    "id": "82482405-6345-41c7-a6d2-1c63f01b09fb",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
-            "date": 1584534300415
+            "date": 1584534300415,
+            "message": "created op"
         },
         {
-            "message": " added lib: socketcluster-client.js",
             "author": "stephan",
-            "date": 1584534406220
+            "date": 1584534406220,
+            "message": " added lib: socketcluster-client.js"
         },
         {
-            "message": "Ops.Net.SocketCluster.SocketCluster renamed to Ops.Extension.SocketCluster.SocketCluster",
             "author": "stephan",
-            "date": 1671005182035
+            "date": 1671005182035,
+            "message": "Ops.Net.SocketCluster.SocketCluster renamed to Ops.Extension.SocketCluster.SocketCluster"
         }
     ],
-    "authorName": "stephan",
     "created": 1584534305112,
-    "libs": [
-        "socketcluster-client.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "server hostname"
-            },
-            {
-                "type": 5,
-                "name": "server path"
-            },
-            {
-                "type": 0,
-                "name": "server port",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "use ssl",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "allow send",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "allow multiple senders",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "channel"
-            },
-            {
-                "type": 0,
-                "name": "delay send (ms)",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Additional server-data"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "ready",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": 5,
-                "name": "own client id"
-            },
-            {
-                "type": 0,
-                "name": "can send",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "error"
-            }
-        ]
-    },
-    "summary": "connect to a socketcluster server and manage the connection",
-    "tags": [
-        "websocket",
-        "realtime",
-        "network",
-        "connect",
-        "client",
-        "messaging",
-        "multiplayer",
-        "pubsub"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -158,6 +71,93 @@
         ]
     },
     "exampleProjectId": "",
+    "id": "82482405-6345-41c7-a6d2-1c63f01b09fb",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "server hostname",
+                "type": 5
+            },
+            {
+                "name": "server path",
+                "type": 5
+            },
+            {
+                "name": "server port",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "use ssl",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "allow send",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "allow multiple senders",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "channel",
+                "type": 5
+            },
+            {
+                "name": "delay send (ms)",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Additional server-data",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "ready",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "socket",
+                "objType": "socketcluster",
+                "type": 2
+            },
+            {
+                "name": "own client id",
+                "type": 5
+            },
+            {
+                "name": "can send",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "error",
+                "type": 2
+            }
+        ]
+    },
+    "libs": [
+        "socketcluster-client.js"
+    ],
+    "license": "MIT",
+    "summary": "connect to a socketcluster server and manage the connection",
+    "tags": [
+        "websocket",
+        "realtime",
+        "network",
+        "connect",
+        "client",
+        "messaging",
+        "multiplayer",
+        "pubsub"
+    ],
+    "youtubeids": []
 }

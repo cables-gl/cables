@@ -1,51 +1,51 @@
 {
     "authorName": "pandur",
-    "id": "4638ff71-1901-4608-a2a1-9b71b9894cc0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587020736177,
+            "message": "Ops.Json.ObjectKeyObject renamed to Ops.Json.ObjectSetObject"
+        },
+        {
+            "author": "pandur",
+            "date": 1587020763279,
+            "message": "Ops.Json.ObjectSetObject renamed to Ops.Json.ObjectKeyObject"
+        },
+        {
+            "author": "pandur",
+            "date": 1587375884657,
+            "message": "Ops.Json.ObjectKeyObject renamed to Ops.Deprecated.Json.ObjectKeyObject"
+        }
+    ],
     "created": 1519817123611,
+    "docs": {
+        "ports": []
+    },
+    "id": "4638ff71-1901-4608-a2a1-9b71b9894cc0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Object"
+                "name": "Object",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Key",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Object Value"
+                "name": "Object Value",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": "2"
             }
         ]
     },
-    "summary": "insert an object into an object",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Json.ObjectKeyObject renamed to Ops.Json.ObjectSetObject",
-            "author": "pandur",
-            "date": 1587020736177
-        },
-        {
-            "message": "Ops.Json.ObjectSetObject renamed to Ops.Json.ObjectKeyObject",
-            "author": "pandur",
-            "date": 1587020763279
-        },
-        {
-            "message": "Ops.Json.ObjectKeyObject renamed to Ops.Deprecated.Json.ObjectKeyObject",
-            "author": "pandur",
-            "date": 1587375884657
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "insert an object into an object"
 }

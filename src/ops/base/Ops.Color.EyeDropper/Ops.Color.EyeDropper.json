@@ -1,55 +1,56 @@
 {
-    "id": "dd49d53a-ed1f-471d-be0d-be318e4ae512",
-    "created": 1732711413745,
-    "license": "MIT",
     "authorName": "pandur",
+    "caniusequery": "api_eyedropper",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1732711413777
+            "date": 1732711413777,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Open"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Hex"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Supported",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "caniusequery": "api_eyedropper",
+    "created": 1732711413745,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "kYsAkv",
+    "id": "dd49d53a-ed1f-471d-be0d-be318e4ae512",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Open",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Hex",
+                "type": 5
+            },
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Supported",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Native color picker",
     "tags": [
         "color picker",
@@ -59,6 +60,5 @@
         "eyedropper",
         "pipette",
         "native"
-    ],
-    "isReleased": true
+    ]
 }

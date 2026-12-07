@@ -1,70 +1,77 @@
 {
-    "id": "e747dc72-8214-41ca-9aae-9041f20dd6ac",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1600247160967,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "output raw message, add uierrors on invalid json and connection error",
             "author": "stephan",
             "date": 1660809295216,
+            "message": "output raw message, add uierrors on invalid json and connection error",
             "type": "improvement"
         },
         {
-            "message": "Show error messages from websocket API and check for correct protocol",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1723039214742
+            "date": 1723039214742,
+            "message": "Show error messages from websocket API and check for correct protocol",
+            "type": "improvement"
         },
         {
-            "message": "fix wrong connection state boolean when error occurs",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1733928461087
+            "date": 1733928461087,
+            "message": "fix wrong connection state boolean when error occurs",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1600247178087,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gu7DBo",
+    "id": "e747dc72-8214-41ca-9aae-9041f20dd6ac",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Valid JSON",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Connection",
-                "objType": "Websocket"
+                "objType": "Websocket",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Connected",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Received Data"
+                "name": "Received Data",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Raw Data"
+                "name": "Raw Data",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create a websocket connection and receive data from it",
     "tags": [
         "realtime",
@@ -78,12 +85,5 @@
         "messaging",
         "osc"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gu7DBo",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

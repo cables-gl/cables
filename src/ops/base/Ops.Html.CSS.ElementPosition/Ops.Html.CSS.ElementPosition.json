@@ -1,131 +1,133 @@
 {
-    "id": "09e57118-2abc-4b0d-aa7f-89dd33b81df5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1767867921741
+            "date": 1767867921741,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Removed unused ports for z-index, use Ops.Html.CSS.ElementZIndex",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1784298796701
+            "date": 1784298796701,
+            "message": "Removed unused ports for z-index, use Ops.Html.CSS.ElementZIndex",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1767867921741,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "JF4w9a",
+    "id": "09e57118-2abc-4b0d-aa7f-89dd33b81df5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element",
                 "group": "Element",
-                "objType": "element"
+                "name": "Element",
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
-                "name": "Translate Active",
                 "group": "Translation",
-                "subType": "boolean"
+                "name": "Translate Active",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos Top Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Pos Left Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Pos Right Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Pos Bottom Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Pos Top",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos Left",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos Right",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos Bottom",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Set Origin",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Origin X index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Center",
                     "Right"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Origin Y index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Top",
                     "Center",
                     "Bottom"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Passthrough",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
-    },
-    "docs": {
-        "ports": []
     },
     "license": "MIT",
     "summary": "Set position left/right/top/bottom of a HTML element",
@@ -139,7 +141,5 @@
         "css",
         "place",
         "offset"
-    ],
-    "exampleProjectId": "JF4w9a",
-    "isReleased": true
+    ]
 }

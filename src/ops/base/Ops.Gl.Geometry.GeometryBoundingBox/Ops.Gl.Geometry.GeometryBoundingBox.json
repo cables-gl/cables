@@ -1,99 +1,109 @@
 {
-    "id": "7c13487b-87b2-40c9-b363-c5f699968579",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1594028866736,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added output for axis sizes",
-            "type": "feature",
             "author": "pandur",
-            "date": 1772551308315
+            "date": 1772551308315,
+            "message": "Added output for axis sizes",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1594028902109,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DAhGve",
+    "id": "7c13487b-87b2-40c9-b363-c5f699968579",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Boundings"
+                "name": "Boundings",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Min X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "HalfSize X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "HalfSize Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "HalfSize Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "MaxMin Points"
+                "name": "MaxMin Points",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Calculate a bounding box from a geometry",
     "tags": [
         "bounds",
@@ -105,15 +115,5 @@
         "volume",
         "measure"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "DAhGve",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

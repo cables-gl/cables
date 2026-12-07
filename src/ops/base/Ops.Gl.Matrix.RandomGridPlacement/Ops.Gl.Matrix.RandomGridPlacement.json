@@ -1,61 +1,76 @@
 {
     "authorName": "pandur",
-    "id": "3353effa-851f-4c0f-bace-ba5e2e82ae49",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517222182124,
+    "docs": {
+        "ports": [
+            {
+                "name": "Possibility",
+                "text": "Propability to go into a deeper level"
+            }
+        ]
+    },
+    "exampleProjectId": "FsZFVB",
+    "id": "3353effa-851f-4c0f-bace-ba5e2e82ae49",
+    "isReleased": true,
+    "issues": "this is slow, you should try the new version:  Ops.Gl.Matrix.RandomGridPlacementArrays",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exe"
+                "name": "Exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "max Depth",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Possibility",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "depth",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "place random objects on a grid",
     "tags": [
         "scatter",
@@ -66,20 +81,5 @@
         "instances",
         "tiles"
     ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Possibility",
-                "text": "Propability to go into a deeper level"
-            }
-        ]
-    },
-    "issues": "this is slow, you should try the new version:  Ops.Gl.Matrix.RandomGridPlacementArrays",
-    "youtubeids": [],
-    "exampleProjectId": "FsZFVB",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

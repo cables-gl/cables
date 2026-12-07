@@ -1,33 +1,15 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "0d67fdf1-8e60-465e-9897-6aae6676e4c9",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1715764790899,
+            "message": "op was deprecated - use Ops.Array.ArraySwizzle",
+            "type": "deprecation"
+        }
+    ],
     "created": 1513607081124,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array1x"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array3x"
-            },
-            {
-                "type": 0,
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "convert array1 to array3",
     "docs": {
         "ports": [
             {
@@ -48,17 +30,35 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "MFBXQx",
-    "changelog": [
-        {
-            "message": "op was deprecated - use Ops.Array.ArraySwizzle",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1715764790899
-        }
-    ],
+    "id": "0d67fdf1-8e60-465e-9897-6aae6676e4c9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array1x",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array3x",
+                "type": 3
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "convert array1 to array3",
+    "youtubeids": []
 }

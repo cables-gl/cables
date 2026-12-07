@@ -1,79 +1,86 @@
 {
     "authorName": "pandur",
-    "id": "081c4328-984d-4acd-8758-5d1379cc3a30",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1729253304467,
+            "message": "Fixed cache problems",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1773060962960,
+            "message": "Added input port to set background image or mask image",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1784300525871,
+            "message": "Made it possible to change position without setting a background image (i.e. when added in css/elsewhere)",
+            "type": "improvement"
+        }
+    ],
     "created": 1581502794546,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J3aC0H",
+    "id": "081c4328-984d-4acd-8758-5d1379cc3a30",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "image file"
+                "name": "image file",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "background",
                     "mask"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Size index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeat index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Never Unset",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Fixed cache problems",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1729253304467
-        },
-        {
-            "message": "Added input port to set background image or mask image",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773060962960
-        },
-        {
-            "message": "Made it possible to change position without setting a background image (i.e. when added in css/elsewhere)",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1784300525871
-        }
-    ],
+    "license": "MIT",
     "summary": "Load a background image and use css styling",
     "tags": [
         "background",
@@ -84,12 +91,5 @@
         "wallpaper",
         "picture"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "J3aC0H",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

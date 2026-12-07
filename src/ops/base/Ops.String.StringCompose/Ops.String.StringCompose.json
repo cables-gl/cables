@@ -1,4 +1,57 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "created": 1504873220576,
+    "exampleProjectId": "U4M4J5",
+    "id": "046f9917-939c-4007-8116-6ab1a1f1d9d0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Format",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String A",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String B",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String C",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String D",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String E",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "String F",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Combine multiple Values to a new String",
     "tags": [
         "format",
@@ -11,58 +64,5 @@
         "printf",
         "interpolate"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Format",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String A",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String B",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String C",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String D",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String E",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "String F",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "updated": 1541806985445,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "046f9917-939c-4007-8116-6ab1a1f1d9d0",
-    "created": 1504873220576,
-    "exampleProjectId": "U4M4J5",
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1541806985445
 }

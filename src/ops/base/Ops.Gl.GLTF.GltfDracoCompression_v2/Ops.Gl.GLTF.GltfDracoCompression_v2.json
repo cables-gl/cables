@@ -1,29 +1,43 @@
 {
-    "id": "565327f1-a5eb-4f3d-8484-759d85e56424",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1629877533436,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Upgraded library to draco v1.5.7",
-            "type": "improvement",
             "author": "pandur",
             "date": 1776152567014,
+            "message": "Upgraded library to draco v1.5.7",
+            "type": "improvement",
             "url": "https://github.com/google/draco"
         },
         {
-            "message": "draco GLTF files now include all texture coordinate/UV channels, not only the first anymore",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1776152603954
+            "date": 1776152603954,
+            "message": "draco GLTF files now include all texture coordinate/UV channels, not only the first anymore",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1776069740750,
+    "credits": [
+        {
+            "author": "three.js",
+            "licence": "MIT",
+            "title": "DRACO Compression Loader",
+            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/loaders/DRACOLoader.js"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WFva2K",
+    "id": "565327f1-a5eb-4f3d-8484-759d85e56424",
+    "isReleased": true,
     "layout": {},
+    "license": "MIT",
     "summary": "gltf draco compression library",
     "tags": [
         "draco",
@@ -35,19 +49,5 @@
     ],
     "youtubeids": [
         "Vo3Hs8-p7_I"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "credits": [
-        {
-            "title": "DRACO Compression Loader",
-            "author": "three.js",
-            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/loaders/DRACOLoader.js",
-            "licence": "MIT"
-        }
-    ],
-    "exampleProjectId": "WFva2K",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

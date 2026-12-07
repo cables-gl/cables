@@ -1,29 +1,35 @@
 {
-    "id": "1e3bf653-d87b-4abf-a0e8-0eb3141e5024",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1698253186855
+            "date": 1698253186855,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.P0Q3IDJ.GetCablesDefaultTheme renamed to Ops.Ui.GetCablesDefaultTheme",
-            "type": "rename",
             "author": "pandur",
-            "date": 1698336080724
+            "date": 1698336080724,
+            "message": "Ops.Patch.P0Q3IDJ.GetCablesDefaultTheme renamed to Ops.Ui.GetCablesDefaultTheme",
+            "type": "rename"
         }
     ],
+    "created": 1698253211294,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Kq8Pq1",
+    "id": "1e3bf653-d87b-4abf-a0e8-0eb3141e5024",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Theme"
+                "name": "Theme",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1698253211294,
+    "license": "MIT",
     "summary": "Get the default theme colors of the cables editor",
     "tags": [
         "colors",
@@ -32,11 +38,5 @@
         "ui theme",
         "read",
         "default colors"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Kq8Pq1",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

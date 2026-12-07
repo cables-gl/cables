@@ -1,141 +1,146 @@
 {
-    "id": "b7e1635c-b5c0-43e1-be03-2f137e6e61ea",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1692307325062,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1734352658965,
             "message": "Html.InputElement renamed to Ops.Html.Elements.InputElement",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734352658965
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1754133008775,
             "message": "Output trigger, when pressing enter or escape",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1754133008775
+            "type": "feature"
         },
         {
-            "message": "Added \"prevent default\" option",
-            "type": "feature",
             "author": "pandur",
-            "date": 1757844422108
+            "date": 1757844422108,
+            "message": "Added \"prevent default\" option",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1692307353078,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "L83aeG",
+    "id": "b7e1635c-b5c0-43e1-be03-2f137e6e61ea",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Element index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Input",
                     "Textarea"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Text",
                     "Number",
                     "Password",
                     "Date"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Default Value"
+                "name": "Default Value",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Placeholder"
+                "name": "Placeholder",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Id"
+                "name": "Id",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Class"
+                "name": "Class",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Style"
+                "name": "Style",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Autocomplete",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Length",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Enter Key Prevent Default",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Focus"
+                "name": "Focus",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Blur"
+                "name": "Blur",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Clear"
+                "name": "Clear",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Select"
+                "name": "Select",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "DOM Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Value"
+                "name": "Value",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Hover",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Enter pressed"
+                "name": "Enter pressed",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Escape pressed"
+                "name": "Escape pressed",
+                "type": 1
             }
         ]
     },
-    "exampleProjectId": "L83aeG",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "HTML input/textarea element to allow the user to enter text ",
     "tags": [
         "textarea",
@@ -145,10 +150,5 @@
         "user input",
         "type",
         "keyboard"
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

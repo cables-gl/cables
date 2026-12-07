@@ -1,105 +1,115 @@
 {
-    "id": "5ff7c643-cbea-44cc-9f34-fb18a44bcfff",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1591710348251,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Fixed aspect ratio dependency",
             "author": "dojoe",
             "date": 1689275381519,
+            "message": "Fixed aspect ratio dependency",
             "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1591710354477,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "tnUJta",
+    "id": "5ff7c643-cbea-44cc-9f34-fb18a44bcfff",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width Perspective",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Mapping index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Mapping",
-                "group": "Texture"
-            },
-            {
-                "type": 0,
-                "name": "Colorize Texture",
                 "group": "Texture",
-                "subType": "boolean"
+                "name": "Mapping",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Texture",
+                "name": "Colorize Texture",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "a",
                 "group": "Color",
-                "subType": "number"
+                "name": "a",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Shader"
+                "name": "Shader",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Material for rendering spline meshes",
     "tags": [
         "curve",
@@ -111,15 +121,5 @@
         "color",
         "line material"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "tnUJta",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,102 +1,112 @@
 {
-    "id": "a448ac68-4edc-4129-aa41-607ed58e5820",
     "authorName": "pandur",
-    "created": 1604930023022,
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.Textures.WebcamTexture",
             "author": "pandur",
-            "date": 1604930023022
+            "date": 1604930023022,
+            "message": "cloned op from Ops.Gl.Textures.WebcamTexture"
         },
         {
-            "message": "Ops.User.pandur.Webcam renamed to Ops.Gl.Textures.WebcamTexture_v2",
             "author": "pandur",
-            "date": 1604932359089
+            "date": 1604932359089,
+            "message": "Ops.User.pandur.Webcam renamed to Ops.Gl.Textures.WebcamTexture_v2"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1604930023022,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "iwaEwm",
+    "id": "a448ac68-4edc-4129-aa41-607ed58e5820",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Facing index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "flip",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "fps",
-                "group": "Texture",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Genrate Texture",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Show HTML Element",
                 "group": "Video Element",
-                "subType": "boolean"
+                "name": "Show HTML Element",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Video Element",
                 "name": "CSS",
-                "group": "Video Element"
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Available",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "use your webcam camera as a texture",
     "tags": [
         "camera",
@@ -108,15 +118,5 @@
         "face",
         "stream"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "iwaEwm",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

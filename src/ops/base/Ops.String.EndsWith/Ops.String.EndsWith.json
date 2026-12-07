@@ -1,34 +1,40 @@
 {
-    "id": "fdeed3ad-42fd-478a-9a03-a95495dbb946",
-    "created": 1750249367931,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1750249367931
+            "date": 1750249367931,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1750249367931,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "X0EBz1",
+    "id": "fdeed3ad-42fd-478a-9a03-a95495dbb946",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Search"
+                "name": "Search",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Ends with",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "does a string starts with another string?",
     "tags": [
         "suffix",
@@ -37,11 +43,5 @@
         "check",
         "tail",
         "extension"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "X0EBz1",
-    "isReleased": true
+    ]
 }

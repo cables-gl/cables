@@ -1,17 +1,18 @@
 {
     "authorName": "pandur",
-    "id": "7187c2f2-67a9-479e-92c4-0e415443f504",
-    "created": 1625058870561,
-    "summary": "read patch config when embedding on another page",
-    "tags": [
-        "embed",
-        "config",
-        "patch settings",
-        "metadata",
-        "read",
-        "parameters",
-        "configuration"
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1625058870561,
+            "message": "cloned op from Ops.Cables.PatchInfo"
+        },
+        {
+            "author": "stephan",
+            "date": 1643887309716,
+            "message": "add last saved and last export timestamp output"
+        }
     ],
+    "created": 1625058870561,
     "docs": {
         "ports": [
             {
@@ -32,52 +33,51 @@
             }
         ]
     },
+    "exampleProjectId": "3hkdqX",
+    "id": "7187c2f2-67a9-479e-92c4-0e415443f504",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Config"
+                "name": "Config",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Patch Id"
+                "name": "Patch Id",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Namespace"
+                "name": "Namespace",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Last Saved",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Last Exported",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Cables.PatchInfo",
-            "author": "stephan",
-            "date": 1625058870561
-        },
-        {
-            "message": "add last saved and last export timestamp output",
-            "author": "stephan",
-            "date": 1643887309716
-        }
+    "license": "MIT",
+    "summary": "read patch config when embedding on another page",
+    "tags": [
+        "embed",
+        "config",
+        "patch settings",
+        "metadata",
+        "read",
+        "parameters",
+        "configuration"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "3hkdqX",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

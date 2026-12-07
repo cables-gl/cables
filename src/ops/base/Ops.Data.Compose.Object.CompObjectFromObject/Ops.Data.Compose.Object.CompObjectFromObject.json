@@ -1,34 +1,39 @@
 {
-    "id": "19285432-bb48-4abe-9664-bfe7e40e175f",
-    "created": 1719410702480,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1719410702514
+            "date": 1719410702514,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1719410702480,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9ORqOg",
+    "id": "19285432-bb48-4abe-9664-bfe7e40e175f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set key/values to the current ObjectCompose from an existing object",
     "tags": [
         "merge",
@@ -38,10 +43,5 @@
         "json",
         "compose",
         "extend"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "9ORqOg",
-    "isReleased": true
+    ]
 }

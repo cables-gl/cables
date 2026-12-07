@@ -1,30 +1,39 @@
 {
     "authorName": "pandur",
-    "id": "d0f3dbca-7457-44b5-987a-9d49e5310d98",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1535554487307,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5gL9On",
+    "id": "d0f3dbca-7457-44b5-987a-9d49e5310d98",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Center Model Matrix"
+                "name": "Center Model Matrix",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Amount",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "translate away from a point in space ",
     "tags": [
         "move away",
@@ -33,14 +42,5 @@
         "radial",
         "direction",
         "distance from point"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "5gL9On",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

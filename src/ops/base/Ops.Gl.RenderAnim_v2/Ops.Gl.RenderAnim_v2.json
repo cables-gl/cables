@@ -1,177 +1,51 @@
 {
-    "id": "c05e54a3-3ed5-4941-a412-01134f53f0ac",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
             "date": 1573902407264,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added stop button",
-            "type": "improvement",
             "author": "pandur",
             "date": 1796047729858,
+            "message": "Added stop button",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8976"
         },
         {
-            "message": "check the custom canvas size every frame, so no fallback can reset it while recording",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1796048804736,
+            "message": "check the custom canvas size every frame, so no fallback can reset it while recording",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8975"
         }
     ],
-    "authorName": "pandur",
-    "created": 1573902410722,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "File Type index",
-                "group": "File",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "ZIP multiple files",
-                "group": "File",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Download Files",
-                "group": "File",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Filename",
-                "group": "File"
-            },
-            {
-                "type": 0,
-                "name": "Quality",
-                "group": "File",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Duration Type index",
-                "values": [
-                    "Seconds",
-                    "Frames"
-                ],
-                "group": "Timing",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Duration",
-                "group": "Timing",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "FPS",
-                "group": "Timing",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Transparency",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Use Canvas Size",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "texture width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture height",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Start"
-            },
-            {
-                "type": 1,
-                "name": "Stop"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frame",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Status"
-            },
-            {
-                "type": 0,
-                "name": "Started",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Data URL"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "record, render an animation and save as webm video file or png image sequence",
-    "tags": [
-        "record",
-        "export",
-        "video",
-        "webm",
-        "png sequence",
-        "frames",
-        "render",
-        "capture"
-    ],
-    "docs": {
-        "ports": [
-            {
-                "name": "FPS",
-                "text": "Frames per second for render."
-            }
-        ]
-    },
-    "license": "MIT",
-    "exampleProjectId": "bQhm8i",
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": true,
+    "created": 1573902410722,
+    "credits": [
+        {
+            "author": "Kevin Kwok",
+            "date": 1790180878495,
+            "licence": "MIT",
+            "title": "Whammy",
+            "url": "https://github.com/antimatter15/whammy",
+            "username": "stephan",
+            "version": "20151210"
+        },
+        {
+            "author": "jszip",
+            "date": 1790181122478,
+            "licence": "MIT",
+            "title": "js zip archive library",
+            "url": "https://stuk.github.io/jszip/",
+            "username": "stephan",
+            "version": "v3.5.0"
+        }
+    ],
     "dependencies": [
         {
             "src": "./whammy.js",
@@ -182,24 +56,150 @@
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "Whammy",
-            "author": "Kevin Kwok",
-            "url": "https://github.com/antimatter15/whammy",
-            "licence": "MIT",
-            "version": "20151210",
-            "username": "stephan",
-            "date": 1790180878495
-        },
-        {
-            "title": "js zip archive library",
-            "author": "jszip",
-            "url": "https://stuk.github.io/jszip/",
-            "licence": "MIT",
-            "version": "v3.5.0",
-            "username": "stephan",
-            "date": 1790181122478
-        }
+    "docs": {
+        "ports": [
+            {
+                "name": "FPS",
+                "text": "Frames per second for render."
+            }
+        ]
+    },
+    "exampleProjectId": "bQhm8i",
+    "id": "c05e54a3-3ed5-4941-a412-01134f53f0ac",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "File",
+                "name": "File Type index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "File",
+                "name": "ZIP multiple files",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "File",
+                "name": "Download Files",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "File",
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "group": "File",
+                "name": "Quality",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Duration Type index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Seconds",
+                    "Frames"
+                ]
+            },
+            {
+                "group": "Timing",
+                "name": "Duration",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "FPS",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Transparency",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Use Canvas Size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Start",
+                "type": 1
+            },
+            {
+                "name": "Stop",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frame",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Status",
+                "type": 5
+            },
+            {
+                "name": "Started",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Data URL",
+                "type": 5
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "record, render an animation and save as webm video file or png image sequence",
+    "tags": [
+        "record",
+        "export",
+        "video",
+        "webm",
+        "png sequence",
+        "frames",
+        "render",
+        "capture"
     ]
 }

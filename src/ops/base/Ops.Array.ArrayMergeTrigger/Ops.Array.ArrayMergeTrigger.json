@@ -1,15 +1,92 @@
 {
-    "id": "f45fdd5e-b20a-4553-a83b-57eed8a98c80",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1618323401309,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1618323456249,
+    "docs": {
+        "ports": []
+    },
+    "id": "f45fdd5e-b20a-4553-a83b-57eed8a98c80",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Merge",
+                "type": 1
+            },
+            {
+                "name": "Array 0",
+                "type": 3
+            },
+            {
+                "name": "Array 1",
+                "type": 3
+            },
+            {
+                "name": "Array 2",
+                "type": 3
+            },
+            {
+                "name": "Array 3",
+                "type": 3
+            },
+            {
+                "name": "Array 4",
+                "type": 3
+            },
+            {
+                "name": "Array 5",
+                "type": 3
+            },
+            {
+                "name": "Array 6",
+                "type": 3
+            },
+            {
+                "name": "Array 7",
+                "type": 3
+            },
+            {
+                "name": "Array 8",
+                "type": 3
+            },
+            {
+                "name": "Array 9",
+                "type": 3
+            },
+            {
+                "name": "Array 10",
+                "type": 3
+            },
+            {
+                "name": "Array 11",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Merge / concatenate arrays by trigger",
     "tags": [
         "concat",
@@ -19,82 +96,5 @@
         "concatenate",
         "on trigger"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Merge"
-            },
-            {
-                "type": 3,
-                "name": "Array 0"
-            },
-            {
-                "type": 3,
-                "name": "Array 1"
-            },
-            {
-                "type": 3,
-                "name": "Array 2"
-            },
-            {
-                "type": 3,
-                "name": "Array 3"
-            },
-            {
-                "type": 3,
-                "name": "Array 4"
-            },
-            {
-                "type": 3,
-                "name": "Array 5"
-            },
-            {
-                "type": 3,
-                "name": "Array 6"
-            },
-            {
-                "type": 3,
-                "name": "Array 7"
-            },
-            {
-                "type": 3,
-                "name": "Array 8"
-            },
-            {
-                "type": 3,
-                "name": "Array 9"
-            },
-            {
-                "type": 3,
-                "name": "Array 10"
-            },
-            {
-                "type": 3,
-                "name": "Array 11"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 3,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

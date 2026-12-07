@@ -1,46 +1,53 @@
 {
-    "id": "888b76dd-40ee-4d79-9a1b-410612b4eb06",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1675766579171,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1675766658011,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MFv6cy",
+    "id": "888b76dd-40ee-4d79-9a1b-410612b4eb06",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Array Stride index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "1",
                     "2",
                     "3",
                     "4"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Result Stride index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "1",
                     "2",
                     "3",
                     "4"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Content Result",
                 "name": "X index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
@@ -50,13 +57,13 @@
                     "1",
                     "0,1,2..",
                     "0-1"
-                ],
-                "group": "Content Result",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Content Result",
                 "name": "Y index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
@@ -66,13 +73,13 @@
                     "1",
                     "0,1,2..",
                     "0-1"
-                ],
-                "group": "Content Result",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Content Result",
                 "name": "Z index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
@@ -82,13 +89,13 @@
                     "1",
                     "0,1,2..",
                     "0-1"
-                ],
-                "group": "Content Result",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Content Result",
                 "name": "W index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
@@ -98,18 +105,17 @@
                     "1",
                     "0,1,2..",
                     "0-1"
-                ],
-                "group": "Content Result",
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Manage/re-order components of an array (stride)",
     "tags": [
         "reorder",
@@ -119,11 +125,5 @@
         "components",
         "swap",
         "xyz"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "MFv6cy",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,201 +1,24 @@
 {
     "authorName": "simod",
-    "id": "76418c17-abd5-401b-82e2-688db6f966ee",
-    "created": 1587556120293,
-    "coreLibs": [
-        "cgl"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Cast Light",
-                "group": "Light Attributes",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Intensity",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Point At X",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Point At Y",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Point At Z",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular R",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular G",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular B",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Cone Angle",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Inner Cone Angle",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Spot Exponent",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Cast Shadow",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Rendering Active",
-                "group": "Shadow Map Settings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Shadow Strength",
-                "group": "Shadow Map Settings",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 2,
-                "name": "Shadow Map",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "World Position X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "World Position Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "World Position Z",
-                "subType": "number"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "New Op",
             "author": "cables",
             "date": 1587654173156,
+            "message": "New Op",
             "type": "new op"
         },
         {
-            "message": "Show second translate gizmo for better control",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1774991833030
+            "date": 1774991833030,
+            "message": "Show second translate gizmo for better control",
+            "type": "improvement"
         }
     ],
-    "summary": "spot light  that emits a cone of light",
-    "tags": [
-        "flashlight",
-        "cone",
-        "beam",
-        "stage light",
-        "torch",
-        "lighting",
-        "projector",
-        "spotlight"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1587556120293,
     "docs": {
         "ports": [
             {
@@ -337,7 +160,184 @@
         ]
     },
     "exampleProjectId": "D5evXU",
-    "caniusequery": "",
+    "id": "76418c17-abd5-401b-82e2-688db6f966ee",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Cast Light",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Cone Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Inner Cone Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Spot Exponent",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cast Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Rendering Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Shadow Strength",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Shadow Map",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "World Position X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "World Position Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "World Position Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "spot light  that emits a cone of light",
+    "tags": [
+        "flashlight",
+        "cone",
+        "beam",
+        "stage light",
+        "torch",
+        "lighting",
+        "projector",
+        "spotlight"
+    ],
+    "youtubeids": []
 }

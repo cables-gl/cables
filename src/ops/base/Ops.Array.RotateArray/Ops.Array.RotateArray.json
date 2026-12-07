@@ -1,37 +1,13 @@
 {
     "authorName": "andro",
-    "id": "e435d07b-8545-4469-befb-868510adcb76",
-    "created": 1549535288470,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array in"
-            },
-            {
-                "type": 0,
-                "name": "Rotate amount",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "ArrayOut"
-            }
-        ]
-    },
-    "summary": "Shift array contents based upon rotate amount",
-    "tags": [
-        "shift",
-        "offset",
-        "cycle",
-        "wrap",
-        "scroll",
-        "rotate items"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567671309381,
+            "message": "Ops.Array.ArrayRotate renamed to Ops.Array.RotateArray"
+        }
     ],
-    "youtubeid": "",
-    "issues": "",
+    "created": 1549535288470,
     "docs": {
         "ports": [
             {
@@ -48,14 +24,38 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayRotate renamed to Ops.Array.RotateArray",
-            "author": "pandur",
-            "date": 1567671309381
-        }
-    ],
     "exampleProjectId": "r7Av7z",
+    "id": "e435d07b-8545-4469-befb-868510adcb76",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array in",
+                "type": 3
+            },
+            {
+                "name": "Rotate amount",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "ArrayOut",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Shift array contents based upon rotate amount",
+    "tags": [
+        "shift",
+        "offset",
+        "cycle",
+        "wrap",
+        "scroll",
+        "rotate items"
+    ],
+    "youtubeid": ""
 }

@@ -1,169 +1,179 @@
 {
-    "id": "4ea2d7b0-ca74-45db-962b-4d1965ac20c0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1591630315193,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1671034575804,
             "message": "now also uses cubemaps alpha channel",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034575804
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1709801021905,
             "message": "Show pixel grid when zoomed in ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1709801021905
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1741340486744,
             "message": "Also show pixelcolor when show info is not active / fix crosshair",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1741340486744
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1762204735610,
             "message": "Render the transparent checkerboard unattached to the op",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1762204735610
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771422697689,
             "message": "Option to visualize RGBE encoded images",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1771422697689
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1771517832762,
             "message": "Option to debug by only visualizing one RGB channel",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1771517832762
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1772469794185,
             "message": "Add option to show a specific mip level",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1772469794185
+            "type": "feature"
         },
         {
-            "message": "By default show checkerboard background pattern / Add Alpha channel view",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1795519883513
+            "date": 1795519883513,
+            "message": "By default show checkerboard background pattern / Add Alpha channel view",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl_pixelreader",
+        "cgl"
+    ],
     "created": 1591630325323,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HOVjnR",
+    "id": "4ea2d7b0-ca74-45db-962b-4d1965ac20c0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Texture In",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Show Info",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Visualize outside 0-1 index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "Anim",
                     "Modulo"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Alpha index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "A",
                     "1",
                     "1-A"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Background index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Dark",
                     "Bright",
                     "Black"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Convert RGBE",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channels index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "RGB",
                     "R",
                     "G",
                     "B",
                     "A"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Automatic",
                     "Default",
                     "Depth",
                     "Cubemap"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Show Values",
                 "name": "Show Color",
-                "group": "Show Values",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Show Values",
                 "name": "X",
-                "group": "Show Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Show Values",
                 "name": "Y",
-                "group": "Show Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mip Level",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture Out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Info"
+                "name": "Info",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Displays texture at input port",
     "tags": [
         "image",
@@ -177,15 +187,5 @@
     ],
     "youtubeids": [
         "-1vMiU6BcDg"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "HOVjnR",
-    "coreLibs": [
-        "cgl_pixelreader",
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

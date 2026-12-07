@@ -1,134 +1,7 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "9f7d2411-ed87-45be-95a7-e6759d51582d",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "c note on"
-            },
-            {
-                "type": 1,
-                "name": "c note off"
-            },
-            {
-                "type": 1,
-                "name": "cis note on"
-            },
-            {
-                "type": 1,
-                "name": "cis note off"
-            },
-            {
-                "type": 1,
-                "name": "d note on"
-            },
-            {
-                "type": 1,
-                "name": "d note off"
-            },
-            {
-                "type": 1,
-                "name": "dis note on"
-            },
-            {
-                "type": 1,
-                "name": "dis note off"
-            },
-            {
-                "type": 1,
-                "name": "e note on"
-            },
-            {
-                "type": 1,
-                "name": "e note off"
-            },
-            {
-                "type": 1,
-                "name": "f note on"
-            },
-            {
-                "type": 1,
-                "name": "f note off"
-            },
-            {
-                "type": 1,
-                "name": "fis note on"
-            },
-            {
-                "type": 1,
-                "name": "fis note off"
-            },
-            {
-                "type": 1,
-                "name": "g note on"
-            },
-            {
-                "type": 1,
-                "name": "g note off"
-            },
-            {
-                "type": 1,
-                "name": "gis note ons"
-            },
-            {
-                "type": 1,
-                "name": "gis note off"
-            },
-            {
-                "type": 1,
-                "name": "a note on"
-            },
-            {
-                "type": 1,
-                "name": "a note off"
-            },
-            {
-                "type": 1,
-                "name": "ais note on"
-            },
-            {
-                "type": 1,
-                "name": "ais note off"
-            },
-            {
-                "type": 1,
-                "name": "b note on"
-            },
-            {
-                "type": 1,
-                "name": "b note off"
-            },
-            {
-                "type": 0,
-                "name": "octave",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "frequency",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "is pressed",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generates notes based on key presses",
-    "tags": [
-        "keyboard",
-        "notes",
-        "synth",
-        "play music",
-        "instrument",
-        "qwerty",
-        "musical typing"
-    ],
+    "created": 1666259306772,
     "docs": {
         "ports": [
             {
@@ -145,7 +18,134 @@
             }
         ]
     },
-    "created": 1666259306772,
+    "id": "9f7d2411-ed87-45be-95a7-e6759d51582d",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "c note on",
+                "type": 1
+            },
+            {
+                "name": "c note off",
+                "type": 1
+            },
+            {
+                "name": "cis note on",
+                "type": 1
+            },
+            {
+                "name": "cis note off",
+                "type": 1
+            },
+            {
+                "name": "d note on",
+                "type": 1
+            },
+            {
+                "name": "d note off",
+                "type": 1
+            },
+            {
+                "name": "dis note on",
+                "type": 1
+            },
+            {
+                "name": "dis note off",
+                "type": 1
+            },
+            {
+                "name": "e note on",
+                "type": 1
+            },
+            {
+                "name": "e note off",
+                "type": 1
+            },
+            {
+                "name": "f note on",
+                "type": 1
+            },
+            {
+                "name": "f note off",
+                "type": 1
+            },
+            {
+                "name": "fis note on",
+                "type": 1
+            },
+            {
+                "name": "fis note off",
+                "type": 1
+            },
+            {
+                "name": "g note on",
+                "type": 1
+            },
+            {
+                "name": "g note off",
+                "type": 1
+            },
+            {
+                "name": "gis note ons",
+                "type": 1
+            },
+            {
+                "name": "gis note off",
+                "type": 1
+            },
+            {
+                "name": "a note on",
+                "type": 1
+            },
+            {
+                "name": "a note off",
+                "type": 1
+            },
+            {
+                "name": "ais note on",
+                "type": 1
+            },
+            {
+                "name": "ais note off",
+                "type": 1
+            },
+            {
+                "name": "b note on",
+                "type": 1
+            },
+            {
+                "name": "b note off",
+                "type": 1
+            },
+            {
+                "name": "octave",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "is pressed",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generates notes based on key presses",
+    "tags": [
+        "keyboard",
+        "notes",
+        "synth",
+        "play music",
+        "instrument",
+        "qwerty",
+        "musical typing"
+    ]
 }

@@ -1,34 +1,34 @@
 {
-    "id": "8f55275a-92e9-4534-8608-d68f731010fd",
-    "created": 1740754325764,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1740754325789
+            "date": 1740754325789,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.Degree2Vector",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740754390864
+            "date": 1740754390864,
+            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.Degree2Vector",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1740754325764,
+    "id": "8f55275a-92e9-4534-8608-d68f731010fd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "9avwj5ssn",
+                "type": 1,
                 "uititle": "Trigger_43"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

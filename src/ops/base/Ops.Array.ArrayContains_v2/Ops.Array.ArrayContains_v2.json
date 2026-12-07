@@ -1,41 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "SearchValue",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Check if an array contains a number (find,search,indexOf)",
-    "tags": [
-        "find",
-        "search",
-        "indexof",
-        "includes",
-        "has",
-        "exists",
-        "test"
-    ],
     "authorName": "simod",
-    "id": "b982d7e3-c9cf-41dd-aead-66daad785fa8",
+    "changelog": [
+        {
+            "author": "simod",
+            "date": 1619617451517,
+            "message": "cloned op from Ops.Array.ArrayContains",
+            "type": "new"
+        }
+    ],
     "created": 1619617451517,
     "docs": {
         "ports": [
@@ -57,15 +29,43 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Array.ArrayContains",
-            "author": "simod",
-            "date": 1619617451517,
-            "type": "new"
-        }
-    ],
     "exampleProjectId": "8pZ8GA",
+    "id": "b982d7e3-c9cf-41dd-aead-66daad785fa8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "SearchValue",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Check if an array contains a number (find,search,indexOf)",
+    "tags": [
+        "find",
+        "search",
+        "indexof",
+        "includes",
+        "has",
+        "exists",
+        "test"
+    ]
 }

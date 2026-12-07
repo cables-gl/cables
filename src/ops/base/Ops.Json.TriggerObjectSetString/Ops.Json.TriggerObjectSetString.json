@@ -1,45 +1,50 @@
 {
-    "id": "35c75443-8587-4bae-9f87-34b2bcd96441",
-    "created": 1711464434636,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1711464202673
+            "date": 1711464202673,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1711464434636,
+    "docs": {
+        "ports": []
+    },
+    "id": "35c75443-8587-4bae-9f87-34b2bcd96441",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "set a string value of an object using trigger",
     "tags": [
         "write",
@@ -49,10 +54,5 @@
         "on trigger",
         "json",
         "text"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

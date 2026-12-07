@@ -1,63 +1,106 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1605613484347,
+            "message": "cloned op from Ops.Gl.TextureEffects.ImageCompose",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1728137834440,
+            "message": "Added clear checkbox parameter, uncheck for feedbacking",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1791957195256,
+            "message": "Fix webGL \"Feedback Loop\" warning that happened in some cases",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl_copytexture",
+        "cgl"
+    ],
+    "created": 1687517505866,
+    "credits": [
+        {
+            "author": "Romain Dura",
+            "licence": "Public Domain",
+            "title": "Photoshop math GLSL shaders",
+            "url": "https://mouaif.wordpress.com/2009/01/05/photoshop-math-with-glsl-shaders/"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dNv2r1",
+    "id": "17212e2b-d692-464c-8f8d-2d511dd3410a",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Base Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "UV Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Size index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Auto",
                     "Canvas",
                     "Manual"
-                ],
-                "group": "Texture Size",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Width",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Height",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Parameters",
                 "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "nearest",
                     "linear",
                     "mipmap"
-                ],
-                "group": "Texture Parameters",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Texture Parameters",
                 "name": "Wrap index",
-                "group": "Texture Parameters",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Parameters",
                 "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "0",
                     "1",
@@ -65,74 +108,73 @@
                     "4",
                     "8",
                     "16"
-                ],
-                "group": "Texture Parameters",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Texture Parameters",
                 "name": "Pixel Format index",
-                "group": "Texture Parameters",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "Clear",
-                "group": "Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "R",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "G",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "B",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "A",
                 "group": "Color",
-                "subType": "number"
+                "name": "A",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture_out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Combines images and effects in layers.",
     "tags": [
         "composition",
@@ -145,49 +187,7 @@
         "2d",
         "start"
     ],
-    "credits": [
-        {
-            "title": "Photoshop math GLSL shaders",
-            "author": "Romain Dura",
-            "url": "https://mouaif.wordpress.com/2009/01/05/photoshop-math-with-glsl-shaders/",
-            "licence": "Public Domain"
-        }
-    ],
-    "authorName": "pandur",
-    "id": "17212e2b-d692-464c-8f8d-2d511dd3410a",
-    "created": 1687517505866,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.ImageCompose",
-            "author": "pandur",
-            "date": 1605613484347,
-            "type": "new"
-        },
-        {
-            "message": "Added clear checkbox parameter, uncheck for feedbacking",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1728137834440
-        },
-        {
-            "message": "Fix webGL \"Feedback Loop\" warning that happened in some cases",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1791957195256
-        }
-    ],
-    "issues": "",
     "youtubeids": [
         "ZZKdaQw1bMo"
-    ],
-    "coreLibs": [
-        "cgl_copytexture",
-        "cgl"
-    ],
-    "exampleProjectId": "dNv2r1",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

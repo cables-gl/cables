@@ -1,32 +1,37 @@
 {
-    "id": "20f83b41-4b28-4252-89b8-a98c7c72e618",
-    "created": 1712233339860,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1712233339862
+            "date": 1712233339862,
+            "message": "op created",
+            "type": "new op"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1712233339860,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "15LaTs",
+    "id": "20f83b41-4b28-4252-89b8-a98c7c72e618",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "7zxlhqqf8",
+                "objType": "texture",
+                "type": 2,
                 "uititle": "Texture",
                 "values": [
                     ""
-                ],
-                "objType": "texture"
+                ]
             },
             {
-                "type": 5,
                 "name": "c6sm5ztz4",
+                "type": 5,
                 "uititle": "Format",
                 "values": [
                     "PNG",
@@ -35,25 +40,25 @@
                 ]
             },
             {
-                "type": 0,
                 "name": "6ozewyh0e",
+                "subType": "number",
+                "type": 0,
                 "uititle": "Quality",
                 "values": [
                     ""
-                ],
-                "subType": "number"
+                ]
             },
             {
-                "type": 5,
                 "name": "ainvr3s9o",
+                "type": 5,
                 "uititle": "Filename",
                 "values": [
                     ""
                 ]
             },
             {
-                "type": 1,
                 "name": "uxwx45pbg",
+                "type": 1,
                 "uititle": "Download",
                 "values": [
                     ""
@@ -62,12 +67,13 @@
         ],
         "portsOut": [
             {
-                "type": 1,
                 "name": "jcrmz8mnz",
+                "type": 1,
                 "uititle": "Next"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Download a texture as an image file",
     "tags": [
         "save image",
@@ -76,11 +82,5 @@
         "jpeg",
         "file",
         "save texture"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "15LaTs",
-    "isReleased": true
+    ]
 }

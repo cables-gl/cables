@@ -1,114 +1,152 @@
 {
     "authorName": "pandur",
-    "id": "89b3bf34-a9a8-4dcf-a304-9dee597fcf48",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650605963073,
+            "message": "cloned op from Ops.Gl.TextureEffects.Plasma"
+        },
+        {
+            "author": "pandur",
+            "date": 1650606002349,
+            "message": "Ops.User.pandur.PlasmaV2 renamed to Ops.Dev.PlasmaV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1652093240609,
+            "message": "Ops.Dev.PlasmaV2 renamed to Ops.TextureEffects.Plasma_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1652093329365,
+            "message": "Ops.TextureEffects.Plasma_v2 renamed to Ops.Gl.TextureEffects.Plasma_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701856225557,
+            "message": "Ops.Gl.TextureEffects.Plasma_v2 renamed to Ops.Gl.ImageCompose.Plasma_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650605963072,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dD6aW6",
+    "id": "89b3bf34-a9a8-4dcf-a304-9dee597fcf48",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Aspect",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mul",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Greyscale",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Offset Map",
                 "name": "Offset",
-                "group": "Offset Map",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Offset Map",
                 "name": "Offset Multiply",
-                "group": "Offset Map",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Offset Map",
                 "name": "Offset X index",
-                "group": "Offset Map",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Offset Map",
                 "name": "Offset Y index",
-                "group": "Offset Map",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Offset Map",
                 "name": "Offset Time index",
-                "group": "Offset Map",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Renders a plasma effect",
     "tags": [
         "retro",
@@ -118,43 +156,5 @@
         "procedural",
         "colorful"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dD6aW6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Plasma",
-            "author": "pandur",
-            "date": 1650605963073
-        },
-        {
-            "message": "Ops.User.pandur.PlasmaV2 renamed to Ops.Dev.PlasmaV2",
-            "author": "pandur",
-            "date": 1650606002349
-        },
-        {
-            "message": "Ops.Dev.PlasmaV2 renamed to Ops.TextureEffects.Plasma_v2",
-            "author": "pandur",
-            "date": 1652093240609
-        },
-        {
-            "message": "Ops.TextureEffects.Plasma_v2 renamed to Ops.Gl.TextureEffects.Plasma_v2",
-            "author": "pandur",
-            "date": 1652093329365
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Plasma_v2 renamed to Ops.Gl.ImageCompose.Plasma_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856225557
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

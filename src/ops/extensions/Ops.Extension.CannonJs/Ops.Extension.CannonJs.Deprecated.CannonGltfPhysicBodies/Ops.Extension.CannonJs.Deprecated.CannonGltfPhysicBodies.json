@@ -1,92 +1,92 @@
 {
-    "id": "427dc7c6-329f-4601-a99a-291b5e0ec4ea",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1592485604467
+            "date": 1592485604467,
+            "message": "created op"
         },
         {
-            "message": " added lib: cannon.js",
             "author": "pandur",
-            "date": 1592487378238
+            "date": 1592487378238,
+            "message": " added lib: cannon.js"
         },
         {
-            "message": "Ops.User.pandur.GltfPicking renamed to Ops.User.pandur.GltfPyhsicBodies",
             "author": "pandur",
-            "date": 1592489372517
+            "date": 1592489372517,
+            "message": "Ops.User.pandur.GltfPicking renamed to Ops.User.pandur.GltfPyhsicBodies"
         },
         {
-            "message": "Ops.User.pandur.GltfPyhsicBodies renamed to Ops.User.pandur.GltfPhysicBodies",
             "author": "pandur",
-            "date": 1592489392822
+            "date": 1592489392822,
+            "message": "Ops.User.pandur.GltfPyhsicBodies renamed to Ops.User.pandur.GltfPhysicBodies"
         },
         {
-            "message": "Ops.User.pandur.GltfPhysicBodies renamed to Ops.Gl.GLTF.GltfPhysicBodies",
             "author": "pandur",
-            "date": 1592560424834
+            "date": 1592560424834,
+            "message": "Ops.User.pandur.GltfPhysicBodies renamed to Ops.Gl.GLTF.GltfPhysicBodies"
         },
         {
-            "message": "Ops.Gl.GLTF.GltfPhysicBodies renamed to Ops.Physics.Cannon.CannonGltfPhysicBodies",
             "author": "pandur",
-            "date": 1654584888979
+            "date": 1654584888979,
+            "message": "Ops.Gl.GLTF.GltfPhysicBodies renamed to Ops.Physics.Cannon.CannonGltfPhysicBodies"
         },
         {
-            "message": "Ops.Physics.Cannon.CannonGltfPhysicBodies renamed to Ops.Deprecated.Physics.Cannon.CannonGltfPhysicBodies",
             "author": "pandur",
-            "date": 1671007858763
+            "date": 1671007858763,
+            "message": "Ops.Physics.Cannon.CannonGltfPhysicBodies renamed to Ops.Deprecated.Physics.Cannon.CannonGltfPhysicBodies"
         },
         {
+            "author": "pandur",
+            "date": 1729511186204,
             "message": "op Ops.Extension.CannonJs.CannonGltfPhysicBodies was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1729511186204
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1592485640466,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "YndBme",
+    "id": "427dc7c6-329f-4601-a99a-291b5e0ec4ea",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Exec"
+                "name": "Exec",
+                "type": "1"
             },
             {
-                "type": "5",
-                "name": "Filter Meshes"
+                "name": "Filter Meshes",
+                "type": "5"
             },
             {
-                "type": "0",
                 "name": "Mass kg",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Size Multiply",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Meshes",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
     "libs": [
         "cannon.js"
     ],
+    "license": "MIT",
     "summary": "create physics bodies/bounding boxes for gltf nodes",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "YndBme",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

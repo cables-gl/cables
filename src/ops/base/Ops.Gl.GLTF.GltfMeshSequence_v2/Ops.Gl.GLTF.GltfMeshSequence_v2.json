@@ -1,58 +1,67 @@
 {
-    "id": "8d719702-c125-4f71-af5f-7a54b9770c01",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "new version: fix bug with name detection",
             "author": "pandur",
             "date": 1713346712323,
+            "message": "new version: fix bug with name detection",
             "type": "improvement"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1713346712323,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FiJsxn",
+    "id": "8d719702-c125-4f71-af5f-7a54b9770c01",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Transformation",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Ignore Material",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Current Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "switch between meshes e.g. like a stop motion animation",
     "tags": [
         "stop motion",
@@ -61,14 +70,5 @@
         "switch meshes",
         "sequence",
         "mesh animation"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "FiJsxn",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

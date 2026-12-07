@@ -1,40 +1,14 @@
 {
     "authorName": "bender",
-    "id": "1528b5ce-0a12-4819-b0c5-d07510c10743",
+    "changelog": [
+        {
+            "author": "bender",
+            "date": 1795553428545,
+            "message": "created as a new version of Ops.Json.CsvArray",
+            "type": "new op"
+        }
+    ],
     "created": 1795553428545,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "file"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "result"
-            },
-            {
-                "type": 0,
-                "name": "num items",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Load and parse a CSV file into an array of objects or arrays",
-    "flags": [
-        "genAi"
-    ],
-    "tags": [
-        "spreadsheet",
-        "table",
-        "comma separated",
-        "parse",
-        "import",
-        "excel",
-        "data",
-        "rows"
-    ],
     "docs": {
         "ports": [
             {
@@ -52,14 +26,40 @@
         ]
     },
     "exampleProjectId": "UlL2G1",
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "created as a new version of Ops.Json.CsvArray",
-            "type": "new op",
-            "author": "bender",
-            "date": 1795553428545
-        }
+    "flags": [
+        "genAi"
     ],
-    "isReleased": false
+    "id": "1528b5ce-0a12-4819-b0c5-d07510c10743",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "file",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "type": 3
+            },
+            {
+                "name": "num items",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Load and parse a CSV file into an array of objects or arrays",
+    "tags": [
+        "spreadsheet",
+        "table",
+        "comma separated",
+        "parse",
+        "import",
+        "excel",
+        "data",
+        "rows"
+    ]
 }

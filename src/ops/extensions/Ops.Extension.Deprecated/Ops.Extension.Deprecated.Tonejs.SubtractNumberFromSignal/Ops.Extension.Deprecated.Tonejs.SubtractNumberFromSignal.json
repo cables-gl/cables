@@ -1,32 +1,32 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Subtracts a number from a audio signal",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Signal 1"
-            },
-            {
-                "type": "0",
-                "name": "Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "6006bca6-578b-4dfa-b545-7e675bb846bc",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "6006bca6-578b-4dfa-b545-7e675bb846bc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Signal 1",
+                "type": "2"
+            },
+            {
+                "name": "Value",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Subtracts a number from a audio signal"
 }

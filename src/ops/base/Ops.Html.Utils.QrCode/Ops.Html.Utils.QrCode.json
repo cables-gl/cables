@@ -1,27 +1,69 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "7e27a058-8162-4fd3-b08d-eba16f0fb551",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1652087190355,
+            "message": "cloned op from Ops.Gl.QrCode"
+        },
+        {
+            "author": "pandur",
+            "date": 1652088487401,
+            "message": "Ops.User.pandur.QrCodeV2 renamed to Ops.Html.QrCode"
+        },
+        {
+            "author": "pandur",
+            "date": 1734353060628,
+            "message": "Html.QrCode renamed to Ops.Html.Utils.QrCode",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1652087190354,
+    "credits": [
+        {
+            "author": "davidshimjs",
+            "date": 1790182360956,
+            "licence": "MIT",
+            "title": "qrcode.js",
+            "url": "https://davidshimjs.github.io/qrcodejs/",
+            "username": "stephan",
+            "version": ""
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./qrcode.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "QjlEo-",
+    "id": "7e27a058-8162-4fd3-b08d-eba16f0fb551",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Image DataUrl"
+                "name": "Image DataUrl",
+                "type": 5
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Generate a qr code as a texture",
     "tags": [
         "qr",
@@ -31,47 +73,5 @@
         "code",
         "url",
         "generate"
-    ],
-    "exampleProjectId": "QjlEo-",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.QrCode",
-            "author": "pandur",
-            "date": 1652087190355
-        },
-        {
-            "message": "Ops.User.pandur.QrCodeV2 renamed to Ops.Html.QrCode",
-            "author": "pandur",
-            "date": 1652088487401
-        },
-        {
-            "message": "Html.QrCode renamed to Ops.Html.Utils.QrCode",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734353060628
-        }
-    ],
-    "docs": {},
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./qrcode.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "qrcode.js",
-            "author": "davidshimjs",
-            "url": "https://davidshimjs.github.io/qrcodejs/",
-            "licence": "MIT",
-            "version": "",
-            "username": "stephan",
-            "date": 1790182360956
-        }
-    ],
-    "license": "MIT"
+    ]
 }

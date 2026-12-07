@@ -1,33 +1,43 @@
 {
     "authorName": "pandur",
-    "id": "645b3877-4fdd-42e5-a369-d9506a65e2f0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1582551214679,
+            "message": "Ops.User.pandur.Grid2 renamed to Ops.Gl.Meshes.FloorGrid"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1581003776907,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "LiwB16",
+    "id": "645b3877-4fdd-42e5-a369-d9506a65e2f0",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Grid2 renamed to Ops.Gl.Meshes.FloorGrid",
-            "author": "pandur",
-            "date": 1582551214679
-        }
-    ],
+    "license": "MIT",
     "summary": "Draw a grid on the floor plane",
     "tags": [
         "grid",
@@ -38,15 +48,5 @@
         "checkerboard",
         "plane"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "LiwB16",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

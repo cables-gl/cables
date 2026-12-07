@@ -1,71 +1,17 @@
 {
-    "summary": "Load Single Mesh from a 3d File, e.g. FBX,OBJ,DAE",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "file",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Mesh Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Center Mesh",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Merge",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Calculate Normals index",
-                "values": [
-                    "no",
-                    "smooth",
-                    "flat"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "Geometry"
-            },
-            {
-                "type": 0,
-                "name": "Scaling",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "29bf91a9-504d-4de7-bba6-bae67ee76c77",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567674037157,
+            "message": "Ops.Json3d.Json3dMesh renamed to Ops.Deprecated.Json3d.Json3dMesh"
+        }
+    ],
+    "coreLibs": [
+        "cgl_deprecatedjson3d",
+        "cgl"
+    ],
     "created": 1510754161541,
     "docs": {
         "ports": [
@@ -75,19 +21,73 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Json3d.Json3dMesh renamed to Ops.Deprecated.Json3d.Json3dMesh",
-            "author": "pandur",
-            "date": 1567674037157
-        }
-    ],
+    "id": "29bf91a9-504d-4de7-bba6-bae67ee76c77",
+    "isReleased": true,
     "issues": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl_deprecatedjson3d",
-        "cgl"
-    ],
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "file",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Mesh Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Center Mesh",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Merge",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Calculate Normals index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "no",
+                    "smooth",
+                    "flat"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "type": 2
+            },
+            {
+                "name": "Scaling",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Load Single Mesh from a 3d File, e.g. FBX,OBJ,DAE",
+    "youtubeids": []
 }

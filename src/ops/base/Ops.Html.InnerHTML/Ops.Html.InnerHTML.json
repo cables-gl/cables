@@ -1,52 +1,57 @@
 {
-    "id": "f90c2267-50b7-4127-85f5-e48139c2c80b",
-    "created": 1732780988420,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1732780988444
+            "date": 1732780988444,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1732780988420,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jgArsw",
+    "id": "f90c2267-50b7-4127-85f5-e48139c2c80b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Value"
+                "name": "Value",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "HTML",
                     "Text"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Clear"
+                "name": "Clear",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set innerHTML or innerTEXT of an HTML element",
     "tags": [
         "text",
@@ -57,10 +62,5 @@
         "write",
         "label",
         "markup"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "jgArsw",
-    "isReleased": true
+    ]
 }

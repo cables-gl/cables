@@ -1,79 +1,79 @@
 {
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "f5443b2c-cd07-4361-8b7b-99ddf83e62ec",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1687960465210,
+            "message": "cloned op from Ops.Gl.Meshes.Pyramid"
+        },
+        {
+            "author": "pandur",
+            "date": 1687960524531,
+            "message": "Ops.Patch.PXTqV___8.Pyramid_v2 renamed to Ops.Gl.Meshes.Pyramid_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1687960465209,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Y09mQ6",
+    "id": "f5443b2c-cd07-4361-8b7b-99ddf83e62ec",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smooth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draw a 3D pyramid mesh",
     "tags": [
         "tetrahedron",
         "cone",
         "triangle",
         "spike"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Y09mQ6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Meshes.Pyramid",
-            "author": "pandur",
-            "date": 1687960465210
-        },
-        {
-            "message": "Ops.Patch.PXTqV___8.Pyramid_v2 renamed to Ops.Gl.Meshes.Pyramid_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687960524531
-        }
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

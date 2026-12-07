@@ -1,18 +1,24 @@
 {
     "authorName": "pandur",
-    "id": "93492eeb-bf35-4a62-98f7-d85b0b79bfe5",
-    "created": 1587124394269,
     "changelog": [
         {
-            "message": "Ops.User.pandur.Commentv2 renamed to Ops.Ui.Comment_v2",
             "author": "pandur",
-            "date": 1587124673487
+            "date": 1587124673487,
+            "message": "Ops.User.pandur.Commentv2 renamed to Ops.Ui.Comment_v2"
         }
     ],
+    "created": 1587124394269,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7Tyqii",
+    "id": "93492eeb-bf35-4a62-98f7-d85b0b79bfe5",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Displays a comment in the patch area",
     "tags": [
         "note",
@@ -23,11 +29,5 @@
         "remark",
         "description",
         "patch notes"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "7Tyqii",
-    "isReleased": true
+    ]
 }

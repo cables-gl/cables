@@ -1,180 +1,190 @@
 {
     "authorName": "pandur",
-    "id": "3a298144-c92b-45f7-b494-b71b43a3bc38",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1595338286301,
+            "message": "Ops.User.pandur.PointtMat3 renamed to Ops.Gl.Shader.PointMaterial_v3"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1595338008363,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "O9yRO6",
+    "id": "3a298144-c92b-45f7-b494-b71b43a3bc38",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "PointSize",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size in Pixels",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Random Size",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Round",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Round Antialias",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Scale by Distance",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "Vertex Colors",
-                "group": "Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "texture",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Colorize Texture",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Mask",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Mask Channel index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Texture",
                 "name": "Mask Channel",
-                "group": "Texture"
+                "type": 5
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Colorize",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Colorize Randomize",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Opacity",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Size",
                 "name": "Texture Point Size",
-                "group": "Size",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Point Size Channel index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Point Size Channel",
-                "group": "Size"
-            },
-            {
-                "type": 0,
-                "name": "Texture Point Size Mul",
                 "group": "Size",
-                "subType": "number"
+                "name": "Point Size Channel",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Size",
+                "name": "Texture Point Size Mul",
+                "subType": "number",
+                "type": 0
+            },
+            {
                 "name": "Map Size 0 index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Map Size 0"
+                "name": "Map Size 0",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Flip Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "shader"
+                "name": "shader",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.PointtMat3 renamed to Ops.Gl.Shader.PointMaterial_v3",
-            "author": "pandur",
-            "date": 1595338286301
-        }
-    ],
+    "license": "MIT",
     "summary": "Draw all vertices as points / circles",
     "tags": [
         "points",
@@ -185,15 +195,5 @@
         "circles",
         "point size"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "O9yRO6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

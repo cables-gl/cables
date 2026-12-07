@@ -1,49 +1,60 @@
 {
-    "id": "b346b8cf-b63d-4e1d-b95f-19edf04ae07d",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1650359342969
+            "date": 1650359342969,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ImageComposeAspectRatio renamed to Ops.Dev.ImageComposeAspectRatio",
             "author": "pandur",
-            "date": 1650439584193
+            "date": 1650439584193,
+            "message": "Ops.User.pandur.ImageComposeAspectRatio renamed to Ops.Dev.ImageComposeAspectRatio"
         },
         {
-            "message": "Ops.Dev.ImageComposeAspectRatio renamed to Ops.Gl.TextureEffects.ImageComposeAspectRatio",
             "author": "pandur",
-            "date": 1652106097502
+            "date": 1652106097502,
+            "message": "Ops.Dev.ImageComposeAspectRatio renamed to Ops.Gl.TextureEffects.ImageComposeAspectRatio"
         },
         {
+            "author": "pandur",
+            "date": 1701855336387,
             "message": "Ops.Gl.TextureEffects.ImageComposeAspectRatio renamed to Ops.Gl.ImageCompose.ImageComposeAspectRatio",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855336387
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650359387094,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "iwX7v4",
+    "id": "b346b8cf-b63d-4e1d-b95f-19edf04ae07d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Aspect",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Adjust aspect ratio of an image compose branch",
     "tags": [
         "aspect",
@@ -54,16 +65,5 @@
         "fit",
         "resize"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "iwX7v4",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

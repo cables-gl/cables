@@ -1,52 +1,58 @@
 {
-    "id": "bdcd34ec-4db7-495a-a89d-3c07f7f3dbd1",
-    "created": 1793359825106,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1793366702337
+            "date": 1793366702337,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1793359825106,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "kYsT6D",
+    "id": "bdcd34ec-4db7-495a-a89d-3c07f7f3dbd1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Linear R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Linear G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Linear B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
+    "summary": "Color in SRGB color space to linear",
     "tags": [
         "gamma",
         "color space",
@@ -54,11 +60,5 @@
         "linear",
         "convert",
         "tone"
-    ],
-    "isReleased": true,
-    "summary": "Color in SRGB color space to linear",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "kYsT6D"
+    ]
 }

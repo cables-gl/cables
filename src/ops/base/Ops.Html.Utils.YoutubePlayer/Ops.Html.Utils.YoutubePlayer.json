@@ -1,87 +1,97 @@
 {
-    "id": "b60ad395-d6ad-4309-86c5-c6bbffaf176c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1583493046745
+            "date": 1583493046745,
+            "message": "created op"
         },
         {
-            "message": "Html.YoutubePlayer renamed to Ops.Html.Utils.YoutubePlayer",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734353051997
+            "date": 1734353051997,
+            "message": "Html.YoutubePlayer renamed to Ops.Html.Utils.YoutubePlayer",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1583493050766,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aMkD16",
+    "id": "b60ad395-d6ad-4309-86c5-c6bbffaf176c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Video Id"
+                "name": "Video Id",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Style"
+                "name": "Style",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "ElementID"
+                "name": "ElementID",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Youtube Options",
                 "name": "Autoplay",
-                "group": "Youtube Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Youtube Options",
                 "name": "Display Captions",
-                "group": "Youtube Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Youtube Options",
                 "name": "Loop",
-                "group": "Youtube Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Youtube Options",
                 "name": "Allow Fullscreen",
-                "group": "Youtube Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Youtube Options",
                 "name": "Hide Controls",
-                "group": "Youtube Options",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Start at Second",
                 "group": "Youtube Options",
-                "subType": "integer"
+                "name": "Start at Second",
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Direct Link"
+                "name": "Direct Link",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "play a youtube video in a HTML element",
     "tags": [
         "video",
@@ -92,15 +102,5 @@
         "iframe",
         "movie"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "aMkD16",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

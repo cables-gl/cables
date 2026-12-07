@@ -1,28 +1,34 @@
 {
-    "id": "68be78ce-b51f-49ba-9056-ad93ac1f9da2",
-    "created": 1786526491027,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786539336461
+            "date": 1786539336461,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786526491027,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "68be78ce-b51f-49ba-9056-ad93ac1f9da2",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
-                "name": "result"
+                "name": "result",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Elapsed time for animation",
     "tags": [
         "wgsl",
@@ -35,11 +41,5 @@
         "elapsed",
         "uniform",
         "timer"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

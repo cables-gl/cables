@@ -1,4 +1,34 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1519810855465,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BweOVl",
+    "id": "11d24181-1f1b-4131-bba0-3df410385a66",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "shader",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Sets a shader",
     "tags": [
         "apply",
@@ -8,35 +38,5 @@
         "glsl",
         "custom",
         "bind"
-    ],
-    "authorName": "pandur",
-    "id": "11d24181-1f1b-4131-bba0-3df410385a66",
-    "created": 1519810855465,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "shader"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "BweOVl",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

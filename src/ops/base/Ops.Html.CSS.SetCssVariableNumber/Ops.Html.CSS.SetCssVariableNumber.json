@@ -1,25 +1,45 @@
 {
-    "id": "4f1fc301-0391-47ee-b411-0c16d4ea64fe",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1757499393838,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1773246027742,
+            "message": "Update output when changing suffix",
+            "type": "improvement"
+        }
+    ],
     "created": 1757499393838,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "NgUvz1",
+    "id": "4f1fc301-0391-47ee-b411-0c16d4ea64fe",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Var Name"
+                "name": "Var Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Suffix"
+                "name": "Suffix",
+                "type": 5
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Set a CSS variable to a number value",
     "tags": [
         "custom property",
@@ -28,25 +48,5 @@
         "value",
         "set",
         "number"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1757499393838
-        },
-        {
-            "message": "Update output when changing suffix",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773246027742
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "NgUvz1",
-    "isReleased": true
+    ]
 }

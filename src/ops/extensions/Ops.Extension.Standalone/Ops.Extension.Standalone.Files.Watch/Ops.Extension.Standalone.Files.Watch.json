@@ -1,58 +1,63 @@
 {
-    "id": "65fdf2f0-cab2-4104-a79f-67a664c11163",
-    "created": 1724237240595,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724237240596
+            "date": 1724237240596,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724237240595,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PT9Aun",
+    "id": "65fdf2f0-cab2-4104-a79f-67a664c11163",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Read"
+                "name": "Read",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Event Type"
+                "name": "Event Type",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Event Filename"
+                "name": "Event Filename",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Event happened"
+                "name": "Event happened",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Content"
+                "name": "Content",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Has Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Watch a directory, get a trigger when a file changes",
     "tags": [
         "monitor",
@@ -62,10 +67,5 @@
         "detect",
         "filesystem",
         "observe"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PT9Aun",
-    "isReleased": true
+    ]
 }

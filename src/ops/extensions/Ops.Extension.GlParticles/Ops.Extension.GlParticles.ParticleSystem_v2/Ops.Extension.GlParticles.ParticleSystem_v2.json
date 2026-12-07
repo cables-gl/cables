@@ -1,158 +1,158 @@
 {
-    "id": "bad1aa6c-274b-46ff-90dc-424726be6138",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1791379918634,
+            "message": "Extension.GlParticles.Dev.ParticleSystem_v2 renamed to Ops.Extension.GlParticles.ParticleSystem_v2",
+            "type": "rename"
+        }
+    ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1645091427553,
+    "docs": {
+        "ports": []
+    },
+    "id": "bad1aa6c-274b-46ff-90dc-424726be6138",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num Particles",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Min Lifetime",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Lifetime",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mass",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Position X",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Position Y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "Position Z",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity X",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity Y",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity Z",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gravity X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gravity Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gravity Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Inherit Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Velocity",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Feedback Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Spawn Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Spawn Velocity",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Timing",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Test",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Tex Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "Extension.GlParticles.Dev.ParticleSystem_v2 renamed to Ops.Extension.GlParticles.ParticleSystem_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1791379918634
-        }
-    ],
     "summary": "GPU particle system with lifetime, gravity and velocity",
     "tags": [
         "particles",

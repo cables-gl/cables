@@ -1,44 +1,70 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567674684001,
+            "message": "Ops.Gl.TextureEffects.Repeat renamed to Ops.Gl.TextureEffects.RepeatTexture"
+        },
+        {
+            "author": "stephan",
+            "date": 1701856295151,
+            "message": "Ops.Gl.TextureEffects.RepeatTexture renamed to Ops.Gl.ImageCompose.RepeatTexture",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510252477792,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "S6JnT6",
+    "id": "f477746c-2699-4da5-9786-04867aeae8a6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Blend Mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Amount",
                 "group": "Blending",
-                "subType": "number"
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Multiply",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Repeat Image",
     "tags": [
         "tile",
@@ -48,31 +74,5 @@
         "wrap",
         "mosaic",
         "repeat image"
-    ],
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "f477746c-2699-4da5-9786-04867aeae8a6",
-    "created": 1510252477792,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Repeat renamed to Ops.Gl.TextureEffects.RepeatTexture",
-            "author": "pandur",
-            "date": 1567674684001
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.RepeatTexture renamed to Ops.Gl.ImageCompose.RepeatTexture",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856295151
-        }
-    ],
-    "exampleProjectId": "S6JnT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

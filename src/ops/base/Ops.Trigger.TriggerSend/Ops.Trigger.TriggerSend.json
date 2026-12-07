@@ -1,53 +1,26 @@
 {
-    "id": "ce1eaf2b-943b-4dc0-ab5e-ee11b63c9ed0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1555063271731,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Trigger names in dropdown are sorted alphabetically",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1725990438956
+            "date": 1725990438956,
+            "message": "Trigger names in dropdown are sorted alphabetically",
+            "type": "improvement"
         },
         {
-            "message": "Added trigger output \"next\" to make op passthrough-able",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1741175895479
+            "date": 1741175895479,
+            "message": "Added trigger output \"next\" to make op passthrough-able",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1555063274095,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Allows triggers to be sent to a TriggerReceive op with the same variable name",
-    "tags": [
-        "wireless",
-        "remote",
-        "event",
-        "message",
-        "named",
-        "broadcast",
-        "emit",
-        "bus"
-    ],
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -60,10 +33,37 @@
             }
         ]
     },
+    "exampleProjectId": "hrXVpH",
+    "id": "ce1eaf2b-943b-4dc0-ab5e-ee11b63c9ed0",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Allows triggers to be sent to a TriggerReceive op with the same variable name",
+    "tags": [
+        "wireless",
+        "remote",
+        "event",
+        "message",
+        "named",
+        "broadcast",
+        "emit",
+        "bus"
+    ],
     "youtubeids": [
         "QZqtvPytsKE"
-    ],
-    "exampleProjectId": "hrXVpH",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,49 +1,28 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "text"
-            },
-            {
-                "type": "0",
-                "name": "separator",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Numbers",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Parsed"
-            },
-            {
-                "type": "3",
-                "name": "array"
-            },
-            {
-                "type": "0",
-                "name": "length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Parse a string into an array (create)",
-    "tags": [
-        "split",
-        "explode",
-        "parse",
-        "tokenize",
-        "csv",
-        "separator",
-        "delimiter"
-    ],
     "authorName": "pandur",
-    "id": "6d6bd309-fb4b-4eed-9a05-5a1cd93f2a05",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1549631841932,
+            "message": "code cleanup - moved variables outside of for loop"
+        },
+        {
+            "author": "andro",
+            "date": 1549631884665,
+            "message": "fixed the interpolation method when working with strings, temp fix"
+        },
+        {
+            "author": "andro",
+            "date": 1556286001300,
+            "message": "optimized by default \"isNumbers\" is set to true when op is created"
+        },
+        {
+            "author": "pandur",
+            "date": 1685959291136,
+            "message": "Ops.Array.ParseArray renamed to Ops.Array.StringToArray",
+            "type": "rename"
+        }
+    ],
     "created": 1517954950220,
     "docs": {
         "ports": [
@@ -73,30 +52,51 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "code cleanup - moved variables outside of for loop",
-            "author": "andro",
-            "date": 1549631841932
-        },
-        {
-            "message": "fixed the interpolation method when working with strings, temp fix",
-            "author": "andro",
-            "date": 1549631884665
-        },
-        {
-            "message": "optimized by default \"isNumbers\" is set to true when op is created",
-            "author": "andro",
-            "date": 1556286001300
-        },
-        {
-            "message": "Ops.Array.ParseArray renamed to Ops.Array.StringToArray",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685959291136
-        }
-    ],
     "exampleProjectId": "U4M4J5",
+    "id": "6d6bd309-fb4b-4eed-9a05-5a1cd93f2a05",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "text",
+                "type": "5"
+            },
+            {
+                "name": "separator",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Numbers",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Parsed",
+                "type": "1"
+            },
+            {
+                "name": "array",
+                "type": "3"
+            },
+            {
+                "name": "length",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Parse a string into an array (create)",
+    "tags": [
+        "split",
+        "explode",
+        "parse",
+        "tokenize",
+        "csv",
+        "separator",
+        "delimiter"
+    ]
 }

@@ -1,29 +1,29 @@
 {
-    "updated": 1519814298820,
     "authorName": "pandur",
-    "id": "d262a3a8-f3de-42e7-ba73-398f85c80102",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587376174232,
+            "message": "Ops.Gl2.ForceField.ResetForces renamed to Ops.Deprecated.Gl2.ForceField.ResetForces"
+        }
+    ],
     "created": 1519814298823,
+    "id": "d262a3a8-f3de-42e7-ba73-398f85c80102",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Exec"
+                "name": "Exec",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "next"
+                "name": "next",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Gl2.ForceField.ResetForces renamed to Ops.Deprecated.Gl2.ForceField.ResetForces",
-            "author": "pandur",
-            "date": 1587376174232
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1519814298820
 }

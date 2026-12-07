@@ -1,48 +1,57 @@
 {
-    "id": "3a63ecc6-9323-4c74-a023-403ed429be12",
-    "created": 1765451039907,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716885476681
+            "date": 1716885476681,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1765451039907,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "pDGOrh",
+    "id": "3a63ecc6-9323-4c74-a023-403ed429be12",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Textures_0",
+                "group": "Textures",
                 "longPort": 2,
-                "group": "Textures"
+                "name": "Textures_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_1",
-                "uititle": "add port",
-                "group": "Textures"
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Textures",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Switch between multiple textures",
     "tags": [
         "select",
@@ -52,14 +61,5 @@
         "pick",
         "index",
         "many inputs"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "pDGOrh",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

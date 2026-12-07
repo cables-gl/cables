@@ -1,79 +1,85 @@
 {
     "authorName": "pandur",
-    "id": "2f3b9d8a-228b-4ff8-948a-13a7eb9d8241",
     "created": 1591882533704,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aDgYX5",
+    "id": "2f3b9d8a-228b-4ff8-948a-13a7eb9d8241",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Text",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Min",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Max",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Step",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Visibility",
                 "name": "Grey Out",
-                "group": "Visibility",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Visibility",
                 "name": "Visible",
-                "group": "Visibility",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Set Default"
+                "name": "Set Default",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Default",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "sidebar slider element (range)",
     "tags": [
         "range",
@@ -86,11 +92,5 @@
         "interface",
         "drag"
     ],
-    "youtubeid": "cpRVswVdvI0",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "aDgYX5",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "cpRVswVdvI0"
 }

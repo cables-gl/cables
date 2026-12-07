@@ -1,38 +1,44 @@
 {
-    "id": "45800d01-7c07-41b8-b392-a3924d256549",
-    "created": 1716371614685,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716371614725
+            "date": 1716371614725,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1716371614685,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cwJBEe",
+    "id": "45800d01-7c07-41b8-b392-a3924d256549",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Indices"
+                "name": "Indices",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Values"
+                "name": "Values",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Stride",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create an array that is filled with values looked up by index from another array",
     "tags": [
         "index",
@@ -41,11 +47,5 @@
         "remap",
         "palette",
         "get by index"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "cwJBEe",
-    "isReleased": true
+    ]
 }

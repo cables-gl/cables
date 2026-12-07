@@ -1,89 +1,95 @@
 {
-    "id": "12b71b15-3d0b-45b6-b7fc-6204b5e4d94b",
-    "created": 1715182551624,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1709117722561
+            "date": 1709117722561,
+            "message": "created op",
+            "type": "new"
         },
         {
-            "message": "New Version: Correct number of vertices when having e.g. 1 segment , added loop parameter to repeat first vertex.",
             "author": "pandur",
             "date": 1715182551624,
+            "message": "New Version: Correct number of vertices when having e.g. 1 segment , added loop parameter to repeat first vertex.",
             "type": "feature"
         }
     ],
+    "created": 1715182551624,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "l1KQN8",
+    "id": "12b71b15-3d0b-45b6-b7fc-6204b5e4d94b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Line Strip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Segments",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "width",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "height",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "border radius",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loop",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Round Corner",
                 "name": "Top Left",
-                "group": "Round Corner",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Round Corner",
                 "name": "Top Right",
-                "group": "Round Corner",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Round Corner",
                 "name": "Bottom Left",
-                "group": "Round Corner",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Bottom Right",
                 "group": "Round Corner",
-                "subType": "boolean"
+                "name": "Bottom Right",
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Points"
+                "name": "Points",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Generate an array of XYZ coordinates of a rectangle",
     "tags": [
         "rect",
@@ -93,11 +99,5 @@
         "outline",
         "frame",
         "corners"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "l1KQN8",
-    "isReleased": true
+    ]
 }

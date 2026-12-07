@@ -1,54 +1,59 @@
 {
     "authorName": "pandur",
-    "id": "6c5772d8-c6f4-4cad-a8e7-f669c0186964",
     "created": 1519025101521,
+    "docs": {
+        "ports": []
+    },
+    "id": "6c5772d8-c6f4-4cad-a8e7-f669c0186964",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
+                "group": "Point 1",
                 "name": "x1",
-                "group": "Point 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Point 1",
                 "name": "y1",
-                "group": "Point 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Point 1",
                 "name": "z1",
-                "group": "Point 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Point 2",
                 "name": "x2",
-                "group": "Point 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Point 2",
                 "name": "y2",
-                "group": "Point 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "z2",
                 "group": "Point 2",
-                "subType": "number"
+                "name": "z2",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "distance",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "distance between two 3d points",
     "tags": [
         "length",
@@ -56,10 +61,5 @@
         "xyz",
         "euclidean",
         "range"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

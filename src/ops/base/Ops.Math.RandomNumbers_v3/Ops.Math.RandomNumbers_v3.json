@@ -1,56 +1,63 @@
 {
-    "id": "d2b970e1-9406-4459-995c-5a594acd88e3",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1616093364302,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1616093403854,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "W_z9bI",
+    "id": "d2b970e1-9406-4459-995c-5a594acd88e3",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "W",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Simple way to get random numbers without using arrays",
     "tags": [
         "random",
@@ -60,14 +67,7 @@
         "chance",
         "noise"
     ],
-    "issues": "",
     "youtubeids": [
         "ASp7LEqZUIE"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "W_z9bI",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

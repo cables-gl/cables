@@ -1,24 +1,29 @@
 {
-    "id": "78b1e3c0-5033-4923-981b-ef18b5289282",
-    "created": 1742376335087,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1742376335087
+            "date": 1742376335087,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1742376335087,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "vaK7iO",
+    "id": "78b1e3c0-5033-4923-981b-ef18b5289282",
+    "isReleased": true,
     "layout": {
         "portsOut": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Output the cables URL of the current editor environment",
     "tags": [
         "environment",
@@ -28,10 +33,5 @@
         "server",
         "info",
         "host"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "vaK7iO",
-    "isReleased": true
+    ]
 }

@@ -1,30 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Fades two audio signals (mix)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In 1"
-            },
-            {
-                "type": "2",
-                "name": "Audio In 2"
-            },
-            {
-                "type": "4",
-                "name": "Fade"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -46,11 +25,32 @@
         ]
     },
     "id": "9394432f-f853-48c9-afd3-14c131a5ea76",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In 1",
+                "type": "2"
+            },
+            {
+                "name": "Audio In 2",
+                "type": "2"
+            },
+            {
+                "name": "Fade",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Fades two audio signals (mix)"
 }

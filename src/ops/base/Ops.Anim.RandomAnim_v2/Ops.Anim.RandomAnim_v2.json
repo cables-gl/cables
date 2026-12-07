@@ -1,66 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "min",
-                "group": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max",
-                "group": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "duration",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "pause between",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "easing index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Looped"
-            }
-        ]
-    },
-    "summary": "Animates between random values defined by a min and max value",
-    "tags": [
-        "random",
-        "wander",
-        "noise",
-        "wiggle",
-        "jitter",
-        "drift",
-        "tween"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1727106151249,
+            "message": "New version: remove not correctly working seed",
+            "type": "improvement"
+        }
     ],
+    "created": 1727106010525,
     "docs": {
         "ports": [
             {
@@ -97,18 +45,70 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "05581579-1cdc-4eaf-8557-9726c6f9a843",
-    "created": 1727106010525,
-    "changelog": [
-        {
-            "message": "New version: remove not correctly working seed",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1727106151249
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "nCSoG8",
-    "isReleased": true
+    "id": "05581579-1cdc-4eaf-8557-9726c6f9a843",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "group": "Value",
+                "name": "min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value",
+                "name": "max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "pause between",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "easing index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Looped",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Animates between random values defined by a min and max value",
+    "tags": [
+        "random",
+        "wander",
+        "noise",
+        "wiggle",
+        "jitter",
+        "drift",
+        "tween"
+    ]
 }

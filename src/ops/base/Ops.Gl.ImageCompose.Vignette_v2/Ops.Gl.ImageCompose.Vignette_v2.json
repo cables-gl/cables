@@ -1,73 +1,96 @@
 {
     "authorName": "pandur",
-    "id": "ee274501-ac60-49ab-a854-80aa38c36f76",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344228988,
+            "message": "added : Blend modes"
+        },
+        {
+            "author": "stephan",
+            "date": 1701855883947,
+            "message": "Ops.Gl.TextureEffects.Vignette_v2 renamed to Ops.Gl.ImageCompose.Vignette_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541409767721,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WDPlT6",
+    "id": "ee274501-ac60-49ab-a854-80aa38c36f76",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Blend Mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Sharp",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Aspect",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Simulating an old camera effect of fading away the edges of the image",
     "tags": [
         "dark corners",
@@ -78,28 +101,5 @@
         "spotlight",
         "frame"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added : Blend modes",
-            "author": "andro",
-            "date": 1548344228988
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Vignette_v2 renamed to Ops.Gl.ImageCompose.Vignette_v2",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855883947
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "WDPlT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

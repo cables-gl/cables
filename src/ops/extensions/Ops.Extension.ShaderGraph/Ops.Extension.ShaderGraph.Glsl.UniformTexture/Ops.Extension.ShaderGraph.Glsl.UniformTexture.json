@@ -1,71 +1,77 @@
 {
-    "id": "0c8f1ce6-68b1-4940-b3ba-03e73cce7366",
-    "created": 1787927287538,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1766822305990
+            "date": 1766822305990,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1767039477719
+            "date": 1767039477719,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1785422361034,
             "message": "Extension.MiniGpu.CompShaderUniFloat renamed to Ops.Extension.MiniGpu.CompShader.BindingUniformFloat",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1785422361034
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786823838421,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786823838421
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1787816119162,
             "message": "Extension.MiniGpu.CompShader.UniformFloatVec_v2 renamed to Ops.Extension.MiniGpu.ShaderGraph.UniformFloatVec_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1787816119162
+            "type": "rename"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787821842043
+            "date": 1787821842043,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787927287539
+            "date": 1787927287539,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787927287538,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "0c8f1ce6-68b1-4940-b3ba-03e73cce7366",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "value",
-                "objType": "sg_texture"
+                "objType": "sg_texture",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Pass a texture to a GLSL shader",
     "tags": [
         "shader graph",
@@ -78,11 +84,5 @@
         "sampler",
         "texture input",
         "shader input"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

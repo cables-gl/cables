@@ -1,39 +1,39 @@
 {
-    "id": "007e3e44-93ce-465c-931d-4d2a6099f215",
-    "created": 1741265656585,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1741265656619
+            "date": 1741265656619,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.SvgText",
-            "type": "rename",
             "author": "pandur",
-            "date": 1741265755172
+            "date": 1741265755172,
+            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.SvgText",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1741265656585,
+    "id": "007e3e44-93ce-465c-931d-4d2a6099f215",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "o44faoari",
+                "type": 1,
                 "uititle": "render"
             },
             {
-                "type": 5,
                 "name": "502whkmy4",
+                "type": 5,
                 "uititle": "Font File"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

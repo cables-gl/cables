@@ -1,89 +1,94 @@
 {
-    "id": "ee4f2f09-17df-4d26-bda3-9db51cf78b9d",
-    "created": 1729951882161,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1729951882162,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1729951882162
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1730116461620,
             "message": "Ops.Dev.Html.ElementCss3D renamed to Ops.Html.ElementCss3DTransform",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730116461620
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1730273906625,
             "message": "Ops.Html.ElementCss3DTransform renamed to Ops.Html.CSS.ElementCss3DTransform",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730273906625
+            "type": "rename"
         },
         {
-            "message": "remove style when deleting op",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1732614120745
+            "date": 1732614120745,
+            "message": "remove style when deleting op",
+            "type": "bugfix"
         }
     ],
+    "created": 1729951882161,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WLpPjs",
+    "id": "ee4f2f09-17df-4d26-bda3-9db51cf78b9d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rot X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rot Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rot Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Perspective",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Backface-Visibility",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "3d Transform a HTML element by using CSS3D properties",
     "tags": [
         "3d",
@@ -92,10 +97,5 @@
         "css3d",
         "transform",
         "dom 3d"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "WLpPjs",
-    "isReleased": true
+    ]
 }

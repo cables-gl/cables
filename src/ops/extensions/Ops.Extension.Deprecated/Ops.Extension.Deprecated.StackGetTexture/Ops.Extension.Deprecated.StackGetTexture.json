@@ -1,67 +1,67 @@
 {
-    "id": "47608786-0e92-4d75-a183-b228f6849e89",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1704363880148
+            "date": 1704363880148,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber",
             "author": "pandur",
-            "date": 1704364444906
+            "date": 1704364444906,
+            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber"
         },
         {
-            "message": "cloned op from Ops.Team.Dev.StackValueGetNumber",
             "author": "pandur",
-            "date": 1704385300737
+            "date": 1704385300737,
+            "message": "cloned op from Ops.Team.Dev.StackValueGetNumber"
         },
         {
+            "author": "pandur",
+            "date": 1706629142804,
             "message": "Ops.Dev.StackValues.StackGetTexture renamed to Ops.Data.StackValues.StackGetTexture",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1706629142804
+            "type": "rename"
         },
         {
-            "message": "op Data.StackValues.StackGetTexture was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1771153564128
+            "date": 1771153564128,
+            "message": "op Data.StackValues.StackGetTexture was deprecated",
+            "type": "deprecation"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ]
-    },
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1704385300737,
-    "summary": "read a value from the stack to use it later in the trigger branch",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "NT30kP",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "47608786-0e92-4d75-a183-b228f6849e89",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "read a value from the stack to use it later in the trigger branch"
 }

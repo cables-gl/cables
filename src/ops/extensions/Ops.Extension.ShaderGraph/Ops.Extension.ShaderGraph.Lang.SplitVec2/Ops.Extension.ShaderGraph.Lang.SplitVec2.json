@@ -1,46 +1,52 @@
 {
-    "id": "e9e78e5c-7877-4dd7-b03f-fb57d80d5602",
-    "created": 1787045137696,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786695075691
+            "date": 1786695075691,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787045137696
+            "date": 1787045137696,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787045137696,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "e9e78e5c-7877-4dd7-b03f-fb57d80d5602",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "vec",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "x",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "y",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Split a vec2 into X and Y",
     "tags": [
         "shader graph",
@@ -53,11 +59,5 @@
         "components",
         "unpack",
         "extract"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

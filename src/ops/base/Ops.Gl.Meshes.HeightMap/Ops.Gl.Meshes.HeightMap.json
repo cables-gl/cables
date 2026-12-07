@@ -1,64 +1,80 @@
 {
     "authorName": "pandur",
-    "id": "81264799-d92b-4b71-a3f1-ad1da8331e62",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559046127155,
+            "message": "code cleanup - ports and onChange"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519026735626,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "bRlSDe",
+    "id": "81264799-d92b-4b71-a3f1-ad1da8331e62",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "file"
+                "name": "file",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "extrude",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "rows",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "columns",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "texCoords slice",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "geometry"
+                "name": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "generate a rectangular mesh where the height is defined by the luminance of an image",
     "tags": [
         "terrain",
@@ -68,21 +84,5 @@
         "elevation",
         "topography",
         "plane"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup - ports and onChange",
-            "author": "andro",
-            "date": 1559046127155
-        }
-    ],
-    "exampleProjectId": "bRlSDe",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

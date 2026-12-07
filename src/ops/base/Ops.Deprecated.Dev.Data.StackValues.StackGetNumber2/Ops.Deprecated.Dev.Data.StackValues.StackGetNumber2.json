@@ -1,67 +1,67 @@
 {
-    "id": "afe29366-2891-41fb-84bc-f57ee66ca330",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1704363880148
+            "date": 1704363880148,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber",
             "author": "pandur",
-            "date": 1704364444906
+            "date": 1704364444906,
+            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber"
         },
         {
+            "author": "pandur",
+            "date": 1706629155748,
             "message": "Ops.Dev.StackValues.StackGetNumber renamed to Ops.Data.StackValues.StackGetNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1706629155748
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Data.StackValues.StackGetNumber",
             "author": "pandur",
-            "date": 1711642361925
+            "date": 1711642361925,
+            "message": "cloned op from Ops.Data.StackValues.StackGetNumber"
         },
         {
+            "author": "pandur",
+            "date": 1793783765159,
             "message": "op Dev.Data.StackValues.StackGetNumber2 was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1793783765159
+            "type": "deprecation"
         }
     ],
+    "created": 1711642361925,
+    "docs": {
+        "ports": []
+    },
+    "id": "afe29366-2891-41fb-84bc-f57ee66ca330",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Name Select index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1711642361925,
-    "summary": "read a value from the stack to use it later in the trigger branch",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "read a value from the stack to use it later in the trigger branch"
 }

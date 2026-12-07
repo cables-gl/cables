@@ -1,34 +1,40 @@
 {
-    "id": "0fee4f45-b066-4630-90af-368977f79e8a",
-    "created": 1708946349513,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1708944583951
+            "date": 1708944583951,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1708946349513,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nc4BAy",
+    "id": "0fee4f45-b066-4630-90af-368977f79e8a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Blendmode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Sets the blend mode (composite operation) for the canvas2d ops below it",
     "tags": [
         "composite",
@@ -38,11 +44,5 @@
         "screen",
         "overlay",
         "mask"
-    ],
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "nc4BAy",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

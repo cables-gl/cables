@@ -1,41 +1,41 @@
 {
     "authorName": "pandur",
-    "id": "a7864596-cd4b-41a0-8bb6-76f3d4b33035",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1628149977365,
+            "message": "Ops.Vars.SetVariableByTrigger renamed to Ops.Deprecated.Vars.SetVariableByTrigger"
+        }
+    ],
     "created": 1521569075357,
-    "summary": "set variable only after being triggered",
     "docs": {
         "ports": []
     },
+    "id": "a7864596-cd4b-41a0-8bb6-76f3d4b33035",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Variable index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Variable",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Set Variable"
+                "name": "Set Variable",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Vars.SetVariableByTrigger renamed to Ops.Deprecated.Vars.SetVariableByTrigger",
-            "author": "pandur",
-            "date": 1628149977365
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "set variable only after being triggered"
 }

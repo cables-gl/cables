@@ -1,45 +1,56 @@
 {
-    "id": "60de37cf-bb71-46e9-bed9-0bfa6c8c8277",
-    "created": 1786709508149,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786709508150
+            "date": 1786709508150,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786709508149,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4lGnuA",
+    "id": "60de37cf-bb71-46e9-bed9-0bfa6c8c8277",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "value 0",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "value 1",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "fade",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Blend between two values",
     "tags": [
         "shader graph",
@@ -52,16 +63,5 @@
         "interpolate",
         "crossfade",
         "transition"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "4lGnuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

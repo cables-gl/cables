@@ -1,121 +1,17 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Aspect Ratio",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "roundness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "group": "Color",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "6570ce79-8940-4684-80f1-ff42ce6190e2",
-    "created": 1575468429195,
     "changelog": [
         {
-            "message": "fix bug with alpha rendering",
             "author": "pandur",
             "date": 1644326911147,
+            "message": "fix bug with alpha rendering",
             "type": "bugfix"
         }
     ],
-    "summary": "Draw a 2D rectangle with controllable parameters",
-    "tags": [
-        "rect",
-        "square",
-        "box",
-        "quad",
-        "shape",
-        "2d"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1575468429195,
     "docs": {
         "ports": [
             {
@@ -181,9 +77,113 @@
         ]
     },
     "exampleProjectId": "TmgMD-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "6570ce79-8940-4684-80f1-ff42ce6190e2",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Center",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Aspect Ratio",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "roundness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw a 2D rectangle with controllable parameters",
+    "tags": [
+        "rect",
+        "square",
+        "box",
+        "quad",
+        "shape",
+        "2d"
+    ],
+    "youtubeids": []
 }

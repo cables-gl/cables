@@ -1,35 +1,46 @@
 {
-    "id": "ee6075ee-1eeb-4551-9d5b-3857a69b65d7",
-    "created": 1788080420821,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1788080420821
+            "date": 1788080420821,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788080420821,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "vHaquA",
+    "id": "ee6075ee-1eeb-4551-9d5b-3857a69b65d7",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Base 2 logarithm",
     "tags": [
         "shader graph",
@@ -40,16 +51,5 @@
         "logarithm",
         "exponent",
         "power of two"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "vHaquA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

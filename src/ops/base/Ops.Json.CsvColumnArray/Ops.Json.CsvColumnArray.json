@@ -1,27 +1,31 @@
 {
-    "updated": 1537779277473,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "c56ef6cc-4952-4994-9baf-da502e563ae1",
     "created": 1513581213773,
+    "docs": {
+        "ports": []
+    },
+    "id": "c56ef6cc-4952-4994-9baf-da502e563ae1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "Column Name"
+                "name": "Column Name",
+                "type": "0"
             },
             {
-                "type": "3",
-                "name": "CSV Array"
+                "name": "CSV Array",
+                "type": "3"
             }
         ],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Result"
+                "name": "Result",
+                "type": "3"
             }
         ]
     },
+    "license": "MIT",
     "summary": "get all values of a CSV column as array of strings",
     "tags": [
         "spreadsheet",
@@ -32,9 +36,5 @@
         "data",
         "extract"
     ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1537779277473
 }

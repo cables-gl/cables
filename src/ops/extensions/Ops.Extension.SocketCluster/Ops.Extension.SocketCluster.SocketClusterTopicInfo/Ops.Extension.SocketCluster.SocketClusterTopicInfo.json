@@ -1,105 +1,29 @@
 {
-    "id": "2836cef3-acc0-4bd2-bc8e-0c5c0cdb3d76",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
-            "date": 1620286190064
+            "date": 1620286190064,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.stephan.SocketClusterTopicInfo renamed to Ops.Net.SocketCluster.SocketClusterTopicInfo",
             "author": "stephan",
-            "date": 1620295318322
+            "date": 1620295318322,
+            "message": "Ops.User.stephan.SocketClusterTopicInfo renamed to Ops.Net.SocketCluster.SocketClusterTopicInfo"
         },
         {
-            "message": "Ops.Net.SocketCluster.SocketClusterTopicInfo renamed to Ops.Extension.SocketCluster.SocketClusterTopicInfo",
             "author": "stephan",
-            "date": 1671003433017
+            "date": 1671003433017,
+            "message": "Ops.Net.SocketCluster.SocketClusterTopicInfo renamed to Ops.Extension.SocketCluster.SocketClusterTopicInfo"
         },
         {
-            "message": "Added toggle to receive my own data",
-            "type": "",
             "author": "pandur",
-            "date": 1713181273974
+            "date": 1713181273974,
+            "message": "Added toggle to receive my own data",
+            "type": ""
         }
     ],
-    "authorName": "stephan",
     "created": 1620286209885,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": 5,
-                "name": "Topic"
-            },
-            {
-                "type": 0,
-                "name": "Timeout",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Soft Timeout",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Retain Messages",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 0,
-                "name": "Receive My Data",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Active Clients"
-            },
-            {
-                "type": 2,
-                "name": "Will Time Out"
-            },
-            {
-                "type": 3,
-                "name": "Timed Out Clients"
-            },
-            {
-                "type": 2,
-                "name": "Messages"
-            },
-            {
-                "type": 1,
-                "name": "Updated"
-            }
-        ]
-    },
-    "summary": "get info for clients listening on a socketcluster topic",
-    "tags": [
-        "websocket",
-        "realtime",
-        "network",
-        "clients",
-        "subscribers",
-        "channel",
-        "users online",
-        "debug"
-    ],
-    "issues": "",
-    "relatedops": [
-        "Ops.Net.SocketCluster.SocketCluster"
-    ],
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -149,6 +73,82 @@
         ]
     },
     "exampleProjectId": "EJvr0a",
+    "id": "2836cef3-acc0-4bd2-bc8e-0c5c0cdb3d76",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Socket",
+                "objType": "socketcluster",
+                "type": 2
+            },
+            {
+                "name": "Topic",
+                "type": 5
+            },
+            {
+                "name": "Timeout",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Soft Timeout",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Retain Messages",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Receive My Data",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Active Clients",
+                "type": 3
+            },
+            {
+                "name": "Will Time Out",
+                "type": 2
+            },
+            {
+                "name": "Timed Out Clients",
+                "type": 3
+            },
+            {
+                "name": "Messages",
+                "type": 2
+            },
+            {
+                "name": "Updated",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "relatedops": [
+        "Ops.Net.SocketCluster.SocketCluster"
+    ],
+    "summary": "get info for clients listening on a socketcluster topic",
+    "tags": [
+        "websocket",
+        "realtime",
+        "network",
+        "clients",
+        "subscribers",
+        "channel",
+        "users online",
+        "debug"
+    ],
+    "youtubeids": []
 }

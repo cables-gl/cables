@@ -1,26 +1,57 @@
 {
     "authorName": "pandur",
-    "id": "548079e7-616d-4f7a-98a0-509c9c7bc36d",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1647448642143,
+            "message": "cloned op from Ops.Gl.Geometry.FlipNormals"
+        },
+        {
+            "author": "pandur",
+            "date": 1647448852953,
+            "message": "Ops.User.pandur.Ops.Gl.Geometry.FlipVertices renamed to Ops.Gl.Geometry.FlipVertices"
+        },
+        {
+            "author": "pandur",
+            "date": 1654010241184,
+            "message": "Ops.Gl.Geometry.FlipVertices renamed to Ops.Gl.Geometry.ReverseVertices"
+        },
+        {
+            "author": "pandur",
+            "date": 1685951118205,
+            "message": "Ops.Gl.Geometry.ReverseVertices renamed to Ops.Graphics.Geometry.ReverseVertices",
+            "type": "rename"
+        }
+    ],
     "created": 1647448642143,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "u9N6v4",
+    "id": "548079e7-616d-4f7a-98a0-509c9c7bc36d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Reverses the order of vertices in a geometry, back facing triangles become front facing ones",
     "tags": [
         "flip winding",
@@ -30,36 +61,5 @@
         "inside out",
         "culling"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Geometry.FlipNormals",
-            "author": "pandur",
-            "date": 1647448642143
-        },
-        {
-            "message": "Ops.User.pandur.Ops.Gl.Geometry.FlipVertices renamed to Ops.Gl.Geometry.FlipVertices",
-            "author": "pandur",
-            "date": 1647448852953
-        },
-        {
-            "message": "Ops.Gl.Geometry.FlipVertices renamed to Ops.Gl.Geometry.ReverseVertices",
-            "author": "pandur",
-            "date": 1654010241184
-        },
-        {
-            "message": "Ops.Gl.Geometry.ReverseVertices renamed to Ops.Graphics.Geometry.ReverseVertices",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951118205
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "u9N6v4",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,36 +1,48 @@
 {
-    "id": "0816c999-f2db-466b-9777-2814573574c5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1555064309756,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Trigger names in dropdown are sorted alphabetically",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1725990424430
+            "date": 1725990424430,
+            "message": "Trigger names in dropdown are sorted alphabetically",
+            "type": "improvement"
         },
         {
-            "message": "Added missing event to update dropdowns on namechange",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1784560285901
+            "date": 1784560285901,
+            "message": "Added missing event to update dropdowns on namechange",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1555064338485,
+    "docs": {
+        "ports": [
+            {
+                "name": "Triggered",
+                "text": "Trigger out"
+            }
+        ]
+    },
+    "exampleProjectId": "hrXVpH",
+    "id": "0816c999-f2db-466b-9777-2814573574c5",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Triggered"
+                "name": "Triggered",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Receives triggers from a TriggerSend op with the same variable name",
     "tags": [
         "wireless",
@@ -42,19 +54,7 @@
         "listen",
         "bus"
     ],
-    "issues": "",
-    "docs": {
-        "ports": [
-            {
-                "name": "Triggered",
-                "text": "Trigger out"
-            }
-        ]
-    },
     "youtubeids": [
         "QZqtvPytsKE"
-    ],
-    "exampleProjectId": "hrXVpH",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

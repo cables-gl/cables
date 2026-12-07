@@ -1,29 +1,33 @@
 {
-    "id": "d008270a-6375-4fbc-9a2b-7b6d71239071",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1675783842815,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1675783933584,
+    "docs": {},
+    "exampleProjectId": "Xkf8Ry",
+    "id": "d008270a-6375-4fbc-9a2b-7b6d71239071",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Output the line number of each non-newline character in a string",
     "tags": [
         "lines",
@@ -31,9 +35,5 @@
         "line index",
         "text",
         "per character"
-    ],
-    "docs": {},
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "Xkf8Ry"
+    ]
 }

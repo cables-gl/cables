@@ -1,117 +1,37 @@
 {
-    "id": "12661ef7-8d41-4c10-8ada-0b00be6498c0",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1575998200027
+            "date": 1575998200027,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.LensScratches",
             "author": "pandur",
-            "date": 1651742936640
+            "date": 1651742936640,
+            "message": "cloned op from Ops.Gl.TextureEffects.LensScratches"
         },
         {
-            "message": "Ops.User.pandur.LensScratchesV2 renamed to Ops.Dev.LensScratchesV2",
             "author": "pandur",
-            "date": 1651742950939
+            "date": 1651742950939,
+            "message": "Ops.User.pandur.LensScratchesV2 renamed to Ops.Dev.LensScratchesV2"
         },
         {
-            "message": "Ops.Dev.LensScratchesV2 renamed to Ops.Gl.TextureEffects.LensScratches_v2",
             "author": "pandur",
-            "date": 1653287017403
+            "date": 1653287017403,
+            "message": "Ops.Dev.LensScratchesV2 renamed to Ops.Gl.TextureEffects.LensScratches_v2"
         },
         {
+            "author": "pandur",
+            "date": 1701855280829,
             "message": "Ops.Gl.TextureEffects.LensScratches_v2 renamed to Ops.Gl.ImageCompose.LensScratches_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855280829
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Offset X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Wavyness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Layers",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "AA iterations",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency step size",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "authorName": "andro",
-    "created": 1651742936639,
-    "summary": "Creates a procedural texture simulating scratches on a lens",
-    "tags": [
-        "scratches",
-        "dirty lens",
-        "dust",
-        "camera",
-        "grunge"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1651742936639,
     "docs": {
         "ports": [
             {
@@ -165,9 +85,89 @@
         ]
     },
     "exampleProjectId": "ucr5NX",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "12661ef7-8d41-4c10-8ada-0b00be6498c0",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Wavyness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Layers",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "AA iterations",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency step size",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a procedural texture simulating scratches on a lens",
+    "tags": [
+        "scratches",
+        "dirty lens",
+        "dust",
+        "camera",
+        "grunge"
+    ],
+    "youtubeids": []
 }

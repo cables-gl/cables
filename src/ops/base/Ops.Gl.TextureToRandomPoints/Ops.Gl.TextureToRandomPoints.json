@@ -1,72 +1,87 @@
 {
-    "id": "ff757f51-fbb0-4728-b158-644094cd160e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1560683772268
+            "date": 1560683772268,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.Texture2RandomPoints renamed to Ops.Gl.TextureToPoints",
             "author": "pandur",
-            "date": 1560684091152
+            "date": 1560684091152,
+            "message": "Ops.User.pandur.Texture2RandomPoints renamed to Ops.Gl.TextureToPoints"
         },
         {
+            "author": "pandur",
+            "date": 1730273524190,
             "message": "Ops.Gl.TextureToPoints renamed to Ops.Gl.TextureToRandomPoints",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730273524190
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1560683773988,
+    "docs": {
+        "ports": [
+            {
+                "name": "Seed",
+                "text": "Seed value 0 will continuously randomize point position"
+            }
+        ]
+    },
+    "exampleProjectId": "LAoKVJ",
+    "id": "ff757f51-fbb0-4728-b158-644094cd160e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "update"
+                "name": "update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num Points",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z Position index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z Multiply",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "texture"
+                "name": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Points"
+                "name": "Points",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "NumPoints",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create points by sampling texture",
     "tags": [
         "sample",
@@ -77,20 +92,5 @@
         "dots",
         "importance sampling"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": [
-            {
-                "name": "Seed",
-                "text": "Seed value 0 will continuously randomize point position"
-            }
-        ]
-    },
-    "exampleProjectId": "LAoKVJ",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

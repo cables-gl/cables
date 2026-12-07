@@ -1,40 +1,48 @@
 {
-    "id": "fb51d82f-f9e5-48f8-8638-cfdae0999f43",
+    "authorName": "stephan",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1727176572264,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
     "created": 1727174068677,
-    "license": "MIT",
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "upnVAs",
+    "id": "fb51d82f-f9e5-48f8-8638-cfdae0999f43",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "FileUrl"
+                "name": "FileUrl",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Format index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "System",
                     "Windows",
                     "Posix"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "stephan",
-            "date": 1727176572264
-        }
-    ],
-    "authorName": "stephan",
+    "license": "MIT",
     "summary": "convert file-url to path",
     "tags": [
         "convert",
@@ -43,13 +51,5 @@
         "url",
         "filesystem",
         "local"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "standalone_electron"
-    ],
-    "exampleProjectId": "upnVAs",
-    "isReleased": true
+    ]
 }

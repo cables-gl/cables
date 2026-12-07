@@ -1,29 +1,37 @@
 {
     "authorName": "pandur",
-    "id": "498a7c04-a1df-4318-8a60-048a7836710e",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1522940544501,
+    "docs": {
+        "ports": []
+    },
+    "id": "498a7c04-a1df-4318-8a60-048a7836710e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Debug one Frame"
+                "name": "Debug one Frame",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Profile Data"
+                "name": "Profile Data",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "dump all gl commands of one frame to console",
     "tags": [
         "webgl calls",
@@ -33,13 +41,5 @@
         "trace",
         "profile",
         "frame dump"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

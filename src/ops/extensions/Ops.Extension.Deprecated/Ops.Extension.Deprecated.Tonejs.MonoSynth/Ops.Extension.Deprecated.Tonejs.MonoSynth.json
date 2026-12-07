@@ -1,34 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Composed of one oscillator, one filter, and two envelopes",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "4",
-                "name": "Frequency"
-            },
-            {
-                "type": "4",
-                "name": "Detune"
-            },
-            {
-                "type": "0",
-                "name": "Portamento (Time)"
-            },
-            {
-                "type": "4",
-                "name": "Volume"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -50,11 +25,36 @@
         ]
     },
     "id": "f82953f4-19a0-4d50-996c-6c8f48e58d42",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Frequency",
+                "type": "4"
+            },
+            {
+                "name": "Detune",
+                "type": "4"
+            },
+            {
+                "name": "Portamento (Time)",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Composed of one oscillator, one filter, and two envelopes"
 }

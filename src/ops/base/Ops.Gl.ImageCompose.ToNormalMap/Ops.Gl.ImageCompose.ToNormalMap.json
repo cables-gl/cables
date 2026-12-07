@@ -1,35 +1,57 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560333507524,
+            "message": "Ops.Gl.TextureEffects.toNormalMap renamed to Ops.Gl.TextureEffects.ToNormalMap"
+        },
+        {
+            "author": "stephan",
+            "date": 1701856002388,
+            "message": "Ops.Gl.TextureEffects.ToNormalMap renamed to Ops.Gl.ImageCompose.ToNormalMap",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510252712035,
+    "credits": [
+        {
+            "author": "moka",
+            "title": "NormalMap Shader",
+            "url": "https://forum.openframeworks.cc/t/compute-normal-map-from-image/1400/11"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "L62oT6",
+    "id": "a9aba612-dc72-4108-a6fb-f0292463a186",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "credits": [
-        {
-            "title": "NormalMap Shader",
-            "author": "moka",
-            "url": "https://forum.openframeworks.cc/t/compute-normal-map-from-image/1400/11"
-        }
-    ],
-    "updated": 1510252742729,
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "a9aba612-dc72-4108-a6fb-f0292463a186",
-    "created": 1510252712035,
+    "license": "MIT",
     "summary": "Convert a black and white map to a normal map",
     "tags": [
         "normal map",
@@ -39,38 +61,16 @@
         "bump",
         "normals"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.toNormalMap renamed to Ops.Gl.TextureEffects.ToNormalMap",
-            "author": "pandur",
-            "date": 1560333507524
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.ToNormalMap renamed to Ops.Gl.ImageCompose.ToNormalMap",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856002388
-        }
-    ],
     "todos": [
         {
-            "message": "Make texture size dynamic, right now fixed at 1024!",
             "author": "simod",
+            "date": 1572519515040,
             "id": "20d29ae3-7a58-4ad2-9b24-4c7c2ba6f314",
-            "date": 1572519515040
+            "message": "Make texture size dynamic, right now fixed at 1024!"
         }
     ],
-    "issues": "",
+    "updated": 1510252742729,
     "youtubeids": [
         "a56wk9Xm9dY"
-    ],
-    "exampleProjectId": "L62oT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,51 +1,58 @@
 {
-    "id": "3a3a4c1f-3824-4fa2-b287-1368bde0f0a0",
     "authorName": "pandur",
-    "created": 1603024159409,
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.ColorArea_v3",
             "author": "pandur",
-            "date": 1603024159409
+            "date": 1603024159409,
+            "message": "cloned op from Ops.Gl.ShaderEffects.ColorArea_v3"
         },
         {
-            "message": "Ops.User.pandur.VertexColorAsAlpha renamed to Ops.Gl.ShaderEffects.VertexColorAsAlpha",
             "author": "pandur",
-            "date": 1603024875101
+            "date": 1603024875101,
+            "message": "Ops.User.pandur.VertexColorAsAlpha renamed to Ops.Gl.ShaderEffects.VertexColorAsAlpha"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
+    "created": 1603024159409,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ChcFXk",
+    "id": "3a3a4c1f-3824-4fa2-b287-1368bde0f0a0",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Input index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "5",
-                "name": "Input"
+                "name": "Input",
+                "type": "5"
             },
             {
-                "type": "0",
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Use mesh vertexcolor as Alpha/Opacity",
     "tags": [
         "vertex colors",
@@ -55,12 +62,5 @@
         "fade",
         "mask"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ChcFXk",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

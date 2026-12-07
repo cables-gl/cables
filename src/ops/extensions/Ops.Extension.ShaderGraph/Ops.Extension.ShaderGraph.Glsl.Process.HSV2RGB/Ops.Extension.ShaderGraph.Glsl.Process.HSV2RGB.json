@@ -1,51 +1,62 @@
 {
-    "id": "778ba4a2-0106-405e-9788-2e1cb9db3016",
-    "created": 1788013338800,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1788013338801
+            "date": 1788013338801,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.ShaderGraph.Glsl.HSV2RGB renamed to Ops.Extension.ShaderGraph.Glsl.Process.HSV2RGB",
-            "type": "rename",
             "author": "pandur",
-            "date": 1796209003661
+            "date": 1796209003661,
+            "message": "Extension.ShaderGraph.Glsl.HSV2RGB renamed to Ops.Extension.ShaderGraph.Glsl.Process.HSV2RGB",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788013338800,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "tiiLuA",
+    "id": "778ba4a2-0106-405e-9788-2e1cb9db3016",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "hue",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "saturation",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "value",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Convert HSV colour to RGB",
     "tags": [
         "shader graph",
@@ -57,16 +68,5 @@
         "hue saturation value",
         "hsb",
         "hsl"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "tiiLuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

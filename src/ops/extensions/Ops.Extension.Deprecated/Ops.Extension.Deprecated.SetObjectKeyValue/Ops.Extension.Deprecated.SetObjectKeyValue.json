@@ -1,51 +1,51 @@
 {
-    "updated": 1519815720330,
     "authorName": "pandur",
-    "id": "24298c15-15a6-4ced-8fbe-244257b63b96",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587375987841,
+            "message": "Ops.Json.setObjectKeyValue renamed to Ops.Deprecated.Json.SetObjectKeyValue"
+        }
+    ],
     "created": 1519815720331,
+    "docs": {
+        "ports": []
+    },
+    "id": "24298c15-15a6-4ced-8fbe-244257b63b96",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Object"
+                "name": "Object",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Key"
+                "name": "Key",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Value"
+                "name": "Value",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set object number value by key",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
     "todos": [
         {
-            "message": "should be renamed to number, not value",
             "author": "pandur",
+            "date": 1571344309165,
             "id": "52cfcc34-b403-405f-8d30-eb0609c7cd59",
-            "date": 1571344309165
+            "message": "should be renamed to number, not value"
         }
     ],
-    "changelog": [
-        {
-            "message": "Ops.Json.setObjectKeyValue renamed to Ops.Deprecated.Json.SetObjectKeyValue",
-            "author": "pandur",
-            "date": 1587375987841
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519815720330,
+    "youtubeids": []
 }

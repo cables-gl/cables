@@ -1,4 +1,34 @@
 {
+    "authorName": "pandur",
+    "created": 1542700519159,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ebnLTy",
+    "id": "5431b943-18aa-46e4-bd32-a7eee30d4e51",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Difference between two numbers",
     "tags": [
         "subtract",
@@ -6,35 +36,5 @@
         "delta",
         "absolute difference",
         "gap"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Number A",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number B",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "5431b943-18aa-46e4-bd32-a7eee30d4e51",
-    "created": 1542700519159,
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "ebnLTy"
+    ]
 }

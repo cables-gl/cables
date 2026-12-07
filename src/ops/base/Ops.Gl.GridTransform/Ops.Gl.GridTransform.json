@@ -1,53 +1,66 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1506588348353,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J-XMNQ",
+    "id": "242e9cfa-3f83-4ff7-b9e8-1c136938a270",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num X",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num Y",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Space X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Space Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "x index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "transform and arrange elements into a grid",
     "tags": [
         "layout",
@@ -60,18 +73,5 @@
         "repeat",
         "duplicate"
     ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "242e9cfa-3f83-4ff7-b9e8-1c136938a270",
-    "created": 1506588348353,
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "J-XMNQ",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

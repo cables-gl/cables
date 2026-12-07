@@ -1,143 +1,44 @@
 {
-    "id": "6538a190-e73c-451b-964e-d010ee267aa9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1570714576973,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "react properly to disconnecting parent",
             "author": "stephan",
             "date": 1643888164206,
+            "message": "react properly to disconnecting parent",
             "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1755254411452,
             "message": "can now use type \"search\", this shows an x icon to clear the input field",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1755254411452
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1757587907316,
             "message": "Added focus input trigger port",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1757587907316
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1757587971101,
             "message": "Detect Enter and Escape keypresses and output as trigger",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1757587971101
+            "type": "feature"
         },
         {
-            "message": " \"Enter prevent default\" means in a textarea, it will not add newlines in the text, but trigger the new output",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1757587977057
+            "date": 1757587977057,
+            "message": " \"Enter prevent default\" means in a textarea, it will not add newlines in the text, but trigger the new output",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1570714614732,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Link"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 5,
-                "name": "Default"
-            },
-            {
-                "type": 5,
-                "name": "Placeholder"
-            },
-            {
-                "type": 0,
-                "name": "Type index",
-                "values": [
-                    "text",
-                    "password",
-                    "search"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "TextArea",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Grey Out",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Spellcheck",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Enter Key Prevent Default",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Clear"
-            },
-            {
-                "type": 1,
-                "name": "Focus Input"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Children"
-            },
-            {
-                "type": 5,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Focus",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Keypress Enter"
-            },
-            {
-                "type": 1,
-                "name": "Keypress ESC"
-            }
-        ]
-    },
-    "summary": "Get a string from a sidebar input field",
-    "tags": [
-        "text field",
-        "input",
-        "string",
-        "type",
-        "textbox",
-        "ui",
-        "gui",
-        "interface",
-        ""
-    ],
     "docs": {
         "ports": [
             {
@@ -175,6 +76,105 @@
         ]
     },
     "exampleProjectId": "Xkf8Ry",
+    "id": "6538a190-e73c-451b-964e-d010ee267aa9",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Default",
+                "type": 5
+            },
+            {
+                "name": "Placeholder",
+                "type": 5
+            },
+            {
+                "name": "Type index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "text",
+                    "password",
+                    "search"
+                ]
+            },
+            {
+                "name": "TextArea",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Grey Out",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Spellcheck",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Enter Key Prevent Default",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "type": 1
+            },
+            {
+                "name": "Focus Input",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": 2
+            },
+            {
+                "name": "Result",
+                "type": 5
+            },
+            {
+                "name": "Focus",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Keypress Enter",
+                "type": 1
+            },
+            {
+                "name": "Keypress ESC",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Get a string from a sidebar input field",
+    "tags": [
+        "text field",
+        "input",
+        "string",
+        "type",
+        "textbox",
+        "ui",
+        "gui",
+        "interface",
+        ""
+    ]
 }

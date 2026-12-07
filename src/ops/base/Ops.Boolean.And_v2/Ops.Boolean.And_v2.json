@@ -1,53 +1,58 @@
 {
-    "id": "0b9fa81d-3523-4d83-bd1f-b4cd3cc1b773",
-    "created": 1765450422636,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1762781802774
+            "date": 1762781802774,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "New Version v2: Multiport by default",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1782281879146
+            "date": 1782281879146,
+            "message": "New Version v2: Multiport by default",
+            "type": "improvement"
         }
     ],
+    "created": 1765450422636,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "_B91Ms",
+    "id": "0b9fa81d-3523-4d83-bd1f-b4cd3cc1b773",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
-                "name": "Booleans_0",
+                "group": "Booleans",
                 "longPort": 3,
-                "group": "Booleans",
-                "subType": "boolean"
+                "name": "Booleans_0",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Booleans",
                 "name": "Booleans_1",
-                "group": "Booleans",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Booleans_2",
-                "uititle": "add port",
                 "group": "Booleans",
-                "subType": "boolean"
+                "name": "Booleans_2",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Outputs `true` if all input values are `true` (boolean)",
     "tags": [
         "&&",
@@ -57,10 +62,5 @@
         "logical and",
         "conjunction",
         "gate"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "_B91Ms",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

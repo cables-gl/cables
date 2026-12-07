@@ -1,67 +1,21 @@
 {
     "authorName": "simod",
-    "id": "235a18d1-a8de-4034-962d-2848017e27cd",
-    "created": 1569921678890,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Intensity",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.simod.AmbientLight_v2 renamed to Ops.Admin.AmbientLight_v2",
             "author": "simod",
-            "date": 1570629996574
+            "date": 1570629996574,
+            "message": "Ops.User.simod.AmbientLight_v2 renamed to Ops.Admin.AmbientLight_v2"
         },
         {
-            "message": "Ops.Admin.AmbientLight_v2 renamed to Ops.Gl.Phong.AmbientLight_v4",
             "author": "pandur",
-            "date": 1572941085566
+            "date": 1572941085566,
+            "message": "Ops.Admin.AmbientLight_v2 renamed to Ops.Gl.Phong.AmbientLight_v4"
         }
     ],
-    "summary": "ambient light for phong material shading",
-    "tags": [
-        "global light",
-        "base light",
-        "fill light",
-        "ambient",
-        "brightness",
-        "shading"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1569921678890,
     "docs": {
         "ports": [
             {
@@ -91,9 +45,55 @@
         ]
     },
     "exampleProjectId": "g3ioXU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "235a18d1-a8de-4034-962d-2848017e27cd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Intensity",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "ambient light for phong material shading",
+    "tags": [
+        "global light",
+        "base light",
+        "fill light",
+        "ambient",
+        "brightness",
+        "shading"
+    ],
+    "youtubeids": []
 }

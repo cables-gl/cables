@@ -1,70 +1,27 @@
 {
-    "id": "0ce14933-2d91-4381-9d82-2304aae22c0e",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1550903879563,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added option to set output to custom value if passThrough is false\t",
-            "type": "feature",
             "author": "pandur",
-            "date": 1712928836449
+            "date": 1712928836449,
+            "message": "Added option to set output to custom value if passThrough is false\t",
+            "type": "feature"
         },
         {
-            "message": "update on changing custom default value",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1749032375594
+            "date": 1749032375594,
+            "message": "update on changing custom default value",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1550903947060,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String In"
-            },
-            {
-                "type": 0,
-                "name": "Pass Through",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "When False index",
-                "values": [
-                    "keep last string",
-                    "custom"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Custom Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "String Out"
-            }
-        ]
-    },
-    "summary": "Output string if pass through is true",
-    "tags": [
-        "pass",
-        "block",
-        "switch",
-        "allow",
-        "if",
-        "conditional",
-        "mute"
-    ],
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -81,10 +38,53 @@
             }
         ]
     },
-    "caniusequery": "",
+    "id": "0ce14933-2d91-4381-9d82-2304aae22c0e",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String In",
+                "type": 5
+            },
+            {
+                "name": "Pass Through",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "When False index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "keep last string",
+                    "custom"
+                ]
+            },
+            {
+                "name": "Custom Value",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String Out",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Output string if pass through is true",
+    "tags": [
+        "pass",
+        "block",
+        "switch",
+        "allow",
+        "if",
+        "conditional",
+        "mute"
+    ],
     "youtubeids": [
         "gT1jXP5As9A"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

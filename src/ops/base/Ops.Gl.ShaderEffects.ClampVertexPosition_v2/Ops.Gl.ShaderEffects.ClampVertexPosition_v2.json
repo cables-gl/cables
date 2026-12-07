@@ -1,42 +1,70 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "fa0b0f9a-bac9-4efa-85ef-c5d87aaa9356",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1664897906065,
+            "message": "cloned op from Ops.Gl.ShaderEffects.ClampVertexPosition"
+        },
+        {
+            "author": "pandur",
+            "date": 1664898399735,
+            "message": " added core lib: cgl_shadermodifier"
+        },
+        {
+            "author": "pandur",
+            "date": 1664898643573,
+            "message": "Ops.User.pandur.ClampVertexPositionv2 renamed to Ops.Gl.ShaderEffects.ClampVertexPosition_v2"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1664897906064,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "RP4O73",
+    "id": "fa0b0f9a-bac9-4efa-85ef-c5d87aaa9356",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Update Normals",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "clamp/restrict the vertex position to min/max values per axis",
     "tags": [
         "limit",
@@ -47,33 +75,5 @@
         "bounds",
         "vertex"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "RP4O73",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.ShaderEffects.ClampVertexPosition",
-            "author": "pandur",
-            "date": 1664897906065
-        },
-        {
-            "message": " added core lib: cgl_shadermodifier",
-            "author": "pandur",
-            "date": 1664898399735
-        },
-        {
-            "message": "Ops.User.pandur.ClampVertexPositionv2 renamed to Ops.Gl.ShaderEffects.ClampVertexPosition_v2",
-            "author": "pandur",
-            "date": 1664898643573
-        }
-    ],
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

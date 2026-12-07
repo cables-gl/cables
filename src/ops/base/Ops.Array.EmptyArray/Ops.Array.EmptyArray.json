@@ -1,24 +1,29 @@
 {
-    "id": "4b5d1e60-460d-41be-8de0-e70b75801b70",
-    "created": 1706777747148,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1706777747148,
+            "message": "created op",
             "type": "new"
         }
     ],
+    "created": 1706777747148,
+    "docs": {
+        "ports": []
+    },
+    "id": "4b5d1e60-460d-41be-8de0-e70b75801b70",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Result"
+                "name": "Result",
+                "type": "3"
             }
         ]
     },
+    "license": "MIT",
     "summary": "An Empty Array",
     "tags": [
         "blank",
@@ -27,10 +32,5 @@
         "zero length",
         "new",
         "null array"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,108 +1,129 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701856049459,
+            "message": "Ops.Gl.TextureEffects.Gradient renamed to Ops.Gl.ImageCompose.Gradient",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1520431091087,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dlSpQ6",
+    "id": "5ada9bd8-227a-4a1f-87ad-0f879c7aa84d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smoothstep",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "r",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "g",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "b",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "r2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "g2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "b2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "r3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "g3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "b3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Randomize"
+                "name": "Randomize",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draws a simple gradient between three colors",
     "tags": [
         "ramp",
@@ -112,26 +133,5 @@
         "linear gradient",
         "background"
     ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "5ada9bd8-227a-4a1f-87ad-0f879c7aa84d",
-    "created": 1520431091087,
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dlSpQ6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Gradient renamed to Ops.Gl.ImageCompose.Gradient",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856049459
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

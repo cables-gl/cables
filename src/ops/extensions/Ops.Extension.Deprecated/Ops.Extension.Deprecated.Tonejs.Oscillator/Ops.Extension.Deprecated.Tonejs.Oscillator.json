@@ -1,66 +1,10 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "tim",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Most basic audio sound source",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "4",
-                "name": "Frequency"
-            },
-            {
-                "type": "4",
-                "name": "Detune"
-            },
-            {
-                "type": "0",
-                "name": "Type"
-            },
-            {
-                "type": "0",
-                "name": "Phase"
-            },
-            {
-                "type": "0",
-                "name": "Sync Frequency"
-            },
-            {
-                "type": "1",
-                "name": "Start"
-            },
-            {
-                "type": "0",
-                "name": "Start Time"
-            },
-            {
-                "type": "1",
-                "name": "Stop"
-            },
-            {
-                "type": "0",
-                "name": "Stop Time"
-            },
-            {
-                "type": "0",
-                "name": "Auto Start"
-            },
-            {
-                "type": "4",
-                "name": "Volume"
-            },
-            {
-                "type": "0",
-                "name": "Mute"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
+    "created": 1520424170655,
     "docs": {
         "ports": [
             {
@@ -117,14 +61,70 @@
             }
         ]
     },
-    "updated": 1520424170653,
-    "authorName": "tim",
     "id": "d26c74bd-0c72-4b98-9fdc-2c705b41a861",
-    "created": 1520424170655,
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Frequency",
+                "type": "4"
+            },
+            {
+                "name": "Detune",
+                "type": "4"
+            },
+            {
+                "name": "Type",
+                "type": "0"
+            },
+            {
+                "name": "Phase",
+                "type": "0"
+            },
+            {
+                "name": "Sync Frequency",
+                "type": "0"
+            },
+            {
+                "name": "Start",
+                "type": "1"
+            },
+            {
+                "name": "Start Time",
+                "type": "0"
+            },
+            {
+                "name": "Stop",
+                "type": "1"
+            },
+            {
+                "name": "Stop Time",
+                "type": "0"
+            },
+            {
+                "name": "Auto Start",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "type": "4"
+            },
+            {
+                "name": "Mute",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Most basic audio sound source",
+    "updated": 1520424170653
 }

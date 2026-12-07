@@ -1,4 +1,23 @@
 {
+    "author": "59db805b08bab26e1ab7a0f2",
+    "authorName": "pandur",
+    "created": 1512035664875,
+    "docs": {
+        "ports": []
+    },
+    "id": "a6c66f1f-2102-4b68-882b-afd25a4da538",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Returns the current frame number of the timeline",
     "tags": [
         "frame number",
@@ -7,24 +26,5 @@
         "read",
         "time",
         "counter"
-    ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            }
-        ]
-    },
-    "author": "59db805b08bab26e1ab7a0f2",
-    "authorName": "pandur",
-    "id": "a6c66f1f-2102-4b68-882b-afd25a4da538",
-    "created": 1512035664875,
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

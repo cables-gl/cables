@@ -1,116 +1,126 @@
 {
-    "id": "9fa3fc46-3147-4e3a-8ee8-a93ea9e8786e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1582115532282
+            "date": 1582115532282,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1582115559965,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "mDiCq6",
+    "id": "9fa3fc46-3147-4e3a-8ee8-a93ea9e8786e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "relative",
-                "group": "Behavior",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "normalize",
-                "group": "Behavior",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "flip y",
-                "group": "Behavior",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "Area index",
-                "group": "Behavior",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "right click prevent default",
-                "group": "Behavior",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Behavior",
                 "name": "Touch support",
-                "group": "Behavior",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Smoothing",
                 "name": "smooth",
-                "group": "Smoothing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Smoothing",
                 "name": "smoothSpeed",
-                "group": "Smoothing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "multiply",
                 "group": "Smoothing",
-                "subType": "number"
+                "name": "multiply",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "button down",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "click"
+                "name": "click",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Button Up"
+                "name": "Button Up",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "click right"
+                "name": "click right",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "mouseOver",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "button",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get mouse coordinates and events",
     "tags": [
         "cursor",
@@ -123,15 +133,5 @@
         "input",
         "mouse move"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "mDiCq6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

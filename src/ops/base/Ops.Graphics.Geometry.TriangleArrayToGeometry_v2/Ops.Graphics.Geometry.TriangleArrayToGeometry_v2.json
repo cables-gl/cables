@@ -1,59 +1,45 @@
 {
-    "id": "ee4d9fa8-996d-44a4-80a0-4f14bbd85502",
     "authorName": "pandur",
-    "created": 1547129778134,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 3,
-                "name": "Points"
-            },
-            {
-                "type": 3,
-                "name": "Vertex Colors"
-            },
-            {
-                "type": 3,
-                "name": "TexCoords"
-            },
-            {
-                "type": 0,
-                "name": "Flat",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Render Mesh",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Geometry"
-            }
-        ]
-    },
-    "summary": "Draws multiple triangles using coordinates from an array",
-    "tags": [
-        "triangles",
-        "points",
-        "from array",
-        "custom mesh",
-        "polygons",
-        "vertices",
-        "build"
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1656588039534,
+            "message": "add vertexcolors/texturecoordinates and render-mesh boolean"
+        },
+        {
+            "author": "stephan",
+            "date": 1657191339105,
+            "message": "add option to have vertex indices and flat mode"
+        },
+        {
+            "author": "pandur",
+            "date": 1671034661587,
+            "message": "fix bug with not updating in some cases",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1685950514335,
+            "message": "Ops.Gl.Meshes.TriangleArray_v2 renamed to Ops.Graphics.Geometry.TriangleArray_v2",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1685950547869,
+            "message": "Ops.Graphics.Geometry.TriangleArray_v2 renamed to Ops.Graphics.Geometry.TriangleArrayToGeometry",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1685950632196,
+            "message": "Ops.Graphics.Geometry.TriangleArrayToGeometry renamed to Ops.Graphics.Geometry.TriangleArrayToGeometry_v2",
+            "type": "rename"
+        }
     ],
-    "youtubeid": "",
-    "issues": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1547129778134,
     "docs": {
         "ports": [
             {
@@ -75,45 +61,59 @@
         ]
     },
     "exampleProjectId": "0fnxrc",
-    "changelog": [
-        {
-            "message": "add vertexcolors/texturecoordinates and render-mesh boolean",
-            "author": "stephan",
-            "date": 1656588039534
-        },
-        {
-            "message": "add option to have vertex indices and flat mode",
-            "author": "stephan",
-            "date": 1657191339105
-        },
-        {
-            "message": "fix bug with not updating in some cases",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034661587
-        },
-        {
-            "message": "Ops.Gl.Meshes.TriangleArray_v2 renamed to Ops.Graphics.Geometry.TriangleArray_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950514335
-        },
-        {
-            "message": "Ops.Graphics.Geometry.TriangleArray_v2 renamed to Ops.Graphics.Geometry.TriangleArrayToGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950547869
-        },
-        {
-            "message": "Ops.Graphics.Geometry.TriangleArrayToGeometry renamed to Ops.Graphics.Geometry.TriangleArrayToGeometry_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950632196
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "ee4d9fa8-996d-44a4-80a0-4f14bbd85502",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Points",
+                "type": 3
+            },
+            {
+                "name": "Vertex Colors",
+                "type": 3
+            },
+            {
+                "name": "TexCoords",
+                "type": 3
+            },
+            {
+                "name": "Flat",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Render Mesh",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws multiple triangles using coordinates from an array",
+    "tags": [
+        "triangles",
+        "points",
+        "from array",
+        "custom mesh",
+        "polygons",
+        "vertices",
+        "build"
+    ],
+    "youtubeid": ""
 }

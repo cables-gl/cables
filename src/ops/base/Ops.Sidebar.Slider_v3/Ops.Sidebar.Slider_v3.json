@@ -1,77 +1,105 @@
 {
     "authorName": "pandur",
-    "id": "74730122-5cba-4d0d-b610-df334ec6220a",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643888139245,
+            "message": "react properly to disconnecting parent",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1733326962053,
+            "message": "Accessibility: button has aria-label",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1752488779977,
+            "message": "update number input field when changing value input port",
+            "type": "improvement"
+        }
+    ],
     "created": 1591882533704,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aDgYX5",
+    "id": "74730122-5cba-4d0d-b610-df334ec6220a",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Min",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Max",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Range",
                 "name": "Step",
-                "group": "Range",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Suffix"
+                "name": "Suffix",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Display",
                 "name": "Grey Out",
-                "group": "Display",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Display",
                 "name": "Visible",
-                "group": "Display",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Set Default"
+                "name": "Set Default",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Sidebar slider element (range)",
     "tags": [
         "range",
@@ -84,35 +112,7 @@
         "interface",
         "drag"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888139245,
-            "type": "bugfix"
-        },
-        {
-            "message": "Accessibility: button has aria-label",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1733326962053
-        },
-        {
-            "message": "update number input field when changing value input port",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1752488779977
-        }
-    ],
-    "exampleProjectId": "aDgYX5",
-    "issues": "",
-    "caniusequery": "",
     "youtubeids": [
         "cpRVswVdvI0"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

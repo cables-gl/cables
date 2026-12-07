@@ -1,103 +1,30 @@
 {
-    "libs": [],
-    "summary": "Trigger other ops once every frame to create smooth animations (renderer)",
-    "tags": [
-        "start",
-        "render loop",
-        "every frame",
-        "update",
-        "root",
-        "tick",
-        "draw",
-        "animation frame",
-        "begin"
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560684236098,
+            "message": "added clear alpha option"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "FPS Limit",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Reduce FPS not focussed",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Reduce FPS loading",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clear",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "ClearAlpha",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Fullscreen Button",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Hires Displays",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Unit index",
-                "values": [
-                    "Display",
-                    "CSS"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "number"
-            }
-        ]
-    },
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1507291360742,
     "credits": [
         {
-            "title": "cables",
             "author": "undefined development",
+            "title": "cables",
             "url": "http://undev.studio"
         },
         {
-            "title": "glmatrix",
             "author": "toji",
-            "url": "https://github.com/toji/gl-matrix",
-            "licence": "MIT"
+            "licence": "MIT",
+            "title": "glmatrix",
+            "url": "https://github.com/toji/gl-matrix"
         }
     ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "b0472a1d-db16-4ba6-8787-f300fbdc77bb",
-    "created": 1507291360742,
     "docs": {
         "ports": [
             {
@@ -122,17 +49,90 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added clear alpha option",
-            "author": "pandur",
-            "date": 1560684236098
-        }
-    ],
     "exampleProjectId": "",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "b0472a1d-db16-4ba6-8787-f300fbdc77bb",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "FPS Limit",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reduce FPS not focussed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Reduce FPS loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "ClearAlpha",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Fullscreen Button",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Hires Displays",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pixel Unit index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Display",
+                    "CSS"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "libs": [],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Trigger other ops once every frame to create smooth animations (renderer)",
+    "tags": [
+        "start",
+        "render loop",
+        "every frame",
+        "update",
+        "root",
+        "tick",
+        "draw",
+        "animation frame",
+        "begin"
+    ]
 }

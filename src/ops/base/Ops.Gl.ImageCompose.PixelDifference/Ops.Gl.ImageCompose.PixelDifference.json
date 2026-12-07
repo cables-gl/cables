@@ -1,77 +1,19 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Step",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Red index",
-                "group": "Method",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Red Flip",
-                "group": "Method",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Green index",
-                "group": "Method",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Green Flip",
-                "group": "Method",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Blue index",
-                "group": "Method",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Blue Flip",
-                "group": "Method",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "59d794f763898eb73bd67a7e",
     "authorName": "pandur",
-    "id": "f4e53fd9-d4c3-4d0e-839a-78543c38b8db",
-    "created": 1633376809397,
-    "summary": "visualize the difference of neighbouring pixels (slope)",
-    "tags": [
-        "slope",
-        "gradient",
-        "edges",
-        "neighbours",
-        "derivative",
-        "height"
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1633376809397,
+            "message": "op created",
+            "type": "new op"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1633376809397,
     "docs": {
         "ports": [
             {
@@ -96,34 +38,92 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1633376809397,
-            "type": "new op"
-        }
+    "exampleProjectId": "LEMBZ4",
+    "id": "f4e53fd9-d4c3-4d0e-839a-78543c38b8db",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Step",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Red index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Red Flip",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Green index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Green Flip",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Blue index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Method",
+                "name": "Blue Flip",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "visualize the difference of neighbouring pixels (slope)",
+    "tags": [
+        "slope",
+        "gradient",
+        "edges",
+        "neighbours",
+        "derivative",
+        "height"
     ],
     "todos": [
         {
-            "message": "Make texture size dynamic, right now fixed at 1024!",
             "author": "simod",
-            "id": "20d29ae3-7a58-4ad2-9b24-4c7c2ba6f314",
             "date": 1572519515040,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1654245395389
+            "deletedDate": 1654245395389,
+            "id": "20d29ae3-7a58-4ad2-9b24-4c7c2ba6f314",
+            "message": "Make texture size dynamic, right now fixed at 1024!"
         }
     ],
-    "issues": "",
     "youtubeids": [
         "tGDDUyFIQPU"
-    ],
-    "exampleProjectId": "LEMBZ4",
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

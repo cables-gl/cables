@@ -1,42 +1,46 @@
 {
-    "id": "1d599995-a83d-4b5f-90ae-901bced792f0",
-    "created": 1743587542060,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1743587542060
+            "date": 1743587542060,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            },
-            {
-                "type": 2,
-                "name": "Buffer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "cgp_webgpuop",
         "cgp"
     ],
+    "created": 1743587542060,
+    "docs": {
+        "ports": []
+    },
+    "id": "1d599995-a83d-4b5f-90ae-901bced792f0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Buffer",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Compute shader GPU buffer storage input",
     "tags": [
         "webgpu",
@@ -47,9 +51,5 @@
         "input",
         "data",
         "gpgpu"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

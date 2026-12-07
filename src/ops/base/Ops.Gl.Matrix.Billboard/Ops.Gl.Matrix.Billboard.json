@@ -1,21 +1,30 @@
 {
     "authorName": "pandur",
-    "id": "d41e676e-d8a7-4a1e-8abf-f1bddfc982d5",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1540199776157,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GVpkrq",
+    "id": "d41e676e-d8a7-4a1e-8abf-f1bddfc982d5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "rotate an object to always face the camera",
     "tags": [
         "face camera",
@@ -24,14 +33,5 @@
         "always facing",
         "camera facing",
         "cylindrical"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "GVpkrq",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

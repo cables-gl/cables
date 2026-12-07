@@ -1,63 +1,69 @@
 {
-    "id": "5ab7b4b8-ae22-4694-9bbd-9c8bffcc98c4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1672827991381,
+            "message": "created op",
             "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1672828372250,
             "message": "Ops.User.pandur.SideBarImage renamed to Ops.Sidebar.SideBarImage",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1672828372250
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1707129926541,
             "message": "Added Image Element output",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1707129926541
+            "type": "feature"
         },
         {
-            "message": "handle prefixassetpath correctly for url input",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1733143177809
+            "date": 1733143177809,
+            "message": "handle prefixassetpath correctly for url input",
+            "type": "bugfix"
         },
         {
-            "message": "fixed bug with image not added to sidebar in some cases",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1785946640881,
+            "message": "fixed bug with image not added to sidebar in some cases",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8423"
         }
     ],
-    "authorName": "pandur",
     "created": 1672827995772,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nLvdby",
+    "id": "5ab7b4b8-ae22-4694-9bbd-9c8bffcc98c4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Image Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Display an image in the sidebar",
     "tags": [
         "picture",
@@ -67,11 +73,5 @@
         "ui",
         "gui",
         "logo"
-    ],
-    "exampleProjectId": "nLvdby",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

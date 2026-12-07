@@ -1,85 +1,19 @@
 {
-    "id": "989c4d70-8567-47f2-8df3-85c68d422107",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1602064283658
+            "date": 1602064283658,
+            "message": "created op"
         },
         {
-            "message": "Ops.Points.PointsHexagonGrid renamed to Ops.Array.PointArray.PointsHexagonGrid",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701854322602
+            "date": 1701854322602,
+            "message": "Ops.Points.PointsHexagonGrid renamed to Ops.Array.PointArray.PointsHexagonGrid",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
     "created": 1602064299856,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Rows",
-                "group": "Dimensions",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Colums",
-                "group": "Dimensions",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Hex facing index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "Hex facing",
-                "group": "Orientation"
-            },
-            {
-                "type": "0",
-                "name": "Flip corners",
-                "group": "Orientation",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Tile X offset",
-                "group": "Spacing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Tile Y offset",
-                "group": "Spacing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Multiplier",
-                "group": "Spacing",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Array out"
-            }
-        ]
-    },
-    "summary": "Generate 3D point coordinates for a hexagon grid",
-    "tags": [
-        "hex",
-        "honeycomb",
-        "grid",
-        "tiling",
-        "field",
-        "hexagonal"
-    ],
     "docs": {
         "ports": [
             {
@@ -113,6 +47,72 @@
         ]
     },
     "exampleProjectId": "GLLdrn",
+    "id": "989c4d70-8567-47f2-8df3-85c68d422107",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Dimensions",
+                "name": "Rows",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Dimensions",
+                "name": "Colums",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Hex facing index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Orientation",
+                "name": "Hex facing",
+                "type": "5"
+            },
+            {
+                "group": "Orientation",
+                "name": "Flip corners",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Spacing",
+                "name": "Tile X offset",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Spacing",
+                "name": "Tile Y offset",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Spacing",
+                "name": "Multiplier",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate 3D point coordinates for a hexagon grid",
+    "tags": [
+        "hex",
+        "honeycomb",
+        "grid",
+        "tiling",
+        "field",
+        "hexagonal"
+    ]
 }

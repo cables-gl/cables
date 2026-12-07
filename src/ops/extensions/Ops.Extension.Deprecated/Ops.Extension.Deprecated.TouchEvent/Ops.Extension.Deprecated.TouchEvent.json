@@ -1,35 +1,35 @@
 {
-    "updated": 1517613148866,
     "authorName": "tim",
-    "id": "44ed1901-37d9-4fa6-b656-e0aa5cedd67d",
+    "changelog": [],
     "created": 1517613148869,
+    "id": "44ed1901-37d9-4fa6-b656-e0aa5cedd67d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event"
+                "name": "Event",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Finger 1 X"
+                "name": "Finger 1 X",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Finger 1 Y"
+                "name": "Finger 1 Y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Finger 2 X"
+                "name": "Finger 2 X",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Finger 2 Y"
+                "name": "Finger 2 Y",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1517613148866
 }

@@ -1,61 +1,104 @@
 {
+    "author": "5a0fe67d9641cedb39929853",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650526315120,
+            "message": "cloned op from Ops.Gl.TextureEffects.CheckerBoard"
+        },
+        {
+            "author": "pandur",
+            "date": 1650526330246,
+            "message": "Ops.User.pandur.CheckerBoard renamed to Ops.Dev.CheckerBoardV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1652092996515,
+            "message": "Ops.Dev.CheckerBoardV2 renamed to Ops.Gl.TextureEffects.CheckerBoardV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1652093049579,
+            "message": "Ops.Gl.TextureEffects.CheckerBoardV2 renamed to Ops.Gl.TextureEffects.CheckerBoard_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855511505,
+            "message": "Ops.Gl.TextureEffects.CheckerBoard_v2 renamed to Ops.Gl.ImageCompose.CheckerBoard_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650526315120,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J4KL_4",
+    "id": "7edfae81-f092-413f-a2a0-b109fdffa61d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Square",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Centered",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draw a checkerboard pattern",
     "tags": [
         "checker",
@@ -65,48 +108,5 @@
         "pattern",
         "transparency grid"
     ],
-    "author": "5a0fe67d9641cedb39929853",
-    "authorName": "pandur",
-    "id": "7edfae81-f092-413f-a2a0-b109fdffa61d",
-    "created": 1650526315120,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "J4KL_4",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.CheckerBoard",
-            "author": "pandur",
-            "date": 1650526315120
-        },
-        {
-            "message": "Ops.User.pandur.CheckerBoard renamed to Ops.Dev.CheckerBoardV2",
-            "author": "pandur",
-            "date": 1650526330246
-        },
-        {
-            "message": "Ops.Dev.CheckerBoardV2 renamed to Ops.Gl.TextureEffects.CheckerBoardV2",
-            "author": "pandur",
-            "date": 1652092996515
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.CheckerBoardV2 renamed to Ops.Gl.TextureEffects.CheckerBoard_v2",
-            "author": "pandur",
-            "date": 1652093049579
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.CheckerBoard_v2 renamed to Ops.Gl.ImageCompose.CheckerBoard_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855511505
-        }
-    ],
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

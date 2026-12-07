@@ -1,106 +1,26 @@
 {
     "authorName": "pandur",
-    "id": "85846539-6ef7-46ba-aaf5-156bb6f49b87",
-    "created": 1516276730775,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Area",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size X",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size Y",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size Z",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Repeat",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Repeat Distance",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "WorldSpace",
-                "group": "Position",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "do not draw pixels inside a defined 3d area",
-    "tags": [
-        "cut",
-        "clip",
-        "hide",
-        "cull",
-        "volume",
-        "cutout",
-        "section",
-        "discard",
-        "area"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1554653768876,
+            "message": "added repeat mode and diagonal axis"
+        },
+        {
+            "author": "andro",
+            "date": 1580204731724,
+            "message": "added box shape "
+        },
+        {
+            "author": "andro",
+            "date": 1580204738758,
+            "message": "scale area per axis"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1516276730775,
     "docs": {
         "ports": [
             {
@@ -161,29 +81,109 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added repeat mode and diagonal axis",
-            "author": "pandur",
-            "date": 1554653768876
-        },
-        {
-            "message": "added box shape ",
-            "author": "andro",
-            "date": 1580204731724
-        },
-        {
-            "message": "scale area per axis",
-            "author": "andro",
-            "date": 1580204738758
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "GQiw18",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "85846539-6ef7-46ba-aaf5-156bb6f49b87",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Area",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Size X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Size Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Size Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Repeat",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Repeat Distance",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "do not draw pixels inside a defined 3d area",
+    "tags": [
+        "cut",
+        "clip",
+        "hide",
+        "cull",
+        "volume",
+        "cutout",
+        "section",
+        "discard",
+        "area"
+    ],
+    "youtubeids": []
 }

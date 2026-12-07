@@ -1,31 +1,37 @@
 {
-    "id": "1598fbdf-eab9-41a1-98de-794795255359",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1620741256742,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1620741333163,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "UN11cI",
+    "id": "1598fbdf-eab9-41a1-98de-794795255359",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Rising",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "detect if a number rising or falling ",
     "tags": [
         "rising",
@@ -34,11 +40,5 @@
         "increasing",
         "decreasing",
         "trend"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "UN11cI"
+    ]
 }

@@ -1,75 +1,85 @@
 {
-    "id": "a4a8d0ca-296e-4bf5-a7be-4585f875bc06",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1594029555069,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "fixed bugs in calculation",
             "author": "pandur",
             "date": 1643616786869,
+            "message": "fixed bugs in calculation",
             "type": "bugfix"
         },
         {
-            "message": "Show an error if the object is not a bounding box",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1778661941225
+            "date": 1778661941225,
+            "message": "Show an error if the object is not a bounding box",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1594029610729,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DAhGve",
+    "id": "a4a8d0ca-296e-4bf5-a7be-4585f875bc06",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Boundings"
+                "name": "Boundings",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Test if a boundingbox could be visible in the current viewport",
     "tags": [
         "culling",
@@ -80,15 +90,5 @@
         "test",
         "optimize"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "DAhGve",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

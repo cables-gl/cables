@@ -1,35 +1,55 @@
 {
     "authorName": "pandur",
-    "id": "0df4242f-57d1-4219-b889-a713787642b7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1613548289481,
+            "message": "Ops.Exp.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformValue"
+        },
+        {
+            "author": "pandur",
+            "date": 1665557104603,
+            "message": "Ops.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformFloat"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1534243130579,
+    "docs": {
+        "ports": []
+    },
+    "id": "0df4242f-57d1-4219-b889-a713787642b7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Uniform index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Type"
+                "name": "Type",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "set a uniform value of the current shader",
     "tags": [
         "glsl",
@@ -39,25 +59,5 @@
         "custom shader",
         "number",
         "set value"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Exp.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformValue",
-            "author": "pandur",
-            "date": 1613548289481
-        },
-        {
-            "message": "Ops.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformFloat",
-            "author": "pandur",
-            "date": 1665557104603
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

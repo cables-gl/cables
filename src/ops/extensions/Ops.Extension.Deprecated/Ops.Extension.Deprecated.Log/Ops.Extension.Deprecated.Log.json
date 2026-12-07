@@ -1,33 +1,18 @@
 {
     "authorName": "tim",
-    "id": "d6da4bad-4bab-4210-8bb9-1c7848b2e6d0",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559038142524,
+            "message": "code cleanup - ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1587376006417,
+            "message": "Ops.Debug.Log renamed to Ops.Deprecated.Debug.Log"
+        }
+    ],
     "created": 1517494452954,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Execute"
-            },
-            {
-                "type": "1",
-                "name": "Function Input"
-            },
-            {
-                "type": "0",
-                "name": "Value Input",
-                "subType": "string"
-            },
-            {
-                "type": "3",
-                "name": "Array Input"
-            },
-            {
-                "type": "2",
-                "name": "Object Input"
-            }
-        ]
-    },
-    "summary": "Prints something to the developer console",
     "docs": {
         "ports": [
             {
@@ -52,18 +37,33 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "code cleanup - ports",
-            "author": "andro",
-            "date": 1559038142524
-        },
-        {
-            "message": "Ops.Debug.Log renamed to Ops.Deprecated.Debug.Log",
-            "author": "pandur",
-            "date": 1587376006417
-        }
-    ],
+    "id": "d6da4bad-4bab-4210-8bb9-1c7848b2e6d0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": "1"
+            },
+            {
+                "name": "Function Input",
+                "type": "1"
+            },
+            {
+                "name": "Value Input",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Array Input",
+                "type": "3"
+            },
+            {
+                "name": "Object Input",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Prints something to the developer console"
 }

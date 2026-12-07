@@ -1,72 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "num x",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "num y",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "mul",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "center",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "total iterations",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Triggers all ops underneath Num X * Num Y times",
-    "tags": [
-        "loop",
-        "grid",
-        "for loop",
-        "nested loop",
-        "rows columns",
-        "iterate",
-        "matrix",
-        "x y"
-    ],
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "79934693-5887-4173-8b48-3e3a18fcf225",
     "created": 1511163188763,
     "docs": {
         "ports": [
@@ -109,6 +43,72 @@
         ]
     },
     "exampleProjectId": "lPZfgg",
+    "id": "79934693-5887-4173-8b48-3e3a18fcf225",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "num x",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "num y",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "mul",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "center",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "total iterations",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers all ops underneath Num X * Num Y times",
+    "tags": [
+        "loop",
+        "grid",
+        "for loop",
+        "nested loop",
+        "rows columns",
+        "iterate",
+        "matrix",
+        "x y"
+    ]
 }

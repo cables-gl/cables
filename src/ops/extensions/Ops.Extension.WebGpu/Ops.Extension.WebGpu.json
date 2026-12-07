@@ -1,5 +1,5 @@
 {
+    "license": "MIT",
     "name": "Ops.Extension.WebGpu.",
-    "visibility": "public",
-    "license": "MIT"
+    "visibility": "public"
 }

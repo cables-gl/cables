@@ -1,37 +1,54 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "3c1043bd-e65d-42ea-a154-456f235b197c",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1610102900337,
+            "message": "cloned op from Ops.Gl.ShaderEffects.VertexNumberLimit"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1610102900337,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gLrrJV",
+    "id": "3c1043bd-e65d-42ea-a154-456f235b197c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Min",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "only draw the first X vertices of a mesh",
     "tags": [
         "reveal",
@@ -41,22 +58,5 @@
         "count",
         "animate in",
         "growing"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.ShaderEffects.VertexNumberLimit",
-            "author": "cables",
-            "date": 1610102900337
-        }
-    ],
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "exampleProjectId": "gLrrJV",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

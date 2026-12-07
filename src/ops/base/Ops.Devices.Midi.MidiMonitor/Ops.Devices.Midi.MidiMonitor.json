@@ -1,100 +1,13 @@
 {
-    "id": "3f585ff5-afd6-45d5-b082-80c62f6cdf2b",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1548429822936
+            "date": 1548429822936,
+            "message": "created op"
         }
     ],
-    "authorName": "simod",
     "created": 1548429888683,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Event",
-                "group": "MIDI"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "MIDI Event Out"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "Device",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Message Type",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Note",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Note Velocity",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "CC Number",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "CC Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pitch Bend Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "NRPN Number",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "NRPN Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Program Change Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "detailed information about Midi events being sent",
-    "tags": [
-        "debug",
-        "midi events",
-        "messages",
-        "log",
-        "inspect",
-        "incoming",
-        "sniffer"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -152,6 +65,93 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
+    "id": "3f585ff5-afd6-45d5-b082-80c62f6cdf2b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "Event",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Device",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "MIDI Channel",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Message Type",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Note",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Note Velocity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "CC Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "CC Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pitch Bend Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "NRPN Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "NRPN Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Program Change Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "detailed information about Midi events being sent",
+    "tags": [
+        "debug",
+        "midi events",
+        "messages",
+        "log",
+        "inspect",
+        "incoming",
+        "sniffer"
+    ],
+    "youtubeids": []
 }

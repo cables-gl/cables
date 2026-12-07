@@ -1,19 +1,30 @@
 {
+    "authorName": "pandur",
+    "caniusequery": "Navigator API: vibrate",
+    "created": 1542699557913,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "H4NGFU",
+    "id": "e947fc63-e44e-4bdd-98e0-89e79373f073",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Vibrate"
+                "name": "Vibrate",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "vibrating a mobile device",
     "tags": [
         "haptic",
@@ -24,16 +35,5 @@
         "vibration",
         "tactile"
     ],
-    "authorName": "pandur",
-    "id": "e947fc63-e44e-4bdd-98e0-89e79373f073",
-    "created": 1542699557913,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "caniusequery": "Navigator API: vibrate",
-    "exampleProjectId": "H4NGFU",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

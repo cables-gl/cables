@@ -1,33 +1,40 @@
 {
-    "id": "c65f3975-0901-4252-b040-f21f9b144d70",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1576832760392
+            "date": 1576832760392,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1576832794203,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3F6DOe",
+    "id": "c65f3975-0901-4252-b040-f21f9b144d70",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "set current time of timeline",
     "tags": [
         "seek",
@@ -38,12 +45,5 @@
         "cue",
         "set position"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "3F6DOe",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,30 +1,30 @@
 {
     "authorName": "andro",
-    "id": "10728b97-ea46-4491-bb66-e6ad01289001",
     "created": 1537174673069,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger In"
-            },
-            {
-                "type": "1",
-                "name": "Press me"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger out"
-            }
-        ]
-    },
-    "summary": "Is a template for creating Trigger ports",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "rWJICn",
+    "id": "10728b97-ea46-4491-bb66-e6ad01289001",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": "1"
+            },
+            {
+                "name": "Press me",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is a template for creating Trigger ports"
 }

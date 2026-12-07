@@ -1,35 +1,42 @@
 {
-    "id": "bd5f43cf-7a69-4bff-85b3-08df62b899b4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1570640891390,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Better handling of non array type values",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1791898563102
+            "date": 1791898563102,
+            "message": "Better handling of non array type values",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1570640962169,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "x6HFeT",
+    "id": "bd5f43cf-7a69-4bff-85b3-08df62b899b4",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "3",
-                "name": "Array"
+                "name": "Array",
+                "type": "3"
             }
         ],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Result"
+                "name": "Result",
+                "type": "3"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create a new array with all sub-array elements concatenated into it",
     "tags": [
         "flat",
@@ -38,12 +45,5 @@
         "concatenate",
         "2d to 1d"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "x6HFeT",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

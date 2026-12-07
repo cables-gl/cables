@@ -1,56 +1,61 @@
 {
-    "id": "9cf8120c-807a-4adc-9007-6830187553d5",
-    "created": 1732781761113,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1732781761139,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1732781761139
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1733744762919,
             "message": "Html.ElementAccessibility renamed to Ops.Html.Attributes.ElementAccessibility",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1733744762919
+            "type": "rename"
         },
         {
-            "message": "Add aria Label and labeledBy",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1734605533446
+            "date": 1734605533446,
+            "message": "Add aria Label and labeledBy",
+            "type": "improvement"
         }
     ],
+    "created": 1732781761113,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "R5XS8x",
+    "id": "9cf8120c-807a-4adc-9007-6830187553d5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
+                "group": "Element",
                 "name": "Element",
-                "group": "Element"
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "aria Label"
+                "name": "aria Label",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "aria Labeled By"
+                "name": "aria Labeled By",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "aria hidden",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Element Accessibility properties for screen reader",
     "tags": [
         "a11y",
@@ -60,10 +65,5 @@
         "alt text",
         "role",
         "label"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "R5XS8x",
-    "isReleased": true
+    ]
 }

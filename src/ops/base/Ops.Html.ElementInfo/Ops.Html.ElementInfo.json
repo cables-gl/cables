@@ -1,44 +1,49 @@
 {
-    "id": "51479212-a841-43c1-b3bb-195f0c746400",
-    "created": 1758095816587,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1758095816587
+            "date": 1758095816587,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Output an object with attributes as key/value pairs",
-            "type": "feature",
             "author": "pandur",
-            "date": 1793716206079
+            "date": 1793716206079,
+            "message": "Output an object with attributes as key/value pairs",
+            "type": "feature"
         }
     ],
+    "created": 1758095816587,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0iRDu1",
+    "id": "51479212-a841-43c1-b3bb-195f0c746400",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Tagname"
+                "name": "Tagname",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Id"
+                "name": "Id",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Attributes"
+                "name": "Attributes",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get information about an element",
     "tags": [
         "properties",
@@ -48,10 +53,5 @@
         "details",
         "tag",
         "size"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "0iRDu1",
-    "isReleased": true
+    ]
 }

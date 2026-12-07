@@ -1,41 +1,23 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Render Mesh",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            }
-        ]
-    },
-    "summary": "Renders an icosahedron (polyhedron with 20 faces)",
-    "tags": [
-        "polyhedron",
-        "d20",
-        "dice",
-        "geodesic",
-        "low poly sphere",
-        "platonic solid"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1719417654871,
+            "message": "Smooth toggle works again",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1719417669089,
+            "message": "Added \"Render Mesh\" toggle",
+            "type": "improvement"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1719417176393,
     "docs": {
         "ports": [
             {
@@ -52,27 +34,45 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "43f6c3cf-4982-4eaa-ba70-8b556f6e3286",
-    "created": 1719417176393,
-    "changelog": [
-        {
-            "message": "Smooth toggle works again",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1719417654871
-        },
-        {
-            "message": "Added \"Render Mesh\" toggle",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1719417669089
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "Ie6iQ6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "43f6c3cf-4982-4eaa-ba70-8b556f6e3286",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Render Mesh",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Renders an icosahedron (polyhedron with 20 faces)",
+    "tags": [
+        "polyhedron",
+        "d20",
+        "dice",
+        "geodesic",
+        "low poly sphere",
+        "platonic solid"
+    ]
 }

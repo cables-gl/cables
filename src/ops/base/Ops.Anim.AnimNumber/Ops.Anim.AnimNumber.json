@@ -1,55 +1,12 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "duration",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "easing index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "Always animates to the current value",
-    "tags": [
-        "tween",
-        "transition",
-        "ease",
-        "smooth",
-        "animate to",
-        "follow",
-        "interpolate",
-        "lerp"
-    ],
     "authorName": "pandur",
-    "id": "e5b0b016-9663-4c9d-9365-f54ae3c5fbb6",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560415244041,
+            "message": "Ops.Anim.ValueChangeAnim renamed to Ops.Anim.AnimNumber"
+        }
+    ],
     "created": 1519730689749,
     "docs": {
         "ports": [
@@ -79,14 +36,57 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Anim.ValueChangeAnim renamed to Ops.Anim.AnimNumber",
-            "author": "pandur",
-            "date": 1560415244041
-        }
-    ],
     "exampleProjectId": "lntUQx",
+    "id": "e5b0b016-9663-4c9d-9365-f54ae3c5fbb6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "easing index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Always animates to the current value",
+    "tags": [
+        "tween",
+        "transition",
+        "ease",
+        "smooth",
+        "animate to",
+        "follow",
+        "interpolate",
+        "lerp"
+    ]
 }

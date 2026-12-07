@@ -1,38 +1,43 @@
 {
-    "id": "f2669593-eb06-48a6-b94c-4bc243747ee1",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587048914639
+            "date": 1587048914639,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1587048972966,
+    "docs": {
+        "ports": []
+    },
+    "id": "f2669593-eb06-48a6-b94c-4bc243747ee1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Invalid when length is 0",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Last Valid Array"
+                "name": "Last Valid Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Is Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Keep the last non-empty array and report whether the current array is valid",
     "tags": [
         "hold",
@@ -41,10 +46,5 @@
         "cache",
         "keep",
         "filter"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

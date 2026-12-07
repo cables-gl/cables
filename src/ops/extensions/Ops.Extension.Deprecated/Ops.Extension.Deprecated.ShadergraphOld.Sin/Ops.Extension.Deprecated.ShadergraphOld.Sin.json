@@ -1,60 +1,60 @@
 {
-    "id": "117c36d9-5efe-4c48-a83f-6d3eb0534740",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663503060244
+            "date": 1663503060244,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663687955934
+            "date": 1663687955934,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_Sin renamed to Ops.Gl.ShaderGraph.Sin",
             "author": "pandur",
-            "date": 1663688593576
+            "date": 1663688593576,
+            "message": "Ops.User.pandur.SG_Sin renamed to Ops.Gl.ShaderGraph.Sin"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.Sin renamed to Ops.Dev.Gl.ShaderGraph.Sin",
             "author": "pandur",
-            "date": 1666621359755
+            "date": 1666621359755,
+            "message": "Ops.Gl.ShaderGraph.Sin renamed to Ops.Dev.Gl.ShaderGraph.Sin"
         },
         {
+            "author": "pandur",
+            "date": 1679914946384,
             "message": "Ops.Dev.Gl.ShaderGraph.Sin renamed to Ops.Team.ShaderGraph.Sin",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679914946384
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.Sin was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536619373
+            "date": 1786536619373,
+            "message": "op Team.ShaderGraph.Sin was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1663503083687,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "input",
-                "objType": "sg_genType"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "result",
-                "objType": "sg_float"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1663503083687,
+    "id": "117c36d9-5efe-4c48-a83f-6d3eb0534740",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "input",
+                "objType": "sg_genType",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

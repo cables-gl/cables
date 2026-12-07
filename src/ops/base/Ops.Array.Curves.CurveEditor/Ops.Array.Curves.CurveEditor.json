@@ -1,37 +1,40 @@
 {
-    "id": "446cd3a1-1e9c-4036-8f6f-c11ce4f789c7",
-    "created": 1777717029003,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1777717029004
+            "date": 1777717029004,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1777717029003,
+    "docs": {
+        "ports": []
+    },
+    "id": "446cd3a1-1e9c-4036-8f6f-c11ce4f789c7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Curve",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Curve Object",
-                "objType": "curve"
+                "objType": "curve",
+                "type": 2
             },
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Edit a simple curve",
     "tags": [
         "curve",
@@ -42,8 +45,5 @@
         "draw",
         "bezier",
         "function"
-    ],
-    "docs": {
-        "ports": []
-    }
+    ]
 }

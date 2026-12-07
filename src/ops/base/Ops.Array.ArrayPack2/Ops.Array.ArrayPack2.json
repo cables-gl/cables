@@ -1,56 +1,13 @@
 {
-    "id": "0db296db-e4a7-4356-9593-858f7e1bc7f3",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1565089648885
+            "date": 1565089648885,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1565089672003,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger in"
-            },
-            {
-                "type": 3,
-                "name": "Array 1"
-            },
-            {
-                "type": 3,
-                "name": "Array 2"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger out"
-            },
-            {
-                "type": 3,
-                "name": "Array out"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Pack two individual arrays into a new array",
-    "tags": [
-        "combine",
-        "interleave",
-        "xy",
-        "zip",
-        "merge",
-        "stride"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -80,6 +37,49 @@
         ]
     },
     "exampleProjectId": "WaPiSP",
+    "id": "0db296db-e4a7-4356-9593-858f7e1bc7f3",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger in",
+                "type": 1
+            },
+            {
+                "name": "Array 1",
+                "type": 3
+            },
+            {
+                "name": "Array 2",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": 1
+            },
+            {
+                "name": "Array out",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Pack two individual arrays into a new array",
+    "tags": [
+        "combine",
+        "interleave",
+        "xy",
+        "zip",
+        "merge",
+        "stride"
+    ],
+    "youtubeids": []
 }

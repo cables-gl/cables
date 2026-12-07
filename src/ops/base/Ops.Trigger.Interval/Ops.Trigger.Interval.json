@@ -1,39 +1,6 @@
 {
-    "summary": "Timed Trigger every x ms",
-    "tags": [
-        "timer",
-        "repeat",
-        "loop",
-        "metronome",
-        "clock",
-        "setInterval",
-        "periodic",
-        "every x ms",
-        "tick"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "interval",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "3e9bae10-38af-4e36-9fcc-35faeeaf57f8",
     "created": 1512035668333,
     "docs": {
         "ports": [
@@ -51,7 +18,40 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "ZdvX7i",
-    "isReleased": true
+    "id": "3e9bae10-38af-4e36-9fcc-35faeeaf57f8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "interval",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Timed Trigger every x ms",
+    "tags": [
+        "timer",
+        "repeat",
+        "loop",
+        "metronome",
+        "clock",
+        "setInterval",
+        "periodic",
+        "every x ms",
+        "tick"
+    ]
 }

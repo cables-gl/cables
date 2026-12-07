@@ -1,43 +1,43 @@
 {
     "authorName": "tim",
-    "id": "88eb7693-238c-4f2d-9209-e0fc3c298f89",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671005931432,
+            "message": "Ops.Json.ObjectRelay renamed to Ops.Deprecated.Json.ObjectRelay"
+        },
+        {
+            "author": "pandur",
+            "date": 1671035441964,
+            "message": "use Ops.Json.GateObject",
+            "type": "deprecation"
+        }
+    ],
     "created": 1521028488931,
-    "summary": "Let’s a object through only if control bool is true",
     "docs": {
         "ports": []
     },
+    "id": "88eb7693-238c-4f2d-9209-e0fc3c298f89",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object In"
+                "name": "Object In",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Enabled",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Object Out"
+                "name": "Object Out",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Json.ObjectRelay renamed to Ops.Deprecated.Json.ObjectRelay",
-            "author": "pandur",
-            "date": 1671005931432
-        },
-        {
-            "message": "use Ops.Json.GateObject",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1671035441964
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Let’s a object through only if control bool is true"
 }

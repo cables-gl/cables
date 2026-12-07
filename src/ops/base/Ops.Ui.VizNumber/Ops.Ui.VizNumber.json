@@ -1,37 +1,45 @@
 {
-    "id": "2b60d12d-2884-4ad0-bda4-0caeb6882f5c",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1637676931322,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Show name of connected port for better readability",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1773067790903
+            "date": 1773067790903,
+            "message": "Show name of connected port for better readability",
+            "type": "improvement"
         }
     ],
+    "created": 1637676964149,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gkySnR",
+    "id": "2b60d12d-2884-4ad0-bda4-0caeb6882f5c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1637676964149,
+    "license": "MIT",
     "summary": "Displays input string on the patchfield",
     "tags": [
         "display",
@@ -44,15 +52,7 @@
         "text",
         "string"
     ],
-    "issues": "",
     "youtubeids": [
         "-1vMiU6BcDg"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gkySnR",
-    "caniusequery": "",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

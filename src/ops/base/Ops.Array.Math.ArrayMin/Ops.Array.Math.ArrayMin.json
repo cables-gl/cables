@@ -1,33 +1,7 @@
 {
     "authorName": "andro",
-    "id": "fbb78acc-c004-4669-a277-98c47eb59598",
+    "changelog": [],
     "created": 1540369903561,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array In"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array Out"
-            }
-        ]
-    },
-    "summary": "Apply a min operation to all values in an array",
-    "tags": [
-        "smaller",
-        "minimum",
-        "lowest",
-        "clamp"
-    ],
     "docs": {
         "ports": [
             {
@@ -44,10 +18,36 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "bc0xTn",
+    "id": "fbb78acc-c004-4669-a277-98c47eb59598",
     "isReleased": true,
-    "changelog": [],
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array In",
+                "type": 3
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array Out",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Apply a min operation to all values in an array",
+    "tags": [
+        "smaller",
+        "minimum",
+        "lowest",
+        "clamp"
+    ],
+    "youtubeids": []
 }

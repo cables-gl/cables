@@ -1,27 +1,33 @@
 {
     "authorName": "pandur",
-    "id": "ff6b8c7b-00c6-48f2-9b43-d059e52143fe",
     "created": 1521544961995,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Sgmd39",
+    "id": "ff6b8c7b-00c6-48f2-9b43-d059e52143fe",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Speed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "measure speed of how much a value changes",
     "tags": [
         "velocity",
@@ -29,11 +35,5 @@
         "derivative",
         "movement",
         "delta"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Sgmd39",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

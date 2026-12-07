@@ -1,40 +1,40 @@
 {
-    "id": "81ce7458-b9fb-4212-8e99-dbdb50d7412b",
-    "created": 1716903945738,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716903945785,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716903945785
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716903946375,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716903946375
+            "type": ""
         },
         {
-            "message": "Extension.Testing.AnisotropicMipMap renamed to Ops.Extension.Testing.Textures_AnisotropicMipMap",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732945664
+            "date": 1740732945664,
+            "message": "Extension.Testing.AnisotropicMipMap renamed to Ops.Extension.Testing.Textures_AnisotropicMipMap",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716903945738,
+    "id": "81ce7458-b9fb-4212-8e99-dbdb50d7412b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "sfz56isqv",
+                "type": 1,
                 "uititle": "render"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

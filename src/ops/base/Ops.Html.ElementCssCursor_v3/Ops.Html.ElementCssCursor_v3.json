@@ -1,81 +1,88 @@
 {
-    "id": "ef63a344-a24d-4b88-afcf-ba68a907997b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1602571676524,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "New Version v2: element input, works without webgl, choose between image or predefined default cursors",
-            "type": "feature",
             "author": "pandur",
-            "date": 1757946587846
+            "date": 1757946587846,
+            "message": "New Version v2: element input, works without webgl, choose between image or predefined default cursors",
+            "type": "feature"
         },
         {
-            "message": "Html.Cursor_v3 renamed to Ops.Html.ElementCssCursor_v3",
-            "type": "rename",
             "author": "pandur",
-            "date": 1760443998538
+            "date": 1760443998538,
+            "message": "Html.Cursor_v3 renamed to Ops.Html.ElementCssCursor_v3",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1757945632952,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "_f5W8s",
+    "id": "ef63a344-a24d-4b88-afcf-ba68a907997b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Predefined",
                     "File"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "CSS Cursors index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "file"
+                "name": "file",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Offset X",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset Y",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "User Select index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "auto",
                     "text",
                     "none"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Sets the cursor style for an HTML element.",
     "tags": [
         "mouse pointer",
@@ -86,12 +93,5 @@
         "css",
         "hover"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "_f5W8s",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

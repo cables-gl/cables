@@ -1,28 +1,33 @@
 {
-    "id": "d0eebfda-eba0-4702-9bcb-a3d31ea05ab4",
-    "created": 1736430207339,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1736430207340
+            "date": 1736430207340,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1736430207339,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Zo2Tu1",
+    "id": "d0eebfda-eba0-4702-9bcb-a3d31ea05ab4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "CSS"
+                "name": "CSS",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Class Name"
+                "name": "Class Name",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create a CSS class for styling other elements",
     "tags": [
         "stylesheet",
@@ -31,10 +36,5 @@
         "selector",
         "custom css",
         "styling"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Zo2Tu1",
-    "isReleased": true
+    ]
 }

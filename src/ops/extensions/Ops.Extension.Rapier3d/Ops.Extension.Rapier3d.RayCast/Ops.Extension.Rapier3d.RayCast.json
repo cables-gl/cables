@@ -1,98 +1,99 @@
 {
-    "id": "ba8fb07c-0123-4822-8ec3-f76de307fd82",
-    "created": 1721052214222,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1721052214271
+            "date": 1721052214271,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Option to exclude sensors when casting ray",
-            "type": "feature",
             "author": "pandur",
-            "date": 1776953688585
+            "date": 1776953688585,
+            "message": "Option to exclude sensors when casting ray",
+            "type": "feature"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1721052214222,
+    "docs": {},
+    "exampleProjectId": "PSX4W8",
+    "id": "ba8fb07c-0123-4822-8ec3-f76de307fd82",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Coordinates index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Screen",
                     "World"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Screen X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Screen Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Ray Points"
+                "name": "Ray Points",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Exclude Sensors",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Has Hit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Hit Body Name"
+                "name": "Hit Body Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Hit X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hit Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hit Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
-    "exampleProjectId": "PSX4W8",
-    "docs": {},
+    "license": "MIT",
     "summary": "Detect where a ray intersects physics objects",
     "tags": [
         "rapier",
@@ -105,6 +106,5 @@
         "laser",
         "sensor",
         "intersection"
-    ],
-    "isReleased": true
+    ]
 }

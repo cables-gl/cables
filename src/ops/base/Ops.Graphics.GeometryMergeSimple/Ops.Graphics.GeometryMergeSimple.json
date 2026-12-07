@@ -1,25 +1,42 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1694677414136,
+            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1665668540752,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4gsNve",
+    "id": "e9a6c398-b6f2-4c53-a7ea-47aa835c6938",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Geometry 2"
+                "name": "Geometry 2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Geometry Result"
+                "name": "Geometry Result",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "e9a6c398-b6f2-4c53-a7ea-47aa835c6938",
-    "created": 1665668540752,
+    "license": "MIT",
     "summary": "merge two geometries into one",
     "tags": [
         "combine",
@@ -29,22 +46,5 @@
         "concatenate",
         "many meshes",
         "attach"
-    ],
-    "exampleProjectId": "4gsNve",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694677414136
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

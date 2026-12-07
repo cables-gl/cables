@@ -1,56 +1,83 @@
 {
     "authorName": "pandur",
-    "id": "b9235490-eaf2-4960-b1be-4279a4051ec6",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1559654315975,
+            "message": "using now current width/height of viewport, and not of the canvas"
+        },
+        {
+            "author": "pandur",
+            "date": 1572884804997,
+            "message": "added axis toggle"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541805299988,
+    "docs": {
+        "ports": [
+            {
+                "name": "Axis",
+                "text": "this axis will be scaled to [bounds], the other axis will be bounds*aspect ratio"
+            }
+        ]
+    },
+    "exampleProjectId": "94Aycg",
+    "id": "b9235490-eaf2-4960-b1be-4279a4051ec6",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "bounds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "frustum near",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "frustum far",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Orthogonal projection / objects in distance don't appear smaller (isometric)",
     "tags": [
         "orthographic",
@@ -61,32 +88,5 @@
         "no perspective",
         "parallel"
     ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Axis",
-                "text": "this axis will be scaled to [bounds], the other axis will be bounds*aspect ratio"
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "using now current width/height of viewport, and not of the canvas",
-            "author": "pandur",
-            "date": 1559654315975
-        },
-        {
-            "message": "added axis toggle",
-            "author": "pandur",
-            "date": 1572884804997
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "94Aycg",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

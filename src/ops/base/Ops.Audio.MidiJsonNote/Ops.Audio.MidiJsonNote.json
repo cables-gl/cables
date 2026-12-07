@@ -1,61 +1,65 @@
 {
-    "updated": 1538336912847,
     "authorName": "pandur",
-    "id": "198d884c-a647-40d5-89ce-96a5cc7e1847",
     "created": 1538261736305,
+    "docs": {
+        "ports": []
+    },
+    "id": "198d884c-a647-40d5-89ce-96a5cc7e1847",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Data"
+                "name": "Data",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Note",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Channel",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Beat Start",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Beat End",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Count",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Time since last",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             },
             {
-                "type": "1",
-                "name": "Reseted"
+                "name": "Reseted",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "filter midiJson for notes",
     "tags": [
         "notes",
@@ -66,9 +70,5 @@
         "sequence",
         "select note"
     ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1538336912847
 }

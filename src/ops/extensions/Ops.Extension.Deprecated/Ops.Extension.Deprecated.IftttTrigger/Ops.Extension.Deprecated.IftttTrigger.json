@@ -1,27 +1,19 @@
 {
     "authorName": "tim",
-    "id": "b840be39-cb3f-4d58-8a70-51e7936e9f88",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671005339267,
+            "message": "Ops.Api.Ifttt.IftttTrigger renamed to Ops.Deprecated.Api.Ifttt.IftttTrigger"
+        },
+        {
+            "author": "pandur",
+            "date": 1671035244290,
+            "message": "outdated",
+            "type": "deprecated"
+        }
+    ],
     "created": 1519663276569,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Key",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Event Name",
-                "subType": "string"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "Triggers a custom event in the maker channel of IFTTT",
     "docs": {
         "ports": [
             {
@@ -38,19 +30,27 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Api.Ifttt.IftttTrigger renamed to Ops.Deprecated.Api.Ifttt.IftttTrigger",
-            "author": "pandur",
-            "date": 1671005339267
-        },
-        {
-            "message": "outdated",
-            "type": "deprecated",
-            "author": "pandur",
-            "date": 1671035244290
-        }
-    ],
+    "id": "b840be39-cb3f-4d58-8a70-51e7936e9f88",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Key",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Event Name",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "Triggers a custom event in the maker channel of IFTTT"
 }

@@ -1,31 +1,38 @@
 {
-    "id": "6d03ec3b-f8b2-4544-bdb3-df771e857069",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1565640040770
+            "date": 1565640040770,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1565640164194,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ilts7O",
+    "id": "6d03ec3b-f8b2-4544-bdb3-df771e857069",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Email"
+                "name": "Email",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Subject"
+                "name": "Subject",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "creates a mailto: link to open the default email app",
     "tags": [
         "email",
@@ -36,12 +43,5 @@
         "href",
         "open mail client"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ilts7O",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

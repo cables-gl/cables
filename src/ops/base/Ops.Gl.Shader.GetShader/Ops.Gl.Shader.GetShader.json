@@ -1,19 +1,47 @@
 {
-    "id": "5cca905a-d72b-4a07-9574-d4e4f9a8f300",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1608532524443
+            "date": 1608532524443,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.getShader renamed to Ops.Gl.Shader.GetShader",
             "author": "pandur",
-            "date": 1608532821620
+            "date": 1608532821620,
+            "message": "Ops.User.pandur.getShader renamed to Ops.Gl.Shader.GetShader"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1608532639068,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BweOVl",
+    "id": "5cca905a-d72b-4a07-9574-d4e4f9a8f300",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Shader",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "get current set shader",
     "tags": [
         "read",
@@ -23,33 +51,5 @@
         "glsl",
         "inspect"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Shader"
-            }
-        ]
-    },
-    "exampleProjectId": "BweOVl",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

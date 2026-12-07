@@ -1,31 +1,31 @@
 {
-    "id": "07fc617b-9a3e-49b1-93ba-b44f51929174",
-    "created": 1750934557603,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1750934557604
+            "date": 1750934557604,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op TimeLine.AnimViz was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1762180208381
+            "date": 1762180208381,
+            "message": "op TimeLine.AnimViz was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1750934557603,
+    "id": "07fc617b-9a3e-49b1-93ba-b44f51929174",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Anim",
-                "objType": "anim"
+                "objType": "anim",
+                "type": 2
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

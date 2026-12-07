@@ -1,31 +1,61 @@
 {
     "authorName": "pandur",
-    "id": "790f3702-9833-464e-8e37-6f0f813f7e16",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1581607147784,
+            "message": "Ops.User.pandur.Texture_v2 renamed to Ops.Gl.Texture_v2",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1707381819030,
+            "message": "typing in the url input will not blur element",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1715952002835,
+            "message": "Cachebuster option default value is now false. turn on to force a reload of the image every time",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1581607123708,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "iRKrD-",
+    "id": "790f3702-9833-464e-8e37-6f0f813f7e16",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "nearest",
                     "linear",
                     "mipmap"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "0",
                     "1",
@@ -33,99 +63,79 @@
                     "4",
                     "8",
                     "16"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Data Format index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "RG",
                     "RGB",
                     "RGBA",
                     "SRGBA"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Save Memory",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Add Cachebuster",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reload"
+                "name": "Reload",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loaded",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Texture_v2 renamed to Ops.Gl.Texture_v2",
-            "author": "pandur",
-            "date": 1581607147784,
-            "type": "new"
-        },
-        {
-            "message": "typing in the url input will not blur element",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1707381819030
-        },
-        {
-            "message": "Cachebuster option default value is now false. turn on to force a reload of the image every time",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715952002835
-        }
-    ],
+    "license": "MIT",
     "summary": "Load an image as a texture",
     "tags": [
         "image",
@@ -139,15 +149,5 @@
         "asset",
         "bitmap"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "iRKrD-",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

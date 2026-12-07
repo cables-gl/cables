@@ -1,87 +1,96 @@
 {
-    "id": "a8a2893e-94d8-47c6-b0b6-ce0c0039281a",
-    "created": 1789056390466,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1789056390477
+            "date": 1789056390477,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789056390466,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "a8a2893e-94d8-47c6-b0b6-ce0c0039281a",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Input Vec",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Result Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "float",
                     "vec2",
                     "vec3",
                     "vec4"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "X index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
                     "Z",
                     "W"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Y index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
                     "Z",
                     "W"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Z index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
                     "Z",
                     "W"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "W index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "X",
                     "Y",
                     "Z",
                     "W"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result Vec",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Reorder or pick vector components",
     "tags": [
         "shader graph",
@@ -94,14 +103,5 @@
         "rgba",
         "rearrange",
         "vector"
-    ],
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

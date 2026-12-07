@@ -1,65 +1,65 @@
 {
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "22b175c4-591b-47be-9ac7-2eaf5ebaf641",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1504644354122,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Y09mQ6",
+    "id": "22b175c4-591b-47be-9ac7-2eaf5ebaf641",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smooth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "geometry"
+                "name": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draw a 3D pyramid mesh",
     "tags": [
         "tetrahedron",
         "cone",
         "triangle",
         "spike"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Y09mQ6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

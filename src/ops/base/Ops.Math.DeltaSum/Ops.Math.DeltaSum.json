@@ -1,61 +1,67 @@
 {
     "authorName": "pandur",
-    "id": "d9d4b3db-c24b-48da-b798-9e6230d861f7",
     "created": 1519312271232,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "hH8f_6",
+    "id": "d9d4b3db-c24b-48da-b798-9e6230d861f7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Delta Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Default Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Limit",
                 "name": "Limit",
-                "group": "Limit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Limit",
                 "name": "Min",
-                "group": "Limit",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Limit",
                 "name": "Max",
-                "group": "Limit",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Rubberband",
                 "group": "Limit",
-                "subType": "number"
+                "name": "Rubberband",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Absolute Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "add delta values to a clamped absolute value",
     "tags": [
         "accumulate",
@@ -64,11 +70,5 @@
         "clamp",
         "add delta",
         "integrate"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "hH8f_6",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

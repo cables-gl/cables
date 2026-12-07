@@ -1,30 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Left-right panner + volume",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "4",
-                "name": "Panning"
-            },
-            {
-                "type": "4",
-                "name": "Volume"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -46,11 +25,32 @@
         ]
     },
     "id": "1c0a9ad3-18f8-4ddf-8eb6-dccac67e7d0f",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Panning",
+                "type": "4"
+            },
+            {
+                "name": "Volume",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Left-right panner + volume"
 }

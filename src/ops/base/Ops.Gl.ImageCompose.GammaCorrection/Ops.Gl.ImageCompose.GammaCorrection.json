@@ -1,53 +1,17 @@
 {
     "authorName": "andro",
-    "id": "f77176eb-6c43-44b7-8229-b6a7e78fe934",
-    "created": 1546883582091,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Multiply texture",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Gamma correction",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Allows for Gamma correction of a texture",
-    "tags": [
-        "gamma",
-        "srgb",
-        "linear",
-        "tone",
-        "brightness",
-        "curve"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854687868,
+            "message": "Ops.Gl.TextureEffects.GammaCorrection renamed to Ops.Gl.ImageCompose.GammaCorrection",
+            "type": "rename"
+        }
     ],
-    "youtubeid": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1546883582091,
     "docs": {
         "ports": [
             {
@@ -61,17 +25,53 @@
         ]
     },
     "exampleProjectId": "WugPbx",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.GammaCorrection renamed to Ops.Gl.ImageCompose.GammaCorrection",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854687868
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "f77176eb-6c43-44b7-8229-b6a7e78fe934",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Multiply texture",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Gamma correction",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Allows for Gamma correction of a texture",
+    "tags": [
+        "gamma",
+        "srgb",
+        "linear",
+        "tone",
+        "brightness",
+        "curve"
+    ],
+    "youtubeid": ""
 }

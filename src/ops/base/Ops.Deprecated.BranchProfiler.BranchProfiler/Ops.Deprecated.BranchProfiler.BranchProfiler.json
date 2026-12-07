@@ -1,54 +1,54 @@
 {
-    "id": "5bc375f6-59f6-40f6-bc26-7b23e28d8bf2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1659703293599
+            "date": 1659703293599,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.BranchProfiler renamed to Ops.Dev.BranchProfiler",
             "author": "pandur",
-            "date": 1660556846555
+            "date": 1660556846555,
+            "message": "Ops.User.pandur.BranchProfiler renamed to Ops.Dev.BranchProfiler"
         },
         {
+            "author": "pandur",
+            "date": 1794906354498,
             "message": "op Dev.BranchProfiler was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1794906354498
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "branchprofiler"
+    ],
     "created": 1659703310416,
+    "id": "5bc375f6-59f6-40f6-bc26-7b23e28d8bf2",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Profiler Data"
+                "name": "Profiler Data",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Duration",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "coreLibs": [
-        "branchprofiler"
-    ],
     "license": "MIT"
 }

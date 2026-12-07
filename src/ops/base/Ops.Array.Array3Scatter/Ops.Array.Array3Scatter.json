@@ -1,45 +1,49 @@
 {
-    "id": "73cb8ccf-d539-418c-add7-9f278c916ba2",
-    "created": 1787132125209,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787132125230
+            "date": 1787132125230,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Output array of scatter indices for each point",
-            "type": "feature",
             "author": "pandur",
-            "date": 1793777149928
+            "date": 1793777149928,
+            "message": "Output array of scatter indices for each point",
+            "type": "feature"
         }
     ],
+    "created": 1787132125209,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7iiNQv",
+    "id": "73cb8ccf-d539-418c-add7-9f278c916ba2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "positions"
+                "name": "positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "array"
+                "name": "array",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "result"
+                "name": "result",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "indices"
+                "name": "indices",
+                "type": 3
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "create copy of points at positions provided by another array",
     "tags": [
         "copies",
@@ -49,10 +53,6 @@
         "positions",
         "points"
     ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "7iiNQv",
     "youtubeids": [
         "R5YIDF3tWr8"
     ]

@@ -1,40 +1,51 @@
 {
-    "id": "ec0eeadd-5c0f-43a8-a56b-3eb3ed3e6453",
-    "created": 1786553822127,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786553822128
+            "date": 1786553822128,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786553822127,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "SOxquA",
+    "id": "ec0eeadd-5c0f-43a8-a56b-3eb3ed3e6453",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "number 2",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "0 or 1 depending on a threshold",
     "tags": [
         "shader graph",
@@ -48,16 +59,5 @@
         "binary",
         "0 or 1",
         "cutoff"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "SOxquA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

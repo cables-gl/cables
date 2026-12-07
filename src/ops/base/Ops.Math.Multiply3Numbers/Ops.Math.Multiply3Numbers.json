@@ -1,61 +1,66 @@
 {
-    "id": "b058255d-2193-4399-bf40-793558362d6f",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1700499004386
+            "date": 1700499004386,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.PbY0wsL.XYZMultiply renamed to Ops.Math.Multiply3Numbers",
-            "type": "rename",
             "author": "pandur",
-            "date": 1700638657224
+            "date": 1700638657224,
+            "message": "Ops.Patch.PbY0wsL.XYZMultiply renamed to Ops.Math.Multiply3Numbers",
+            "type": "rename"
         }
     ],
+    "created": 1700499131748,
+    "docs": {
+        "ports": []
+    },
+    "id": "b058255d-2193-4399-bf40-793558362d6f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "ResultR",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "ResultG",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "ResultB",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1700499131748,
+    "license": "MIT",
     "summary": "multiply three numbers",
     "tags": [
         "times",
@@ -63,10 +68,5 @@
         "product",
         "three",
         "multiplication"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

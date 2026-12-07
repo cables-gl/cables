@@ -1,113 +1,19 @@
 {
     "authorName": "pandur",
-    "id": "fbb89f72-f2e3-4d34-ad01-7d884a1bcdc0",
-    "created": 1519816588260,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Value 0",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 3",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 4",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 5",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 6",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 7",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 8",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 9",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 10",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 11",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 12",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 13",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 14",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 15",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "switch between number values by index",
-    "tags": [
-        "select",
-        "choose",
-        "multiplexer",
-        "mux",
-        "pick",
-        "index",
-        "route"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335207192,
+            "message": "Ops.Value.ValueSwitcherNew renamed to Ops.Value.SwitchNumber"
+        },
+        {
+            "author": "pandur",
+            "date": 1701853443527,
+            "message": "Ops.Value.SwitchNumber renamed to Ops.Number.SwitchNumber",
+            "type": "rename"
+        }
     ],
+    "created": 1519816588260,
     "docs": {
         "ports": [
             {
@@ -120,23 +26,117 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueSwitcherNew renamed to Ops.Value.SwitchNumber",
-            "author": "pandur",
-            "date": 1560335207192
-        },
-        {
-            "message": "Ops.Value.SwitchNumber renamed to Ops.Number.SwitchNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853443527
-        }
+    "exampleProjectId": "8XTz0q",
+    "id": "fbb89f72-f2e3-4d34-ad01-7d884a1bcdc0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Value 0",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 3",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 4",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 5",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 6",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 7",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 8",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 9",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 10",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 11",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 12",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 13",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 14",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 15",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "switch between number values by index",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "route"
     ],
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "license": "MIT",
-    "isReleased": true,
-    "exampleProjectId": "8XTz0q"
+    ]
 }

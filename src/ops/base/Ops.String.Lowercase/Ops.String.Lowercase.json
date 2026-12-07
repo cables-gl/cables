@@ -1,4 +1,24 @@
 {
+    "authorName": "pandur",
+    "created": 1518873479060,
+    "exampleProjectId": "a8qVz6",
+    "id": "faf1f821-ec22-44db-8b9e-c4b032c58ad4",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "convert all characters to small letters",
     "tags": [
         "small letters",
@@ -8,25 +28,5 @@
         "minuscule",
         "lower case"
     ],
-    "updated": 1518873479380,
-    "authorName": "pandur",
-    "id": "faf1f821-ec22-44db-8b9e-c4b032c58ad4",
-    "created": 1518873479060,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result"
-            }
-        ]
-    },
-    "exampleProjectId": "a8qVz6",
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1518873479380
 }

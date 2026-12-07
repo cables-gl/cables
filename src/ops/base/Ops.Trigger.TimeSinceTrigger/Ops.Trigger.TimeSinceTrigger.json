@@ -1,4 +1,55 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854115844,
+            "message": "Ops.Time.TimeSinceTrigger renamed to Ops.Date.TimeSinceTrigger",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1701854167443,
+            "message": "Ops.Date.TimeSinceTrigger renamed to Ops.Trigger.TimeSinceTrigger",
+            "type": "rename"
+        }
+    ],
+    "created": 1511163009162,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "fCN_98",
+    "id": "df54103f-5ef6-4a4f-adcf-dddc005132f8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": 1
+            },
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Get the time since last trigger",
     "tags": [
         "elapsed",
@@ -8,56 +59,5 @@
         "stopwatch",
         "since",
         "age"
-    ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "df54103f-5ef6-4a4f-adcf-dddc005132f8",
-    "created": 1511163009162,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 1,
-                "name": "reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "next"
-            },
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "fCN_98",
-    "changelog": [
-        {
-            "message": "Ops.Time.TimeSinceTrigger renamed to Ops.Date.TimeSinceTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854115844
-        },
-        {
-            "message": "Ops.Date.TimeSinceTrigger renamed to Ops.Trigger.TimeSinceTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854167443
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

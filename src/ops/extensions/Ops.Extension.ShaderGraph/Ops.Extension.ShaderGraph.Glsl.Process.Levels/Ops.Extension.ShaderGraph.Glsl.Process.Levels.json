@@ -1,65 +1,65 @@
 {
-    "id": "158655ec-3563-47ec-b076-a68480b96bba",
-    "created": 1796206620856,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796206620880
+            "date": 1796206620880,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1796206620856,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "LSTGEC",
+    "id": "158655ec-3563-47ec-b076-a68480b96bba",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "exposure",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "contrast",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "highlights",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "shadows",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "whites",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "blacks",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "isReleased": false,
-    "exampleProjectId": "LSTGEC",
-    "docs": {
-        "ports": []
-    }
+    "license": "MIT"
 }

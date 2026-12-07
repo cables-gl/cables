@@ -1,34 +1,34 @@
 {
-    "id": "4ec1cf9d-4387-4e48-936b-1fec7c2d3d65",
-    "created": 1740739021980,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1740739022010
+            "date": 1740739022010,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.TextureEffects1",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740739097634
+            "date": 1740739097634,
+            "message": "Patch.PAh3NTD.SubPatch8 renamed to Ops.Extension.Testing.TextureEffects1",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1740739021980,
+    "id": "4ec1cf9d-4387-4e48-936b-1fec7c2d3d65",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "xw08j02i4",
+                "type": 1,
                 "uititle": "exe"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

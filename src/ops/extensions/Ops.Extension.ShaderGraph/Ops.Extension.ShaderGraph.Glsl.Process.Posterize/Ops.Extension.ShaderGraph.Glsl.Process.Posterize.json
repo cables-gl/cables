@@ -1,40 +1,40 @@
 {
-    "id": "1d7f6197-bc75-4369-9964-82257edbf006",
-    "created": 1796208540546,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796208540557
+            "date": 1796208540557,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1796208540546,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Up1IEC",
+    "id": "1d7f6197-bc75-4369-9964-82257edbf006",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "levels",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "isReleased": false,
-    "exampleProjectId": "Up1IEC",
-    "docs": {
-        "ports": []
-    }
+    "license": "MIT"
 }

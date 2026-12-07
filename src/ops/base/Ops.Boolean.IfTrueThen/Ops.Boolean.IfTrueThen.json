@@ -1,38 +1,6 @@
 {
-    "summary": "Switch, trigger one or the other trigger port based on the input value",
-    "tags": [
-        "condition",
-        "branch",
-        "if",
-        "else",
-        "when true",
-        "trigger",
-        "switch",
-        "ternary"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "exe"
-            },
-            {
-                "type": "0",
-                "name": "boolean",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "then"
-            },
-            {
-                "type": "1",
-                "name": "else"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "created": 1519743353368,
     "docs": {
         "ports": [
             {
@@ -53,12 +21,44 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "99892fda-8821-4660-ac57-3103d1546924",
-    "created": 1519743353368,
-    "youtubeid": "3dYztfuw4lA",
-    "issues": "",
     "exampleProjectId": "F9tjX8",
+    "id": "99892fda-8821-4660-ac57-3103d1546924",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": "1"
+            },
+            {
+                "name": "boolean",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "then",
+                "type": "1"
+            },
+            {
+                "name": "else",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Switch, trigger one or the other trigger port based on the input value",
+    "tags": [
+        "condition",
+        "branch",
+        "if",
+        "else",
+        "when true",
+        "trigger",
+        "switch",
+        "ternary"
+    ],
+    "youtubeid": "3dYztfuw4lA"
 }

@@ -1,51 +1,56 @@
 {
-    "id": "609d4cda-d568-44ab-8813-f7e2e51514ea",
-    "created": 1733147862972,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1733147862974,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1733147862974
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1733148240118,
             "message": "Ops.Patch.P6Uve7u.ElementGetAttribute renamed to Ops.Html.ElementGetAttribute",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1733148240118
+            "type": "rename"
         },
         {
-            "message": "Html.ElementGetAttribute renamed to Ops.Html.Attributes.ElementGetAttribute",
-            "type": "rename",
             "author": "pandur",
-            "date": 1733744774687
+            "date": 1733744774687,
+            "message": "Html.ElementGetAttribute renamed to Ops.Html.Attributes.ElementGetAttribute",
+            "type": "rename"
         }
     ],
+    "created": 1733147862972,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lfiS8x",
+    "id": "609d4cda-d568-44ab-8813-f7e2e51514ea",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Attribute Name"
+                "name": "Attribute Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Value"
+                "name": "Value",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Has Attribute",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Read or Get the value of an HTML element Attribute",
     "tags": [
         "read",
@@ -54,10 +59,5 @@
         "getattribute",
         "value",
         "get"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "lfiS8x",
-    "isReleased": true
+    ]
 }

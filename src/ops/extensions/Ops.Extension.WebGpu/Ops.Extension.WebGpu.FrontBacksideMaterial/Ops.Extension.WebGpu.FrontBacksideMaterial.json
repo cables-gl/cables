@@ -1,80 +1,84 @@
 {
-    "id": "8685cc29-ac57-44e7-b237-e51ac8598e4d",
-    "created": 1726653169519,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1726653169521
+            "date": 1726653169521,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.FrontBacksideMaterial renamed to Ops.Extension.WebGpu.FrontBacksideMaterial",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375024505
+            "date": 1744375024505,
+            "message": "Extension.WebGpu.Dev.FrontBacksideMaterial renamed to Ops.Extension.WebGpu.FrontBacksideMaterial",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "cgp"
+    ],
+    "created": 1726653169519,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1Jm1LB",
+    "id": "8685cc29-ac57-44e7-b237-e51ac8598e4d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "exampleProjectId": "1Jm1LB",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Show direction of faces as color",
     "tags": [
         "webgpu",
@@ -86,9 +90,5 @@
         "culling",
         "visualize",
         "material"
-    ],
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    ]
 }

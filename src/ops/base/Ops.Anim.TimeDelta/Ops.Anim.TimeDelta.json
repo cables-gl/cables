@@ -1,48 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "Smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Seconds",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Measure the time difference between two triggers",
-    "tags": [
-        "duration",
-        "elapsed",
-        "interval",
-        "stopwatch",
-        "measure",
-        "time between",
-        "dt"
-    ],
     "authorName": "pandur",
-    "id": "fba0e516-b50e-4372-9a0c-dc605669ffed",
     "created": 1520347835082,
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -64,6 +22,48 @@
         ]
     },
     "exampleProjectId": "omrKQm",
+    "id": "fba0e516-b50e-4372-9a0c-dc605669ffed",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Seconds",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Measure the time difference between two triggers",
+    "tags": [
+        "duration",
+        "elapsed",
+        "interval",
+        "stopwatch",
+        "measure",
+        "time between",
+        "dt"
+    ],
+    "youtubeid": ""
 }

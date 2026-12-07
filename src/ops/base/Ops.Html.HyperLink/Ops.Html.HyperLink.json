@@ -1,4 +1,23 @@
 {
+    "authorName": "pandur",
+    "created": 1554453379359,
+    "exampleProjectId": "ilts7O",
+    "id": "a721e6ff-6fe2-4780-a46c-b28fc54c1901",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "open",
+                "type": "1"
+            },
+            {
+                "name": "URL",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Open a URL in the current browser tab",
     "tags": [
         "url",
@@ -10,24 +29,5 @@
         "website",
         "a tag",
         "redirect"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "open"
-            },
-            {
-                "type": "0",
-                "name": "URL",
-                "subType": "string"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "a721e6ff-6fe2-4780-a46c-b28fc54c1901",
-    "created": 1554453379359,
-    "exampleProjectId": "ilts7O",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

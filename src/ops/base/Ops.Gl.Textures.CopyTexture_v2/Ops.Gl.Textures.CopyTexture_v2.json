@@ -1,79 +1,101 @@
 {
     "authorName": "pandur",
-    "id": "7a86fd19-571a-48ab-9e37-dd84e9f428e7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1680705685916,
+            "message": "cloned op from Ops.Gl.Textures.CopyTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1680706100814,
+            "message": "Ops.Patch.P3A7tct.CopyTexture renamed to Ops.Gl.Textures.CopyTexture_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1680705685916,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "G2_my7",
+    "id": "7a86fd19-571a-48ab-9e37-dd84e9f428e7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Alpha Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "use original size",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "width",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "height",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "HDR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert A",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture_out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "copy a texture and optionally resize it",
     "tags": [
         "duplicate",
@@ -81,27 +103,5 @@
         "resize",
         "snapshot",
         "copy"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "G2_my7",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Textures.CopyTexture",
-            "author": "pandur",
-            "date": 1680705685916
-        },
-        {
-            "message": "Ops.Patch.P3A7tct.CopyTexture renamed to Ops.Gl.Textures.CopyTexture_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680706100814
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

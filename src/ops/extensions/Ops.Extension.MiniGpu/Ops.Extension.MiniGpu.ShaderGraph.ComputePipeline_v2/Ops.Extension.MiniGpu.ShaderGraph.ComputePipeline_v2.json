@@ -1,102 +1,102 @@
 {
-    "id": "8cf905ec-988d-4cbd-af1c-4428e39245e7",
-    "created": 1787636569879,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1766496080521
+            "date": 1766496080521,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1766820910225
+            "date": 1766820910225,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1766855626187,
             "message": "Extension.MiniGpu.Pipeline2 renamed to Ops.Extension.MiniGpu.RenderPipeline",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1766855626187
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1766855636540,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1766855636540
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1785422546460,
             "message": "Extension.MiniGpu.ComputePipeline renamed to Ops.Extension.MiniGpu.CompShader.ComputePipeline",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1785422546460
+            "type": "rename"
         },
         {
-            "message": "Extension.MiniGpu.CompShader.ComputePipeline_v2 renamed to Ops.Extension.MiniGpu.ShaderGraph.ComputePipeline_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1787816370486
+            "date": 1787816370486,
+            "message": "Extension.MiniGpu.CompShader.ComputePipeline_v2 renamed to Ops.Extension.MiniGpu.ShaderGraph.ComputePipeline_v2",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "minigpu"
+    ],
+    "created": 1787636569879,
+    "id": "8cf905ec-988d-4cbd-af1c-4428e39245e7",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Workgroups index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "1",
                     "2",
                     "3"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Workgroup Num X",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Workgroup Num Y",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Workgroup Num Z",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Workgroup Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Shader Module",
-                "objType": "shadermodule"
+                "objType": "shadermodule",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Overrides"
+                "name": "Overrides",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             }
         ]
     },
-    "coreLibs": [
-        "minigpu"
-    ],
+    "license": "MIT",
     "summary": "Run a compute shader on the GPU",
     "tags": [
         "webgpu",

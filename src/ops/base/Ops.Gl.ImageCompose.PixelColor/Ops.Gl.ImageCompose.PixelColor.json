@@ -1,49 +1,96 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650525244555,
+            "message": "cloned op from Ops.Gl.TextureEffects.Pixelate"
+        },
+        {
+            "author": "pandur",
+            "date": 1650525330296,
+            "message": "Ops.User.pandur.PixelateV2 renamed to Ops.Dev.PixelateV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1653286152665,
+            "message": "Ops.Dev.PixelateV2 renamed to Ops.Gl.TextureEffects.Pixelate_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1667556326780,
+            "message": "cloned op from Ops.Gl.TextureEffects.Pixelate_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1667557786473,
+            "message": "Ops.User.pandur.PixelColor renamed to Ops.Dev.Gl.TextureEffects.PixelColor"
+        },
+        {
+            "author": "pandur",
+            "date": 1670920968058,
+            "message": "Ops.Dev.Gl.TextureEffects.PixelColor renamed to Ops.Gl.TextureEffects.PixelColor"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855857140,
+            "message": "Ops.Gl.TextureEffects.PixelColor renamed to Ops.Gl.ImageCompose.PixelColor",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1667556326780,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qbiIbk",
+    "id": "114e250c-f569-4963-a3b3-fcdce816406f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Source Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "114e250c-f569-4963-a3b3-fcdce816406f",
-    "created": 1667556326780,
+    "license": "MIT",
     "summary": "fill image with one color picked at a position",
     "tags": [
         "color picker",
@@ -52,52 +99,5 @@
         "average",
         "read pixel",
         "fill"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qbiIbk",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Pixelate",
-            "author": "pandur",
-            "date": 1650525244555
-        },
-        {
-            "message": "Ops.User.pandur.PixelateV2 renamed to Ops.Dev.PixelateV2",
-            "author": "pandur",
-            "date": 1650525330296
-        },
-        {
-            "message": "Ops.Dev.PixelateV2 renamed to Ops.Gl.TextureEffects.Pixelate_v2",
-            "author": "pandur",
-            "date": 1653286152665
-        },
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Pixelate_v2",
-            "author": "pandur",
-            "date": 1667556326780
-        },
-        {
-            "message": "Ops.User.pandur.PixelColor renamed to Ops.Dev.Gl.TextureEffects.PixelColor",
-            "author": "pandur",
-            "date": 1667557786473
-        },
-        {
-            "message": "Ops.Dev.Gl.TextureEffects.PixelColor renamed to Ops.Gl.TextureEffects.PixelColor",
-            "author": "pandur",
-            "date": 1670920968058
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.PixelColor renamed to Ops.Gl.ImageCompose.PixelColor",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855857140
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

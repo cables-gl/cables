@@ -1,58 +1,78 @@
 {
-    "id": "77d9a4ce-3d28-4028-84ba-5ca1109f536c",
-    "created": 1727786023093,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1727786023093
+            "date": 1727786023093,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Patch.Pqg2AWp.Chromatest renamed to Ops.Color.HSLtoRGB",
-            "type": "rename",
             "author": "pandur",
-            "date": 1727786333725
+            "date": 1727786333725,
+            "message": "Ops.Patch.Pqg2AWp.Chromatest renamed to Ops.Color.HSLtoRGB",
+            "type": "rename"
         }
     ],
+    "created": 1727786023093,
+    "credits": [
+        {
+            "author": "Gregor Aisch",
+            "date": 1790246950306,
+            "licence": "Apache-2.0",
+            "title": "chroma.js",
+            "url": "https://github.com/gka/chroma.js",
+            "username": "stephan",
+            "version": "2.4.2"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
+            "type": "op"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "3fOpvs",
+    "id": "77d9a4ce-3d28-4028-84ba-5ca1109f536c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Hue",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Saturation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Lightness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert HSL to RGB",
     "tags": [
         "hue",
@@ -61,25 +81,5 @@
         "convert",
         "color space",
         "hsv"
-    ],
-    "docs": {},
-    "exampleProjectId": "3fOpvs",
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
-            "type": "op"
-        }
-    ],
-    "credits": [
-        {
-            "title": "chroma.js",
-            "author": "Gregor Aisch",
-            "url": "https://github.com/gka/chroma.js",
-            "licence": "Apache-2.0",
-            "version": "2.4.2",
-            "username": "stephan",
-            "date": 1790246950306
-        }
     ]
 }

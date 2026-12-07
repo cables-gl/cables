@@ -1,68 +1,68 @@
 {
-    "id": "4edd6ccc-17c4-48c0-8eda-91bbc08e97db",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587408549160
+            "date": 1587408549160,
+            "message": "created op"
         },
         {
-            "message": "Ops.Array.ArraySetNumber3 renamed to Ops.Deprecated.Array.ArraySetNumber3",
-            "type": "rename",
             "author": "pandur",
-            "date": 1699428770068
+            "date": 1699428770068,
+            "message": "Ops.Array.ArraySetNumber3 renamed to Ops.Deprecated.Array.ArraySetNumber3",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1587408644431,
+    "docs": {
+        "ports": []
+    },
+    "id": "4edd6ccc-17c4-48c0-8eda-91bbc08e97db",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "set number values in an array3 ",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

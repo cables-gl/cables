@@ -1,36 +1,48 @@
 {
-    "id": "483abb5d-13eb-4bad-bdec-6dc043dc9989",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1775137626492,
+            "message": "New version v2: Automatically update when array changes",
+            "type": "feature"
+        }
+    ],
     "created": 1775116312312,
+    "docs": {},
+    "exampleProjectId": "OgJXxn",
+    "id": "483abb5d-13eb-4bad-bdec-6dc043dc9989",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array3x"
+                "name": "Array3x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Points",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normalized",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Spline Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Resample a spline to a chosen number of evenly spaced points",
     "tags": [
         "resample",
@@ -40,17 +52,5 @@
         "curve",
         "equidistant",
         "path"
-    ],
-    "docs": {},
-    "changelog": [
-        {
-            "message": "New version v2: Automatically update when array changes",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1775137626492
-        }
-    ],
-    "license": "MIT",
-    "isReleased": true,
-    "exampleProjectId": "OgJXxn"
+    ]
 }

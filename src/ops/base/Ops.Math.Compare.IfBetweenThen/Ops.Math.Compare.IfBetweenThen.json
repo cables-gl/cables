@@ -1,42 +1,47 @@
 {
+    "authorName": "pandur",
+    "created": 1521646716030,
+    "id": "c80437f0-f0e1-465c-9cea-8a044aa2feaa",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "then"
+                "name": "then",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "else"
+                "name": "else",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "bs between",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "triggers when value is between min and max",
     "tags": [
         "range",
@@ -46,10 +51,5 @@
         "condition",
         "trigger",
         "branch"
-    ],
-    "authorName": "pandur",
-    "id": "c80437f0-f0e1-465c-9cea-8a044aa2feaa",
-    "created": 1521646716030,
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

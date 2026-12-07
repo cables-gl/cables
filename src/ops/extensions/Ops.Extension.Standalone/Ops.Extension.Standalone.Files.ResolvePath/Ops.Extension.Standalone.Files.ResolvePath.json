@@ -1,33 +1,37 @@
 {
-    "id": "5512713d-4db7-46bf-9b99-f0049b316a4d",
-    "created": 1724854393422,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724854393423
+            "date": 1724854393423,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724854393422,
+    "docs": {
+        "ports": []
+    },
+    "id": "5512713d-4db7-46bf-9b99-f0049b316a4d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Resolves a paths into an absolute path",
     "tags": [
         "absolute path",
@@ -36,9 +40,5 @@
         "filesystem",
         "join",
         "location"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

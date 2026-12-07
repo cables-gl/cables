@@ -1,40 +1,40 @@
 {
-    "id": "2e220969-b02b-40e2-b65b-20419a8db74e",
-    "created": 1716301954194,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716301954258,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716301954258
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716301954737,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716301954737
+            "type": ""
         },
         {
-            "message": "Extension.Testing.Subdivide renamed to Ops.Extension.Testing.Arrays_Subdivide",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732929710
+            "date": 1740732929710,
+            "message": "Extension.Testing.Subdivide renamed to Ops.Extension.Testing.Arrays_Subdivide",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716301954194,
+    "id": "2e220969-b02b-40e2-b65b-20419a8db74e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "c00vz047h",
+                "type": 1,
                 "uititle": "render"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

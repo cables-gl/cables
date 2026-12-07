@@ -1,159 +1,165 @@
 {
-    "id": "ee0459bd-3dc1-4b32-b6c1-01f98d06eebd",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1595235270070
+            "date": 1595235270070,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.SequenceStrings renamed to Ops.Values.SequenceStrings",
             "author": "pandur",
-            "date": 1595235484143
+            "date": 1595235484143,
+            "message": "Ops.User.pandur.SequenceStrings renamed to Ops.Values.SequenceStrings"
         },
         {
+            "author": "pandur",
+            "date": 1685949326486,
             "message": "Ops.Values.SequenceStrings renamed to Ops.String.SequenceStrings",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685949326486
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1595235285099,
+    "docs": {
+        "ports": []
+    },
+    "id": "ee0459bd-3dc1-4b32-b6c1-01f98d06eebd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String 0"
+                "name": "String 0",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 1"
+                "name": "String 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 2"
+                "name": "String 2",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 3"
+                "name": "String 3",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 4"
+                "name": "String 4",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 5"
+                "name": "String 5",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 6"
+                "name": "String 6",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 7"
+                "name": "String 7",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 8"
+                "name": "String 8",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 9"
+                "name": "String 9",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 10"
+                "name": "String 10",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 11"
+                "name": "String 11",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 12"
+                "name": "String 12",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 13"
+                "name": "String 13",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 14"
+                "name": "String 14",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 15"
+                "name": "String 15",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Output 0"
+                "name": "Output 0",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 1"
+                "name": "Output 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 2"
+                "name": "Output 2",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 3"
+                "name": "Output 3",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 4"
+                "name": "Output 4",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 5"
+                "name": "Output 5",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 6"
+                "name": "Output 6",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 7"
+                "name": "Output 7",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 8"
+                "name": "Output 8",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 9"
+                "name": "Output 9",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 10"
+                "name": "Output 10",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 11"
+                "name": "Output 11",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 12"
+                "name": "Output 12",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 13"
+                "name": "Output 13",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 14"
+                "name": "Output 14",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Output 15"
+                "name": "Output 15",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "control order and flow of strings",
     "tags": [
         "order",
@@ -163,11 +169,5 @@
         "execute order",
         "priority"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

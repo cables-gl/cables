@@ -1,38 +1,38 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Reverb based on Freeverb",
+    "authorName": "pandur",
+    "changelog": [],
+    "created": 1558041316870,
+    "id": "dc183aca-c794-4369-bd4a-9b2ba1321de8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Audio In"
+                "name": "Audio In",
+                "type": "2"
             },
             {
-                "type": "4",
-                "name": "Room Size"
+                "name": "Room Size",
+                "type": "4"
             },
             {
-                "type": "4",
-                "name": "Dampening"
+                "name": "Dampening",
+                "type": "4"
             },
             {
-                "type": "4",
-                "name": "Wet"
+                "name": "Wet",
+                "type": "4"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Audio Out"
+                "name": "Audio Out",
+                "type": "2"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "dc183aca-c794-4369-bd4a-9b2ba1321de8",
-    "created": 1558041316870,
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Reverb based on Freeverb"
 }

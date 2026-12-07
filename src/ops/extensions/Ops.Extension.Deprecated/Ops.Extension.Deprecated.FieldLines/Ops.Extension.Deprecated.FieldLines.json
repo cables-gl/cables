@@ -1,46 +1,46 @@
 {
-    "updated": 1506555518765,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a7d383d1-ca47-4f54-86e6-b9b9c979918e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587376183932,
+            "message": "Ops.Gl2.ForceField.FieldLines renamed to Ops.Deprecated.Gl2.ForceField.FieldLines"
+        }
+    ],
     "created": 1506555397390,
+    "id": "a7d383d1-ca47-4f54-86e6-b9b9c979918e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Exec"
+                "name": "Exec",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Max LinePoints"
+                "name": "Max LinePoints",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Each"
+                "name": "Each",
+                "type": "1"
             },
             {
-                "type": "3",
-                "name": "Points"
+                "name": "Points",
+                "type": "3"
             },
             {
-                "type": "0",
-                "name": "Num Points"
+                "name": "Num Points",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Canceled lines"
+                "name": "Canceled lines",
+                "type": "0"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Gl2.ForceField.FieldLines renamed to Ops.Deprecated.Gl2.ForceField.FieldLines",
-            "author": "pandur",
-            "date": 1587376183932
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1506555518765
 }

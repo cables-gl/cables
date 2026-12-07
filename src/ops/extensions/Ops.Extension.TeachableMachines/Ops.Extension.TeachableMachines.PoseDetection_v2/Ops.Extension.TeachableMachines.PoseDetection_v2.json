@@ -1,109 +1,54 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 1,
-                "name": "Initialize"
-            },
-            {
-                "type": 5,
-                "name": "Model URL"
-            },
-            {
-                "type": 2,
-                "name": "Webcam Element"
-            },
-            {
-                "type": 0,
-                "name": "Flip image",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 1,
-                "name": "Initialized"
-            },
-            {
-                "type": 3,
-                "name": "Classifier"
-            },
-            {
-                "type": 3,
-                "name": "Pose positions"
-            },
-            {
-                "type": 0,
-                "name": "Image flipped",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Use the Teachable Machines pose detection with your webcam. Insert the uploaded model URL.",
-    "tags": [
-        "machine learning",
-        "ai",
-        "body",
-        "pose",
-        "teachable machine",
-        "train",
-        "google",
-        "ml",
-        "webcam"
-    ],
     "author": "mick",
     "authorName": "mick",
-    "id": "58b8510f-81a1-41aa-8638-6721ede199c5",
-    "created": 1654684469633,
     "changelog": [
         {
-            "message": " added lib: teachablemachine_tf_speech_image_pose.js",
             "author": "mick",
-            "date": 1605703409690
+            "date": 1605703409690,
+            "message": " added lib: teachablemachine_tf_speech_image_pose.js"
         },
         {
-            "message": "cloned op from Ops.Api.TeachableMachines.PoseDetection",
             "author": "stephan",
-            "date": 1654684469636
+            "date": 1654684469636,
+            "message": "cloned op from Ops.Api.TeachableMachines.PoseDetection"
         },
         {
-            "message": "Ops.User.stephan.PoseDetection_v2 renamed to Ops.Api.TeachableMachines.PoseDetection_v2",
             "author": "stephan",
-            "date": 1654684503878
+            "date": 1654684503878,
+            "message": "Ops.User.stephan.PoseDetection_v2 renamed to Ops.Api.TeachableMachines.PoseDetection_v2"
         },
         {
-            "message": "fix bug with new webcam operator",
             "author": "stephan",
-            "date": 1654684942451
+            "date": 1654684942451,
+            "message": "fix bug with new webcam operator"
         },
         {
-            "message": "Ops.Api.TeachableMachines.PoseDetection_v2 renamed to Ops.Libs.TeachableMachines.PoseDetection_v2",
             "author": "pandur",
-            "date": 1655965778442
+            "date": 1655965778442,
+            "message": "Ops.Api.TeachableMachines.PoseDetection_v2 renamed to Ops.Libs.TeachableMachines.PoseDetection_v2"
         },
         {
-            "message": "Ops.Libs.TeachableMachines.PoseDetection_v2 renamed to Ops.Extension.TeachableMachines.PoseDetection_v2",
             "author": "stephan",
-            "date": 1671009159941
+            "date": 1671009159941,
+            "message": "Ops.Libs.TeachableMachines.PoseDetection_v2 renamed to Ops.Extension.TeachableMachines.PoseDetection_v2"
         }
     ],
+    "created": 1654684469633,
     "credits": [
         {
-            "title": "teachablemachine",
             "author": "Google",
-            "url": "https://github.com/googlecreativelab/teachablemachine-libraries",
+            "date": 1790248164061,
             "licence": "Apache-2.0",
-            "version": "0.8.4",
+            "title": "teachablemachine",
+            "url": "https://github.com/googlecreativelab/teachablemachine-libraries",
             "username": "stephan",
-            "date": 1790248164061
+            "version": "0.8.4"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "fd99dba1-81f5-4107-830e-279a83260a50",
+            "type": "op"
         }
     ],
     "docs": {
@@ -151,12 +96,67 @@
         ]
     },
     "exampleProjectId": "xOStrn",
+    "id": "58b8510f-81a1-41aa-8638-6721ede199c5",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "fd99dba1-81f5-4107-830e-279a83260a50",
-            "type": "op"
-        }
-    ],
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Initialize",
+                "type": 1
+            },
+            {
+                "name": "Model URL",
+                "type": 5
+            },
+            {
+                "name": "Webcam Element",
+                "type": 2
+            },
+            {
+                "name": "Flip image",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Initialized",
+                "type": 1
+            },
+            {
+                "name": "Classifier",
+                "type": 3
+            },
+            {
+                "name": "Pose positions",
+                "type": 3
+            },
+            {
+                "name": "Image flipped",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Use the Teachable Machines pose detection with your webcam. Insert the uploaded model URL.",
+    "tags": [
+        "machine learning",
+        "ai",
+        "body",
+        "pose",
+        "teachable machine",
+        "train",
+        "google",
+        "ml",
+        "webcam"
+    ]
 }

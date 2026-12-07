@@ -1,28 +1,49 @@
 {
+    "author": "59db805b08bab26e1ab7a0f2",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854944515,
+            "message": "Ops.Gl.TextureEffects.BrightnessContrast renamed to Ops.Gl.ImageCompose.BrightnessContrast",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510740064431,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "8p4mT6",
+    "id": "54b89199-c594-4dff-bc48-82d6c7a55e8a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "contrast",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "brightness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "adjust image brightness and contrast",
     "tags": [
         "exposure",
@@ -30,26 +51,5 @@
         "darken",
         "light",
         "tone"
-    ],
-    "author": "59db805b08bab26e1ab7a0f2",
-    "authorName": "pandur",
-    "id": "54b89199-c594-4dff-bc48-82d6c7a55e8a",
-    "created": 1510740064431,
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "8p4mT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.BrightnessContrast renamed to Ops.Gl.ImageCompose.BrightnessContrast",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854944515
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

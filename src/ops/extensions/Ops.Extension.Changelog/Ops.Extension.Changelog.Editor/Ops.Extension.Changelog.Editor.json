@@ -1,704 +1,728 @@
 {
-    "id": "fe13b4b6-8fb7-42f4-a66d-e2a7423ad898",
-    "created": 1773655929509,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "add a new Canvas floating mode, param panel then becomes full height",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "Changed the zoom for centering ops (c) and clicking findresult to be more zoomed out",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "Editor does not force timeline to play after loading the ui",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Load op-dependency only once per patch, preventing lot's of requests for parent-op",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "Mesh ops show an X in the op title when drawing is deactivated",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "Optimized loading time for patches with many materials/shadermods and effects, only compile shaders when they are needed",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Rework import and backup-restore workflow, option to not restore/import op-code",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771844763902,
             "message": "Store canvas mode in user preferences, restore when opening the editor",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1772447867005,
             "message": "selected op connected cables now have a brighter outline and are move visible when zoomed out",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1772447867005,
             "message": "op suggestions based on objtype, e.g. audio object outputs",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1772447867005,
             "message": "no longer taking a screenshot when changing from automatic to manual screenshots in patch settings",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1773655970706,
             "message": "Gradient editor: Added simple presets",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1773655970706
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1773656286194,
             "message": "Gradient editor: Added button to reverse all keys in current gradient",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1773656286194
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1773656311414,
             "message": "Added user preference to switch the text editor, added basic support for codemirror and a simple textarea editor",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1773656311414
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1773656323687,
             "message": "Speed up subpatch op saving when reloading multiple instances of op",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773656323687
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1773656339510,
             "message": "Optimize shader compilation time, by only checking valid link status when shader is actually used",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773656339510
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1773656427885,
             "message": "Fix \"take screenshot now\" button, was not working in some cases",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1773656427885
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1773656530900,
             "message": "Export: Remove reference to non-existant sourcemaps from non-minified exports",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773656530900
+            "type": "improvement"
         },
         {
-            "message": "Vizualisation ops are also suggested when clicking on a cable",
-            "type": "feature",
             "author": "pandur",
-            "date": 1773901201200
+            "date": 1773901201200,
+            "message": "Vizualisation ops are also suggested when clicking on a cable",
+            "type": "feature"
         },
         {
-            "message": "Notify UI of file-upload via cables-cli and refresh file ports",
-            "type": "improvement",
             "author": "stephan",
             "date": 1774271585578,
+            "message": "Notify UI of file-upload via cables-cli and refresh file ports",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8164"
         },
         {
+            "author": "pandur",
+            "date": 1774274461806,
             "message": "Filemanager: Files are greyed out if not used in current patch",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1774274461806
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1774449550770,
             "message": "Ignore new annoying chrome pointerlock exceptions",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1774449550770
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1774618618722,
             "message": "File manager removes current selection filter when switching to another op",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1774618618722
+            "type": "improvement"
         },
         {
-            "message": "Mute audio will be stored in user preferences now. Added new commands for mute/unmute audio. Muted audio icon is highlighted in the canvas UI bar",
-            "type": "feature",
             "author": "pandur",
             "date": 1774946987397,
+            "message": "Mute audio will be stored in user preferences now. Added new commands for mute/unmute audio. Muted audio icon is highlighted in the canvas UI bar",
+            "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/8199"
         },
         {
-            "message": "Allow upload of binary as an op-dependency (i.e. for WASM)",
-            "type": "feature",
             "author": "stephan",
             "date": 1775550105089,
+            "message": "Allow upload of binary as an op-dependency (i.e. for WASM)",
+            "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/8183"
         },
         {
-            "message": "Fix project-settings tabs sometimes not clickable",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1775550131885
+            "date": 1775550131885,
+            "message": "Fix project-settings tabs sometimes not clickable",
+            "type": "bugfix"
         },
         {
-            "message": "fixed size of patchbg canvas and cmd+enter now cycles between normal-&gt;patchgg-&gt;maximized ",
-            "type": "improvement",
             "author": "pandur",
             "date": 1775745204411,
+            "message": "fixed size of patchbg canvas and cmd+enter now cycles between normal-&gt;patchgg-&gt;maximized ",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8211"
         },
         {
-            "message": "popout canvas did not work correctly when adding elements to the patch, because of wrong container element ",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1775748386880,
+            "message": "popout canvas did not work correctly when adding elements to the patch, because of wrong container element ",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8203"
         },
         {
-            "message": "Gradient editor draggable points would not register a \"pointer up\" event",
-            "type": "improvement",
             "author": "pandur",
             "date": 1775748571490,
+            "message": "Gradient editor draggable points would not register a \"pointer up\" event",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8202"
         },
         {
+            "author": "pandur",
+            "date": 1775807680106,
             "message": "Op search improve colors for loadable op collections (teams/extensions) ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1775807680106
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1775820029484,
             "message": "Fix bug in updating ui when disconnecting multiplayer client",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1775820029484
+            "type": "bugfix"
         },
         {
-            "message": "Switched code/text/string editors: Removed ACE editor and switched to CodeMirror 6",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1776156402636
+            "date": 1776156402636,
+            "message": "Switched code/text/string editors: Removed ACE editor and switched to CodeMirror 6",
+            "type": "improvement"
         },
         {
-            "message": "Allow team-users to see file-infos for uploaded assets",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1776440508252
+            "date": 1776440508252,
+            "message": "Allow team-users to see file-infos for uploaded assets",
+            "type": "improvement"
         },
         {
-            "message": "Fix bug with extendet title not showing when falsish value",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1776586491015,
+            "message": "Fix bug with extendet title not showing when falsish value",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8237"
         },
         {
-            "message": "Tooltips are no longer positioned outside of the browser window/ parameter panel tooltips for input ports",
-            "type": "improvement",
             "author": "pandur",
             "date": 1776672133744,
+            "message": "Tooltips are no longer positioned outside of the browser window/ parameter panel tooltips for input ports",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8242"
         },
         {
+            "author": "pandur",
+            "date": 1776683759408,
             "message": "Search toggle: \":animated\" search only over ops that have animated ports",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1776683759408
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1777910486663,
             "message": "Ops can now be tagged, those tags can be queried by ops for meta patch functionality",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1777910486663
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1777964967619,
             "message": "Math ops now show variablenames when directly set to port",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1777964967619
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1778567347041,
             "message": "Left Tabpanel/Editor can now be toggled using cmd/ctrl+b hotkey",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1778567347041
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1778567452038,
             "message": "Port suggestions in opselect dialog now shows \"variable in port\" to directly get variable values into a port without creating a var get op",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1778567452038
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1778586124540,
             "message": "Overlay transforms can now display text",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1778586124540
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1778682466195,
             "message": "Drawcall profiler: new view to see what drawcalls to webgl are currently executed",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1778682466195
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1778824257377,
             "message": "Text editor appearance will be greyed out when not currently focussed",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1778824257377
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1779090939254,
             "message": "Fix name and link to team for extensions in opselect",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1779090939254
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1779101630019,
             "message": "Restoring a backup will restore ui attributes of patch (e.g. bookmarks)",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1779101630019
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1779290388588,
             "message": "Optimize performance spikes when selecting huge amounts of ops",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1779290388588
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1779375286640,
             "message": "Prevent creating ops with illegal names",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1779375286640
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1780928903278,
             "message": "Make op dependencies editable in editor",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1780928903278
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1780996399427,
             "message": "Filemanager: highlight latest uploaded file",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1780996399427
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1782731137216,
             "message": "Unified handling of attachments and libraries in mangage op",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1782731137216
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1782814285312,
             "message": "Most modal dialogs can now be submited by pressing enter",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1782814285312
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1783596975355,
             "message": "Fixed bug where commands in palette where not bookmarkable anymore",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1783596975355
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1784296448405,
             "message": "Unified and improved handling of attachments and other dependencies in manage op tab",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1784296448405
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1785221506003,
             "message": "much better support of scrolling and pinch/zoom with touchpad (macbook)",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1785221506003
+            "type": "improvement"
         },
         {
-            "message": "Reworked table for op dependencies and attachments in manage op tab",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1785946676474
+            "date": 1785946676474,
+            "message": "Reworked table for op dependencies and attachments in manage op tab",
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1786012817178,
             "message": "Added a new diagnostics panel below text editor, to show errors about the current source code/port input depending on type etc",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1786012817178
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1787747910619,
             "message": "Red alert triangle is removed, error ops are shown in patch outline",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1787747910619
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1787750259856,
             "message": "upgrading ops not loosing animation data anymore",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1787750259856
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1787844124377,
             "message": "Fix problem with patchfield scrolls to wrong position after creating a new op",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1787844124377
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1787844523910,
             "message": "More op focus animations when op was upgraded/downgraded/replaced",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1787844523910
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1787898588410,
             "message": "Op search calculates a namespace similarity score and will rank overlapping namespaces higher",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1787898588410
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1788341791780,
             "message": "Drag cables with CMD key down to clone cable (was only possible with alt key)",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1788341791780
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1788358479658,
             "message": "Timeline value drag not registering mouse up eveng and keeps dragging in some situations",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1788358479658
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1788962161992,
             "message": "better performance on viztexture ops, textures previews cached internally, can be updated less often than canvas now",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1788962161992
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1789479829835,
             "message": "Scroll vizOp content, e.g. vizstring  by using mousewheel while pressing cmd key",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1789479829835
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1789566314845,
             "message": "Fix bug when code editor showed up blank, when the file was already opened",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1789566314845
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1789987958935,
             "message": "Cleanup of all source code: typescript definitions and jsdoc rework",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1789987958935
+            "type": "improvement"
         },
         {
-            "message": "CMD Z/CTRL Z does not change zoom anymore",
-            "type": "improvement",
             "author": "pandur",
             "date": 1789989474402,
+            "message": "CMD Z/CTRL Z does not change zoom anymore",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8568"
         },
         {
-            "message": "Resize corners on patchfield will show resize cursor on hovering",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1790155964647
+            "date": 1790155964647,
+            "message": "Resize corners on patchfield will show resize cursor on hovering",
+            "type": "improvement"
         },
         {
-            "message": "Added button and modal dialog to add credits in manage op",
-            "type": "feature",
             "author": "stephan",
-            "date": 1790249140469
+            "date": 1790249140469,
+            "message": "Added button and modal dialog to add credits in manage op",
+            "type": "feature"
         },
         {
-            "message": "Math expression parsing in number input ports works again",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1790330096143,
+            "message": "Math expression parsing in number input ports works again",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8158"
         },
         {
+            "author": "stephan",
+            "date": 1790330726266,
             "message": "Added edit button and dialog for op summary to manage op tab",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1790330726266
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1790609717019,
             "message": "Removed link to old ops in rename op dialog",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1790609717019
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1790613588441,
             "message": "Always show shortnames of ops and only newest version in opselect",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1790613588441
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1790766747626,
             "message": "Text editor remembers the line your cursor was in when reloading the editor",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1790766747626
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1790839966444,
             "message": "Improved [c] centering/zooming takes sidepanels into account",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1790839966444
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1790858099714,
             "message": "Restore the view position/zoom and subpatch op when loading the patch after saving",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1790858099714
+            "type": "improvement"
         },
         {
-            "message": "Fix cursors of elements/conflicting with cgl cursor handling",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1790862658733,
+            "message": "Fix cursors of elements/conflicting with cgl cursor handling",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8485"
         },
         {
-            "message": "Fix and improve dragging of ports to and from the parameter panel title lines into/from the patchfield",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1790868503937,
+            "message": "Fix and improve dragging of ports to and from the parameter panel title lines into/from the patchfield",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/8429"
         },
         {
-            "message": "Show a minimalistic upload progressbar when uploading files to the editor, will be cumulated when uploading multiple files at once",
-            "type": "improvement",
             "author": "pandur",
             "date": 1790885637358,
+            "message": "Show a minimalistic upload progressbar when uploading files to the editor, will be cumulated when uploading multiple files at once",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8185"
         },
         {
-            "message": "CMD/CTRL + D will duplicate ops, it will also duplicate all cables connected to ops outside of this connection",
-            "type": "feature",
             "author": "pandur",
             "date": 1790887564930,
+            "message": "CMD/CTRL + D will duplicate ops, it will also duplicate all cables connected to ops outside of this connection",
+            "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/8104"
         },
         {
-            "message": "Added commands to set timeline time/frame",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1791206133566
+            "date": 1791206133566,
+            "message": "Added commands to set timeline time/frame",
+            "type": "improvement"
         },
         {
-            "message": "Add option to disable sending error reports in the editor",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1791442590099
+            "date": 1791442590099,
+            "message": "Add option to disable sending error reports in the editor",
+            "type": "improvement"
         },
         {
-            "message": "Fix bugs with pressing multiple buttons at the same time and not catching button up events when window focus changes",
-            "type": "bugfix",
             "author": "pandur",
             "date": 1791450460924,
+            "message": "Fix bugs with pressing multiple buttons at the same time and not catching button up events when window focus changes",
+            "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/issues/7352"
         },
         {
-            "message": "Indicate current routed/switched port by drawing an arrow triangle at the top/bottom of the port",
-            "type": "feature",
             "author": "pandur",
             "date": 1791539613921,
+            "message": "Indicate current routed/switched port by drawing an arrow triangle at the top/bottom of the port",
+            "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/7347"
         },
         {
+            "author": "pandur",
+            "date": 1791615166556,
             "message": "Improve activity/dataflow performance / less framedrop when creating new cables ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1791615166556
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1791791968111,
             "message": "Diff view command, show difference between op versions",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1791791968111
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1791875339187,
             "message": "Text editor diagnostics now include the codemirror editor syntax diagnostics",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1791875339187
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1791957540794,
             "message": "Fix mute button, was being ignored when loading the patch in some cases",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1791957540794
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1791973288477,
             "message": "Removed the \"continue loading\" modal if an op was not found, log to console",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1791973288477
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1792309452203,
             "message": "Patchfield and timeline performance improvements when containing many operators",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1792309452203
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1792581877768,
             "message": "Ops that use assets can now also load assets from blob URLs",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1792581877768
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1792927540632,
             "message": "Show a message to use C key, when scrolled out of patchfield bounds",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1792927540632
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1793021621955,
             "message": "Creating subpatch ops fix saved state and improved links/connections",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1793021621955
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1793727001275,
             "message": "Ops have tags, those tags are searched and improve the search result score in op search",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1793727001275
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1793869469079,
             "message": "Add option to overwrite current patch with backup",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1793869469079
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1793891777609,
             "message": "Text editor improvements: New preference for tab width, return uses correct indentation in new line, improved undo, bracket highlighting, auto closing brackets",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1793891777609
+            "type": "feature"
         },
         {
-            "message": "Enabled select, copy and find in the sourcecode editor when it's in read-only mode",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1793986975526
+            "date": 1793986975526,
+            "message": "Enabled select, copy and find in the sourcecode editor when it's in read-only mode",
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1794300470915,
             "message": "patch summary panel now shows markdown correctly",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1794300470915
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1794398107743,
             "message": "Missing variables in ports are still in variable dropdown, so they will not change to another variablename on save",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1794398107743
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1794579354171,
             "message": "Cursor keys activate keyboard navigation and usage",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1794579354171
+            "type": "feature"
         },
         {
-            "message": "Display of integer numbers and zero values in extended titles",
-            "type": "improvement",
             "author": "pandur",
             "date": 1794582867077,
+            "message": "Display of integer numbers and zero values in extended titles",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8077"
         },
         {
+            "author": "pandur",
+            "date": 1794657344902,
             "message": "Improve size of cables editor when opening and lazyloading of text editor ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1794657344902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1794910029594,
             "message": "Export: enable minify for glsl code as a default",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1794910029594
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1795076907017,
             "message": "Added allow property for local network access in iframe",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1795076907017
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1795084426052,
             "message": "Patch profiler fixed proportional bar display / remove heatmap when closing the tab / fix pausing ",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1795084426052
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1795171038972,
             "message": "Added check and errorpage for missing ops before editor is loaded",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1795171038972
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1795173114975,
             "message": "Added WebHID api to iframe options",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1795173114975
+            "type": "feature"
         },
         {
-            "message": "Added export option to export patches for \"headless\" mode",
-            "type": "feature",
             "author": "stephan",
             "date": 1795422125060,
+            "message": "Added export option to export patches for \"headless\" mode",
+            "type": "feature",
             "url": "https://cables.gl/docs/4_export_embed/dev_embed/export_headless/export_headless"
         },
         {
+            "author": "pandur",
+            "date": 1795622434664,
             "message": "Subpatch op port are sortable by drag and drop ",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1795622434664
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1795622467354,
             "message": "Subpatch op formular is more complete and shows more useful display attributes and properties",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1795622467354
+            "type": "improvement"
         },
         {
-            "message": "Fixed problems with subpatch ops not creating/linking cables ",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1795692527599
+            "date": 1795692527599,
+            "message": "Fixed problems with subpatch ops not creating/linking cables ",
+            "type": "bugfix"
         }
     ],
-    "isReleased": true,
+    "created": 1773655929509,
     "docs": {
         "ports": []
     },
+    "id": "fe13b4b6-8fb7-42f4-a66d-e2a7423ad898",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Editor Changelog",
     "tags": [
         "release notes",
@@ -706,29 +730,5 @@
         "news",
         "version history",
         "whats new"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    }
+    ]
 }

@@ -1,44 +1,50 @@
 {
-    "id": "fa57dcbe-3c5a-4e9c-93d0-b1b41b41dde4",
-    "created": 1765449359955,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716805378772
+            "date": 1716805378772,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1765449359955,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "mCTLrh",
+    "id": "fa57dcbe-3c5a-4e9c-93d0-b1b41b41dde4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
-                "name": "Numbers_0",
-                "longPort": 2,
                 "group": "Numbers",
-                "subType": "number"
+                "longPort": 2,
+                "name": "Numbers_0",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Numbers_1",
-                "uititle": "add port",
                 "group": "Numbers",
-                "subType": "number"
+                "name": "Numbers_1",
+                "subType": "number",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create an array from multiple number inputs",
     "tags": [
         "combine",
@@ -47,11 +53,5 @@
         "list",
         "many inputs",
         "numbers"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "mCTLrh",
-    "isReleased": true
+    ]
 }

@@ -1,27 +1,32 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "2a83f565-7c5c-4cce-862f-d38481eb3726",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512669363610,
+    "id": "2a83f565-7c5c-4cce-862f-d38481eb3726",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "mul",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "multiply current modelmatrix",
     "tags": [
         "mat4",
@@ -30,10 +35,5 @@
         "combine",
         "apply",
         "custom matrix"
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

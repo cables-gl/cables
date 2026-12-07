@@ -1,72 +1,74 @@
 {
-    "id": "9b62ed37-249e-4e3b-af05-13d5e176a2f0",
-    "created": 1765449292451,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720508423690
+            "date": 1720508423690,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "fix bug when it was not readding the child again when parent changed\t",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1762955955615
+            "date": 1762955955615,
+            "message": "fix bug when it was not readding the child again when parent changed\t",
+            "type": "bugfix"
         }
     ],
+    "created": 1765449292451,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "zC9iWh",
+    "id": "9b62ed37-249e-4e3b-af05-13d5e176a2f0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Parent",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Childs_0",
+                "group": "Childs",
                 "longPort": 4,
-                "group": "Childs",
-                "objType": "element"
+                "name": "Childs_0",
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_1",
-                "group": "Childs",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Childs",
                 "name": "Childs_2",
-                "group": "Childs",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Childs_3",
-                "uititle": "add port",
                 "group": "Childs",
-                "objType": "element"
+                "name": "Childs_3",
+                "objType": "element",
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Parent Out",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "add child elements to another HTML Element",
     "tags": [
         "children",
@@ -77,7 +79,5 @@
         "hierarchy",
         "add elements",
         "appendchild"
-    ],
-    "exampleProjectId": "zC9iWh",
-    "isReleased": true
+    ]
 }

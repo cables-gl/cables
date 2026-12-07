@@ -1,37 +1,43 @@
 {
-    "id": "e50fd010-5db1-48a7-91dc-94799ae1cb3b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1559301644607
+            "date": 1559301644607,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1559301685240,
+    "docs": {
+        "ports": []
+    },
+    "id": "e50fd010-5db1-48a7-91dc-94799ae1cb3b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "set number at key in an object",
     "tags": [
         "write",
@@ -43,11 +49,5 @@
         "store",
         "value"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

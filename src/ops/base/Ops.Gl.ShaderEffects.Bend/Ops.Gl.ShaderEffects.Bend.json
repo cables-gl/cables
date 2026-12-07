@@ -1,8 +1,66 @@
 {
     "author": "599c49d0bd5c13002aac8617",
     "authorName": "kusma",
-    "id": "8d4941a9-388d-40da-8574-266070235251",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1508772658372,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HtcN9Z",
+    "id": "8d4941a9-388d-40da-8574-266070235251",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "RotX",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "RotY",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "RotZ",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Limited",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "bend objects along an axis",
     "tags": [
         "curve",
@@ -13,63 +71,5 @@
         "flex",
         "vertex"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "RotX",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "RotY",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "RotZ",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Limited",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "HtcN9Z",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

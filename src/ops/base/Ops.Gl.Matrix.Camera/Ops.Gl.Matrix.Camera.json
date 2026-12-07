@@ -1,131 +1,9 @@
 {
     "authorName": "action",
-    "id": "b24dbfdc-485c-49d2-92a1-7258efd9239a",
-    "created": 1526996122408,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "projection mode index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "frustum near",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "frustum far",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "fov",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Auto Aspect Ratio",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Aspect Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "eye X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "eye Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "eye Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "center X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "center Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "center Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "truck",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "boom",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "dolly",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "tilt",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "pan",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "roll",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "Aspect",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Look At Array"
-            }
-        ]
-    },
-    "summary": "Transforms and projects the scene from the point of view of the camera.",
-    "tags": [
-        "perspective",
-        "view",
-        "projection",
-        "fov",
-        "viewport",
-        "orthographic",
-        "scene",
-        "eye"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1526996122408,
     "docs": {
         "ports": [
             {
@@ -194,20 +72,142 @@
             }
         ]
     },
-    "youtubeid": "vIeAMFGA96E",
+    "exampleProjectId": "PSw73e",
+    "id": "b24dbfdc-485c-49d2-92a1-7258efd9239a",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "projection mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "frustum near",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "frustum far",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "fov",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Auto Aspect Ratio",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Aspect Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "eye X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "eye Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "eye Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "center X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "center Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "center Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "truck",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "boom",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "dolly",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "tilt",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "roll",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Look At Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Transforms and projects the scene from the point of view of the camera.",
+    "tags": [
+        "perspective",
+        "view",
+        "projection",
+        "fov",
+        "viewport",
+        "orthographic",
+        "scene",
+        "eye"
+    ],
     "todos": [
         {
-            "message": "when creating a new version: fix spelling errors in dropdown",
             "author": "pandur",
+            "date": 1599818244067,
             "id": "0d9fde38-60b7-486b-8aa1-86e5b02ca44a",
-            "date": 1599818244067
+            "message": "when creating a new version: fix spelling errors in dropdown"
         }
     ],
-    "exampleProjectId": "PSw73e",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "vIeAMFGA96E"
 }

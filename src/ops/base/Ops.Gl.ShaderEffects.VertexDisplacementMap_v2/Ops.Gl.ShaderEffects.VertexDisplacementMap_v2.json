@@ -1,104 +1,16 @@
 {
-    "id": "a1be1b16-7afe-4fa5-ae31-7853e2fdb063",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1585311485374
+            "date": 1585311485374,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1585311491788,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "texture"
-            },
-            {
-                "type": "0",
-                "name": "mode index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "mode",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "extrude",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "flip",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Ignore Zero Values",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "invert",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "offset X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "offset Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "colorize",
-                "group": "Colorize",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Colorize Min",
-                "group": "Colorize",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Colorize Max",
-                "group": "Colorize",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Displace the vertices of a mesh with the pixels brightness values from a texture",
-    "tags": [
-        "heightmap",
-        "displacement",
-        "bump",
-        "relief",
-        "terrain",
-        "texture driven",
-        "elevation"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "NjG85Qbbl0w"
-    ],
     "docs": {
         "ports": [
             {
@@ -144,9 +56,97 @@
         ]
     },
     "exampleProjectId": "aSWlLu",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a1be1b16-7afe-4fa5-ae31-7853e2fdb063",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "texture",
+                "type": "2"
+            },
+            {
+                "name": "mode index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "extrude",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "flip",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Ignore Zero Values",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "invert",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "offset X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "offset Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Colorize",
+                "name": "colorize",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Colorize",
+                "name": "Colorize Min",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Colorize",
+                "name": "Colorize Max",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Displace the vertices of a mesh with the pixels brightness values from a texture",
+    "tags": [
+        "heightmap",
+        "displacement",
+        "bump",
+        "relief",
+        "terrain",
+        "texture driven",
+        "elevation"
+    ],
+    "youtubeids": [
+        "NjG85Qbbl0w"
+    ]
 }

@@ -1,117 +1,7 @@
 {
-    "updated": 1520525189331,
     "authorName": "tim",
-    "id": "a8bd2c35-53dd-4ac4-8422-834267d2a416",
+    "changelog": [],
     "created": 1520524996377,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Execute"
-            },
-            {
-                "type": "0",
-                "name": "Enable 0",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 1",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 2",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 3",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 4",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 5",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 6",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 7",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 8",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Enable 9",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger Before"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 0"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 1"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 2"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 3"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 4"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 5"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 6"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 7"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 8"
-            },
-            {
-                "type": "1",
-                "name": "Trigger 9"
-            },
-            {
-                "type": "1",
-                "name": "Trigger After"
-            }
-        ]
-    },
-    "summary": "Activate triggers / scenes with a boolean",
     "docs": {
         "ports": [
             {
@@ -208,7 +98,117 @@
             }
         ]
     },
-    "changelog": [],
+    "id": "a8bd2c35-53dd-4ac4-8422-834267d2a416",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": "1"
+            },
+            {
+                "name": "Enable 0",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 1",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 2",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 3",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 4",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 5",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 6",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 7",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 8",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Enable 9",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Before",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 0",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 1",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 2",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 3",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 4",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 5",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 6",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 7",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 8",
+                "type": "1"
+            },
+            {
+                "name": "Trigger 9",
+                "type": "1"
+            },
+            {
+                "name": "Trigger After",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Activate triggers / scenes with a boolean",
+    "updated": 1520525189331
 }

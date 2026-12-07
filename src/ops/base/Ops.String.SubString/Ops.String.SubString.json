@@ -1,26 +1,30 @@
 {
+    "authorName": "pandur",
+    "id": "b0943bd6-fcce-4613-afb3-d4585ee10ea0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "String"
+                "name": "String",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Start"
+                "name": "Start",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "End"
+                "name": "End",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "subset of a string between one index and another",
     "tags": [
         "slice",
@@ -31,9 +35,5 @@
         "range",
         "characters",
         "crop"
-    ],
-    "id": "b0943bd6-fcce-4613-afb3-d4585ee10ea0",
-    "authorName": "pandur",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

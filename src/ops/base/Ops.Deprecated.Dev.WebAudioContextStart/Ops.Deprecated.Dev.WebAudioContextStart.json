@@ -1,43 +1,43 @@
 {
-    "id": "0a4741d4-92d7-4ac6-a5c4-05af73b050f2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1675886218867
+            "date": 1675886218867,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1675886529716,
             "message": "Ops.User.pandur.WebAudioContextStart renamed to Ops.Dev.WebAudioContextStart",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1675886529716
+            "type": "rename"
         },
         {
-            "message": "op Dev.WebAudioContextStart was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1793783367656
+            "date": 1793783367656,
+            "message": "op Dev.WebAudioContextStart was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1675886251547,
+    "id": "0a4741d4-92d7-4ac6-a5c4-05af73b050f2",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Start"
+                "name": "Start",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Audiocontext State"
+                "name": "Audiocontext State",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "webaudio"
-    ],
     "license": "MIT",
     "summary": "Start or resume the Web Audio context and output its state"
 }

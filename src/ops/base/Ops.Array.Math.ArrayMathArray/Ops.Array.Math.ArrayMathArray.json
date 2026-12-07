@@ -1,14 +1,13 @@
 {
-    "summary": "Perform a math operations on two arrays",
-    "tags": [
-        "add",
-        "subtract",
-        "multiply",
-        "divide",
-        "two arrays",
-        "arithmetic",
-        "element wise"
+    "authorName": "andro",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1558625292186,
+            "message": "optimized - removed function call occurring twice"
+        }
     ],
+    "created": 1537345902425,
     "docs": {
         "ports": [
             {
@@ -25,44 +24,45 @@
             }
         ]
     },
-    "authorName": "andro",
     "id": "f31a1764-ce14-41de-9b3f-dc2fe249bb52",
-    "created": 1537345902425,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "array 0"
+                "name": "array 0",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "array 1"
+                "name": "array 1",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Math function index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array result"
+                "name": "Array result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "optimized - removed function call occurring twice",
-            "author": "andro",
-            "date": 1558625292186
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Perform a math operations on two arrays",
+    "tags": [
+        "add",
+        "subtract",
+        "multiply",
+        "divide",
+        "two arrays",
+        "arithmetic",
+        "element wise"
+    ]
 }

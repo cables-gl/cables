@@ -1,24 +1,27 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f34d019d-59ae-40d6-a55d-a7691bbc40e0",
     "created": 1512423370795,
+    "exampleProjectId": "8-XQ5d",
+    "id": "f34d019d-59ae-40d6-a55d-a7691bbc40e0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "subtract a number from one",
     "tags": [
         "invert",
@@ -26,8 +29,5 @@
         "complement",
         "reverse",
         "flip"
-    ],
-    "exampleProjectId": "8-XQ5d",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

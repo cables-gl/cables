@@ -1,67 +1,48 @@
 {
     "authorName": "pandur",
-    "id": "77fec6dd-b73c-4707-a1ea-290714c98645",
-    "created": 1614460331928,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Tex Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "wrap index",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Randomize",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Total Vertices",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "Convert vertices of a geometry to a data texture",
-    "tags": [
-        "geometry",
-        "vertices",
-        "positions",
-        "bake",
-        "data texture",
-        "gpgpu"
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1614460331929,
+            "message": "cloned op from Ops.Gl.Shader.Shader2Texture"
+        },
+        {
+            "author": "pandur",
+            "date": 1614494701648,
+            "message": "Ops.User.pandur.MeshToTexture renamed to Ops.Gl.MeshToTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1614494744710,
+            "message": "Ops.Gl.MeshToTexture renamed to Ops.Gl.Meshes.MeshToTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1625755242464,
+            "message": " added core lib: cgl_shadermodifier"
+        },
+        {
+            "author": "pandur",
+            "date": 1628062127775,
+            "message": "Ops.Gl.Meshes.MeshToTexture renamed to Ops.Gl.Meshes.GeometryToTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1628066498178,
+            "message": "Ops.Gl.Meshes.GeometryToTexture renamed to Ops.Dev.Gl.Meshes.GeometryToTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1644228997097,
+            "message": "Ops.Dev.Gl.Meshes.GeometryToTexture renamed to Ops.Gl.Meshes.GeometryToTexture"
+        }
     ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1614460331928,
     "docs": {
         "ports": [
             {
@@ -90,53 +71,72 @@
             }
         ]
     },
+    "exampleProjectId": "t2FVpX",
+    "id": "77fec6dd-b73c-4707-a1ea-290714c98645",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Tex Size",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Randomize",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Total Vertices",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Convert vertices of a geometry to a data texture",
+    "tags": [
+        "geometry",
+        "vertices",
+        "positions",
+        "bake",
+        "data texture",
+        "gpgpu"
+    ],
     "youtubeids": [
         "PrkdnENo8wQ"
-    ],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Shader.Shader2Texture",
-            "author": "pandur",
-            "date": 1614460331929
-        },
-        {
-            "message": "Ops.User.pandur.MeshToTexture renamed to Ops.Gl.MeshToTexture",
-            "author": "pandur",
-            "date": 1614494701648
-        },
-        {
-            "message": "Ops.Gl.MeshToTexture renamed to Ops.Gl.Meshes.MeshToTexture",
-            "author": "pandur",
-            "date": 1614494744710
-        },
-        {
-            "message": " added core lib: cgl_shadermodifier",
-            "author": "pandur",
-            "date": 1625755242464
-        },
-        {
-            "message": "Ops.Gl.Meshes.MeshToTexture renamed to Ops.Gl.Meshes.GeometryToTexture",
-            "author": "pandur",
-            "date": 1628062127775
-        },
-        {
-            "message": "Ops.Gl.Meshes.GeometryToTexture renamed to Ops.Dev.Gl.Meshes.GeometryToTexture",
-            "author": "pandur",
-            "date": 1628066498178
-        },
-        {
-            "message": "Ops.Dev.Gl.Meshes.GeometryToTexture renamed to Ops.Gl.Meshes.GeometryToTexture",
-            "author": "pandur",
-            "date": 1644228997097
-        }
-    ],
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "caniusequery": "",
-    "exampleProjectId": "t2FVpX",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

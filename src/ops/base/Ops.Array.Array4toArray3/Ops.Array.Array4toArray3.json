@@ -1,33 +1,39 @@
 {
-    "id": "a3315052-fd88-43c8-94c1-ebae0be05848",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1560078498063
+            "date": 1560078498063,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1560078628347,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "SZdOet",
+    "id": "a3315052-fd88-43c8-94c1-ebae0be05848",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert an array4 to array3 by dropping every 4th number",
     "tags": [
         "convert",
@@ -35,11 +41,5 @@
         "drop w",
         "reduce",
         "stride"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "SZdOet",
-    "isReleased": true
+    ]
 }

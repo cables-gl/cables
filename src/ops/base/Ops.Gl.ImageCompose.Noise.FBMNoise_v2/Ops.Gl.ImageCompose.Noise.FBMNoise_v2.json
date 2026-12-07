@@ -1,114 +1,134 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1651051381506,
+            "message": "cloned op from Ops.Gl.TextureEffects.Noise.FBMNoise"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1651051381505,
+    "credits": [
+        {
+            "author": "inigo quilez",
+            "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported",
+            "title": "Domain Warping Shader",
+            "url": "http://iquilezles.org/www/articles/warp/warp.htm"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DmWmT6",
+    "id": "9422eeab-b6c5-47d1-8737-d5c43dc137a3",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "anim",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scrollX",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "scrollY",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "repeat",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "aspect",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Layer 1",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Layer 2",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Layer 3",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Layer 4",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Tileable",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "credits": [
-        {
-            "title": "Domain Warping Shader",
-            "author": "inigo quilez",
-            "url": "http://iquilezles.org/www/articles/warp/warp.htm",
-            "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported"
-        }
-    ],
+    "license": "MIT",
     "summary": "fractional brownian motion noise ",
     "tags": [
         "fbm",
@@ -118,25 +138,5 @@
         "procedural",
         "turbulence"
     ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "9422eeab-b6c5-47d1-8737-d5c43dc137a3",
-    "created": 1651051381505,
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "DmWmT6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Noise.FBMNoise",
-            "author": "pandur",
-            "date": 1651051381506
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

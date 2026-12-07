@@ -1,25 +1,35 @@
 {
-    "id": "b5249226-6095-4828-8a1c-080654e192fa",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1587021606549,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1587021615034,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1tfFT6",
+    "id": "b5249226-6095-4828-8a1c-080654e192fa",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "set a variable number",
     "tags": [
         "write",
@@ -31,17 +41,7 @@
         "value",
         "save"
     ],
-    "issues": "",
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "coreLibs": [
-        "vargetset"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1tfFT6",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

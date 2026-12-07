@@ -1,59 +1,59 @@
 {
-    "updated": 1519833639554,
     "authorName": "tim",
-    "id": "595f80db-6ac9-4667-8611-142ef208395a",
+    "changelog": [],
     "created": 1519237986062,
+    "id": "595f80db-6ac9-4667-8611-142ef208395a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Execute"
+                "name": "Execute",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Scroll Position"
+                "name": "Scroll Position",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Number of Elements"
+                "name": "Number of Elements",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Size"
+                "name": "Size",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Item Trigger"
+                "name": "Item Trigger",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Index"
+                "name": "Index",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Position"
+                "name": "Position",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Norm Position"
+                "name": "Norm Position",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Front Index"
+                "name": "Front Index",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Front Percentage"
+                "name": "Front Percentage",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1519833639554
 }

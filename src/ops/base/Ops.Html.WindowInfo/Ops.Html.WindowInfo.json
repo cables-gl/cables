@@ -1,26 +1,74 @@
 {
-    "id": "9655045c-3539-457d-be65-a1456a58906a",
+    "authorName": "pandur",
+    "caniusequery": "ScreenOrientation",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1566822587767
+            "date": 1566822587767,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1671034399556,
             "message": "added boolean output: patch is opened in an iframe or not",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1671034399556
+            "type": "feature"
         },
         {
-            "message": "add output: absolute scroll-height of body",
-            "type": "feature",
             "author": "pandur",
-            "date": 1671034591994
+            "date": 1671034591994,
+            "message": "add output: absolute scroll-height of body",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1566822681581,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DyHxSP",
+    "id": "9655045c-3539-457d-be65-a1456a58906a",
+    "isReleased": true,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "clientWidth",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "clientHeight",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "body scroll Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Device Pixel Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Iframe Parent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Orientation Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Orientation Type",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "size of browser window in pixels",
     "tags": [
         "browser size",
@@ -30,53 +78,5 @@
         "resolution",
         "screen",
         "responsive"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "clientWidth",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "clientHeight",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "body scroll Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Device Pixel Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Iframe Parent",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Orientation Angle",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Orientation Type"
-            }
-        ]
-    },
-    "exampleProjectId": "DyHxSP",
-    "caniusequery": "ScreenOrientation",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,23 +1,23 @@
 {
-    "id": "ab1e0bd4-20c8-46eb-8f88-ba57b4ad2fa2",
-    "created": 1796211670569,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796211670582
+            "date": 1796211670582,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1796211670569,
+    "id": "ab1e0bd4-20c8-46eb-8f88-ba57b4ad2fa2",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

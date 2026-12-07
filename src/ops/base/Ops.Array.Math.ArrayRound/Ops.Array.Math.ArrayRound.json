@@ -1,46 +1,13 @@
 {
     "authorName": "pandur",
-    "id": "e20fd46f-0644-49ee-bc10-0cf7525627a8",
-    "created": 1701169925086,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "In"
-            },
-            {
-                "type": 0,
-                "name": "Method index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Decimal Places",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "fixed array length is now correctly updated",
             "author": "andro",
-            "date": 1557302487932
+            "date": 1557302487932,
+            "message": "fixed array length is now correctly updated"
         }
     ],
-    "summary": "Round array values to the nearest, down, or up at a chosen decimal place",
-    "tags": [
-        "nearest",
-        "integer",
-        "floor",
-        "ceil",
-        "snap"
-    ],
+    "created": 1701169925086,
     "docs": {
         "ports": [
             {
@@ -53,7 +20,40 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "7xdJrG",
-    "isReleased": true
+    "id": "e20fd46f-0644-49ee-bc10-0cf7525627a8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In",
+                "type": 3
+            },
+            {
+                "name": "Method index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Decimal Places",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Round array values to the nearest, down, or up at a chosen decimal place",
+    "tags": [
+        "nearest",
+        "integer",
+        "floor",
+        "ceil",
+        "snap"
+    ]
 }

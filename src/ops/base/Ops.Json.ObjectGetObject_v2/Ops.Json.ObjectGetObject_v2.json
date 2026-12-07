@@ -1,32 +1,38 @@
 {
-    "id": "d1dfa305-89db-4ca1-b0ac-2d6321d76ae8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1567761017731
+            "date": 1567761017731,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1567761034900,
+    "docs": {
+        "ports": []
+    },
+    "id": "d1dfa305-89db-4ca1-b0ac-2d6321d76ae8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get an object from an object",
     "tags": [
         "read",
@@ -38,11 +44,5 @@
         "get",
         "nested"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

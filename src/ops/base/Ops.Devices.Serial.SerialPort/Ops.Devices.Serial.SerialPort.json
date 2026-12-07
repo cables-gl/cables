@@ -1,73 +1,77 @@
 {
-    "id": "84314c30-d005-40fd-8421-e43b10b6ac13",
-    "created": 1791228837126,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1791228837127
+            "date": 1791228837127,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1791228837126,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BRrJfx",
+    "id": "84314c30-d005-40fd-8421-e43b10b6ac13",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Ports index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Connect"
+                "name": "Connect",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Baud Rate",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String To Send"
+                "name": "String To Send",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Send"
+                "name": "Send",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Last String"
+                "name": "Last String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Connected",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Received Lines",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Has Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Line based serial port communication ",
     "tags": [
         "arduino",
@@ -79,9 +83,5 @@
         "web serial",
         "device",
         "sensor"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "BRrJfx"
+    ]
 }

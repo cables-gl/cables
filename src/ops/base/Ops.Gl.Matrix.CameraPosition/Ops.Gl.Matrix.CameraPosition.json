@@ -1,37 +1,50 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "eff9a971-d9dd-4999-94b1-9a5cbba13581",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572939452440,
+            "message": "Ops.Gl.Matrix.ViewMatrixTranslation renamed to Ops.Gl.Matrix.CameraPosition"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1509796133701,
+    "exampleProjectId": "JwL86R",
+    "id": "eff9a971-d9dd-4999-94b1-9a5cbba13581",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "get the current position of viewmatrix/camera eye",
     "tags": [
         "eye",
@@ -39,18 +52,5 @@
         "view position",
         "world position",
         "viewer"
-    ],
-    "changelog": [
-        {
-            "message": "Ops.Gl.Matrix.ViewMatrixTranslation renamed to Ops.Gl.Matrix.CameraPosition",
-            "author": "pandur",
-            "date": 1572939452440
-        }
-    ],
-    "exampleProjectId": "JwL86R",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

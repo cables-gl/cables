@@ -1,35 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "a52722aa-0ca9-402c-a844-b7e98a6c6e60",
     "created": 1541808162771,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "a8qVz6",
+    "id": "a52722aa-0ca9-402c-a844-b7e98a6c6e60",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "string1"
+                "name": "string1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "string2"
+                "name": "string2",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "New Line",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "result"
+                "name": "result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Joins two strings together",
     "tags": [
         "join",
@@ -41,12 +48,5 @@
         "glue",
         "string add"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "a8qVz6",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeid": ""
 }

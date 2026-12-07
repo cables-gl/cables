@@ -1,60 +1,60 @@
 {
     "authorName": "pandur",
-    "id": "637c5fa8-840d-4535-96ab-3d27b458a8ba",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587376424074,
+            "message": "Ops.Value.ValueSwitchBoolean renamed to Ops.Value.NumberSwitchBoolean"
+        },
+        {
+            "author": "pandur",
+            "date": 1701852722204,
+            "message": "Ops.Value.NumberSwitchBoolean renamed to Ops.Number.NumberSwitchBoolean",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1706776039306,
+            "message": "Ops.Number.NumberSwitchBoolean renamed to Ops.Deprecated.Number.NumberSwitchBoolean",
+            "type": "rename"
+        }
+    ],
     "created": 1519910342752,
+    "docs": {
+        "ports": []
+    },
+    "id": "637c5fa8-840d-4535-96ab-3d27b458a8ba",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Output Values",
                 "name": "Value false",
-                "group": "Output Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Value true",
                 "group": "Output Values",
-                "subType": "number"
+                "name": "Value true",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "switch between two values by a boolean",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueSwitchBoolean renamed to Ops.Value.NumberSwitchBoolean",
-            "author": "pandur",
-            "date": 1587376424074
-        },
-        {
-            "message": "Ops.Value.NumberSwitchBoolean renamed to Ops.Number.NumberSwitchBoolean",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852722204
-        },
-        {
-            "message": "Ops.Number.NumberSwitchBoolean renamed to Ops.Deprecated.Number.NumberSwitchBoolean",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1706776039306
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

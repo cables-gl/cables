@@ -1,64 +1,109 @@
 {
     "authorName": "pandur",
-    "id": "32e53fa2-4545-4c53-a94d-2204aa079246",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1553781404855,
+            "message": "added: will resume audiocontext when triggered"
+        },
+        {
+            "author": "pandur",
+            "date": 1553781427965,
+            "message": "added: option to not show up when audiocontext is already running"
+        },
+        {
+            "author": "pandur",
+            "date": 1553781428839,
+            "message": "added: option to not show up when audiocontext is already running"
+        },
+        {
+            "author": "pandur",
+            "date": 1678265423594,
+            "message": "Ops.Patch.PlayButton renamed to Ops.Html.PlayButton",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1734353008932,
+            "message": "Html.PlayButton renamed to Ops.Html.Utils.PlayButton",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl",
+        "webaudio"
+    ],
     "created": 1542036186881,
+    "docs": {
+        "ports": [
+            {
+                "name": "Only if Audio Suspended",
+                "text": "only show play button if audiocontext needs a user interaction (when audiocontext is suspended)"
+            }
+        ]
+    },
+    "exampleProjectId": "WoGy8s",
+    "id": "32e53fa2-4545-4c53-a94d-2204aa079246",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Only if Audio Suspended",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Style Outer"
+                "name": "Style Outer",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Style Inner"
+                "name": "Style Inner",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Not Clicked"
+                "name": "Not Clicked",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Audiocontext State"
+                "name": "Audiocontext State",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Clicked",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Clicked Trigger"
+                "name": "Clicked Trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "shows a playbutton for forcing a simple user interaction",
     "tags": [
         "start",
@@ -69,50 +114,5 @@
         "unlock audio",
         "tap to play"
     ],
-    "youtubeid": "",
-    "docs": {
-        "ports": [
-            {
-                "name": "Only if Audio Suspended",
-                "text": "only show play button if audiocontext needs a user interaction (when audiocontext is suspended)"
-            }
-        ]
-    },
-    "issues": "",
-    "changelog": [
-        {
-            "message": "added: will resume audiocontext when triggered",
-            "author": "pandur",
-            "date": 1553781404855
-        },
-        {
-            "message": "added: option to not show up when audiocontext is already running",
-            "author": "pandur",
-            "date": 1553781427965
-        },
-        {
-            "message": "added: option to not show up when audiocontext is already running",
-            "author": "pandur",
-            "date": 1553781428839
-        },
-        {
-            "message": "Ops.Patch.PlayButton renamed to Ops.Html.PlayButton",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678265423594
-        },
-        {
-            "message": "Html.PlayButton renamed to Ops.Html.Utils.PlayButton",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734353008932
-        }
-    ],
-    "exampleProjectId": "WoGy8s",
-    "coreLibs": [
-        "cgl",
-        "webaudio"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeid": ""
 }

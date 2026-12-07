@@ -1,29 +1,30 @@
 {
-    "id": "f2b35a1b-0a71-4198-af22-2cc8da0e33ef",
-    "created": 1720684108868,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720684108905
+            "date": 1720684108905,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "In Iframe",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "exampleProjectId": "qWDDci",
+    "created": 1720684108868,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "qWDDci",
+    "id": "f2b35a1b-0a71-4198-af22-2cc8da0e33ef",
+    "isReleased": true,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "In Iframe",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Outputs true if the patch is inside of an iframe",
     "tags": [
         "embedded",
@@ -34,6 +35,5 @@
         "sandbox",
         "standalone",
         "parent window"
-    ],
-    "isReleased": true
+    ]
 }

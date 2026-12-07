@@ -1,78 +1,17 @@
 {
     "authorName": "pandur",
-    "id": "79dd13e7-755d-4f17-bbbf-9bda70126974",
-    "created": 1693496692225,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "values": [
-                    "Off",
-                    "On"
-                ],
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "group": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Mask Invert",
-                "group": "Mask",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "mask fades between blurred and unblurred image",
-            "type": "feature",
             "author": "pandur",
-            "date": 1743338289456
+            "date": 1743338289456,
+            "message": "mask fades between blurred and unblurred image",
+            "type": "feature"
         }
     ],
-    "summary": "Blurs a texture  ",
-    "tags": [
-        "gaussian",
-        "soften",
-        "smooth",
-        "quick blur",
-        "glow"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1693496692225,
     "docs": {
         "ports": [
             {
@@ -82,9 +21,70 @@
         ]
     },
     "exampleProjectId": "xHp9eG",
+    "id": "79dd13e7-755d-4f17-bbbf-9bda70126974",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Off",
+                    "On"
+                ]
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mask",
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Mask",
+                "name": "Mask Invert",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Blurs a texture  ",
+    "tags": [
+        "gaussian",
+        "soften",
+        "smooth",
+        "quick blur",
+        "glow"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

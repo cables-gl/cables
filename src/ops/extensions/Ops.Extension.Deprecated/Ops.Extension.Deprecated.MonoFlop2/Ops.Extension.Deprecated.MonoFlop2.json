@@ -1,39 +1,39 @@
 {
-    "updated": 1516378411116,
     "authorName": "pandur",
-    "id": "aa990140-8090-4084-8e5d-6cc60b84c342",
+    "changelog": [],
     "created": 1516371974837,
+    "id": "aa990140-8090-4084-8e5d-6cc60b84c342",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "update"
+                "name": "update",
+                "type": "1"
             },
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Duration"
+                "name": "Duration",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Value True"
+                "name": "Value True",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Value False"
+                "name": "Value False",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1516378411116
 }

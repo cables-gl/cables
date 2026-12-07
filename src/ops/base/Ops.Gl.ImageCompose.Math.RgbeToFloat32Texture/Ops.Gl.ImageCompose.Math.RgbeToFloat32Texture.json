@@ -1,10 +1,11 @@
 {
-    "id": "1334b4a0-d684-42f3-ab49-ba5e826962b3",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1642868426174,
+            "message": "created op",
             "type": "new op"
         }
     ],
@@ -12,22 +13,29 @@
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1642868505891,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "adsLpX",
+    "id": "1334b4a0-d684-42f3-ab49-ba5e826962b3",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert a RGBE texture to HDR/floating point texture",
     "tags": [
         "hdr",
@@ -37,13 +45,5 @@
         "decode",
         "convert"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "adsLpX",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

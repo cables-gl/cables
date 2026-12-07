@@ -1,65 +1,69 @@
 {
-    "id": "0000d68b-b85f-4493-b8d6-4a2b76e25ab6",
-    "created": 1726132830007,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1726132830009
+            "date": 1726132830009,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.Pipeline renamed to Ops.Extension.WebGpu.Pipeline",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375659168
+            "date": 1744375659168,
+            "message": "Extension.WebGpu.Dev.Pipeline renamed to Ops.Extension.WebGpu.Pipeline",
+            "type": "rename"
         }
     ],
+    "created": 1726132830007,
+    "docs": {
+        "ports": []
+    },
+    "id": "0000d68b-b85f-4493-b8d6-4a2b76e25ab6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "force rebuild"
+                "name": "force rebuild",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Pipeline"
+                "name": "Pipeline",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Shader Info"
+                "name": "Shader Info",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Shader Source"
+                "name": "Shader Source",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "compile count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Shader id"
+                "name": "Shader id",
+                "type": 5
             },
             {
-                "type": 3,
-                "name": "defines"
+                "name": "defines",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "show content of last used pipeline for debugging",
     "tags": [
         "webgpu",
@@ -70,9 +74,5 @@
         "shader",
         "wgsl",
         "state"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

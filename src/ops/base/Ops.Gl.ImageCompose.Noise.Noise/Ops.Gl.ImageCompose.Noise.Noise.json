@@ -1,50 +1,72 @@
 {
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855216094,
+            "message": "Ops.Gl.TextureEffects.Noise.Noise renamed to Ops.Gl.ImageCompose.Noise.Noise",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1515151849116,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "81253441-cc73-42fa-b903-6d23806873d9",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Animated",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "RGB",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normalize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Multiply",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "White noise pixel effect",
     "tags": [
         "white noise",
@@ -54,27 +76,5 @@
         "snow",
         "pixels"
     ],
-    "authorName": "pandur",
-    "id": "81253441-cc73-42fa-b903-6d23806873d9",
-    "created": 1515151849116,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
-    "caniusequery": "",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Noise.Noise renamed to Ops.Gl.ImageCompose.Noise.Noise",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855216094
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

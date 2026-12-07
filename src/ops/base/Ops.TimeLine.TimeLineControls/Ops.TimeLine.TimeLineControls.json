@@ -1,4 +1,24 @@
 {
+    "authorName": "pandur",
+    "created": 1519814509715,
+    "id": "53cb7b1a-56c7-405f-b427-12db78fbfd2f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Play/Stop",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "use position and play pause state of cables timeline",
     "tags": [
         "play pause",
@@ -8,25 +28,5 @@
         "transport",
         "control",
         "external"
-    ],
-    "authorName": "pandur",
-    "id": "53cb7b1a-56c7-405f-b427-12db78fbfd2f",
-    "created": 1519814509715,
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Play/Stop",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

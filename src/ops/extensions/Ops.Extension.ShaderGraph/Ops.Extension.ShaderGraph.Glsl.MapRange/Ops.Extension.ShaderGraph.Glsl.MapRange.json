@@ -1,56 +1,67 @@
 {
-    "id": "248db410-73d6-40cc-9ae3-a4adc5168849",
-    "created": 1789055958754,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.MapRange",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "d1f8471a-63a8-499b-aa18-8c9b7aeefdfb",
             "date": 1789055958754,
-            "cloneOf": "d1f8471a-63a8-499b-aa18-8c9b7aeefdfb"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.MapRange",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789055958754,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XduLuA",
+    "id": "248db410-73d6-40cc-9ae3-a4adc5168849",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "value",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "min in",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "max in",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "min out",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "max out",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Remap a value from one range to another",
     "tags": [
         "shader graph",
@@ -63,16 +74,5 @@
         "convert",
         "normalize",
         "rescale"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "XduLuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

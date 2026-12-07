@@ -1,45 +1,52 @@
 {
-    "id": "d75992b7-65e2-44d8-b264-320d4c5a5630",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1614258595413
+            "date": 1614258595413,
+            "message": "created op"
         },
         {
-            "message": " added core lib: vargetset",
             "author": "pandur",
-            "date": 1614258958239
+            "date": 1614258958239,
+            "message": " added core lib: vargetset"
         },
         {
-            "message": "Ops.User.pandur.VarTriggerString renamed to Ops.Vars.VarTriggerString",
             "author": "pandur",
-            "date": 1614259024364
+            "date": 1614259024364,
+            "message": "Ops.User.pandur.VarTriggerString renamed to Ops.Vars.VarTriggerString"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1614258600444,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PlLFcI",
+    "id": "d75992b7-65e2-44d8-b264-320d4c5a5630",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Value"
+                "name": "Value",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "coreLibs": [
-        "vargetset"
-    ],
+    "license": "MIT",
     "summary": "set string variable by trigger",
     "tags": [
         "write",
@@ -50,14 +57,7 @@
         "text",
         "save"
     ],
-    "issues": "",
     "youtubeids": [
         "30v_GQc6ajA"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PlLFcI",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

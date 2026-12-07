@@ -1,29 +1,35 @@
 {
-    "id": "75102f26-ac4d-47e0-90c9-db146742f363",
-    "created": 1786529001980,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "Extension.ShaderGraph.Wgsl.FragCoord renamed to Ops.Extension.ShaderGraph.Wgsl.FragInputPosition",
-            "type": "rename",
             "author": "pandur",
-            "date": 1786692183567
+            "date": 1786692183567,
+            "message": "Extension.ShaderGraph.Wgsl.FragCoord renamed to Ops.Extension.ShaderGraph.Wgsl.FragInputPosition",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786529001980,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "75102f26-ac4d-47e0-90c9-db146742f363",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Pixel position in a WGSL fragment shader",
     "tags": [
         "wgsl",
@@ -35,11 +41,5 @@
         "screen coordinates",
         "xy",
         "fragment"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

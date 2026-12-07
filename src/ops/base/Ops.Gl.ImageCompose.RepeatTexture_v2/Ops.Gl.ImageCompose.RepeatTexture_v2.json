@@ -1,50 +1,91 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1567674684001,
+            "message": "Ops.Gl.TextureEffects.Repeat renamed to Ops.Gl.TextureEffects.RepeatTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1650883045894,
+            "message": "cloned op from Ops.Gl.TextureEffects.RepeatTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1650883256754,
+            "message": "Ops.User.pandur.RepeatTextureV2 renamed to Ops.Dev.RepeatTextureV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1653286530312,
+            "message": "Ops.Dev.RepeatTextureV2 renamed to Ops.Gl.TextureEffects.RepeatTexture_v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1701856284354,
+            "message": "Ops.Gl.TextureEffects.RepeatTexture_v2 renamed to Ops.Gl.ImageCompose.RepeatTexture_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650883045893,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "S6JnT6",
+    "id": "ff9aa796-d781-444c-a9d4-a62157f82dd5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Multiply",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Repeat Image",
     "tags": [
         "tile",
@@ -54,46 +95,5 @@
         "wrap",
         "mosaic",
         "repeat image"
-    ],
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "ff9aa796-d781-444c-a9d4-a62157f82dd5",
-    "created": 1650883045893,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Repeat renamed to Ops.Gl.TextureEffects.RepeatTexture",
-            "author": "pandur",
-            "date": 1567674684001
-        },
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.RepeatTexture",
-            "author": "pandur",
-            "date": 1650883045894
-        },
-        {
-            "message": "Ops.User.pandur.RepeatTextureV2 renamed to Ops.Dev.RepeatTextureV2",
-            "author": "pandur",
-            "date": 1650883256754
-        },
-        {
-            "message": "Ops.Dev.RepeatTextureV2 renamed to Ops.Gl.TextureEffects.RepeatTexture_v2",
-            "author": "pandur",
-            "date": 1653286530312
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.RepeatTexture_v2 renamed to Ops.Gl.ImageCompose.RepeatTexture_v2",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856284354
-        }
-    ],
-    "exampleProjectId": "S6JnT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

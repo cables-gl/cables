@@ -1,73 +1,82 @@
 {
-    "id": "10d09387-0085-4162-ab5b-b89eebbf3cf4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1592407895084,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1592407897295,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6MsLhR",
+    "id": "10d09387-0085-4162-ab5b-b89eebbf3cf4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Transformation",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw Mesh",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw Childs",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Ignore Material",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Use Scene Time",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Control a single node from the GLTFscene op",
     "tags": [
         "object",
@@ -81,14 +90,5 @@
     "youtubeids": [
         "QNLw21hSweg",
         "I_eD5nml_5A"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "exampleProjectId": "6MsLhR",
-    "isReleased": true
+    ]
 }

@@ -1,47 +1,19 @@
 {
-    "id": "17bc01d7-04ad-4aab-b88b-bb09744c4a69",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1582563572717
+            "date": 1582563572717,
+            "message": "created op"
         },
         {
-            "message": "Ops.Value.Integer renamed to Ops.Number.Integer",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701852580577
+            "date": 1701852580577,
+            "message": "Ops.Value.Integer renamed to Ops.Number.Integer",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
     "created": 1582563660326,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Integer",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Number out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Number op which only outputs integers ",
-    "tags": [
-        "whole number",
-        "int",
-        "round",
-        "count",
-        "index",
-        "value"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -54,6 +26,34 @@
             }
         ]
     },
+    "id": "17bc01d7-04ad-4aab-b88b-bb09744c4a69",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Integer",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Number out",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Number op which only outputs integers ",
+    "tags": [
+        "whole number",
+        "int",
+        "round",
+        "count",
+        "index",
+        "value"
+    ],
+    "youtubeids": []
 }

@@ -1,48 +1,7 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "481d2d8f-b9ee-42a0-a905-caf9dc23a63f",
     "created": 1513580689408,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 1,
-                "name": "finished"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "value"
-            }
-        ]
-    },
-    "summary": "Iterate over an array of objects",
-    "tags": [
-        "loop",
-        "foreach",
-        "for each",
-        "json",
-        "repeat",
-        "iterate"
-    ],
     "docs": {
         "ports": [
             {
@@ -67,9 +26,50 @@
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
     "exampleProjectId": "UlL2G1",
+    "id": "481d2d8f-b9ee-42a0-a905-caf9dc23a63f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "finished",
+                "type": 1
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Iterate over an array of objects",
+    "tags": [
+        "loop",
+        "foreach",
+        "for each",
+        "json",
+        "repeat",
+        "iterate"
+    ],
+    "youtubeid": ""
 }

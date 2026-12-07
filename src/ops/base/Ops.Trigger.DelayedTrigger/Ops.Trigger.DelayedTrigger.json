@@ -1,4 +1,49 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854084684,
+            "message": "Ops.Time.DelayedTrigger renamed to Ops.Trigger.DelayedTrigger",
+            "type": "rename"
+        }
+    ],
+    "created": 1558014639272,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VgtMji",
+    "id": "f4ff66b0-8500-46f7-9117-832aea0c2750",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "delay",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cancel",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": 1
+            },
+            {
+                "name": "Delaying",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "delay triggering next port by x seconds",
     "tags": [
         "wait",
@@ -9,50 +54,5 @@
         "timer",
         "setTimeout",
         "schedule"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "delay",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Cancel"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "next"
-            },
-            {
-                "type": 0,
-                "name": "Delaying",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "f4ff66b0-8500-46f7-9117-832aea0c2750",
-    "created": 1558014639272,
-    "changelog": [
-        {
-            "message": "Ops.Time.DelayedTrigger renamed to Ops.Trigger.DelayedTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854084684
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "VgtMji",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

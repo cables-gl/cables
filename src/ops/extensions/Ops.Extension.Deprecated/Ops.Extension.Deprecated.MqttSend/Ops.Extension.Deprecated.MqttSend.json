@@ -1,33 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "MQTT Object"
-            },
-            {
-                "type": "0",
-                "name": "Message",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Channel",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Send"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "MQTT Object"
-            }
-        ]
-    },
-    "summary": "Sends a MQTT-message",
+    "authorName": "tim",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671005008459,
+            "message": "Ops.Net.Mqtt.MqttSend renamed to Ops.Deprecated.Net.Mqtt.MqttSend"
+        }
+    ],
+    "created": 1558103580767,
     "docs": {
         "ports": [
             {
@@ -52,17 +32,37 @@
             }
         ]
     },
-    "authorName": "tim",
-    "id": "6d1966ca-ee60-49c4-bdc8-8dd1318836b3",
-    "created": 1558103580767,
     "exampleProjectId": "_IZUSv",
-    "changelog": [
-        {
-            "message": "Ops.Net.Mqtt.MqttSend renamed to Ops.Deprecated.Net.Mqtt.MqttSend",
-            "author": "pandur",
-            "date": 1671005008459
-        }
-    ],
+    "id": "6d1966ca-ee60-49c4-bdc8-8dd1318836b3",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "MQTT Object",
+                "type": "2"
+            },
+            {
+                "name": "Message",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Channel",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Send",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MQTT Object",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sends a MQTT-message"
 }

@@ -1,36 +1,49 @@
 {
-    "id": "243b5c57-1f4d-417d-a0dc-5fd4a51194ae",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1647416911262,
+            "message": "created op",
             "type": "new"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1776780957090,
+    "dependencies": [
+        {
+            "src": "./earcut.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "Cp5VS3",
+    "id": "243b5c57-1f4d-417d-a0dc-5fd4a51194ae",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "SVG Path"
+                "name": "SVG Path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Bezier Stepsize",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1776780957090,
     "libs": [],
+    "license": "MIT",
     "summary": "Generate a SVG path string of a string using an opentype font",
     "tags": [
         "vector",
@@ -41,18 +54,5 @@
         "letters",
         "path",
         "glyph"
-    ],
-    "exampleProjectId": "Cp5VS3",
-    "docs": {},
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./earcut.js",
-            "type": "commonjs"
-        }
     ]
 }

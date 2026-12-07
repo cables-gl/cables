@@ -1,46 +1,47 @@
 {
-    "id": "3c70f743-4414-4c72-9ba9-907d3d2dc865",
-    "created": 1733742921199,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1733742921231,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1733742921231
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1733743183176,
             "message": "Ops.Patch.PGflosw.ElementAttributes renamed to Ops.Html.ElementAttributes",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1733743183176
+            "type": "rename"
         },
         {
-            "message": "Html.ElementAttributes renamed to Ops.Html.Attributes.ElementAttributes",
-            "type": "rename",
             "author": "pandur",
-            "date": 1733744809409
+            "date": 1733744809409,
+            "message": "Html.ElementAttributes renamed to Ops.Html.Attributes.ElementAttributes",
+            "type": "rename"
         }
     ],
+    "created": 1733742921199,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Gflosw",
+    "id": "3c70f743-4414-4c72-9ba9-907d3d2dc865",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Attribs"
+                "name": "Attribs",
+                "type": 2
             }
         ]
     },
-    "exampleProjectId": "Gflosw",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Get all attributes from an element an object",
     "tags": [
         "properties",
@@ -50,6 +51,5 @@
         "json",
         "inspect",
         "get attributes"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,46 +1,13 @@
 {
     "authorName": "tim",
-    "id": "d8deecd3-418f-43dd-8edb-dfe238b5327c",
-    "created": 1519667584199,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Source Array"
-            },
-            {
-                "type": 0,
-                "name": "Start Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "New Length",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Cropped Array"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Extract a section of an array by start index and length",
-    "tags": [
-        "slice",
-        "extract",
-        "range",
-        "subset",
-        "section",
-        "trim",
-        "cut"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1574332879603,
+            "message": "added start index parameter"
+        }
     ],
+    "created": 1519667584199,
     "docs": {
         "ports": [
             {
@@ -57,14 +24,47 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added start index parameter",
-            "author": "pandur",
-            "date": 1574332879603
-        }
-    ],
     "exampleProjectId": "UuuJH-",
+    "id": "d8deecd3-418f-43dd-8edb-dfe238b5327c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Source Array",
+                "type": 3
+            },
+            {
+                "name": "Start Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "New Length",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Cropped Array",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Extract a section of an array by start index and length",
+    "tags": [
+        "slice",
+        "extract",
+        "range",
+        "subset",
+        "section",
+        "trim",
+        "cut"
+    ]
 }

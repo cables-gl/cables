@@ -1,102 +1,125 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572941379465,
+            "message": "Ops.Gl.TextureEffects.Circle renamed to Ops.Gl.TextureEffects.CircleTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1701854976779,
+            "message": "Ops.Gl.TextureEffects.CircleTexture renamed to Ops.Gl.ImageCompose.CircleTexture",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510231462298,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "asslT6",
+    "id": "c260d839-065c-4101-8943-c4680b771343",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "size",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Inner",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Size",
                 "name": "Stretch",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Style",
                 "name": "fallOff",
-                "group": "Style",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Style",
                 "name": "fade Out",
-                "group": "Style",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Style",
                 "name": "warn overflow",
-                "group": "Style",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "c260d839-065c-4101-8943-c4680b771343",
-    "created": 1510231462298,
+    "license": "MIT",
     "summary": "draw 2d circle into texture",
     "tags": [
         "disc",
@@ -107,28 +130,5 @@
         "shape",
         "2d"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Circle renamed to Ops.Gl.TextureEffects.CircleTexture",
-            "author": "pandur",
-            "date": 1572941379465
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.CircleTexture renamed to Ops.Gl.ImageCompose.CircleTexture",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854976779
-        }
-    ],
-    "exampleProjectId": "asslT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

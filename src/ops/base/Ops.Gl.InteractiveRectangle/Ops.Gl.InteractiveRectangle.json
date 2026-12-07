@@ -1,154 +1,171 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "eeebdb51-9d8c-404d-a538-f5d9cf409200",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1549553115947,
+            "message": "tweaked interaction on mobile: no contextmenu/no highlight color/no long tap"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512493628863,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "P_SED0",
+    "id": "eeebdb51-9d8c-404d-a538-f5d9cf409200",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "id",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Class",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "pivot x index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "pivot x",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "pivot y index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "pivot y",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "axis",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Is Interactive",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Render Rectangle",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Show Boundings",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Cursor index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Cursor",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Render",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "geometry"
+                "name": "geometry",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Pointer Hover",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pointer Down",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pointer X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pointer Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Top",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Left",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Right",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Bottom",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Left Click"
+                "name": "Left Click",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "Dom Element"
+                "name": "Dom Element",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Make a rectangular area respond to mouse and touch",
     "tags": [
         "hit area",
@@ -162,24 +179,7 @@
         "hotspot",
         "clickable"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "tweaked interaction on mobile: no contextmenu/no highlight color/no long tap",
-            "author": "pandur",
-            "date": 1549553115947
-        }
-    ],
-    "issues": "",
     "youtubeids": [
         "4iPmZlrYRQg"
-    ],
-    "exampleProjectId": "P_SED0",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

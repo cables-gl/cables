@@ -1,46 +1,52 @@
 {
-    "id": "a69533a0-86ed-4c36-b3c1-ff22152acce8",
-    "created": 1716885207101,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716885207102
+            "date": 1716885207102,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1716885207101,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PI2xsh",
+    "id": "a69533a0-86ed-4c36-b3c1-ff22152acce8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Objects",
                 "name": "Objects_0",
-                "group": "Objects"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Objects",
                 "name": "Objects_1",
-                "uititle": "add port",
-                "group": "Objects"
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Switch between multiple object inputs",
     "tags": [
         "select",
@@ -50,11 +56,5 @@
         "pick",
         "index",
         "many inputs"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PI2xsh",
-    "isReleased": true
+    ]
 }

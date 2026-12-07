@@ -1,126 +1,23 @@
 {
     "authorName": "pandur",
-    "id": "e22f8347-a88b-47fc-a01e-6b8414b0ba26",
-    "created": 1555568576562,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blendmode index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Target index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Use Texture Alpha",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot X",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot Y",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot Z",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Mapping index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Discard",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "WorldSpace",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "Ops.User.pandur.MapTextureLayer renamed to Ops.Gl.ShaderEffects.TextureProjection",
             "author": "pandur",
-            "date": 1595755811366
+            "date": 1595755811366,
+            "message": "Ops.User.pandur.MapTextureLayer renamed to Ops.Gl.ShaderEffects.TextureProjection"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1595755878412
+            "date": 1595755878412,
+            "message": " added core lib: cgl_shadermodifier"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "texture projection on meshes",
-    "tags": [
-        "projector",
-        "decal",
-        "project image",
-        "mapping",
-        "gobo",
-        "projection mapping"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "0Xgj7wKl7Ko",
-        "DW9U5tv1GHM"
-    ],
+    "created": 1555568576562,
     "docs": {
         "ports": [
             {
@@ -161,8 +58,111 @@
             }
         ]
     },
-    "caniusequery": "",
     "exampleProjectId": "fJHt0e",
+    "id": "e22f8347-a88b-47fc-a01e-6b8414b0ba26",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blendmode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Target index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Use Texture Alpha",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Mapping index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Discard",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "texture projection on meshes",
+    "tags": [
+        "projector",
+        "decal",
+        "project image",
+        "mapping",
+        "gobo",
+        "projection mapping"
+    ],
+    "youtubeids": [
+        "0Xgj7wKl7Ko",
+        "DW9U5tv1GHM"
+    ]
 }

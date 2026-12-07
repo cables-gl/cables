@@ -1,36 +1,53 @@
 {
     "authorName": "pandur",
-    "id": "da5268be-ad80-44d6-8c9b-33b1315241b0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701856156532,
+            "message": "Ops.Gl.TextureEffects.AlphaMask renamed to Ops.Gl.ImageCompose.AlphaMask",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519816515988,
+    "docs": {
+        "ports": []
+    },
+    "id": "da5268be-ad80-44d6-8c9b-33b1315241b0",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Amount",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "image",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "method index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "set alphachannel of current imagecompose via a texture mask",
     "tags": [
         "mask",
@@ -40,22 +57,5 @@
         "transparency",
         "alpha channel"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.AlphaMask renamed to Ops.Gl.ImageCompose.AlphaMask",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856156532
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

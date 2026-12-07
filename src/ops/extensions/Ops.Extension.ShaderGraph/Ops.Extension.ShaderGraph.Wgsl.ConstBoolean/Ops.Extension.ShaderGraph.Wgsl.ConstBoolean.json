@@ -1,100 +1,106 @@
 {
-    "id": "295c0761-7040-4c3c-80a3-741b04b6661e",
-    "created": 1786715820051,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786440227951,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786440227951
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786539117109,
             "message": "Extension.MiniGpu.Sg.Var renamed to Ops.Extension.ShaderGraph.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539117109
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539281115,
             "message": "Extension.ShaderGraph.Var renamed to Ops.Extension.ShaderGraph.Lang.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539281115
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786541704905,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786541704905
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786711810969,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786711810969
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786712036202,
             "message": "Extension.ShaderGraph.Lang.ConstantNumber renamed to Ops.Extension.ShaderGraph.Wgsl.OverrideFloat",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786712036202
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786712901135,
             "message": "Extension.ShaderGraph.Wgsl.OverrideFloat renamed to Ops.Extension.ShaderGraph.Wgsl.ConstFloat",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786712901135
+            "type": "rename"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786715820052
+            "date": 1786715820052,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786715820051,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "295c0761-7040-4c3c-80a3-741b04b6661e",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "name"
+                "name": "name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "value",
+                "objType": "sg_boolean",
                 "subType": "boolean",
-                "objType": "sg_boolean"
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_boolean"
+                "objType": "sg_boolean",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Boolean constant",
     "tags": [
         "wgsl",
@@ -106,11 +112,5 @@
         "flag",
         "literal",
         "bool"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

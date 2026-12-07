@@ -1,34 +1,44 @@
 {
-    "id": "8cebb27b-2a6e-4580-a543-b36a91f14879",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1665654164307,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1665654212950,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "JeA8ck",
+    "id": "8cebb27b-2a6e-4580-a543-b36a91f14879",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Obj"
+                "name": "Obj",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Status"
+                "name": "Status",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "parse an obj string to a geometry object",
     "tags": [
         "obj file",
@@ -38,15 +48,5 @@
         "parse",
         "model",
         "3d file"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "caniusequery": "",
-    "exampleProjectId": "JeA8ck",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,32 +1,38 @@
 {
-    "id": "f651619e-6353-4496-8910-cb0d8ea7af17",
+    "authorName": "pandur",
     "changelog": [],
+    "created": 1689760770988,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Yqj7eG",
+    "id": "f651619e-6353-4496-8910-cb0d8ea7af17",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Direction index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num Chars",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1689760770988,
+    "license": "MIT",
     "summary": "Remove characters from the beginning or end of a string",
     "tags": [
         "trim",
@@ -36,11 +42,5 @@
         "crop",
         "compose",
         "chop"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Yqj7eG",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,28 +1,41 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1548424593155,
+            "message": "code cleanup"
+        }
+    ],
+    "created": 1515148823503,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xVuDTy",
+    "id": "3bb3f98f-27d6-44c4-b4e5-186e10f0809d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Base",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Exponent",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "3bb3f98f-27d6-44c4-b4e5-186e10f0809d",
-    "created": 1515148823503,
+    "license": "MIT",
     "summary": "value of x to the power of y",
     "tags": [
         "power",
@@ -30,18 +43,5 @@
         "square",
         "cube",
         "exponentiation"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup",
-            "author": "pandur",
-            "date": 1548424593155
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "xVuDTy"
+    ]
 }

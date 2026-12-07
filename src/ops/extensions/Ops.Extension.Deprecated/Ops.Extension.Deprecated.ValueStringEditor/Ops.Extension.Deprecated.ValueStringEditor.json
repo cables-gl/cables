@@ -1,35 +1,35 @@
 {
-    "updated": 1519205634132,
     "authorName": "pandur",
-    "id": "28df4563-fbf2-412e-a4a4-33b5d0e0ba27",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572939254435,
+            "message": "Ops.Value.ValueStringEditor renamed to Ops.Deprecated.Value.ValueStringEditor"
+        }
+    ],
     "created": 1517917830731,
+    "docs": {
+        "ports": []
+    },
+    "id": "28df4563-fbf2-412e-a4a4-33b5d0e0ba27",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "value"
+                "name": "value",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "edit long string values in the editor",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueStringEditor renamed to Ops.Deprecated.Value.ValueStringEditor",
-            "author": "pandur",
-            "date": 1572939254435
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519205634132,
+    "youtubeid": ""
 }

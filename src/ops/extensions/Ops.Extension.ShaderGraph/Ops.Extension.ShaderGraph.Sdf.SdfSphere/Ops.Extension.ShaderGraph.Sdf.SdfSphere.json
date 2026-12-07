@@ -1,47 +1,61 @@
 {
-    "id": "452aeb98-0351-4d52-841c-d3effdb3c40d",
-    "created": 1790250717745,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1790250717767
+            "date": 1790250717767,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1790250717745,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "wZRluA",
+    "id": "452aeb98-0351-4d52-841c-d3effdb3c40d",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "radius",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "transform",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "active",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "sdf",
-                "objType": "sg_SdfShape"
+                "objType": "sg_SdfShape",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Sphere distance field shape",
     "tags": [
         "sdf",
@@ -54,19 +68,5 @@
         "globe",
         "shape",
         "primitive"
-    ],
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "wZRluA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

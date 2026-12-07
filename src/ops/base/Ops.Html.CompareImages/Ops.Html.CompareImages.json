@@ -1,50 +1,56 @@
 {
-    "id": "6d455fb3-e01d-4c40-8e92-f19879fe7aba",
-    "created": 1710763211751,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1710763211794
+            "date": 1710763211794,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1710763211751,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gAdSN8",
+    "id": "6d455fb3-e01d-4c40-8e92-f19879fe7aba",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Image 1"
+                "name": "Image 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Image 2"
+                "name": "Image 2",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Difference Image"
+                "name": "Difference Image",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Mismatch Percentage",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Same Dimensions",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             }
         ]
     },
     "libs": [
         "resemble.js"
     ],
+    "license": "MIT",
     "summary": "compares two images and shows the difference as a pink color",
     "tags": [
         "diff",
@@ -53,11 +59,5 @@
         "compare",
         "test",
         "pixel diff"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "gAdSN8",
-    "isReleased": true
+    ]
 }

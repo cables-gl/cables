@@ -1,81 +1,30 @@
 {
     "authorName": "pandur",
-    "id": "5a681c35-78ce-4cb3-9858-bc79c34c6819",
-    "created": 1518203773098,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Opacity",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Default Minimized",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Minimized Opacity",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Show undo button",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Show Minimize",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Title"
-            },
-            {
-                "type": 0,
-                "name": "Side",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Default CSS",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "childs",
-                "uititle": "Children"
-            },
-            {
-                "type": 0,
-                "name": "Opfened",
-                "uititle": "Opened",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Sidebar overlay to control values",
-    "tags": [
-        "control panel",
-        "ui",
-        "gui",
-        "interface",
-        "parameters",
-        "menu",
-        "dat.gui",
-        "overlay",
-        "controls",
-        "settings"
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643888157315,
+            "message": "react properly to disconnecting parent",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1647621496703,
+            "message": "fixed typos in parameter names",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1732784409592,
+            "message": "css changes for focussed elements show outline",
+            "type": "improvement"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1518203773098,
     "docs": {
         "ports": [
             {
@@ -112,46 +61,97 @@
             }
         ]
     },
+    "exampleProjectId": "aDgYX5",
+    "id": "5a681c35-78ce-4cb3-9858-bc79c34c6819",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Default Minimized",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Minimized Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Show undo button",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Show Minimize",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Title",
+                "type": 5
+            },
+            {
+                "name": "Side",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Default CSS",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "childs",
+                "type": 2,
+                "uititle": "Children"
+            },
+            {
+                "name": "Opfened",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "Opened"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sidebar overlay to control values",
+    "tags": [
+        "control panel",
+        "ui",
+        "gui",
+        "interface",
+        "parameters",
+        "menu",
+        "dat.gui",
+        "overlay",
+        "controls",
+        "settings"
+    ],
     "todos": [
         {
-            "message": "fix: \"default minimized\" was not working",
             "author": "pandur",
-            "id": "7343d67c-cd34-4717-8ae9-83558f39c030",
             "date": 1560339002381,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1628170226698
+            "deletedDate": 1628170226698,
+            "id": "7343d67c-cd34-4717-8ae9-83558f39c030",
+            "message": "fix: \"default minimized\" was not working"
         }
     ],
-    "issues": "",
     "youtubeids": [
         "cpRVswVdvI0"
-    ],
-    "changelog": [
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888157315,
-            "type": "bugfix"
-        },
-        {
-            "message": "fixed typos in parameter names",
-            "author": "stephan",
-            "date": 1647621496703,
-            "type": "improvement"
-        },
-        {
-            "message": "css changes for focussed elements show outline",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1732784409592
-        }
-    ],
-    "exampleProjectId": "aDgYX5",
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

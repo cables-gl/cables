@@ -1,28 +1,35 @@
 {
-    "id": "0285022c-846a-43d4-8656-35ba3b5e03a6",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1598536722290
+            "date": 1598536722290,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1598536817651,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ryYQwn",
+    "id": "0285022c-846a-43d4-8656-35ba3b5e03a6",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Generate"
+                "name": "Generate",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "5",
-                "name": "Id"
+                "name": "Id",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "outputs a unique identifier string",
     "tags": [
         "unique id",
@@ -32,12 +39,5 @@
         "generate",
         "key"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ryYQwn",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

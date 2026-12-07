@@ -1,46 +1,15 @@
 {
-    "id": "1a35f640-46f0-4a69-82f4-056b6b28f9af",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.String.StringReplace",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "4a053e7a-6b00-4e71-bd51-90cdb190994c",
             "date": 1794470111404,
-            "cloneOf": "4a053e7a-6b00-4e71-bd51-90cdb190994c"
+            "message": "cloned op from Ops.String.StringReplace",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1794470111403,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 5,
-                "name": "Replace"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Replace all non numerical values with another string",
-    "tags": [
-        "numbers",
-        "numerical",
-        "values",
-        "find and replace",
-        "substitute",
-        "swap",
-        "regex",
-        "change text",
-        "search"
-    ],
     "docs": {
         "ports": [
             {
@@ -53,6 +22,37 @@
             }
         ]
     },
+    "id": "1a35f640-46f0-4a69-82f4-056b6b28f9af",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Replace",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": false
+    "summary": "Replace all non numerical values with another string",
+    "tags": [
+        "numbers",
+        "numerical",
+        "values",
+        "find and replace",
+        "substitute",
+        "swap",
+        "regex",
+        "change text",
+        "search"
+    ]
 }

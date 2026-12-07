@@ -1,70 +1,19 @@
 {
-    "id": "de44ac6d-4882-484a-8fd9-ea22d2e40aff",
-    "created": 1732118909582,
-    "license": "MIT",
-    "dependencies": [
+    "authorName": "stephan",
+    "changelog": [
         {
-            "type": "npm",
-            "src": "socketcluster-server"
+            "author": "stephan",
+            "date": 1738583457089,
+            "message": "created op",
+            "type": "new"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Hostname"
-            },
-            {
-                "type": 0,
-                "name": "Port",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Path"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Receiving"
-            },
-            {
-                "type": 2,
-                "name": "Data",
-                "objType": "socketcluster-raw-data"
-            },
-            {
-                "type": 0,
-                "name": "Listening",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clients",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Error"
-            }
-        ]
-    },
-    "authorName": "stephan",
-    "summary": "start a socketcluster server",
-    "tags": [
-        "websocket",
-        "realtime",
-        "server",
-        "network",
-        "messaging",
-        "backend",
-        "pubsub"
+    "created": 1732118909582,
+    "dependencies": [
+        {
+            "src": "socketcluster-server",
+            "type": "npm"
+        }
     ],
     "docs": {
         "ports": [
@@ -86,13 +35,64 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "created op",
-            "type": "new",
-            "author": "stephan",
-            "date": 1738583457089
-        }
-    ],
-    "isReleased": true
+    "id": "de44ac6d-4882-484a-8fd9-ea22d2e40aff",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Hostname",
+                "type": 5
+            },
+            {
+                "name": "Port",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Path",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Receiving",
+                "type": 1
+            },
+            {
+                "name": "Data",
+                "objType": "socketcluster-raw-data",
+                "type": 2
+            },
+            {
+                "name": "Listening",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clients",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Error",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "start a socketcluster server",
+    "tags": [
+        "websocket",
+        "realtime",
+        "server",
+        "network",
+        "messaging",
+        "backend",
+        "pubsub"
+    ]
 }

@@ -1,4 +1,30 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540979572513,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "H01Ici",
+    "id": "265c70e7-4d20-4ce0-9aa4-2c12ed867e8f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "reset the view matrix (cameras etc.)",
     "tags": [
         "reset camera",
@@ -7,31 +33,5 @@
         "origin",
         "default view"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "exe"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "updated": 1540979591981,
-    "authorName": "pandur",
-    "id": "265c70e7-4d20-4ce0-9aa4-2c12ed867e8f",
-    "created": 1540979572513,
-    "license": "MIT",
-    "exampleProjectId": "H01Ici",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "updated": 1540979591981
 }

@@ -1,31 +1,13 @@
 {
     "authorName": "stephan",
-    "id": "c688fd16-0a79-490e-b143-364d3693bffc",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1671003585815,
+            "message": "Ops.Net.SocketCluster.SocketClusterSendBoolean renamed to Ops.Extension.SocketCluster.SocketClusterSendBoolean"
+        }
+    ],
     "created": 1584703301848,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "send"
-            },
-            {
-                "type": "2",
-                "name": "socket"
-            },
-            {
-                "type": "5",
-                "name": "topic"
-            },
-            {
-                "type": "0",
-                "name": "data",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Sends boolean value via socketcluster/websocket",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -46,13 +28,31 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Net.SocketCluster.SocketClusterSendBoolean renamed to Ops.Extension.SocketCluster.SocketClusterSendBoolean",
-            "author": "stephan",
-            "date": 1671003585815
-        }
-    ],
+    "id": "c688fd16-0a79-490e-b143-364d3693bffc",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "send",
+                "type": "1"
+            },
+            {
+                "name": "socket",
+                "type": "2"
+            },
+            {
+                "name": "topic",
+                "type": "5"
+            },
+            {
+                "name": "data",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sends boolean value via socketcluster/websocket",
+    "youtubeids": []
 }

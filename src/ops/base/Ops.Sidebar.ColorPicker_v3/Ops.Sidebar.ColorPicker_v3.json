@@ -1,98 +1,67 @@
 {
     "authorName": "pandur",
-    "id": "52dc1ef8-deb0-4664-a924-4c5548aa8a55",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1629365132839,
+            "message": "cloned op from Ops.Sidebar.ColorPicker_v2",
+            "type": "new"
+        },
+        {
+            "author": "stephan",
+            "date": 1643888065820,
+            "message": "react properly to disconnecting parent",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1732872352234,
+            "message": "Added newest version of colorRick: added eyeDropper API, native colorpicking on the desktop",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1751875141085,
+            "message": "add toggle and output for opacity",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1773477437022,
+            "message": "Output the picker HTML element",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1773568725786,
+            "message": "Add option to toggle visibility",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1791987600531,
+            "message": "Fix default value was ignored on patch load",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8045"
+        }
+    ],
     "created": 1629365132838,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Link"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Input Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Blue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Opacity",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Set Default"
-            },
-            {
-                "type": 0,
-                "name": "Show Opacity",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Children"
-            },
-            {
-                "type": 0,
-                "name": "Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Opacity",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Hex"
-            },
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Shows a color-picker in the sidebar",
-    "tags": [
-        "color",
-        "swatch",
-        "ui",
-        "gui",
-        "control panel",
-        "rgb",
-        "palette",
-        "interface"
+    "credits": [
+        {
+            "author": "pandrr",
+            "date": 1790182456537,
+            "licence": "MIT",
+            "title": "colorRick",
+            "url": "https://github.com/pandrr/colorRick",
+            "username": "stephan",
+            "version": "Oct 28, 2025"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./colorrick.js",
+            "type": "commonjs"
+        }
     ],
     "docs": {
         "ports": [
@@ -126,69 +95,100 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Sidebar.ColorPicker_v2",
-            "author": "pandur",
-            "date": 1629365132839,
-            "type": "new"
-        },
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888065820,
-            "type": "improvement"
-        },
-        {
-            "message": "Added newest version of colorRick: added eyeDropper API, native colorpicking on the desktop",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1732872352234
-        },
-        {
-            "message": "add toggle and output for opacity",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1751875141085
-        },
-        {
-            "message": "Output the picker HTML element",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773477437022
-        },
-        {
-            "message": "Add option to toggle visibility",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773568725786
-        },
-        {
-            "message": "Fix default value was ignored on patch load",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1791987600531,
-            "url": "https://github.com/cables-gl/cables/issues/8045"
-        }
-    ],
     "exampleProjectId": "8-XQ5d",
-    "license": "MIT",
+    "id": "52dc1ef8-deb0-4664-a924-4c5548aa8a55",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./colorrick.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "colorRick",
-            "author": "pandrr",
-            "url": "https://github.com/pandrr/colorRick",
-            "licence": "MIT",
-            "version": "Oct 28, 2025",
-            "username": "stephan",
-            "date": 1790182456537
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Input Red",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Green",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Blue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Set Default",
+                "type": 1
+            },
+            {
+                "name": "Show Opacity",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": 2
+            },
+            {
+                "name": "Red",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Green",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Hex",
+                "type": 5
+            },
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Shows a color-picker in the sidebar",
+    "tags": [
+        "color",
+        "swatch",
+        "ui",
+        "gui",
+        "control panel",
+        "rgb",
+        "palette",
+        "interface"
     ]
 }

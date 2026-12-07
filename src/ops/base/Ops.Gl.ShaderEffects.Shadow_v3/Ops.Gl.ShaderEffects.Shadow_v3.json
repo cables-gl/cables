@@ -1,143 +1,24 @@
 {
     "authorName": "pandur",
-    "id": "e8072f45-4e2c-4ae1-ac41-20e1ef968612",
-    "created": 1761660861219,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Cast Shadow",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Receive Shadow",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Algorithm index",
-                "values": [
-                    "Default",
-                    "PCF",
-                    "Poisson",
-                    "VSM"
-                ],
-                "group": "Shadow Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Samples index",
-                "values": [
-                    "1",
-                    "2",
-                    "4",
-                    "8"
-                ],
-                "group": "Shadow Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Sample Distribution",
-                "group": "Shadow Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Shadow Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Shadow Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Shadow Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Discard Transparent",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Opacity Threshold",
-                "group": "Opacity Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask Source index",
-                "values": [
-                    "Luminance",
-                    "R",
-                    "G",
-                    "B",
-                    "A"
-                ],
-                "group": "Opacity Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Opacity Texture",
-                "group": "Opacity Settings",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Cull Backfacing",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.cables.ShadowModuleWithoutStruct renamed to Ops.Admin.ShadowModuleModifier",
             "author": "cables",
             "date": 1593096260561,
+            "message": "Ops.User.cables.ShadowModuleWithoutStruct renamed to Ops.Admin.ShadowModuleModifier",
             "type": "new"
         },
         {
-            "message": "turn off face culling for flat meshes",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1761660941521
+            "date": 1761660941521,
+            "message": "turn off face culling for flat meshes",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "Adds shadow support to a material.",
-    "tags": [
-        "shadows",
-        "light",
-        "shadow map",
-        "cast shadow",
-        "receive shadow",
-        "lighting"
-    ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1761660861219,
     "docs": {
         "ports": [
             {
@@ -199,6 +80,125 @@
         ]
     },
     "exampleProjectId": "auVl18",
+    "id": "e8072f45-4e2c-4ae1-ac41-20e1ef968612",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "name": "Cast Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Receive Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Algorithm index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Default",
+                    "PCF",
+                    "Poisson",
+                    "VSM"
+                ]
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Samples index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "1",
+                    "2",
+                    "4",
+                    "8"
+                ]
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Sample Distribution",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Discard Transparent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Opacity Threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Alpha Mask Source index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Luminance",
+                    "R",
+                    "G",
+                    "B",
+                    "A"
+                ]
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Opacity Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Cull Backfacing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Adds shadow support to a material.",
+    "tags": [
+        "shadows",
+        "light",
+        "shadow map",
+        "cast shadow",
+        "receive shadow",
+        "lighting"
+    ],
+    "youtubeids": []
 }

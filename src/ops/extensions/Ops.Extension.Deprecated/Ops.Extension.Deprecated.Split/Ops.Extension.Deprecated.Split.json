@@ -1,23 +1,12 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Input String"
-            },
-            {
-                "type": "0",
-                "name": "Separator"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Splits a string with separator into an array of strings ",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671004284675,
+            "message": "Ops.String.Split renamed to Ops.Deprecated.String.Split"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -34,15 +23,26 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.String.Split renamed to Ops.Deprecated.String.Split",
-            "author": "pandur",
-            "date": 1671004284675
-        }
-    ],
     "id": "a9d03d16-3761-4281-9d33-f1a4bb2d1a0a",
-    "authorName": "pandur",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input String",
+                "type": "0"
+            },
+            {
+                "name": "Separator",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Splits a string with separator into an array of strings "
 }

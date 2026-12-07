@@ -1,34 +1,6 @@
 {
-    "summary": "Outputs number rounded to the nearest integer",
-    "tags": [
-        "nearest",
-        "integer",
-        "rounding"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Decimal Places",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "1a1ef636-6d02-42ba-ae1e-627b917d0d2b",
     "created": 1512035642075,
     "docs": {
         "ports": [
@@ -47,6 +19,34 @@
         ]
     },
     "exampleProjectId": "nPvVW2",
+    "id": "1a1ef636-6d02-42ba-ae1e-627b917d0d2b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Decimal Places",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs number rounded to the nearest integer",
+    "tags": [
+        "nearest",
+        "integer",
+        "rounding"
+    ]
 }

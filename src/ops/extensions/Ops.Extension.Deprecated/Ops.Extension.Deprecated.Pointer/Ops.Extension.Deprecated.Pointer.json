@@ -1,136 +1,136 @@
 {
-    "id": "721349b7-433c-4da0-9706-b88abf042273",
-    "created": 1720173734886,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720173734887
+            "date": 1720173734887,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op Dev.Devices.Pointer was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1741167233790
+            "date": 1741167233790,
+            "message": "op Dev.Devices.Pointer was deprecated",
+            "type": "deprecation"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1720173734886,
+    "docs": {
+        "ports": []
+    },
+    "id": "721349b7-433c-4da0-9706-b88abf042273",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Coordinates index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "-1 to 1",
                     "Pixel Display",
                     "Pixel",
                     "0 to 1"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "flip y",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Events index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Pointer",
                     "Mouse",
                     "Touch"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Passive Events",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Prevent Default",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "click"
+                "name": "click",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "click right"
+                "name": "click right",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Button is down",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mouse is hovering",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Movement X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Movement Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Is Primary",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Event"
+                "name": "Event",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Moved"
+                "name": "Moved",
+                "type": 1
             }
         ]
     },
-    "summary": "Mouse replacement",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "license": "MIT",
+    "summary": "Mouse replacement"
 }

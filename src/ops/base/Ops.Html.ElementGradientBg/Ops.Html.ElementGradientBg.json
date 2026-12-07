@@ -1,73 +1,78 @@
 {
-    "id": "a8cc7d66-3222-4460-bd47-a8ecf2095eb1",
-    "created": 1764011722402,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1764011722403,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1764011722403
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1765801044769,
             "message": "Added color space selection",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1765801044769
+            "type": "improvement"
         },
         {
-            "message": "Fix passthrough of element via outport",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1775840345795
+            "date": 1775840345795,
+            "message": "Fix passthrough of element via outport",
+            "type": "bugfix"
         }
     ],
+    "created": 1764011722402,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QB7br5",
+    "id": "a8cc7d66-3222-4460-bd47-a8ecf2095eb1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "linear",
                     "radial",
                     "conic"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Rect Color Space index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Angle",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Gradient Object",
-                "objType": "gradient"
+                "objType": "gradient",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "CSS String"
+                "name": "CSS String",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Use a cables gradient as HTML element background",
     "tags": [
         "background",
@@ -75,10 +80,5 @@
         "css gradient",
         "color transition",
         "style"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "QB7br5",
-    "isReleased": true
+    ]
 }

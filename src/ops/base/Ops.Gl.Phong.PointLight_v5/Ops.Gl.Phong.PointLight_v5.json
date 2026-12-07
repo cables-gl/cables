@@ -1,195 +1,17 @@
 {
     "authorName": "simod",
-    "id": "54e5d3f5-e3f4-4381-990d-d5e32b9a2d39",
-    "created": 1587737932336,
-    "coreLibs": [
-        "cgl"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Cast Light",
-                "group": "Light Attributes",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Intensity",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular R",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular G",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular B",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Cast Shadow",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Rendering Active",
-                "group": "Shadow Map Settings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Map Size index",
-                "values": [
-                    "256",
-                    "512",
-                    "1024",
-                    "2048"
-                ],
-                "group": "Shadow Map Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Shadow Strength",
-                "group": "Shadow Map Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Near",
-                "group": "Shadow Map Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Far",
-                "group": "Shadow Map Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Bias",
-                "group": "Shadow Map Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Polygon Offset",
-                "group": "Shadow Map Settings",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 2,
-                "name": "Cubemap",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "World Position X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "World Position Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "World Position Z",
-                "subType": "number"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "new op",
             "author": "cables",
             "date": 1588083927621,
+            "message": "new op",
             "type": "new op"
         }
     ],
-    "summary": "Point light for phong shading",
-    "tags": [
-        "lamp",
-        "bulb",
-        "omni",
-        "light source",
-        "glow",
-        "candle",
-        "lighting",
-        "omnidirectional"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1587737932336,
     "docs": {
         "ports": [
             {
@@ -291,6 +113,184 @@
         ]
     },
     "exampleProjectId": "MybtXU",
+    "id": "54e5d3f5-e3f4-4381-990d-d5e32b9a2d39",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Cast Light",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cast Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Rendering Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Map Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "256",
+                    "512",
+                    "1024",
+                    "2048"
+                ]
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Shadow Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Near",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Far",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Bias",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Polygon Offset",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Cubemap",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "World Position X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "World Position Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "World Position Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Point light for phong shading",
+    "tags": [
+        "lamp",
+        "bulb",
+        "omni",
+        "light source",
+        "glow",
+        "candle",
+        "lighting",
+        "omnidirectional"
+    ],
+    "youtubeids": []
 }

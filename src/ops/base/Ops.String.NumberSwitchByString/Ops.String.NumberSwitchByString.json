@@ -1,124 +1,131 @@
 {
-    "id": "bb3f53ab-c4ad-4c07-81df-d9ca7ee976f2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1621872362566
+            "date": 1621872362566,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.StringMapNumber renamed to Ops.String.NumberSwitchByString",
             "author": "pandur",
-            "date": 1621872659064
+            "date": 1621872659064,
+            "message": "Ops.User.pandur.StringMapNumber renamed to Ops.String.NumberSwitchByString"
         }
     ],
-    "authorName": "pandur",
     "created": 1621872601628,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "CWSBeE",
+    "id": "bb3f53ab-c4ad-4c07-81df-d9ca7ee976f2",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 1"
+                "name": "String 1",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 2"
+                "name": "String 2",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 3"
+                "name": "String 3",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 3",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 4"
+                "name": "String 4",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 4",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 5"
+                "name": "String 5",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 5",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 6"
+                "name": "String 6",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 6",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 7"
+                "name": "String 7",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 7",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 8"
+                "name": "String 8",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 8",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 9"
+                "name": "String 9",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 9",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "String 10"
+                "name": "String 10",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number 10",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "associate numbers by strings",
     "tags": [
         "map",
@@ -129,12 +136,5 @@
         "match",
         "string to number"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "CWSBeE",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

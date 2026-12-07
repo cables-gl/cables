@@ -1,35 +1,46 @@
 {
-    "id": "1b9bf0fd-112a-4308-a01b-8eed4d5f012d",
-    "created": 1786784199211,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786784199212
+            "date": 1786784199212,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786784199211,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "B7fKuA",
+    "id": "1b9bf0fd-112a-4308-a01b-8eed4d5f012d",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "seed",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Random number from a seed",
     "tags": [
         "shader graph",
@@ -42,16 +53,5 @@
         "seed",
         "white noise",
         "chance"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "B7fKuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

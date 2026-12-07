@@ -1,63 +1,69 @@
 {
-    "id": "18a2f804-20ad-4cb9-87b9-b097ad23f518",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Port",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Message Received"
-            },
-            {
-                "type": 2,
-                "name": "Message"
-            },
-            {
-                "type": 2,
-                "name": "Connection"
-            },
-            {
-                "type": 5,
-                "name": "Status"
-            }
-        ]
-    },
-    "license": "MIT",
-    "created": 1734114250725,
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1724247727467,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1724247727467
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1727253693386,
             "message": "fixed port input / fixed status output not resetting /  fixed problems with reconnecting after deleting op",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1727253693386
+            "type": "improvement"
         },
         {
-            "message": "fixed ops not working as before under osc2ws",
-            "type": "improvement",
             "author": "bloomingbridges",
-            "date": 1734114250725
-        }
-    ],
-    "dependencies": [
-        {
-            "type": "npm",
-            "src": "osc"
+            "date": 1734114250725,
+            "message": "fixed ops not working as before under osc2ws",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "standalone_electron"
     ],
+    "created": 1734114250725,
+    "dependencies": [
+        {
+            "src": "osc",
+            "type": "npm"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PCZCun",
+    "id": "18a2f804-20ad-4cb9-87b9-b097ad23f518",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Port",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Message Received",
+                "type": 1
+            },
+            {
+                "name": "Message",
+                "type": 2
+            },
+            {
+                "name": "Connection",
+                "type": 2
+            },
+            {
+                "name": "Status",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "OSC Connection",
     "tags": [
         "open sound control",
@@ -67,11 +73,5 @@
         "touchosc",
         "max msp",
         "controller"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "exampleProjectId": "PCZCun",
-    "isReleased": true
+    ]
 }

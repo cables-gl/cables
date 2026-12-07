@@ -1,41 +1,41 @@
 {
-    "id": "1e32b9d8-a540-44ca-a2c3-4179c0b0bbe5",
-    "created": 1796212534490,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796212534502
+            "date": 1796212534502,
+            "message": "op created",
+            "type": "new op"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1796212534490,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Zxt5JC",
+    "id": "1e32b9d8-a540-44ca-a2c3-4179c0b0bbe5",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "pjt7yb40l",
-                "uititle": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2,
+                "uititle": "color"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "b0da9phl4",
-                "uititle": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2,
+                "uititle": "texture"
             }
         ]
     },
-    "isReleased": false,
-    "exampleProjectId": "Zxt5JC",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Visualize any shadergraph node as a texture"
 }

@@ -1,45 +1,52 @@
 {
-    "id": "9dcc7ad1-c790-4c9d-9f2a-a902bd8d6cc8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1569957555702
+            "date": 1569957555702,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1569957602895,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "-IuM8S",
+    "id": "9dcc7ad1-c790-4c9d-9f2a-a902bd8d6cc8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Random Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Characters"
+                "name": "Characters",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "String rotate characters like a split-flap display",
     "tags": [
         "split flap",
@@ -49,12 +56,5 @@
         "rolling letters",
         "airport"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "-IuM8S",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

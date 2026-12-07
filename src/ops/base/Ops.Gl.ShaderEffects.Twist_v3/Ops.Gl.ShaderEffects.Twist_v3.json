@@ -1,48 +1,59 @@
 {
     "authorName": "pandur",
-    "id": "4635abe3-a6b1-413f-9cd1-fbf64f8c4942",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596029978529,
+            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1596029829412,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VYPlJ5",
+    "id": "4635abe3-a6b1-413f-9cd1-fbf64f8c4942",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Degree",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3",
-            "author": "pandur",
-            "date": 1596029978529
-        }
-    ],
+    "license": "MIT",
     "summary": "twist a mesh around an axis",
     "tags": [
         "spiral",
@@ -52,16 +63,5 @@
         "deform",
         "swirl"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "exampleProjectId": "VYPlJ5",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

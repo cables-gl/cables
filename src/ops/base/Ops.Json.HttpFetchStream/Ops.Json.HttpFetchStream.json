@@ -1,48 +1,52 @@
 {
-    "id": "ac5c6a64-f2af-408a-bbea-bbe7f96a3fb7",
-    "created": 1752586930174,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1752586930203
+            "date": 1752586930203,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "cloneOf": "1405b11f-78be-4ba2-a969-e4e57e693d45",
+    "created": 1752586930174,
+    "docs": {
+        "ports": []
+    },
+    "id": "ac5c6a64-f2af-408a-bbea-bbe7f96a3fb7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Fetch Response"
+                "name": "Fetch Response",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Received Result"
+                "name": "Received Result",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Started"
+                "name": "Started",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Receiving",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             }
         ]
     },
-    "cloneOf": "1405b11f-78be-4ba2-a969-e4e57e693d45",
+    "license": "MIT",
     "summary": "HttpRequest/Fetch Streaming",
     "tags": [
         "streaming",
@@ -53,9 +57,5 @@
         "request",
         "llm",
         "api"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

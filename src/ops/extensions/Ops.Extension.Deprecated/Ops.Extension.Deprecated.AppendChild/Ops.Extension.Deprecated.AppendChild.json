@@ -1,31 +1,17 @@
 {
-    "updated": 1518115881279,
     "authorName": "tim",
-    "id": "dbb2b232-3021-4eb7-bf9b-d194ae8918cb",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1789390156793,
+            "message": "op Html.AppendChild was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518040339138,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Parent"
-            },
-            {
-                "type": "2",
-                "name": "Child"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Parent Out"
-            },
-            {
-                "type": "2",
-                "name": "Child Out"
-            }
-        ]
-    },
-    "summary": "Appends a HTML DOM Element to another",
     "docs": {
         "ports": [
             {
@@ -42,17 +28,31 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dbb2b232-3021-4eb7-bf9b-d194ae8918cb",
     "isReleased": true,
-    "changelog": [
-        {
-            "message": "op Html.AppendChild was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1789390156793
-        }
-    ],
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Parent",
+                "type": "2"
+            },
+            {
+                "name": "Child",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Parent Out",
+                "type": "2"
+            },
+            {
+                "name": "Child Out",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Appends a HTML DOM Element to another",
+    "updated": 1518115881279
 }

@@ -1,107 +1,23 @@
 {
-    "id": "1943e09f-014c-4411-b39e-5db9d49a4972",
+    "authorName": "andro",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1583496113544
+            "date": 1583496113544,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Stripes_v3 renamed to Ops.Gl.ImageCompose.Stripes_v3",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701856062902
+            "date": 1701856062902,
+            "message": "Ops.Gl.TextureEffects.Stripes_v3 renamed to Ops.Gl.ImageCompose.Stripes_v3",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
-    "created": 1583496134924,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gradients",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Circular",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Create a texture of stripes /lines",
-    "tags": [
-        "lines",
-        "bars",
-        "stripes",
-        "pattern",
-        "zebra",
-        "hatch"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1583496134924,
     "docs": {
         "ports": [
             {
@@ -158,11 +74,95 @@
             }
         ]
     },
-    "caniusequery": "",
     "exampleProjectId": "",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "1943e09f-014c-4411-b39e-5db9d49a4972",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gradients",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Circular",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a texture of stripes /lines",
+    "tags": [
+        "lines",
+        "bars",
+        "stripes",
+        "pattern",
+        "zebra",
+        "hatch"
+    ],
+    "youtubeids": []
 }

@@ -1,132 +1,137 @@
 {
-    "id": "820bc427-7330-4b90-8fa8-5cc06ebeb9da",
-    "created": 1708357159224,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1708357159285
+            "date": 1708357159285,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1708357159224,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nc4BAy",
+    "id": "820bc427-7330-4b90-8fa8-5cc06ebeb9da",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Canvas Copy",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Manual",
                     "Maximize",
                     "Contain"
-                ],
-                "group": "Size",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Width",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Height",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Fixed Aspect Ratio",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Aspect Ratio index",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Pixel Density",
                 "name": "HDPI",
-                "group": "Pixel Density",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Pixel Density",
                 "name": "Max Pixel Density (DPR)",
-                "group": "Pixel Density",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Add to DOM",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Canvas Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Canvas Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pixel Density",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             }
         ]
     },
@@ -140,10 +145,5 @@
         "create canvas",
         "drawing",
         "texture"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "nc4BAy",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

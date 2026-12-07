@@ -1,60 +1,85 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344212850,
+            "message": "added : Blend modes"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855884879,
+            "message": "Ops.Gl.TextureEffects.Kaleidoscope renamed to Ops.Gl.ImageCompose.Kaleidoscope",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540920717039,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "n4DaW6",
+    "id": "4dae0a0f-1acb-43a8-8d98-882212ef477b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Sides",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Angle",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Slide X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Slide Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Center X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Center Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "kaleidoscope effect",
     "tags": [
         "mirror",
@@ -63,30 +88,5 @@
         "pattern",
         "radial",
         "mandala"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "4dae0a0f-1acb-43a8-8d98-882212ef477b",
-    "created": 1540920717039,
-    "changelog": [
-        {
-            "message": "added : Blend modes",
-            "author": "andro",
-            "date": 1548344212850
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Kaleidoscope renamed to Ops.Gl.ImageCompose.Kaleidoscope",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855884879
-        }
-    ],
-    "exampleProjectId": "n4DaW6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

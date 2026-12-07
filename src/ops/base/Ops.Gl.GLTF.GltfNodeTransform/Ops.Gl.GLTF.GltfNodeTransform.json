@@ -1,41 +1,51 @@
 {
-    "id": "3c855eb9-2533-4e6a-a622-847c4d9e0db8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1592717115260
+            "date": 1592717115260,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1592717159646,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "yrOJve",
+    "id": "3c855eb9-2533-4e6a-a622-847c4d9e0db8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Matrix"
+                "name": "Matrix",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "get current transformation of a gltf node",
     "tags": [
         "position",
@@ -46,15 +56,5 @@
         "node",
         "get"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "yrOJve",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

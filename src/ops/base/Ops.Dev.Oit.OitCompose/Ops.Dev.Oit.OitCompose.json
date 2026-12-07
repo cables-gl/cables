@@ -1,10 +1,11 @@
 {
-    "id": "7d8ed500-5b9c-422b-9a34-4cbb61619813",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1710607269737,
+            "message": "created op",
             "type": "new"
         }
     ],
@@ -12,49 +13,48 @@
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1710607269736,
+    "docs": {
+        "ports": []
+    },
+    "id": "7d8ed500-5b9c-422b-9a34-4cbb61619813",
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "OIT Accum",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "OIT Revealage",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ]
     },
-    "summary": "screen space ambient occlusion from depth texture",
-    "issues": "",
-    "caniusequery": "",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "screen space ambient occlusion from depth texture"
 }

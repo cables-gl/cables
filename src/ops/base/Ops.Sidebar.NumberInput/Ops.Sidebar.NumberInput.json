@@ -1,56 +1,6 @@
 {
-    "updated": 1544114716527,
     "authorName": "tim",
-    "id": "88759486-cc29-4068-9adc-85114036508f",
     "created": 1528720760681,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Link"
-            },
-            {
-                "type": "0",
-                "name": "Text",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Input",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Set Default"
-            },
-            {
-                "type": "0",
-                "name": "Default",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Children"
-            },
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Enter a number in the sidebar",
-    "tags": [
-        "number field",
-        "value",
-        "input",
-        "type number",
-        "ui",
-        "gui",
-        "interface"
-    ],
     "docs": {
         "ports": [
             {
@@ -83,6 +33,56 @@
             }
         ]
     },
+    "id": "88759486-cc29-4068-9adc-85114036508f",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": "2"
+            },
+            {
+                "name": "Text",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Input",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Set Default",
+                "type": "1"
+            },
+            {
+                "name": "Default",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": "2"
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Enter a number in the sidebar",
+    "tags": [
+        "number field",
+        "value",
+        "input",
+        "type number",
+        "ui",
+        "gui",
+        "interface"
+    ],
+    "updated": 1544114716527
 }

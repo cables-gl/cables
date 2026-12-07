@@ -1,170 +1,170 @@
 {
-    "id": "23a29d93-2417-4d5e-a451-d250d0329e71",
-    "created": 1783079337366,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1783079337389
+            "date": 1783079337389,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Dev.Gl.MaterialProperties renamed to Ops.Gl.Shader.MaterialProperties",
-            "type": "rename",
             "author": "pandur",
-            "date": 1793804180864
+            "date": 1793804180864,
+            "message": "Dev.Gl.MaterialProperties renamed to Ops.Gl.Shader.MaterialProperties",
+            "type": "rename"
         }
     ],
+    "created": 1783079337366,
+    "id": "23a29d93-2417-4d5e-a451-d250d0329e71",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "Set Color",
-                "group": "Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Set Roughness",
-                "group": "PBR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Roughness",
-                "group": "PBR",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Set Metalness",
-                "group": "PBR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Metalness",
-                "group": "PBR",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Set Unlit",
-                "group": "PBR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "PBR",
                 "name": "Unlit",
-                "group": "PBR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Transform",
                 "name": "Set Tex Transform",
-                "group": "Texture Transform",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Transform",
                 "name": "Repeat X",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Transform",
                 "name": "Repeat Y",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Transform",
                 "name": "Offset X",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Transform",
                 "name": "Offset Y",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Diffuse Texture",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Normal Texture",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Metal/Roughness Texture",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Occlusion Texture",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Lightmap Texture",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Emission Texture",
                 "group": "Textures",
-                "objType": "texture"
+                "name": "Emission Texture",
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Supported Properties"
+                "name": "Supported Properties",
+                "type": 5
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

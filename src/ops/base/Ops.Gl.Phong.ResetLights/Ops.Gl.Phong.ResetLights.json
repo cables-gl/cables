@@ -1,49 +1,21 @@
 {
-    "id": "3954ca2b-56c8-4501-9b47-feeaba71d75f",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1614768735345
+            "date": 1614768735345,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.ResetLights renamed to Ops.Gl.Phong.ResetLights",
             "author": "simod",
-            "date": 1614768831182
+            "date": 1614768831182,
+            "message": "Ops.User.simod.ResetLights renamed to Ops.Gl.Phong.ResetLights"
         }
     ],
-    "authorName": "simod",
-    "created": 1614768738258,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Reset Lights",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            }
-        ]
-    },
-    "summary": "reset lights for everything triggered after",
-    "tags": [
-        "clear lights",
-        "remove lights",
-        "scope lights",
-        "isolate",
-        "lighting",
-        "reset"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1614768738258,
     "docs": {
         "ports": [
             {
@@ -61,9 +33,37 @@
         ]
     },
     "exampleProjectId": "eU7obI",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "3954ca2b-56c8-4501-9b47-feeaba71d75f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "name": "Reset Lights",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "reset lights for everything triggered after",
+    "tags": [
+        "clear lights",
+        "remove lights",
+        "scope lights",
+        "isolate",
+        "lighting",
+        "reset"
+    ],
+    "youtubeids": []
 }

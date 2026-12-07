@@ -1,34 +1,40 @@
 {
-    "id": "c8aee7f4-ad53-406d-b7fe-527bf271c088",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1668774374332
+            "date": 1668774374332,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.timelinelength renamed to Ops.TimeLine.TimeLineLength",
             "author": "pandur",
-            "date": 1668775132272
+            "date": 1668775132272,
+            "message": "Ops.User.pandur.timelinelength renamed to Ops.TimeLine.TimeLineLength"
         }
     ],
-    "authorName": "pandur",
     "created": 1668774377580,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qSMdck",
+    "id": "c8aee7f4-ad53-406d-b7fe-527bf271c088",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "update"
+                "name": "update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "current set length of the timeline",
     "tags": [
         "duration",
@@ -37,11 +43,5 @@
         "seconds",
         "range",
         "read"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qSMdck",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,36 +1,58 @@
 {
     "authorName": "pandur",
-    "id": "3996ed5d-8143-4bec-9cfd-c1b193a295af",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560507841493,
+            "message": "cdscdscsd"
+        },
+        {
+            "author": "pandur",
+            "date": 1699428124107,
+            "message": "Ops.Gl.DepthTest renamed to Ops.Graphics.DepthTest",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518855027067,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "A9PD8i",
+    "id": "3996ed5d-8143-4bec-9cfd-c1b193a295af",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Enable depth testing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Depth Test Method index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Write to depth buffer",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "change depth testing method (depthMask,depthWrite,depthFunc)",
     "tags": [
         "zbuffer",
@@ -41,27 +63,5 @@
         "sorting",
         "overlay",
         "occlusion"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cdscdscsd",
-            "author": "pandur",
-            "date": 1560507841493
-        },
-        {
-            "message": "Ops.Gl.DepthTest renamed to Ops.Graphics.DepthTest",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1699428124107
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "A9PD8i",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

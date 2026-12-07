@@ -1,27 +1,41 @@
 {
     "authorName": "pandur",
-    "id": "5c6d375a-82db-4366-8013-93f56b4061a9",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1720680766210,
+            "message": "Added Input for max number of decimal places",
+            "type": "feature"
+        }
+    ],
     "created": 1541808319391,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "fo6nci",
+    "id": "5c6d375a-82db-4366-8013-93f56b4061a9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Decimal Places",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert a number to a string",
     "tags": [
         "convert",
@@ -30,19 +44,5 @@
         "stringify",
         "to text",
         "cast"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "fo6nci",
-    "changelog": [
-        {
-            "message": "Added Input for max number of decimal places",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1720680766210
-        }
-    ],
-    "isReleased": true
+    ]
 }

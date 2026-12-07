@@ -1,80 +1,90 @@
 {
-    "id": "7a046f98-2adc-4f8e-ad47-c600e3ef5bca",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1612194768714,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added parameter to switch between CSS pixels or Display pixels",
-            "type": "feature",
             "author": "pandur",
-            "date": 1708341904175
+            "date": 1708341904175,
+            "message": "Added parameter to switch between CSS pixels or Display pixels",
+            "type": "feature"
         },
         {
-            "message": "New option to select Position source relation: in canvas or absolute in document",
-            "type": "feature",
             "author": "pandur",
-            "date": 1759754887943
+            "date": 1759754887943,
+            "message": "New option to select Position source relation: in canvas or absolute in document",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1612194849967,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1Z8oLu",
+    "id": "7a046f98-2adc-4f8e-ad47-c600e3ef5bca",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Pixel Units index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "CSS Pixels",
                     "Display Pixels"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Position index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "In Canvas",
                     "Absolute"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "get html element absolute position and size in pixels on screen",
     "tags": [
         "bounding box",
@@ -85,15 +95,5 @@
         "measure",
         "screen position"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1Z8oLu",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

@@ -1,31 +1,62 @@
 {
     "authorName": "pandur",
-    "id": "a18c0edc-0d4a-48b7-8868-91105dc90056",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1764014424678,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1765801585944,
+            "message": "Fix output position of color ",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1768841839299,
+            "message": "output colors as array",
+            "type": "feature"
+        }
+    ],
     "created": 1764014424677,
+    "docs": {
+        "ports": [
+            {
+                "name": "Gradient",
+                "text": "Click this to open the editor for the gradient. See docs for a more in depth explanation."
+            }
+        ]
+    },
+    "exampleProjectId": "QB7br5",
+    "id": "a18c0edc-0d4a-48b7-8868-91105dc90056",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Gradient",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Randomize Colors"
+                "name": "Randomize Colors",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Gradient Object",
-                "objType": "gradient"
+                "objType": "gradient",
+                "type": 2
             },
             {
-                "type": 3,
-                "name": "Color Array"
+                "name": "Color Array",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Edit a color gradient and output its gradient object and color array",
     "tags": [
         "ramp",
@@ -35,36 +66,5 @@
         "colors",
         "blend",
         "stops"
-    ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Gradient",
-                "text": "Click this to open the editor for the gradient. See docs for a more in depth explanation."
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1764014424678
-        },
-        {
-            "message": "Fix output position of color ",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1765801585944
-        },
-        {
-            "message": "output colors as array",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1768841839299
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "QB7br5",
-    "isReleased": true
+    ]
 }

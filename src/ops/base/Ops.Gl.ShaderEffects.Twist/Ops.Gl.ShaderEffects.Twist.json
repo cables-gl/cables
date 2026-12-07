@@ -1,46 +1,55 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1515175921198,
+    "exampleProjectId": "VYPlJ5",
+    "id": "4c5eed58-07f0-497f-bdd3-3b2f1c80b7df",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "amount"
+                "name": "amount",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "X"
+                "name": "X",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Y"
+                "name": "Y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Z"
+                "name": "Z",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Center X"
+                "name": "Center X",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Center Y"
+                "name": "Center Y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Center Z"
+                "name": "Center Z",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "twist a mesh around an axis",
     "tags": [
         "spiral",
@@ -50,14 +59,5 @@
         "deform",
         "swirl"
     ],
-    "updated": 1515176072374,
-    "authorName": "pandur",
-    "id": "4c5eed58-07f0-497f-bdd3-3b2f1c80b7df",
-    "created": 1515175921198,
-    "exampleProjectId": "VYPlJ5",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1515176072374
 }

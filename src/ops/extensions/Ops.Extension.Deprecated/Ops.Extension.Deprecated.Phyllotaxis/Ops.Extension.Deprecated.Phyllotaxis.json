@@ -1,62 +1,62 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1632209032739,
+            "message": "Ops.Gl.Phyllotaxis renamed to Ops.Deprecated.Gl.Phyllotaxis"
+        }
+    ],
+    "created": 1524564919828,
+    "docs": {
+        "ports": []
+    },
+    "id": "0b3b842a-7a66-48b3-b324-c6e4473de9df",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Num"
+                "name": "Num",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Scale"
+                "name": "Scale",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "X"
+                "name": "X",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Y"
+                "name": "Y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Index"
+                "name": "Index",
+                "type": "0"
             }
         ]
     },
-    "updated": 1524565005232,
-    "authorName": "pandur",
-    "id": "0b3b842a-7a66-48b3-b324-c6e4473de9df",
-    "created": 1524564919828,
+    "license": "MIT",
     "summary": "transform objects to look like the phyllotaxis pattern",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
     "todos": [
         {
-            "message": "should be an array generator op, no transforms etc needed",
             "author": "pandur",
+            "date": 1560419496058,
             "id": "dbfbdd83-246c-456c-8f49-6da580ec7073",
-            "date": 1560419496058
+            "message": "should be an array generator op, no transforms etc needed"
         }
     ],
-    "changelog": [
-        {
-            "message": "Ops.Gl.Phyllotaxis renamed to Ops.Deprecated.Gl.Phyllotaxis",
-            "author": "pandur",
-            "date": 1632209032739
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1524565005232,
+    "youtubeid": ""
 }

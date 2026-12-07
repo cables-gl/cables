@@ -1,70 +1,18 @@
 {
     "authorName": "pandur",
-    "created": 1700758268207,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Format index",
-                "values": [
-                    "PNG",
-                    "JPEG",
-                    "WEBP"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Quality",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Output dataUrl",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Binary Size",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Base64 string"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "Converts a texture into a base-64 image string",
-    "tags": [
-        "encode",
-        "export",
-        "data url",
-        "image string",
-        "save",
-        "png",
-        "convert",
-        "base64"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1712067811631,
+            "message": "Added Binary size output number",
+            "type": "feature"
+        }
     ],
+    "coreLibs": [
+        "cgl_pixelreader",
+        "cgl"
+    ],
+    "created": 1700758268207,
     "docs": {
         "ports": [
             {
@@ -94,19 +42,71 @@
         ]
     },
     "id": "920090d2-63b2-4aae-8ca7-0b0aacf6bc93",
+    "isReleased": true,
     "issues": "",
-    "changelog": [
-        {
-            "message": "Added Binary size output number",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1712067811631
-        }
-    ],
-    "coreLibs": [
-        "cgl_pixelreader",
-        "cgl"
-    ],
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Format index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "PNG",
+                    "JPEG",
+                    "WEBP"
+                ]
+            },
+            {
+                "name": "Quality",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Output dataUrl",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Binary Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Base64 string",
+                "type": 5
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Converts a texture into a base-64 image string",
+    "tags": [
+        "encode",
+        "export",
+        "data url",
+        "image string",
+        "save",
+        "png",
+        "convert",
+        "base64"
+    ]
 }

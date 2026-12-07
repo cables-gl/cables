@@ -1,43 +1,60 @@
 {
     "authorName": "andro",
-    "id": "ca2e8b01-77b8-4838-ba03-d93437e7bfc0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855688283,
+            "message": "Ops.Gl.TextureEffects.EdgeDetection_v2 renamed to Ops.Gl.ImageCompose.EdgeDetection_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541165802237,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dK8td8",
+    "id": "ca2e8b01-77b8-4838-ba03-d93437e7bfc0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Mul Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draw only the edges of an image",
     "tags": [
         "outline",
@@ -47,22 +64,5 @@
         "line art",
         "toon"
     ],
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "dK8td8",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.EdgeDetection_v2 renamed to Ops.Gl.ImageCompose.EdgeDetection_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855688283
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

@@ -1,38 +1,45 @@
 {
-    "id": "ea752da3-79f4-4674-95bf-722634365f53",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1571055782982
+            "date": 1571055782982,
+            "message": "created op"
         },
         {
-            "message": "Ops.Admin.ShuffleArrayNew renamed to Ops.Array.ShuffleArray_v2",
             "author": "pandur",
-            "date": 1571055918370
+            "date": 1571055918370,
+            "message": "Ops.Admin.ShuffleArrayNew renamed to Ops.Array.ShuffleArray_v2"
         }
     ],
-    "authorName": "pandur",
     "created": 1571055802848,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "voaZW2",
+    "id": "ea752da3-79f4-4674-95bf-722634365f53",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array3"
+                "name": "Array3",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Randomize the order of elements inside an array",
     "tags": [
         "random order",
@@ -42,12 +49,5 @@
         "scramble",
         "shuffle"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "voaZW2",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

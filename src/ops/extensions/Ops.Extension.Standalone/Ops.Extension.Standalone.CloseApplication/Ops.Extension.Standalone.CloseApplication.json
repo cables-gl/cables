@@ -1,16 +1,17 @@
 {
-    "id": "3ec17521-222f-47e5-8495-b2cde4433297",
-    "created": 1772199974439,
-    "license": "MIT",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1772199974439
+            "date": 1772199974439,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "stephan",
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1772199974439,
     "docs": {
         "ports": [
             {
@@ -19,17 +20,18 @@
             }
         ]
     },
+    "exampleProjectId": "qKH02q",
+    "id": "3ec17521-222f-47e5-8495-b2cde4433297",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Quit"
+                "name": "Quit",
+                "type": 1
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Close cables standalone on trigger",
     "tags": [
         "quit",
@@ -39,7 +41,5 @@
         "end program",
         "desktop app",
         "stop"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "qKH02q"
+    ]
 }

@@ -1,30 +1,29 @@
 {
-    "id": "148db55a-07e0-4b01-a836-28d0fabfa62b",
-    "created": 1787550020695,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787550020736
+            "date": 1787550020736,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Patch.PbNT81d.SubPatch0 renamed to Ops.Extension.Testing.TestRunner",
-            "type": "rename",
             "author": "pandur",
-            "date": 1787550058095
+            "date": 1787550058095,
+            "message": "Patch.PbNT81d.SubPatch0 renamed to Ops.Extension.Testing.TestRunner",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1787550020695,
+    "id": "148db55a-07e0-4b01-a836-28d0fabfa62b",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
                 "name": "tq8u4oq9c",
+                "type": 5,
                 "uititle": "prefix",
                 "values": [
                     ""
@@ -33,10 +32,11 @@
         ],
         "portsOut": [
             {
-                "type": 1,
                 "name": "36nbm6qlt",
+                "type": 1,
                 "uititle": "trigger"
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

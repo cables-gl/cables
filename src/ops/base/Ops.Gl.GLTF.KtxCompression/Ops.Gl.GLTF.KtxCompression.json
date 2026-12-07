@@ -1,50 +1,63 @@
 {
     "authorName": "pandur",
-    "id": "2f4a90a1-998e-4371-93f4-c15703f11667",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1776265399619,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1773938021128,
+    "dependencies": [
+        {
+            "src": "./libktx_read.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "id": "2f4a90a1-998e-4371-93f4-c15703f11667",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Support ASTC",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Support ETC1",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Support S3TC",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Support BPTC",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Support PVRTC",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Support ASTC HDR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1776265399619
-        }
-    ],
+    "license": "MIT",
     "summary": "Load a KTX file as a texture",
     "tags": [
         "compressed texture",
@@ -54,18 +67,5 @@
         "gpu texture",
         "loader",
         "transcoder"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "dependencies": [
-        {
-            "src": "./libktx_read.js",
-            "type": "commonjs"
-        }
     ]
 }

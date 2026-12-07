@@ -1,8 +1,13 @@
 {
-    "libs": [
-        "mqttws31-min.js"
+    "authorName": "tim",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671005023843,
+            "message": "Ops.Net.Mqtt.MqttReceive renamed to Ops.Deprecated.Net.Mqtt.MqttReceive"
+        }
     ],
-    "summary": "Receives a message via MQTT (IoT, subscribe, listen)",
+    "created": 1558103586128,
     "docs": {
         "ports": [
             {
@@ -31,56 +36,51 @@
             }
         ]
     },
+    "exampleProjectId": "_IZUSv",
+    "id": "c4d87284-5969-47e2-9f96-e6aed7fe3edb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "MQTT Object"
+                "name": "MQTT Object",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Channel",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Message Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Message Type",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "MQTT Object"
+                "name": "MQTT Object",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Message",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Topic",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "authorName": "tim",
-    "id": "c4d87284-5969-47e2-9f96-e6aed7fe3edb",
-    "created": 1558103586128,
-    "exampleProjectId": "_IZUSv",
-    "changelog": [
-        {
-            "message": "Ops.Net.Mqtt.MqttReceive renamed to Ops.Deprecated.Net.Mqtt.MqttReceive",
-            "author": "pandur",
-            "date": 1671005023843
-        }
+    "libs": [
+        "mqttws31-min.js"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Receives a message via MQTT (IoT, subscribe, listen)"
 }

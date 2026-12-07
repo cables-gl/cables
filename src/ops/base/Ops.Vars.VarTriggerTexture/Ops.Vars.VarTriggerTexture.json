@@ -1,37 +1,48 @@
 {
-    "id": "ade7c65c-0a61-4130-aebe-47221369393b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Vars.VarTriggerObject",
             "author": "pandur",
             "date": 1715862839403,
+            "message": "cloned op from Ops.Vars.VarTriggerObject",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1715862839403,
+    "docs": {
+        "ports": [
+            {
+                "name": "Value",
+                "text": "textures, geometry, api request returns, etc"
+            }
+        ]
+    },
+    "id": "ade7c65c-0a61-4130-aebe-47221369393b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Value",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "coreLibs": [
-        "vargetset"
-    ],
+    "license": "MIT",
     "summary": "Set an object variable by trigger",
     "tags": [
         "write",
@@ -41,16 +52,5 @@
         "set",
         "image",
         "save"
-    ],
-    "issues": "",
-    "docs": {
-        "ports": [
-            {
-                "name": "Value",
-                "text": "textures, geometry, api request returns, etc"
-            }
-        ]
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

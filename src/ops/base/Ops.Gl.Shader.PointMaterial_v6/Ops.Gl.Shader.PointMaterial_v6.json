@@ -1,249 +1,258 @@
 {
     "authorName": "pandur",
-    "id": "e44df958-00c7-46e4-95bb-3e6ac6c4188f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1616178893665,
+            "message": "added alpha",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1705590040022,
+            "message": "added texture atlas lookup texture input and more atlas functionality",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1710866771264,
+            "message": "Added rotation texture input: will 2d rotate the texture coordinates of the billboard by the red color channel value (1==360 degrees)",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1713346572006,
+            "message": "Added minimum pointsize parameter, e.g. set to 1 to make points always visible",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1726500888715,
+            "message": "New version v6: Fixed problems with HDPI, high pixel ratio displays - multiply pixel ratio with point size in vertex shader",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1773905500229,
+            "message": "Fix bug with texturemapping",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1796394164056,
+            "message": "Fix problem with atlas rendering",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1726500578566,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "O9yRO6",
+    "id": "e44df958-00c7-46e4-95bb-3e6ac6c4188f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "PointSize",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size in Pixels",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Random Size",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Round",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Round Antialias",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Scale by Distance",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "Vertex Colors",
-                "group": "Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "texture",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Colorize Texture",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Mask",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Mask Channel index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "A",
                     "Luminance"
-                ],
-                "group": "Texture",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Colorize",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Texture",
                 "name": "Colorize Randomize",
-                "group": "Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Texture",
                 "name": "Texture Opacity",
-                "group": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Texture Point Size",
                 "group": "Size",
-                "objType": "texture"
+                "name": "Texture Point Size",
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Point Size Channel index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "R",
                     "G",
                     "B"
-                ],
-                "group": "Size",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Texture Point Size Mul",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Map Size 0 index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Black",
                     "Grey"
-                ],
-                "group": "Size",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Flip Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Atlas",
                 "name": "Atlas Cross Fade",
-                "group": "Atlas",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Atlas",
                 "name": "Atlas Repeat X ",
-                "group": "Atlas",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Atlas",
                 "name": "Atlas Lookup",
-                "group": "Atlas",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Rotate Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Min Point Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "shader",
-                "objType": "shader"
+                "objType": "shader",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added alpha",
-            "author": "pandur",
-            "date": 1616178893665,
-            "type": "feature"
-        },
-        {
-            "message": "added texture atlas lookup texture input and more atlas functionality",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1705590040022
-        },
-        {
-            "message": "Added rotation texture input: will 2d rotate the texture coordinates of the billboard by the red color channel value (1==360 degrees)",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710866771264
-        },
-        {
-            "message": "Added minimum pointsize parameter, e.g. set to 1 to make points always visible",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1713346572006
-        },
-        {
-            "message": "New version v6: Fixed problems with HDPI, high pixel ratio displays - multiply pixel ratio with point size in vertex shader",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1726500888715
-        },
-        {
-            "message": "Fix bug with texturemapping",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1773905500229
-        },
-        {
-            "message": "Fix problem with atlas rendering",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1796394164056
-        }
-    ],
+    "license": "MIT",
     "summary": "Draw all vertices as points / circles",
     "tags": [
         "points",
@@ -253,14 +262,5 @@
         "sprites",
         "circles",
         "point size"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "O9yRO6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

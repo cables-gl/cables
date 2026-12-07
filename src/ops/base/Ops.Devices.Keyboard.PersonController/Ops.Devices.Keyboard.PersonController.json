@@ -1,61 +1,75 @@
 {
     "authorName": "pandur",
-    "id": "7b08dea1-a05b-422e-a1de-7832058bee51",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701851017423,
+            "message": "Ops.Game.PersonController renamed to Ops.Devices.Keyboard.PersonController",
+            "type": "rename"
+        }
+    ],
     "created": 1519816303489,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "m5V6VB",
+    "id": "7b08dea1-a05b-422e-a1de-7832058bee51",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exe"
+                "name": "Exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Speed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "North",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "East",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "South",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "West",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Dir",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "simple controller example op for game characters",
     "tags": [
         "character controller",
@@ -66,19 +80,5 @@
         "game",
         "wasd",
         "keyboard"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "m5V6VB",
-    "changelog": [
-        {
-            "message": "Ops.Game.PersonController renamed to Ops.Devices.Keyboard.PersonController",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701851017423
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

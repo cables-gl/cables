@@ -1,45 +1,13 @@
 {
-    "id": "5f9ce320-1e8d-49cb-9927-337e0b3f4d45",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1554448366922
+            "date": 1554448366922,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1554448375543,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "result is true if number 1 is greater or equals number 2",
-    "tags": [
-        ">=",
-        "bigger",
-        "larger",
-        "at least",
-        "test",
-        "condition",
-        "bool"
-    ],
     "docs": {
         "ports": [
             {
@@ -56,7 +24,39 @@
             }
         ]
     },
+    "exampleProjectId": "KrDITy",
+    "id": "5f9ce320-1e8d-49cb-9927-337e0b3f4d45",
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "exampleProjectId": "KrDITy"
+    "summary": "result is true if number 1 is greater or equals number 2",
+    "tags": [
+        ">=",
+        "bigger",
+        "larger",
+        "at least",
+        "test",
+        "condition",
+        "bool"
+    ]
 }

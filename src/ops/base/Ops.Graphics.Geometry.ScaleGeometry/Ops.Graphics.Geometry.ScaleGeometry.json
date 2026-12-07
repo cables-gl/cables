@@ -1,54 +1,83 @@
 {
     "authorName": "pandur",
-    "id": "7730e67b-5916-4481-bcd1-54fa6e3a1d02",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685951099728,
+            "message": "Ops.Gl.Geometry.ScaleGeometry renamed to Ops.Graphics.Geometry.ScaleGeometry",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1776780213543,
+            "message": "Add scaling multiplier per axis",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1776780288029,
+            "message": "Added option for scaling to a target size for each axis",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1521756312631,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1o9Lrn",
+    "id": "7730e67b-5916-4481-bcd1-54fa6e3a1d02",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Method index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Factor",
                     "Target Size X",
                     "Target Size Y",
                     "Target Size Z"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "uititle": "Target Size X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0,
+                "uititle": "Target Size X"
             },
             {
-                "type": 0,
                 "name": "Multiply X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Scaling of geometry vertices",
     "tags": [
         "resize",
@@ -58,34 +87,5 @@
         "bake scale",
         "vertices",
         "enlarge"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.ScaleGeometry renamed to Ops.Graphics.Geometry.ScaleGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951099728
-        },
-        {
-            "message": "Add scaling multiplier per axis",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1776780213543
-        },
-        {
-            "message": "Added option for scaling to a target size for each axis",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1776780288029
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "1o9Lrn"
+    ]
 }

@@ -1,140 +1,149 @@
 {
-    "id": "c760cd5e-0b4f-4c78-bd6c-c1dd87f4759e",
-    "created": 1733844146830,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1708945340334,
             "message": "created op",
-            "type": "new",
-            "author": "pandur",
-            "date": 1708945340334
+            "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1710764535096,
             "message": "Added class input and style attribute editor",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710764535096
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1712067774369,
             "message": "Added CSS Display parameter option",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1712067774369
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1721656111652,
             "message": "Show filename in extended op title",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1721656111652
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1721829675023,
             "message": "Disable caching when uploading a new version of image to the editor",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1721829675023
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1725439597054,
             "message": "v2: Can now be ctrl-hover picked as all html elements",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1725439597054
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1729253223465,
             "message": "Fixed cache problems",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1729253223465
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1733147052316,
             "message": "Alt attritbute",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1733147052316
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1733844174616,
             "message": "New Version: Element gets added to the DOM automatically",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1733844174616
+            "type": "improvement"
         },
         {
-            "message": "Added output bool and trigger, when being loaded and finished",
-            "type": "feature",
             "author": "pandur",
-            "date": 1740565406159
+            "date": 1740565406159,
+            "message": "Added output bool and trigger, when being loaded and finished",
+            "type": "feature"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1733844146830,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "OZaVN8",
+    "id": "c760cd5e-0b4f-4c78-bd6c-c1dd87f4759e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Position index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Absolute",
                     "Static",
                     "Relative",
                     "Fixed"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Class"
+                "name": "Class",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Style"
+                "name": "Style",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "CSS Display index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "not set",
                     "none"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Alt Text"
+                "name": "Alt Text",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Image Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Loaded"
+                "name": "Loaded",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Creates an HTML image element from a file",
     "tags": [
         "img",
@@ -143,14 +152,5 @@
         "html image",
         "dom",
         "logo"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "OZaVN8",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

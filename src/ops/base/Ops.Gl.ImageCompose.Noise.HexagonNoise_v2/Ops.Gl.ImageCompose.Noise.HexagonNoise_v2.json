@@ -1,113 +1,17 @@
 {
-    "id": "1c4def10-3574-4ef7-8abc-de28d2293095",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
             "date": 1582302771619,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "andro",
-    "created": 1651041664493,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Loop",
-                "group": "Look",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "RGB",
-                "group": "Look",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Minimum value",
-                "group": "Look",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Maximum value",
-                "group": "Look",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Orientation",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Creates a hexagonal noise ",
-    "tags": [
-        "hexagons",
-        "honeycomb",
-        "hex",
-        "tiles",
-        "procedural",
-        "pattern"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1651041664493,
     "docs": {
         "ports": [
             {
@@ -169,9 +73,105 @@
         ]
     },
     "exampleProjectId": "plbB53",
+    "id": "1c4def10-3574-4ef7-8abc-de28d2293095",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Look",
+                "name": "Loop",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Look",
+                "name": "RGB",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Look",
+                "name": "Minimum value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Look",
+                "name": "Maximum value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Orientation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Creates a hexagonal noise ",
+    "tags": [
+        "hexagons",
+        "honeycomb",
+        "hex",
+        "tiles",
+        "procedural",
+        "pattern"
+    ]
 }

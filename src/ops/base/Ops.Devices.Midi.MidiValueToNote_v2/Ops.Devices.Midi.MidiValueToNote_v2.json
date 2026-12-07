@@ -1,23 +1,61 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "6f9cc2b3-8dba-44de-a677-a0706952a64c",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1655723386815,
+            "message": "cloned op from Ops.Devices.Midi.MidiValueToNote"
+        },
+        {
+            "author": "stephan",
+            "date": 1655723524912,
+            "message": "Ops.User.stephan.MidiValueToNote_v2 renamed to Ops.Devices.Midi.MidiValueToNote_v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1655724245593,
+            "message": "convert to typed string output"
+        }
+    ],
     "created": 1655723386812,
+    "credits": [
+        {
+            "author": "tonaljs",
+            "licence": "MIT",
+            "title": "tonaljs",
+            "url": "https://github.com/danigb/tonal"
+        }
+    ],
+    "docs": {
+        "ports": [
+            {
+                "name": "Midi Value",
+                "text": "The MIDI Value you want to convert to a note-string, e.g. `80`"
+            }
+        ]
+    },
+    "exampleProjectId": "PfZk-4",
+    "id": "6f9cc2b3-8dba-44de-a677-a0706952a64c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Midi Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Note"
+                "name": "Note",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Converts a MIDI value to a note string",
     "tags": [
         "note name",
@@ -29,43 +67,5 @@
         "label",
         "midi number"
     ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Midi Value",
-                "text": "The MIDI Value you want to convert to a note-string, e.g. `80`"
-            }
-        ]
-    },
-    "credits": [
-        {
-            "title": "tonaljs",
-            "author": "tonaljs",
-            "url": "https://github.com/danigb/tonal",
-            "licence": "MIT"
-        }
-    ],
-    "exampleProjectId": "PfZk-4",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Devices.Midi.MidiValueToNote",
-            "author": "stephan",
-            "date": 1655723386815
-        },
-        {
-            "message": "Ops.User.stephan.MidiValueToNote_v2 renamed to Ops.Devices.Midi.MidiValueToNote_v2",
-            "author": "stephan",
-            "date": 1655723524912
-        },
-        {
-            "message": "convert to typed string output",
-            "author": "stephan",
-            "date": 1655724245593
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

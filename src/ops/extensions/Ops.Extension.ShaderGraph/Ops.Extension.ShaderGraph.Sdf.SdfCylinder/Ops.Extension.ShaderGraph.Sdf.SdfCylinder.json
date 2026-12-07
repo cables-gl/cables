@@ -1,53 +1,67 @@
 {
-    "id": "b250c41b-c302-4dbe-b690-5c9e90ec7c5f",
-    "created": 1790884538283,
-    "license": "MIT",
     "authorName": "AdamPartGL",
     "changelog": [
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Sdf.SdfCube",
-            "type": "new op",
             "author": "AdamPartGL",
+            "cloneOf": "2e2eb5c8-bfc4-4e52-8442-2083484983f1",
             "date": 1790884538283,
-            "cloneOf": "2e2eb5c8-bfc4-4e52-8442-2083484983f1"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Sdf.SdfCube",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1790884538283,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "OBkluA",
+    "id": "b250c41b-c302-4dbe-b690-5c9e90ec7c5f",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "radius",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "height",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "transform",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "active",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "sdf",
-                "objType": "sg_SdfShape"
+                "objType": "sg_SdfShape",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Cylinder distance field shape",
     "tags": [
         "sdf",
@@ -61,19 +75,5 @@
         "column",
         "shape",
         "primitive"
-    ],
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "OBkluA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

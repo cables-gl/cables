@@ -1,45 +1,14 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "af656186-4bce-44d7-a9b6-e9d1c341d5f2",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1666622217708,
+            "message": "Ops.Api.ThingSpeak.Write renamed to Ops.Deprecated.Api.ThingSpeak.Write"
+        }
+    ],
     "created": 1519664661406,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Write"
-            },
-            {
-                "type": 5,
-                "name": "Field"
-            },
-            {
-                "type": 5,
-                "name": "Value"
-            },
-            {
-                "type": 5,
-                "name": "Write API Key"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "When Finished"
-            },
-            {
-                "type": 0,
-                "name": "Success",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rows",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Writes a value to ThingSpeak",
     "docs": {
         "ports": [
             {
@@ -72,13 +41,44 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Api.ThingSpeak.Write renamed to Ops.Deprecated.Api.ThingSpeak.Write",
-            "author": "pandur",
-            "date": 1666622217708
-        }
-    ],
+    "id": "af656186-4bce-44d7-a9b6-e9d1c341d5f2",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Write",
+                "type": 1
+            },
+            {
+                "name": "Field",
+                "type": 5
+            },
+            {
+                "name": "Value",
+                "type": 5
+            },
+            {
+                "name": "Write API Key",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "When Finished",
+                "type": 1
+            },
+            {
+                "name": "Success",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rows",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Writes a value to ThingSpeak"
 }

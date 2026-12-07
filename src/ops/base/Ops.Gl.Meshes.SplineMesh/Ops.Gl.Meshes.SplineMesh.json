@@ -1,4 +1,66 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1505470626149,
+    "exampleProjectId": "3l5Uu-",
+    "id": "a7ef431b-3763-4873-8b0d-91643378e2b8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "Thickness",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Start",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Length",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Calculate Normals",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Line Strip",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "points",
+                "type": "3"
+            },
+            {
+                "name": "Num Points",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            },
+            {
+                "name": "geometry",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Draws a filled Spline with configurable thickness",
     "tags": [
         "curve",
@@ -8,67 +70,5 @@
         "thick line",
         "polyline",
         "stroke"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "0",
-                "name": "Thickness",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Start",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Length",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Calculate Normals",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Line Strip",
-                "subType": "boolean"
-            },
-            {
-                "type": "3",
-                "name": "points"
-            },
-            {
-                "type": "0",
-                "name": "Num Points",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            },
-            {
-                "type": "2",
-                "name": "geometry"
-            }
-        ]
-    },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "a7ef431b-3763-4873-8b0d-91643378e2b8",
-    "created": 1505470626149,
-    "exampleProjectId": "3l5Uu-",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

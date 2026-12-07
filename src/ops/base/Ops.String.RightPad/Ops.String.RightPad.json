@@ -1,34 +1,39 @@
 {
-    "updated": 1543065564817,
     "authorName": "pandur",
-    "id": "fb8851d1-7605-430a-bf7a-38a7bbe9b984",
     "created": 1519940499582,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "8LJxz7",
+    "id": "fb8851d1-7605-430a-bf7a-38a7bbe9b984",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Char",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "create a string with a fixed length filling the space with a character",
     "tags": [
         "padding",
@@ -39,10 +44,5 @@
         "align",
         "trailing"
     ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "8LJxz7",
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1543065564817
 }

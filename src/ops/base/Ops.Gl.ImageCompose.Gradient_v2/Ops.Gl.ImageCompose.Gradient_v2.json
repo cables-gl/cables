@@ -1,124 +1,160 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650609143792,
+            "message": "cloned op from Ops.Gl.TextureEffects.Gradient"
+        },
+        {
+            "author": "pandur",
+            "date": 1650609538357,
+            "message": "Ops.User.pandur.GradientV2 renamed to Ops.Dev.GradientV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1653286296580,
+            "message": "Ops.Dev.GradientV2 renamed to Ops.Gl.TextureEffects.Gradient_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855649162,
+            "message": "Ops.Gl.TextureEffects.Gradient_v2 renamed to Ops.Gl.ImageCompose.Gradient_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650609143792,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dlSpQ6",
+    "id": "c8a9408a-75e5-481f-99a7-6aa7ca88bebc",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pos",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smoothstep",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "sRGB",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "color space index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "r",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "g",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color A",
                 "name": "b",
-                "group": "Color A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "r2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "g2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color B",
                 "name": "b2",
-                "group": "Color B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "r3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "g3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color C",
                 "name": "b3",
-                "group": "Color C",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Randomize"
+                "name": "Randomize",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draws a simple gradient between three colors",
     "tags": [
         "ramp",
@@ -128,41 +164,5 @@
         "linear gradient",
         "background"
     ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "c8a9408a-75e5-481f-99a7-6aa7ca88bebc",
-    "created": 1650609143792,
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dlSpQ6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Gradient",
-            "author": "pandur",
-            "date": 1650609143792
-        },
-        {
-            "message": "Ops.User.pandur.GradientV2 renamed to Ops.Dev.GradientV2",
-            "author": "pandur",
-            "date": 1650609538357
-        },
-        {
-            "message": "Ops.Dev.GradientV2 renamed to Ops.Gl.TextureEffects.Gradient_v2",
-            "author": "pandur",
-            "date": 1653286296580
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Gradient_v2 renamed to Ops.Gl.ImageCompose.Gradient_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855649162
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

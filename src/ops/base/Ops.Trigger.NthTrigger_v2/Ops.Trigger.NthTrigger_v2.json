@@ -1,37 +1,13 @@
 {
     "authorName": "tim",
-    "id": "ea43c184-5842-4aa1-b298-5db4515cbed0",
-    "created": 1525282533444,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 0,
-                "name": "Nth",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Lets a trigger through every nth time (trigger limiter)",
-    "tags": [
-        "every nth",
-        "divide",
-        "skip",
-        "throttle",
-        "counter",
-        "limiter",
-        "decimate",
-        "step"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335586854,
+            "message": "Ops.Trigger.NthTrigger2 renamed to Ops.Trigger.NthTrigger_v2"
+        }
     ],
+    "created": 1525282533444,
     "docs": {
         "ports": [
             {
@@ -48,14 +24,38 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Trigger.NthTrigger2 renamed to Ops.Trigger.NthTrigger_v2",
-            "author": "pandur",
-            "date": 1560335586854
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "cnVqii",
-    "isReleased": true
+    "id": "ea43c184-5842-4aa1-b298-5db4515cbed0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Nth",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Lets a trigger through every nth time (trigger limiter)",
+    "tags": [
+        "every nth",
+        "divide",
+        "skip",
+        "throttle",
+        "counter",
+        "limiter",
+        "decimate",
+        "step"
+    ]
 }

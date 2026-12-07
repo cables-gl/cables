@@ -1,40 +1,40 @@
 {
-    "id": "b01c5895-d438-44c1-9849-1975edc5f59a",
-    "created": 1787037311288,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787037311299
+            "date": 1787037311299,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1787037311288,
+    "id": "b01c5895-d438-44c1-9849-1975edc5f59a",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Use a canvas as a WebGPU texture",
     "tags": [
         "webgpu",

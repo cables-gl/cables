@@ -1,60 +1,69 @@
 {
-    "id": "0c7a7ef2-e084-4045-81f8-20d5c43ebb1b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1582125423781
+            "date": 1582125423781,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Html.CSSProperty_v2",
             "author": "pandur",
-            "date": 1612371594171
+            "date": 1612371594171,
+            "message": "cloned op from Ops.Html.CSSProperty_v2"
         },
         {
+            "author": "pandur",
+            "date": 1671291904817,
             "message": "Ops.User.pandur.CSSPropertyReckless renamed to Ops.Extension.RecklessHtml.RecklessCssPropertyNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1671291904817
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1612371594170,
+    "docs": {
+        "ports": []
+    },
+    "id": "0c7a7ef2-e084-4045-81f8-20d5c43ebb1b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
+                "group": "Element",
                 "name": "Element",
-                "group": "Element"
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Property",
-                "group": "Attributes"
-            },
-            {
-                "type": 0,
-                "name": "Value",
                 "group": "Attributes",
-                "subType": "number"
+                "name": "Property",
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Attributes",
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Attributes",
                 "name": "Value Suffix",
-                "group": "Attributes"
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Html.CSSPropertyString"
+    ],
     "summary": "Set css style properties of a html element",
     "tags": [
         "html",
@@ -65,14 +74,5 @@
         "set property",
         "dom"
     ],
-    "issues": "",
-    "relatedops": [
-        "Ops.Html.CSSPropertyString"
-    ],
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

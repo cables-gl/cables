@@ -1,22 +1,49 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a654bbb7-bbde-4178-9fef-3209d0c352a4",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1667555233417,
+            "message": "cloned op from Ops.Gl.Shader.ShowTexCoordsMaterial"
+        },
+        {
+            "author": "pandur",
+            "date": 1667556078944,
+            "message": "Ops.User.pandur.PositionAdColorMaterial renamed to Ops.Dev.Gl.Shader.PositionAsColorMaterial"
+        },
+        {
+            "author": "pandur",
+            "date": 1670921051508,
+            "message": "Ops.Dev.Gl.Shader.PositionAsColorMaterial renamed to Ops.Gl.Shader.PositionAsColorMaterial"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1667555233416,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qbiIbk",
+    "id": "a654bbb7-bbde-4178-9fef-3209d0c352a4",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw meshes using XYZ position coordinates as RGB color ",
     "tags": [
         "debug",
@@ -26,32 +53,5 @@
         "visualize",
         "position color"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "qbiIbk",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Shader.ShowTexCoordsMaterial",
-            "author": "pandur",
-            "date": 1667555233417
-        },
-        {
-            "message": "Ops.User.pandur.PositionAdColorMaterial renamed to Ops.Dev.Gl.Shader.PositionAsColorMaterial",
-            "author": "pandur",
-            "date": 1667556078944
-        },
-        {
-            "message": "Ops.Dev.Gl.Shader.PositionAsColorMaterial renamed to Ops.Gl.Shader.PositionAsColorMaterial",
-            "author": "pandur",
-            "date": 1670921051508
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

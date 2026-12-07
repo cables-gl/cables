@@ -1,49 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get 3 values XYZ from an array",
-    "tags": [
-        "xyz",
-        "get",
-        "read",
-        "vec3",
-        "element",
-        "index",
-        "split"
-    ],
     "authorName": "pandur",
-    "id": "56882cc4-c40d-4dc0-bf7c-db1b5a7acad0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560413454880,
+            "message": "Ops.Array.ArrayGetValue3x renamed to Ops.Array.Array3GetNumbers"
+        }
+    ],
     "created": 1542698784091,
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -68,14 +32,50 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayGetValue3x renamed to Ops.Array.Array3GetNumbers",
-            "author": "pandur",
-            "date": 1560413454880
-        }
-    ],
     "exampleProjectId": "5LhTLJ",
+    "id": "56882cc4-c40d-4dc0-bf7c-db1b5a7acad0",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Get 3 values XYZ from an array",
+    "tags": [
+        "xyz",
+        "get",
+        "read",
+        "vec3",
+        "element",
+        "index",
+        "split"
+    ],
+    "youtubeid": ""
 }

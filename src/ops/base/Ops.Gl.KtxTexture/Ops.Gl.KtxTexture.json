@@ -1,86 +1,90 @@
 {
-    "id": "89a3bdc0-3d53-4d06-90b0-ebe156b034c2",
-    "created": 1786018230363,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786018230369
+            "date": 1786018230369,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Added visible error when KtxCompression op not in patch",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1791302115971
+            "date": 1791302115971,
+            "message": "Added visible error when KtxCompression op not in patch",
+            "type": "bugfix"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1786018230363,
     "dependencies": [],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Q3OMfx",
+    "id": "89a3bdc0-3d53-4d06-90b0-ebe156b034c2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "File"
+                "name": "File",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Add Cachebuster",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reload"
+                "name": "Reload",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "IsSrgb",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loaded",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Load a compressed KTX texture file",
     "tags": [
         "compressed",
@@ -89,9 +93,5 @@
         "gpu texture",
         "load",
         "image"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Q3OMfx"
+    ]
 }

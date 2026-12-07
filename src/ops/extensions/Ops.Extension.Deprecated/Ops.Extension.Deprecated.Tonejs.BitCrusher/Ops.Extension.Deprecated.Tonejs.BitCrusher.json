@@ -1,36 +1,36 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Bitcrusher downsamples the incoming signal to a different bitdepth",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "0",
-                "name": "Bits"
-            },
-            {
-                "type": "4",
-                "name": "Wet"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "b8d1dd48-4299-4b6f-b0ee-bf30f9fa95ad",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "b8d1dd48-4299-4b6f-b0ee-bf30f9fa95ad",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Bits",
+                "type": "0"
+            },
+            {
+                "name": "Wet",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Bitcrusher downsamples the incoming signal to a different bitdepth"
 }

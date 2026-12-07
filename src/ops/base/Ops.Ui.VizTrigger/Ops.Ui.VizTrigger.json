@@ -1,61 +1,67 @@
 {
-    "id": "4533060f-3cd4-4572-ac78-dad0710a3f7a",
-    "created": 1717428723104,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1717428723105,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1717428723105
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1739781999603,
             "message": "Show count as circle overlay",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1739781999603
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1739782024789,
             "message": "Fix bug when op crashed when very small",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1739782024789
+            "type": "bugfix"
         },
         {
-            "message": "When resized to minimum height will show the number of triggers in op title",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1792492721384
+            "date": 1792492721384,
+            "message": "When resized to minimum height will show the number of triggers in op title",
+            "type": "improvement"
         }
     ],
+    "created": 1717428723104,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ROKBEe",
+    "id": "4533060f-3cd4-4572-ac78-dad0710a3f7a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Count Overlay",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Visualize triggering for debugging reasons",
     "tags": [
         "flash",
@@ -67,11 +73,5 @@
         "event",
         "pulse",
         "activity"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ROKBEe",
-    "isReleased": true
+    ]
 }

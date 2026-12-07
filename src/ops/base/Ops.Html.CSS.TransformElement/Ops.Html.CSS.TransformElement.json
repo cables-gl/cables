@@ -1,75 +1,94 @@
 {
     "authorName": "pandur",
-    "id": "caca0307-d460-47df-8674-b7d2601239ab",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1712913009518,
+            "message": "Fix problems with positioning when using forceCanvasSize",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1536133065934,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "P4Itro",
+    "id": "caca0307-d460-47df-8674-b7d2601239ab",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Element"
+                "name": "Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Orthogonal",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hide out of view",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Align Vertical index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Center",
                     "Right"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Align Horizontal index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Top",
                     "Center",
                     "Bottom"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Move html element to current transformation in screen space",
     "tags": [
         "follow",
@@ -81,26 +100,7 @@
         "tracking",
         "anchor"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
     "youtubeids": [
         "E-IZCKf_0c0"
-    ],
-    "exampleProjectId": "P4Itro",
-    "caniusequery": "",
-    "changelog": [
-        {
-            "message": "Fix problems with positioning when using forceCanvasSize",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1712913009518
-        }
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

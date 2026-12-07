@@ -1,66 +1,84 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855593941,
+            "message": "Ops.Gl.TextureEffects.Noise.ValueNoise renamed to Ops.Gl.ImageCompose.Noise.ValueNoise",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510247879417,
+    "credits": [
+        {
+            "author": "Brian Sharpe",
+            "licence": "Public Domain",
+            "title": "GPU-Noise-Lib",
+            "url": "https://github.com/BrianSharpe/GPU-Noise-Lib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "SgTmT6",
+    "id": "3523aaba-d00c-4226-add1-bbfd8bf5fe9f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Scale",
                 "group": "Look",
-                "subType": "number"
+                "name": "Scale",
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "X",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Position",
                 "name": "Y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Z",
                 "group": "Position",
-                "subType": "number"
+                "name": "Z",
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "credits": [
-        {
-            "title": "GPU-Noise-Lib",
-            "author": "Brian Sharpe",
-            "url": "https://github.com/BrianSharpe/GPU-Noise-Lib",
-            "licence": "Public Domain"
-        }
-    ],
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "3523aaba-d00c-4226-add1-bbfd8bf5fe9f",
-    "created": 1510247879417,
+    "license": "MIT",
     "summary": "value noise",
     "tags": [
         "blocky",
@@ -69,23 +87,5 @@
         "random",
         "interpolated"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "SgTmT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Noise.ValueNoise renamed to Ops.Gl.ImageCompose.Noise.ValueNoise",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855593941
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

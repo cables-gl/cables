@@ -1,131 +1,22 @@
 {
     "authorName": "andro",
-    "id": "7ea4d7b4-9771-4542-9601-af2698a060db",
-    "created": 1540377719854,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            },
-            {
-                "type": "0",
-                "name": "Axiom / seed",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Constant 1",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Rule 1",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Constant 2",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Rule 2",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Constant 3",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Rule 3",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Constant 4",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Rule 4",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Iterations",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Step length",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Step scale multiplier",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Default angle",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Rotation multiplier",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "random seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "random strength",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Out trigger geometry"
-            },
-            {
-                "type": "1",
-                "name": "Line/point trigger"
-            },
-            {
-                "type": "3",
-                "name": "Points out"
-            },
-            {
-                "type": "0",
-                "name": "Max Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Final generated string",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "Lsystem generator",
-    "tags": [
-        "fractal",
-        "plants",
-        "trees",
-        "grammar",
-        "recursive",
-        "branching",
-        "turtle graphics",
-        "procedural",
-        "lindenmayer"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1571128063862,
+            "message": "Ops.Exp.Lsystem renamed to Ops.Systems.Lsystem"
+        },
+        {
+            "author": "pandur",
+            "date": 1701850813656,
+            "message": "Ops.Systems.Lsystem renamed to Ops.Extension.LSystem.Lsystem",
+            "type": "rename"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540377719854,
     "docs": {
         "ports": [
             {
@@ -218,27 +109,136 @@
             }
         ]
     },
+    "exampleProjectId": "xk724p",
+    "id": "7ea4d7b4-9771-4542-9601-af2698a060db",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            },
+            {
+                "name": "Axiom / seed",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Constant 1",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Rule 1",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Constant 2",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Rule 2",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Constant 3",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Rule 3",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Constant 4",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Rule 4",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Iterations",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Step length",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Step scale multiplier",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Default angle",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Rotation multiplier",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "random seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "random strength",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Out trigger geometry",
+                "type": "1"
+            },
+            {
+                "name": "Line/point trigger",
+                "type": "1"
+            },
+            {
+                "name": "Points out",
+                "type": "3"
+            },
+            {
+                "name": "Max Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Final generated string",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Lsystem generator",
+    "tags": [
+        "fractal",
+        "plants",
+        "trees",
+        "grammar",
+        "recursive",
+        "branching",
+        "turtle graphics",
+        "procedural",
+        "lindenmayer"
+    ],
     "youtubeids": [
         "UnnFrRX1QEc"
-    ],
-    "changelog": [
-        {
-            "message": "Ops.Exp.Lsystem renamed to Ops.Systems.Lsystem",
-            "author": "pandur",
-            "date": 1571128063862
-        },
-        {
-            "message": "Ops.Systems.Lsystem renamed to Ops.Extension.LSystem.Lsystem",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701850813656
-        }
-    ],
-    "exampleProjectId": "xk724p",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

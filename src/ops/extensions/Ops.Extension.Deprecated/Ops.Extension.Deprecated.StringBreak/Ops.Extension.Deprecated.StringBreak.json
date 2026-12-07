@@ -1,37 +1,37 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596094388169,
+            "message": "Ops.String.StringBreak renamed to Ops.Deprecated.String.StringBreak"
+        }
+    ],
+    "created": 1533986724260,
+    "id": "0e2e4bed-bf76-4e37-80cd-7fa813f5cd72",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Max Line Chars",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "insert linebreaks into a string after [num] chars",
-    "updated": 1533987495662,
-    "authorName": "pandur",
-    "id": "0e2e4bed-bf76-4e37-80cd-7fa813f5cd72",
-    "created": 1533986724260,
-    "changelog": [
-        {
-            "message": "Ops.String.StringBreak renamed to Ops.Deprecated.String.StringBreak",
-            "author": "pandur",
-            "date": 1596094388169
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1533987495662
 }

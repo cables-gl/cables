@@ -1,40 +1,57 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855724111,
+            "message": "Ops.Gl.TextureEffects.ZoomBlur renamed to Ops.Gl.ImageCompose.ZoomBlur",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1520438081267,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qjtoT6",
+    "id": "b60f01fc-6ea6-4720-ae33-e3d9208e99f9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "mask"
+                "name": "mask",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "b60f01fc-6ea6-4720-ae33-e3d9208e99f9",
-    "created": 1520438081267,
+    "license": "MIT",
     "summary": "directional blur effect",
     "tags": [
         "radial blur",
@@ -43,22 +60,5 @@
         "zoom",
         "directional blur",
         "rush"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qjtoT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.ZoomBlur renamed to Ops.Gl.ImageCompose.ZoomBlur",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855724111
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

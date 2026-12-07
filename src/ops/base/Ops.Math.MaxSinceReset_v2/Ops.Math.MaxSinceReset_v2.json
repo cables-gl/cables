@@ -1,7 +1,32 @@
 {
     "authorName": "tim",
-    "id": "19d8d790-e9db-4c9d-b4a3-87190bd81353",
     "created": 1792915811014,
+    "docs": {
+        "ports": []
+    },
+    "id": "19d8d790-e9db-4c9d-b4a3-87190bd81353",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Maximum",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Outputs the maximum value since reset has been triggered",
     "tags": [
         "peak",
@@ -9,30 +34,5 @@
         "hold",
         "record",
         "maximum"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Maximum",
-                "subType": "number"
-            }
-        ]
-    },
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

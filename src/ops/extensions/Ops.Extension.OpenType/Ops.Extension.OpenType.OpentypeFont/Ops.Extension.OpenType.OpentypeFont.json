@@ -1,42 +1,63 @@
 {
-    "id": "f85574bb-3869-4a14-8dcc-70414bd8cfcd",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1642189439092,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "handle prefixassetpath correctly for url input",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1733143157266
+            "date": 1733143157266,
+            "message": "handle prefixassetpath correctly for url input",
+            "type": "bugfix"
         },
         {
-            "message": "Handle file format error",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1741771322842
+            "date": 1741771322842,
+            "message": "Handle file format error",
+            "type": "improvement"
         }
     ],
+    "created": 1642189494325,
+    "credits": [
+        {
+            "author": "Frederik De Bleser",
+            "date": 1790247797748,
+            "licence": "MIT",
+            "title": "opentype",
+            "url": "https://github.com/opentypejs/opentype.js",
+            "username": "stephan",
+            "version": "1.3.4"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./opentype.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "Cp5VS3",
+    "id": "f85574bb-3869-4a14-8dcc-70414bd8cfcd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Font File"
+                "name": "Font File",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Opentype Font",
-                "objType": "opentype"
+                "objType": "opentype",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1642189494325,
+    "license": "MIT",
     "summary": "Load OTF & TTF fonts via OpenType library",
     "tags": [
         "font",
@@ -47,26 +68,5 @@
         "typography",
         "text outlines",
         "vector font"
-    ],
-    "exampleProjectId": "Cp5VS3",
-    "docs": {},
-    "license": "MIT",
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./opentype.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "opentype",
-            "author": "Frederik De Bleser",
-            "url": "https://github.com/opentypejs/opentype.js",
-            "licence": "MIT",
-            "version": "1.3.4",
-            "username": "stephan",
-            "date": 1790247797748
-        }
     ]
 }

@@ -1,36 +1,36 @@
 {
-    "id": "dd3bfbf1-9855-4aba-8f50-0ced1cacef08",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550841222346
+            "date": 1550841222346,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1550841269372,
+    "docs": {
+        "ports": []
+    },
+    "id": "dd3bfbf1-9855-4aba-8f50-0ced1cacef08",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "positive number becomes negative and vice versa",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

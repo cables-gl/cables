@@ -1,143 +1,143 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "4698b1c4-859e-463c-97d1-9179e70ee674",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572942160709,
+            "message": "Ops.Exp.Gl.PhongMaterial3 renamed to Ops.Gl.Phong.PhongMaterial_v3"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1510753963538,
+    "exampleProjectId": "L3HqYa",
+    "id": "4698b1c4-859e-463c-97d1-9179e70ee674",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "execute"
+                "name": "execute",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Fesnel",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Specular Shininess",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Specular Amount",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Colorize Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Double Sided",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Diffuse Texture"
+                "name": "Diffuse Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Normal Texture"
+                "name": "Normal Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Specular Texture"
+                "name": "Specular Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "AO Texture"
+                "name": "AO Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Emissive Texture"
+                "name": "Emissive Texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Toggle Light Shading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Diffuse Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Normal Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Ao Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Falloff",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Emissive",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Specular",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Toggle Fresnel",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "next"
+                "name": "next",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "shader"
+                "name": "shader",
+                "type": "2"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Exp.Gl.PhongMaterial3 renamed to Ops.Gl.Phong.PhongMaterial_v3",
-            "author": "pandur",
-            "date": 1572942160709
-        }
-    ],
-    "exampleProjectId": "L3HqYa",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
     "license": "MIT",
     "summary": "Material for Phong-shaded objects with colour, textures and light toggles",
     "tags": [

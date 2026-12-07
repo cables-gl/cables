@@ -1,44 +1,50 @@
 {
-    "id": "51a9b13c-69a9-4756-82f9-cddb1ff5d69e",
-    "created": 1786632078281,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786632078282
+            "date": 1786632078282,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786632078281,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "51a9b13c-69a9-4756-82f9-cddb1ff5d69e",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "head src"
+                "name": "head src",
+                "type": 5
             },
             {
-                "type": 2,
                 "name": "a",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "btsrnsrtnrt",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Write your own shader function",
     "tags": [
         "shader graph",
@@ -52,11 +58,5 @@
         "snippet",
         "function",
         "programming"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

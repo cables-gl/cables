@@ -1,96 +1,122 @@
 {
     "authorName": "pandur",
-    "id": "9fb1baae-db06-481c-8220-6d87d02c4c9e",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559037337970,
+            "message": "fixed - ui redraws slowing down op"
+        },
+        {
+            "author": "pandur",
+            "date": 1564739363830,
+            "message": "fixed - maximize checkbox causes infinite loop in editor"
+        },
+        {
+            "author": "pandur",
+            "date": 1572942501966,
+            "message": "Ops.Gl.Textures.Text_v2 renamed to Ops.Gl.Textures.TextTexture_v2"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1542744846969,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "RZsPWU",
+    "id": "9fb1baae-db06-481c-8220-6d87d02c4c9e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "text"
+                "name": "text",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Refresh"
+                "name": "Refresh",
+                "type": 1
             },
             {
-                "type": 5,
+                "group": "Size",
                 "name": "font",
-                "group": "Size"
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Maximize Size",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "fontSize",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "line distance",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "texture width",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "texture height",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "align index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Alignment",
                 "name": "align",
-                "group": "Alignment"
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "vertical align index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
+                "group": "Alignment",
                 "name": "vertical align",
-                "group": "Alignment"
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "border",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Reuse Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Generates a texture which reads Text",
     "tags": [
         "text",
@@ -102,31 +128,5 @@
         "string",
         "write"
     ],
-    "youtubeid": "z1Qf9dE67-w",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "fixed - ui redraws slowing down op",
-            "author": "andro",
-            "date": 1559037337970
-        },
-        {
-            "message": "fixed - maximize checkbox causes infinite loop in editor",
-            "author": "pandur",
-            "date": 1564739363830
-        },
-        {
-            "message": "Ops.Gl.Textures.Text_v2 renamed to Ops.Gl.Textures.TextTexture_v2",
-            "author": "pandur",
-            "date": 1572942501966
-        }
-    ],
-    "exampleProjectId": "RZsPWU",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "z1Qf9dE67-w"
 }

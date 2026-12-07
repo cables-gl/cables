@@ -1,128 +1,20 @@
 {
-    "id": "fb2ac304-5c36-419c-ba71-cdf43aed8a53",
+    "authorName": "kikohs",
+    "caniusequery": "Date%20toLocaleString",
     "changelog": [
         {
-            "message": "created op",
             "author": "kikohs",
-            "date": 1647361182194
+            "date": 1647361182194,
+            "message": "created op"
         },
         {
-            "message": "Fixed but with boolean grouping parameter",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1719327485697
+            "date": 1719327485697,
+            "message": "Fixed but with boolean grouping parameter",
+            "type": "bugfix"
         }
     ],
-    "authorName": "kikohs",
     "created": 1647614687158,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Input Number",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Locale index",
-                "values": [
-                    "browser",
-                    "custom"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Locale string"
-            },
-            {
-                "type": 0,
-                "name": "Style index",
-                "values": [
-                    "decimal",
-                    "currency",
-                    "percent"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Minimum Integer Digits",
-                "group": "Format",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Minimum Fraction Digits",
-                "group": "Format",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Maximum Fraction Digits",
-                "group": "Format",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Minimum Significant Digits",
-                "group": "Significant Digits",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Maximum Significant Digits",
-                "group": "Significant Digits",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Use Grouping",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Currency Name",
-                "group": "Currency"
-            },
-            {
-                "type": 0,
-                "name": "Currency Display index",
-                "values": [
-                    "symbol",
-                    "code",
-                    "name"
-                ],
-                "group": "Currency",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Formatted Number"
-            },
-            {
-                "type": 0,
-                "name": "Has error",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Format a number to a string in the given locale and format",
-    "tags": [
-        "locale",
-        "format",
-        "currency",
-        "thousands separator",
-        "decimals",
-        "percent",
-        "intl",
-        "units"
-    ],
-    "issues": "",
-    "caniusequery": "Date%20toLocaleString",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -168,6 +60,114 @@
         ]
     },
     "exampleProjectId": "-h-Rx3",
+    "id": "fb2ac304-5c36-419c-ba71-cdf43aed8a53",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Locale index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "browser",
+                    "custom"
+                ]
+            },
+            {
+                "name": "Locale string",
+                "type": 5
+            },
+            {
+                "name": "Style index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "decimal",
+                    "currency",
+                    "percent"
+                ]
+            },
+            {
+                "group": "Format",
+                "name": "Minimum Integer Digits",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Format",
+                "name": "Minimum Fraction Digits",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Format",
+                "name": "Maximum Fraction Digits",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Significant Digits",
+                "name": "Minimum Significant Digits",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Significant Digits",
+                "name": "Maximum Significant Digits",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Use Grouping",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Currency",
+                "name": "Currency Name",
+                "type": 5
+            },
+            {
+                "group": "Currency",
+                "name": "Currency Display index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "symbol",
+                    "code",
+                    "name"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Formatted Number",
+                "type": 5
+            },
+            {
+                "name": "Has error",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Format a number to a string in the given locale and format",
+    "tags": [
+        "locale",
+        "format",
+        "currency",
+        "thousands separator",
+        "decimals",
+        "percent",
+        "intl",
+        "units"
+    ],
+    "youtubeids": []
 }

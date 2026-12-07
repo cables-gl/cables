@@ -1,31 +1,56 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "2503021e-1599-40d9-b038-bf5a36c6b2c7",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1643616875325,
+            "message": "added option to force number type",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1643616880935,
+            "message": "show warning if column does not exist",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1743094400500,
+            "message": "show warning if array is empty",
+            "type": "improvement"
+        }
+    ],
     "created": 1640618485563,
+    "docs": {
+        "ports": []
+    },
+    "id": "2503021e-1599-40d9-b038-bf5a36c6b2c7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Column Name"
+                "name": "Column Name",
+                "type": 5
             },
             {
-                "type": 3,
-                "name": "CSV Array"
+                "name": "CSV Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Numbers",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "get all values of a CSV column as array of strings",
     "tags": [
         "spreadsheet",
@@ -35,30 +60,5 @@
         "excel",
         "data",
         "extract"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added option to force number type",
-            "author": "pandur",
-            "date": 1643616875325,
-            "type": "feature"
-        },
-        {
-            "message": "show warning if column does not exist",
-            "author": "pandur",
-            "date": 1643616880935,
-            "type": "improvement"
-        },
-        {
-            "message": "show warning if array is empty",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1743094400500
-        }
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,4 +1,43 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561131711835,
+            "message": "fix problem normal lines disappearing when using other materials than BasicMaterial"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1518895052920,
+    "exampleProjectId": "4NeG02",
+    "id": "3e0e2c25-036e-4aeb-8803-9e07a9076da0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "geometry",
+                "type": "2"
+            },
+            {
+                "name": "Length",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "visualize normals of a geometry",
     "tags": [
         "debug",
@@ -8,44 +47,5 @@
         "shading",
         "normal vectors",
         "lines"
-    ],
-    "authorName": "pandur",
-    "id": "3e0e2c25-036e-4aeb-8803-9e07a9076da0",
-    "created": 1518895052920,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "geometry"
-            },
-            {
-                "type": "0",
-                "name": "Length",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "changelog": [
-        {
-            "message": "fix problem normal lines disappearing when using other materials than BasicMaterial",
-            "author": "pandur",
-            "date": 1561131711835
-        }
-    ],
-    "exampleProjectId": "4NeG02",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

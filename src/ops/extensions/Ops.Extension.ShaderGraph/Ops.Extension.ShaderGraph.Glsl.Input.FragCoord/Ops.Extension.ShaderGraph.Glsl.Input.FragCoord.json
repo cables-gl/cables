@@ -1,34 +1,40 @@
 {
-    "id": "f5c18738-1414-41a3-9b95-9e0f2a9810dd",
-    "created": 1786533293985,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786533293986
+            "date": 1786533293986,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.ShaderGraph.Glsl.FragCoord renamed to Ops.Extension.ShaderGraph.Glsl.Input.FragCoord",
-            "type": "rename",
             "author": "pandur",
-            "date": 1796205249144
+            "date": 1796205249144,
+            "message": "Extension.ShaderGraph.Glsl.FragCoord renamed to Ops.Extension.ShaderGraph.Glsl.Input.FragCoord",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "result",
-                "objType": "sg_vec2"
-            }
-        ]
-    },
     "coreLibs": [
         "shadergraph"
     ],
+    "created": 1786533293985,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "f5c18738-1414-41a3-9b95-9e0f2a9810dd",
+    "layout": {
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec2",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Pixel coordinate in a GLSL fragment shader",
     "tags": [
         "shader graph",
@@ -40,11 +46,5 @@
         "screen coordinates",
         "xy",
         "fragment"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

@@ -1,33 +1,42 @@
 {
     "author": "5a0fe67d9641cedb39929853",
     "authorName": "pandur",
-    "id": "8db7e954-81f4-4b34-a938-0155097410de",
-    "created": 1512215895683,
-    "libs": [
-        "conway-hart.js"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1512215895683,
     "credits": [
         {
-            "title": "conway-heart",
             "author": "mikolalysenko",
-            "url": "https://github.com/mikolalysenko/conway-hart",
-            "licence": "GPL"
+            "licence": "GPL",
+            "title": "conway-heart",
+            "url": "https://github.com/mikolalysenko/conway-hart"
         }
     ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VRG6Q6",
+    "id": "8db7e954-81f4-4b34-a938-0155097410de",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Receipt"
+                "name": "Receipt",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             }
         ]
     },
+    "libs": [
+        "conway-hart.js"
+    ],
+    "license": "MIT",
     "summary": "Generate 3D polyhedron geometry",
     "tags": [
         "platonic solid",
@@ -39,14 +48,5 @@
         "dodecahedron",
         "crystal",
         "gem"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "VRG6Q6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

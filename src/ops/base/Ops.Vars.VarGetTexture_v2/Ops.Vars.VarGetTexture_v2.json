@@ -1,27 +1,34 @@
 {
-    "id": "5f8ce5fc-9787-45c9-9a83-0eebd2c6de15",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1593236971543
+            "date": 1593236971543,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
-    "created": 1593236984145,
     "coreLibs": [
         "vargetset"
     ],
+    "created": 1593236984145,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lkS998",
+    "id": "5f8ce5fc-9787-45c9-9a83-0eebd2c6de15",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Value",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "get a texture from a variable",
     "tags": [
         "read",
@@ -32,12 +39,5 @@
         "receive",
         "image"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "lkS998",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

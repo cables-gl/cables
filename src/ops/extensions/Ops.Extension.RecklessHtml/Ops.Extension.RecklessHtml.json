@@ -1,7 +1,7 @@
 {
-    "name": "Ops.Extension.RecklessHtml",
     "licence": {
         "name": "MIT"
     },
-    "license": "MIT"
+    "license": "MIT",
+    "name": "Ops.Extension.RecklessHtml"
 }

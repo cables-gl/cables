@@ -1,28 +1,34 @@
 {
     "authorName": "stephan",
-    "id": "0cac2fb2-cac2-4b50-82c1-f7047ef96e0a",
-    "created": 1574240002061,
     "changelog": [
         {
-            "message": "Ops.User.stephan.CorsProxy_v2 renamed to Ops.Net.CorsProxy_v2",
             "author": "stephan",
-            "date": 1574240839196
+            "date": 1574240839196,
+            "message": "Ops.User.stephan.CorsProxy_v2 renamed to Ops.Net.CorsProxy_v2"
         }
     ],
+    "created": 1574240002061,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PAedBi",
+    "id": "0cac2fb2-cac2-4b50-82c1-f7047ef96e0a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "CORS URL"
+                "name": "CORS URL",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "create a cables.gl CORS proxy URL",
     "tags": [
         "cross origin",
@@ -33,11 +39,5 @@
         "api",
         "workaround",
         "remote content"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "exampleProjectId": "PAedBi",
-    "isReleased": true
+    ]
 }

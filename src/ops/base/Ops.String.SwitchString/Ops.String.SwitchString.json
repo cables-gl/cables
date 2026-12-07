@@ -1,79 +1,13 @@
 {
-    "id": "2a7a0c68-f7c9-4249-b19a-d2de5cb4862c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550903371740
+            "date": 1550903371740,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1550903403285,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "String 0"
-            },
-            {
-                "type": 5,
-                "name": "String 1"
-            },
-            {
-                "type": 5,
-                "name": "String 2"
-            },
-            {
-                "type": 5,
-                "name": "String 3"
-            },
-            {
-                "type": 5,
-                "name": "String 4"
-            },
-            {
-                "type": 5,
-                "name": "String 5"
-            },
-            {
-                "type": 5,
-                "name": "String 6"
-            },
-            {
-                "type": 5,
-                "name": "String 7"
-            },
-            {
-                "type": 5,
-                "name": "String 8"
-            },
-            {
-                "type": 5,
-                "name": "String 9"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Switch between multiple strings with an index",
-    "tags": [
-        "select",
-        "choose",
-        "multiplexer",
-        "mux",
-        "pick",
-        "index",
-        "route"
-    ],
     "docs": {
         "ports": [
             {
@@ -126,10 +60,76 @@
             }
         ]
     },
+    "exampleProjectId": "2uRAci",
+    "id": "2a7a0c68-f7c9-4249-b19a-d2de5cb4862c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "String 0",
+                "type": 5
+            },
+            {
+                "name": "String 1",
+                "type": 5
+            },
+            {
+                "name": "String 2",
+                "type": 5
+            },
+            {
+                "name": "String 3",
+                "type": 5
+            },
+            {
+                "name": "String 4",
+                "type": 5
+            },
+            {
+                "name": "String 5",
+                "type": 5
+            },
+            {
+                "name": "String 6",
+                "type": 5
+            },
+            {
+                "name": "String 7",
+                "type": 5
+            },
+            {
+                "name": "String 8",
+                "type": 5
+            },
+            {
+                "name": "String 9",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Switch between multiple strings with an index",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "route"
+    ],
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "2uRAci",
-    "isReleased": true
+    ]
 }

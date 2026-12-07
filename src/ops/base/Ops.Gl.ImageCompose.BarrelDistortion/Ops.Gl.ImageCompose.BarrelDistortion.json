@@ -1,27 +1,44 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855474824,
+            "message": "Ops.Gl.TextureEffects.BarrelDistortion renamed to Ops.Gl.ImageCompose.BarrelDistortion",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1508766254270,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qIOrS-",
+    "id": "57eda803-bda4-4b22-b578-608cabb9859e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "amount",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "57eda803-bda4-4b22-b578-608cabb9859e",
-    "created": 1508766254270,
+    "license": "MIT",
     "summary": "simulate fisheye effect",
     "tags": [
         "fisheye",
@@ -29,22 +46,5 @@
         "wide angle",
         "warp",
         "pincushion"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qIOrS-",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.BarrelDistortion renamed to Ops.Gl.ImageCompose.BarrelDistortion",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855474824
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

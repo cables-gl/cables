@@ -1,35 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "result is true if number1 is greater than number2",
-    "tags": [
-        ">",
-        "bigger",
-        "larger",
-        "more",
-        "test",
-        "condition",
-        "bool"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560414065683,
+            "message": "Ops.Math.Compare.Greater renamed to Ops.Math.Compare.GreaterThan"
+        }
     ],
+    "created": 1540919889895,
     "docs": {
         "ports": [
             {
@@ -46,19 +24,41 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "b250d606-f7f8-44d3-b099-c29efff2608a",
-    "created": 1540919889895,
-    "youtubeid": "3dYztfuw4lA",
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Math.Compare.Greater renamed to Ops.Math.Compare.GreaterThan",
-            "author": "pandur",
-            "date": 1560414065683
-        }
-    ],
     "exampleProjectId": "pixllg",
+    "id": "b250d606-f7f8-44d3-b099-c29efff2608a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "result is true if number1 is greater than number2",
+    "tags": [
+        ">",
+        "bigger",
+        "larger",
+        "more",
+        "test",
+        "condition",
+        "bool"
+    ],
+    "youtubeid": "3dYztfuw4lA"
 }

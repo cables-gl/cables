@@ -1,65 +1,71 @@
 {
-    "id": "f44bfe36-c44a-45f3-a2e7-a71399c22733",
-    "created": 1765449951634,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "new op",
-            "type": "new",
             "author": "pandur",
-            "date": 1716804941340
+            "date": 1716804941340,
+            "message": "new op",
+            "type": "new"
         },
         {
-            "message": "New version v3: multiport by default",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1772448216713
+            "date": 1772448216713,
+            "message": "New version v3: multiport by default",
+            "type": "improvement"
         }
     ],
+    "created": 1765449951634,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PBHPrh",
+    "id": "f44bfe36-c44a-45f3-a2e7-a71399c22733",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Seperator index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "LineBreak",
                     "Space",
                     ",",
                     "/"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "Strings_0",
+                "group": "Strings",
                 "longPort": 3,
-                "group": "Strings"
+                "name": "Strings_0",
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Strings",
                 "name": "Strings_1",
-                "group": "Strings"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Strings",
                 "name": "Strings_2",
-                "uititle": "add port",
-                "group": "Strings"
+                "type": 5,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Num Strings",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "concatenate/join multiple string inputs",
     "tags": [
         "join",
@@ -70,11 +76,5 @@
         "+",
         "glue",
         "string add"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PBHPrh",
-    "isReleased": true
+    ]
 }

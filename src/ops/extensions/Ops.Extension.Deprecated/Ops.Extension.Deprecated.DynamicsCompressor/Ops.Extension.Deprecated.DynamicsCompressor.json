@@ -1,56 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "audio in"
-            },
-            {
-                "type": "0",
-                "name": "threshold",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "knee",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "ratio",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "attack",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "release",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "exe"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "audio out"
-            },
-            {
-                "type": "0",
-                "name": "reduction",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "aad4a714-8e77-4b85-8c69-cb7e564016a8",
-    "summary": "Compressor audio effect",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1608539584574,
+            "message": "Ops.WebAudio.DynamicsCompressor renamed to Ops.Deprecated.WebAudio.DynamicsCompressor"
+        }
+    ],
+    "created": 1558533960210,
     "docs": {
         "ports": [
             {
@@ -91,14 +49,56 @@
             }
         ]
     },
-    "created": 1558533960210,
-    "changelog": [
-        {
-            "message": "Ops.WebAudio.DynamicsCompressor renamed to Ops.Deprecated.WebAudio.DynamicsCompressor",
-            "author": "pandur",
-            "date": 1608539584574
-        }
-    ],
+    "id": "aad4a714-8e77-4b85-8c69-cb7e564016a8",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "audio in",
+                "type": "2"
+            },
+            {
+                "name": "threshold",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "knee",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "ratio",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "attack",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "release",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "exe",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "type": "2"
+            },
+            {
+                "name": "reduction",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Compressor audio effect"
 }

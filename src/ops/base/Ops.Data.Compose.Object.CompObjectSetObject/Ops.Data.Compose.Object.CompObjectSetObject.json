@@ -1,53 +1,58 @@
 {
-    "id": "1c6974a0-3f70-4a64-8bb6-3d8ac99beab4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1680618712710
+            "date": 1680618712710,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Team.CompOps.CompObjectSetArray",
             "author": "pandur",
-            "date": 1686670743687
+            "date": 1686670743687,
+            "message": "cloned op from Ops.Team.CompOps.CompObjectSetArray"
         },
         {
+            "author": "pandur",
+            "date": 1687167336744,
             "message": "Ops.Team.CompOps.CompObjectSetObject renamed to Ops.Data.Compose.CompObjectSetObject",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687167336744
+            "type": "rename"
         },
         {
-            "message": "Ops.Data.Compose.CompObjectSetObject renamed to Ops.Data.Compose.Object.CompObjectSetObject",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706776337164
+            "date": 1706776337164,
+            "message": "Ops.Data.Compose.CompObjectSetObject renamed to Ops.Data.Compose.Object.CompObjectSetObject",
+            "type": "rename"
         }
     ],
+    "created": 1686670743687,
+    "docs": {
+        "ports": []
+    },
+    "id": "1c6974a0-3f70-4a64-8bb6-3d8ac99beab4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1686670743687,
+    "license": "MIT",
     "summary": "set object as object property",
     "tags": [
         "property",
@@ -58,10 +63,5 @@
         "json",
         "compose",
         "nested"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

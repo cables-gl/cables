@@ -1,10 +1,10 @@
 {
-    "id": "58cb818a-7d85-4762-beb1-5bc0037c31c4",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "id": "58cb818a-7d85-4762-beb1-5bc0037c31c4",
     "isReleased": true,
     "license": "MIT"
 }

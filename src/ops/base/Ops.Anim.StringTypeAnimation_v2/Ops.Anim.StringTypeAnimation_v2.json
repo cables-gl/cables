@@ -1,68 +1,14 @@
 {
-    "id": "66723fea-7d5f-4509-98fc-8d892a8f8d89",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
             "date": 1559028412142,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1559028449670,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "text"
-            },
-            {
-                "type": 1,
-                "name": "Restart"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed Variation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Show Cursor",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            },
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "Animates a text/string, like it is being typed out by a person",
-    "tags": [
-        "typewriter",
-        "typing",
-        "text reveal",
-        "characters",
-        "write on",
-        "type out",
-        "letters"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -96,6 +42,60 @@
         ]
     },
     "exampleProjectId": "8dB2eH",
+    "id": "66723fea-7d5f-4509-98fc-8d892a8f8d89",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "text",
+                "type": 5
+            },
+            {
+                "name": "Restart",
+                "type": 1
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Speed Variation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Show Cursor",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            },
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Animates a text/string, like it is being typed out by a person",
+    "tags": [
+        "typewriter",
+        "typing",
+        "text reveal",
+        "characters",
+        "write on",
+        "type out",
+        "letters"
+    ],
+    "youtubeids": []
 }

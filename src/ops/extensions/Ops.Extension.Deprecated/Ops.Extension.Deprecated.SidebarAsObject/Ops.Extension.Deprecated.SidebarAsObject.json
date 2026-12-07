@@ -1,28 +1,28 @@
 {
     "authorName": "pandur",
-    "id": "21f9b43a-7e12-477e-bace-a62fcc020d3f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596093718836,
+            "message": "Ops.Sidebar.SidebarAsObject renamed to Ops.Deprecated.Sidebar.SidebarAsObject"
+        }
+    ],
     "created": 1528290556141,
+    "id": "21f9b43a-7e12-477e-bace-a62fcc020d3f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Update"
+                "name": "Update",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Sidebar.SidebarAsObject renamed to Ops.Deprecated.Sidebar.SidebarAsObject",
-            "author": "pandur",
-            "date": 1596093718836
-        }
-    ],
-    "isReleased": true,
     "license": "MIT"
 }

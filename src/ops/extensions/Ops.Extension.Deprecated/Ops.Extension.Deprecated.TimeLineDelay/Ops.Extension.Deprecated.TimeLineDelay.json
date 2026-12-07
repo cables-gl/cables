@@ -1,31 +1,31 @@
 {
-    "updated": 1519811281916,
     "authorName": "pandur",
-    "id": "e39aa4d4-922d-4abc-96ec-deea97b31b42",
+    "changelog": [],
     "created": 1519811278661,
+    "id": "e39aa4d4-922d-4abc-96ec-deea97b31b42",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "exe"
+                "name": "exe",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "delay"
+                "name": "delay",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "time"
+                "name": "time",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1519811281916
 }

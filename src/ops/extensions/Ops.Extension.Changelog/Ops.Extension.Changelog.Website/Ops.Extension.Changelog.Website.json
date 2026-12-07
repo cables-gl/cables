@@ -1,315 +1,318 @@
 {
-    "id": "269497d7-143a-4af0-adbd-96f2d03a7ad0",
-    "created": 1773656563587,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Add bulk delete to op-changelog editing mode",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Add icon to unlisted teams",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Fix permission-check for teammembers when restoring backups",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Reorganize /myteams, add tabs",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Suggest deprecated ops on \"op not found\" page for ops of the same name",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1773656577944,
             "message": "Link public teams to my teams and vice versa",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773656577944
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1773656588343,
             "message": "Show icon next to op name if op has an example on ops overview page",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773656588343
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1773656641585,
             "message": "New concept of \"temporary patches\" (new empty patches, restored backups, ...) they are listed in tab on \"My Patches\" page",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1773656641585
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1773656658593,
             "message": "Cleanup layout of team page and team-overview pages",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773656658593
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1773761165497,
             "message": "Disallow deletion of example patches, add warning",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773761165497
+            "type": "improvement"
         },
         {
-            "message": "Add url-field to op-changelog form",
-            "type": "improvement",
             "author": "stephan",
             "date": 1774004663693,
+            "message": "Add url-field to op-changelog form",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/8142"
         },
         {
+            "author": "stephan",
+            "date": 1775550004319,
             "message": "Do not increment export count when creating backup of projects",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1775550004319
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1775550044654,
             "message": "Add more information to project log, make log-view collapsable",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1775550044654
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1776441627375,
             "message": "Fix duplicate inclusion of op dependencies in export",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1776441627375
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1776441684118,
             "message": "Add team-info to patchlist page, Show team visibility as text on team page",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1776441684118
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1777375067525,
             "message": "Add option to restore backups pointing to original patch assets",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1777375067525
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1777897754058,
             "message": "Add numbers to backups, show in restore and download. Tweak backup intervals.",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1777897754058
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1778496511953,
             "message": "Add summary field to teams, show in overview of public teams",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1778496511953
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1778496551039,
             "message": "Properly show linebreaks in markdown of team description",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1778496551039
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1779375261080,
             "message": "Show op creation date and time on oppage",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1779375261080
+            "type": "improvement"
         },
         {
-            "message": "Add \"Clone Patch\" to patch page and mypatches lists",
-            "type": "improvement",
             "author": "stephan",
             "date": 1781266232719,
+            "message": "Add \"Clone Patch\" to patch page and mypatches lists",
+            "type": "improvement",
             "url": "https://github.com/cables-gl/cables/issues/7520"
         },
         {
+            "author": "stephan",
+            "date": 1782731185163,
             "message": "Made deprecated op-library error only visible to users with write permissions on op page",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1782731185163
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785920471624,
             "message": "Updated WASM usage documentation",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785920471624
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785920515215,
             "message": "Seperated team namespace settings into tabs",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785920515215
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785920549768,
             "message": "Made email confirmation link directly log in user",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785920549768
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785920619256,
             "message": "Added info of subpatches user has no permission to to \"my ops\" tab on op page",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785920619256
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785920851108,
             "message": "Updated exe-export electron version to 43.2.0",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785920851108
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1787575612634,
             "message": "Moved team-namespace and extension settings to tabs",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1787575612634
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1788275571313,
             "message": "Fixed display of public patches on patch page when not logged in",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1788275571313
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1789566260404,
             "message": "Added bluesky to social accounts to add in user settings",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1789566260404
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1789654211811,
             "message": "Time and date are now always shown in the users timezone",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1789654211811
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1791200447808,
             "message": "Now listing credits of core-ops on support page",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1791200447808
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1791206176250,
             "message": "Added social media share buttons to patch page (mastodon/bluesky)",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1791206176250
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1791206251534,
             "message": "Added option for team-owner to remove patches from team",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1791206251534
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1791447323117,
             "message": "Added \"join team\" button to error page for private patches, if they belong to a public team",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1791447323117
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1791465513151,
             "message": "Updated logs for teams, patches, patchlists and unified log-entry format",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1791465513151
+            "type": "improvement"
         },
         {
-            "message": "Howto integate cables patches into Wordpress",
-            "type": "improvement",
             "author": "stephan",
             "date": 1793706365153,
+            "message": "Howto integate cables patches into Wordpress",
+            "type": "improvement",
             "url": "https://cables.gl/docs/faq/embedding/wordpress/wordpress"
         },
         {
+            "author": "pandur",
+            "date": 1793721148372,
             "message": "Share modal popup now shows a button \"exit iframe\" to run the patch without an iframe around (only for published patches)",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1793721148372
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1794300405929,
             "message": "Ops now show a visibility icon and the full namespace below the image",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1794300405929
+            "type": "improvement"
         },
         {
-            "message": "Big update of cables-cl (export, upload, import from commandline)",
-            "type": "feature",
             "author": "stephan",
             "date": 1794414415757,
+            "message": "Big update of cables-cl (export, upload, import from commandline)",
+            "type": "feature",
             "url": "https://npmjs.com/package/@cables/cables"
         },
         {
+            "author": "pandur",
+            "date": 1794905552696,
             "message": "Link to \"emergency op\" editor  on my data - ops page",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1794905552696
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1794993300210,
             "message": "Featured patches updated on homepage",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1794993300210
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1795003115672,
             "message": "Rework team page header / read-only members are now subsribers/ team \"join\" is now called \"subscribe\"",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1795003115672
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1795694771527,
             "message": "Docs: how to work with subpatchops https://dev.cables.gl/docs/5_writing_ops/patchingops/subpatchops",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1795694771527
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1795694818023,
             "message": "Docs: How to navigate with keyboard: https://dev.cables.gl/docs/0_howtouse/keysnav/keynav",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1795694818023
+            "type": "feature"
         },
         {
-            "message": "Docs: Loops and stacking ops: https://dev.cables.gl/docs/2_intermediate/loops_and_stacking/loops_and_stacking",
-            "type": "feature",
             "author": "pandur",
-            "date": 1795694837923
+            "date": 1795694837923,
+            "message": "Docs: Loops and stacking ops: https://dev.cables.gl/docs/2_intermediate/loops_and_stacking/loops_and_stacking",
+            "type": "feature"
         }
     ],
+    "created": 1773656563587,
+    "docs": {
+        "ports": []
+    },
+    "id": "269497d7-143a-4af0-adbd-96f2d03a7ad0",
     "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Changelog",
     "tags": [
         "release notes",
@@ -317,8 +320,5 @@
         "news",
         "version history",
         "whats new"
-    ],
-    "docs": {
-        "ports": []
-    }
+    ]
 }

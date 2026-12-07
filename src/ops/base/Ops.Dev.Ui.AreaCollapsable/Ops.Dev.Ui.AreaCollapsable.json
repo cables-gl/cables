@@ -1,41 +1,41 @@
 {
-    "id": "6025980b-3396-44ad-91c8-38f8a1f63788",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1629721776435,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1728639202911,
             "message": "Added delete button: removes area without deleting operators inside",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1728639202911
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1790065124247,
             "message": "Set correct position after undo, hide ports ",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1790065124247
+            "type": "bugfix"
         },
         {
-            "message": "New version: Areas can be collapsed",
-            "type": "feature",
             "author": "pandur",
-            "date": 1790151035463
+            "date": 1790151035463,
+            "message": "New version: Areas can be collapsed",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1790077567253,
+    "docs": {
+        "ports": []
+    },
+    "id": "6025980b-3396-44ad-91c8-38f8a1f63788",
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
-    "summary": "Organize and group your patch operators",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Organize and group your patch operators"
 }

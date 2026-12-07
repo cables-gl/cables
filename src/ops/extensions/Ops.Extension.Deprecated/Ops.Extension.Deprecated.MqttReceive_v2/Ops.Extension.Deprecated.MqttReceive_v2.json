@@ -1,47 +1,13 @@
 {
     "authorName": "tim",
-    "id": "b01d12b1-c940-448c-be93-986ec7a39f10",
-    "created": 1606497317726,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "MQTT Object"
-            },
-            {
-                "type": "5",
-                "name": "Channel"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "MQTT Object - Out"
-            },
-            {
-                "type": "5",
-                "name": "Message String"
-            },
-            {
-                "type": "0",
-                "name": "Message Float",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Message Boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": "5",
-                "name": "Topic"
-            }
-        ]
-    },
-    "libs": [
-        "mqttws31-min.js"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671005042194,
+            "message": "Ops.Net.Mqtt.MqttReceive_v2 renamed to Ops.Deprecated.Net.Mqtt.MqttReceive_v2"
+        }
     ],
-    "summary": "Receives a message via MQTT (IoT, subscribe, listen)",
+    "created": 1606497317726,
     "docs": {
         "ports": [
             {
@@ -71,13 +37,47 @@
         ]
     },
     "exampleProjectId": "_IZUSv",
-    "changelog": [
-        {
-            "message": "Ops.Net.Mqtt.MqttReceive_v2 renamed to Ops.Deprecated.Net.Mqtt.MqttReceive_v2",
-            "author": "pandur",
-            "date": 1671005042194
-        }
-    ],
+    "id": "b01d12b1-c940-448c-be93-986ec7a39f10",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "MQTT Object",
+                "type": "2"
+            },
+            {
+                "name": "Channel",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MQTT Object - Out",
+                "type": "2"
+            },
+            {
+                "name": "Message String",
+                "type": "5"
+            },
+            {
+                "name": "Message Float",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Message Boolean",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Topic",
+                "type": "5"
+            }
+        ]
+    },
+    "libs": [
+        "mqttws31-min.js"
+    ],
+    "license": "MIT",
+    "summary": "Receives a message via MQTT (IoT, subscribe, listen)"
 }

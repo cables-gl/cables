@@ -1,34 +1,34 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Simple Schroeder Reverberator (Reverb)",
+    "authorName": "pandur",
+    "changelog": [],
+    "created": 1558041288224,
+    "id": "b18a2862-c486-4ec3-92e7-66cfc9516bbe",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Audio In"
+                "name": "Audio In",
+                "type": "2"
             },
             {
-                "type": "4",
-                "name": "Room Size"
+                "name": "Room Size",
+                "type": "4"
             },
             {
-                "type": "4",
-                "name": "Wet"
+                "name": "Wet",
+                "type": "4"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Audio Out"
+                "name": "Audio Out",
+                "type": "2"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "b18a2862-c486-4ec3-92e7-66cfc9516bbe",
-    "created": 1558041288224,
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Simple Schroeder Reverberator (Reverb)"
 }

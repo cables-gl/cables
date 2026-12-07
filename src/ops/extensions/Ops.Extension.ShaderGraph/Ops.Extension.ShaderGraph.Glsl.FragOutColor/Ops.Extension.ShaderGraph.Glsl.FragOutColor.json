@@ -1,38 +1,44 @@
 {
-    "id": "c3be01a8-adca-4c03-b5a1-576a519e1f90",
-    "created": 1787824608307,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787824608307
+            "date": 1787824608307,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787824608307,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "KFAfnv",
+    "id": "c3be01a8-adca-4c03-b5a1-576a519e1f90",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "isReleased": false,
-    "exampleProjectId": "KFAfnv",
-    "docs": {},
+    "license": "MIT",
     "summary": "Output colour of a GLSL fragment shader",
     "tags": [
         "shader graph",
@@ -45,11 +51,5 @@
         "result",
         "pixel color",
         "rgba"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

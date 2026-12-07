@@ -1,46 +1,6 @@
 {
-    "summary": "Calculates the Distance between two 2d points",
-    "tags": [
-        "length",
-        "between points",
-        "xy",
-        "euclidean",
-        "range"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "x1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "distance",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "d181cc7c-adbb-467b-842b-e6a854c58bfc",
     "created": 1511163204549,
     "docs": {
         "ports": [
@@ -67,6 +27,46 @@
         ]
     },
     "exampleProjectId": "7mTKgg",
+    "id": "d181cc7c-adbb-467b-842b-e6a854c58bfc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "x1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "x2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "distance",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Calculates the Distance between two 2d points",
+    "tags": [
+        "length",
+        "between points",
+        "xy",
+        "euclidean",
+        "range"
+    ]
 }

@@ -1,151 +1,153 @@
 {
-    "id": "d3435879-6b19-460b-911c-87ae5a8d00ad",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663227442753
+            "date": 1663227442753,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.Geom2Tex2 renamed to Ops.Dve.Geom2Tex2TEST",
             "author": "pandur",
-            "date": 1663256604502
+            "date": 1663256604502,
+            "message": "Ops.User.pandur.Geom2Tex2 renamed to Ops.Dve.Geom2Tex2TEST"
         },
         {
-            "message": "Ops.Dve.Geom2Tex2TEST renamed to Ops.Dev.Geom2Tex2TEST",
             "author": "pandur",
-            "date": 1663256622622
+            "date": 1663256622622,
+            "message": "Ops.Dve.Geom2Tex2TEST renamed to Ops.Dev.Geom2Tex2TEST"
         },
         {
-            "message": "Ops.Dev.Geom2Tex2TEST renamed to Ops.Gl.Meshes.GeometryToTexture_v2",
             "author": "pandur",
-            "date": 1663310966217
+            "date": 1663310966217,
+            "message": "Ops.Dev.Geom2Tex2TEST renamed to Ops.Gl.Meshes.GeometryToTexture_v2"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1663952297125
+            "date": 1663952297125,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
+            "author": "pandur",
+            "date": 1706539979306,
             "message": "Add Resize/Rescale option, resize vertices to new bounding",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1706539979306
+            "type": "feature"
         },
         {
-            "message": "Added \"vertex color\" output option",
-            "type": "feature",
             "author": "pandur",
-            "date": 1707910560031
+            "date": 1707910560031,
+            "message": "Added \"vertex color\" output option",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
-    "created": 1663227445962,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Continously Update",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Order index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Content index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Resize index",
-                "values": [
-                    "None",
-                    "Rescale"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "New Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "values": [
-                    "Auto",
-                    "Manual"
-                ],
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Tex Width",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "wrap index",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Format index",
-                "group": "Texture settings",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Color Texture",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Total Vertices",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "exampleProjectId": "bhWkpX",
+    "created": 1663227445962,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "bhWkpX",
+    "id": "d3435879-6b19-460b-911c-87ae5a8d00ad",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Continously Update",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Order index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Content index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Resize index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "None",
+                    "Rescale"
+                ]
+            },
+            {
+                "name": "New Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Auto",
+                    "Manual"
+                ]
+            },
+            {
+                "group": "Texture settings",
+                "name": "Tex Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture settings",
+                "name": "Pixel Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Color Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Total Vertices",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Convert vertices of a geometry to a data texture",
     "tags": [
         "geometry",
@@ -155,7 +157,5 @@
         "data texture",
         "gpgpu"
     ],
-    "youtubeid": "PrkdnENo8wQ,",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeid": "PrkdnENo8wQ,"
 }

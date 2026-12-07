@@ -1,46 +1,54 @@
 {
-    "id": "afbd3fa1-5c15-4d31-aa76-260a83fed510",
-    "created": 1743069376170,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1743069376170
+            "date": 1743069376170,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgp"
+    ],
+    "created": 1743069376170,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "UTES3I",
+    "id": "afbd3fa1-5c15-4d31-aa76-260a83fed510",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Limits"
+                "name": "Limits",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Vendor"
+                "name": "Vendor",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Architecture"
+                "name": "Architecture",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Presentation Format"
+                "name": "Presentation Format",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Output information about WebGPU adapter and implementation",
     "tags": [
         "webgpu",
@@ -53,13 +61,5 @@
         "info",
         "hardware",
         "debug"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "UTES3I",
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    ]
 }

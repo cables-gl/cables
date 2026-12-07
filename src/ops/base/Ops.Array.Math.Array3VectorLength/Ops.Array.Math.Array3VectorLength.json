@@ -1,43 +1,16 @@
 {
-    "id": "2218a974-c3d0-4fcb-9689-3113914edb8e",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1561043686340
+            "date": 1561043686340,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
-    "created": 1561043705179,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "3",
-                "name": "Array in"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Array out"
-            },
-            {
-                "type": "0",
-                "name": "Array lengths",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Return the length of a vector from an array 3 ",
-    "tags": [
-        "magnitude",
-        "length",
-        "distance",
-        "norm",
-        "xyz"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1561043705179,
     "docs": {
         "ports": [
             {
@@ -51,9 +24,36 @@
         ]
     },
     "exampleProjectId": "L9tsRJ",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "2218a974-c3d0-4fcb-9689-3113914edb8e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array in",
+                "type": "3"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": "3"
+            },
+            {
+                "name": "Array lengths",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Return the length of a vector from an array 3 ",
+    "tags": [
+        "magnitude",
+        "length",
+        "distance",
+        "norm",
+        "xyz"
+    ],
+    "youtubeids": []
 }

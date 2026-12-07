@@ -1,4 +1,56 @@
 {
+    "authorName": "pandur",
+    "caniusequery": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1535149946140,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VxPlQ6",
+    "id": "677a7c03-6885-46b4-8a64-e4ea54ee5d7f",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Spacing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Center",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "XY",
+                    "XZ"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Draw a grid of lines on an axis plane",
     "tags": [
         "lines",
@@ -7,57 +59,5 @@
         "wireframe",
         "mesh grid"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Spacing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Axis index",
-                "values": [
-                    "XY",
-                    "XZ"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "677a7c03-6885-46b4-8a64-e4ea54ee5d7f",
-    "created": 1535149946140,
-    "exampleProjectId": "VxPlQ6",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

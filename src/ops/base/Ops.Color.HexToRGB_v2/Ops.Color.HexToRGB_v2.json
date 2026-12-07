@@ -1,17 +1,6 @@
 {
-    "id": "9877f198-8dac-48e5-9310-244ef1a8dec5",
     "authorName": "pandur",
     "created": 1543861514673,
-    "summary": "Converts a hex color like `#ff0000` to number values",
-    "tags": [
-        "hex",
-        "#ff0000",
-        "html color",
-        "css",
-        "convert",
-        "web color",
-        "parse"
-    ],
     "docs": {
         "ports": [
             {
@@ -24,41 +13,52 @@
             }
         ]
     },
+    "exampleProjectId": "IBX1ft",
+    "id": "9877f198-8dac-48e5-9310-244ef1a8dec5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Hex"
+                "name": "Hex",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Bytes",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "RGB Array"
+                "name": "RGB Array",
+                "type": 3
             }
         ]
     },
     "license": "MIT",
-    "exampleProjectId": "IBX1ft",
-    "isReleased": true
+    "summary": "Converts a hex color like `#ff0000` to number values",
+    "tags": [
+        "hex",
+        "#ff0000",
+        "html color",
+        "css",
+        "convert",
+        "web color",
+        "parse"
+    ]
 }

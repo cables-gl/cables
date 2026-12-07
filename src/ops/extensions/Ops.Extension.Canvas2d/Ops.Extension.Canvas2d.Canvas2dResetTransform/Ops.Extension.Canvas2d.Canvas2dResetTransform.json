@@ -1,29 +1,34 @@
 {
-    "id": "e17dd6e1-c167-400e-bc32-dca3898df0a4",
-    "created": 1708960139922,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1708944583951
+            "date": 1708944583951,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1708960139922,
+    "docs": {
+        "ports": []
+    },
+    "id": "e17dd6e1-c167-400e-bc32-dca3898df0a4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Resets translation, rotation and scale for the canvas2d ops below it",
     "tags": [
         "reset",
@@ -31,10 +36,5 @@
         "restore",
         "clear transform",
         "origin"
-    ],
-    "license": "MIT",
-    "isReleased": true,
-    "docs": {
-        "ports": []
-    }
+    ]
 }

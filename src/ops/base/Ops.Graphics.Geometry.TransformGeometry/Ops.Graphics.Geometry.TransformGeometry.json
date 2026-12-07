@@ -1,68 +1,82 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "9678fee2-5436-499c-b94d-2603cdbeb380",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685951240096,
+            "message": "Ops.Gl.Geometry.TransformGeometry renamed to Ops.Graphics.Geometry.TransformGeometry",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511866169522,
+    "exampleProjectId": "aoBFz6",
+    "id": "9678fee2-5436-499c-b94d-2603cdbeb380",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Translate X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "transform vertices of geometry",
     "tags": [
         "move",
@@ -72,19 +86,5 @@
         "vertices",
         "translate",
         "matrix"
-    ],
-    "exampleProjectId": "aoBFz6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.TransformGeometry renamed to Ops.Graphics.Geometry.TransformGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951240096
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

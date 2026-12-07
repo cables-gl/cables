@@ -1,54 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "file",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "play",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Autoplay",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "volume",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Synchronized Player",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Loop",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "audio out"
-            },
-            {
-                "type": "0",
-                "name": "playing",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "ended"
-            }
-        ]
-    },
-    "summary": "Plays an audio file, linked to timeline",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1610524438744,
+            "message": "Ops.WebAudio.AudioPlayer renamed to Ops.Deprecated.WebAudio.AudioPlayer"
+        }
+    ],
+    "created": 1549315926343,
     "docs": {
         "ports": [
             {
@@ -85,16 +44,57 @@
             }
         ]
     },
-    "authorName": "pandur",
     "id": "46f34657-e42b-421b-a632-0e76d190e9ff",
-    "created": 1549315926343,
-    "changelog": [
-        {
-            "message": "Ops.WebAudio.AudioPlayer renamed to Ops.Deprecated.WebAudio.AudioPlayer",
-            "author": "pandur",
-            "date": 1610524438744
-        }
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "file",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "play",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Autoplay",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "volume",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Synchronized Player",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Loop",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "type": "2"
+            },
+            {
+                "name": "playing",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "ended",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Plays an audio file, linked to timeline"
 }

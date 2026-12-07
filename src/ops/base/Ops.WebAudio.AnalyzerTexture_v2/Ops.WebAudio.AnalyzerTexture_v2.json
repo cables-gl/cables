@@ -1,68 +1,17 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "simod",
-    "id": "decba955-636b-41c5-bfb8-c2506cbcabd2",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Refresh"
-            },
-            {
-                "type": 3,
-                "name": "FFT Array"
-            },
-            {
-                "type": 0,
-                "name": "Mirror Active",
-                "group": "Mirror Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Mirror Width",
-                "group": "Mirror Options",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Texture Size index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture Out",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Position",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Creates a spectrogram texture from an audio FFT array",
-    "tags": [
-        "spectrogram",
-        "fft",
-        "visualizer",
-        "waterfall",
-        "spectrum",
-        "audio visualization",
-        "frequency"
-    ],
-    "created": 1607427491104,
     "changelog": [
         {
-            "message": "cloned op from Ops.WebAudio.AnalyserTexture",
             "author": "cables",
-            "date": 1607427491104
+            "date": 1607427491104,
+            "message": "cloned op from Ops.WebAudio.AnalyserTexture"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1607427491104,
     "docs": {
         "ports": [
             {
@@ -92,9 +41,60 @@
         ]
     },
     "exampleProjectId": "T_-vCp",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "decba955-636b-41c5-bfb8-c2506cbcabd2",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Refresh",
+                "type": 1
+            },
+            {
+                "name": "FFT Array",
+                "type": 3
+            },
+            {
+                "group": "Mirror Options",
+                "name": "Mirror Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Mirror Options",
+                "name": "Mirror Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture Size index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture Out",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Position",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a spectrogram texture from an audio FFT array",
+    "tags": [
+        "spectrogram",
+        "fft",
+        "visualizer",
+        "waterfall",
+        "spectrum",
+        "audio visualization",
+        "frequency"
+    ],
+    "youtubeids": []
 }

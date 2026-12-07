@@ -1,48 +1,50 @@
 {
-    "id": "66de24c3-da6f-458b-b160-151953bbbc3d",
-    "created": 1710844489983,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1710844490022
+            "date": 1710844490022,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1710844489983,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "TKQIs7",
+    "id": "66de24c3-da6f-458b-b160-151953bbbc3d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Template"
+                "name": "Template",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Data"
+                "name": "Data",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Done"
+                "name": "Done",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Errors"
+                "name": "Errors",
+                "type": 5
             }
         ]
     },
     "libs": [
         "/assets/65f96a07c4f63abf487f326b/handlebars-v4.7.8.js"
     ],
-    "exampleProjectId": "TKQIs7",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "string conversion using handlebars template engine",
     "tags": [
         "template",
@@ -52,7 +54,5 @@
         "placeholder",
         "render",
         "variables"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

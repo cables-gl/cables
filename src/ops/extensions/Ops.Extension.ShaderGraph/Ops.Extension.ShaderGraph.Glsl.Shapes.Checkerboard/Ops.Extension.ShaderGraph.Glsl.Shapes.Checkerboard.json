@@ -1,56 +1,66 @@
 {
-    "id": "db059aa7-c47c-461b-8a38-94e56866f726",
-    "created": 1796204533948,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new op",
             "author": "pandur",
-            "date": 1796204533948
+            "date": 1796204533948,
+            "message": "created op",
+            "type": "new op"
         },
         {
-            "message": "Extension.ShaderGraph.Glsl.Checkerboard renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.Checkerboard",
-            "type": "rename",
             "author": "pandur",
-            "date": 1796204859646
+            "date": 1796204859646,
+            "message": "Extension.ShaderGraph.Glsl.Checkerboard renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.Checkerboard",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1796204533948,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "id": "db059aa7-c47c-461b-8a38-94e56866f726",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Square",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "uv",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "num",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "num y",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "2D checkerboard pattern",
     "tags": [
         "shader graph",
@@ -62,15 +72,5 @@
         "grid",
         "pattern",
         "2d shape"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "docs": {
-        "ports": []
-    }
+    ]
 }

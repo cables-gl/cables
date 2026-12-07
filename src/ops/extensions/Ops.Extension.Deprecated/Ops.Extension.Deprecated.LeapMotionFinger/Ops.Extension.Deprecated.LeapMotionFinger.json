@@ -1,87 +1,87 @@
 {
-    "updated": 1519813948333,
     "authorName": "pandur",
-    "id": "6d31ca09-7831-47e6-81d6-7875fd16e6c3",
+    "changelog": [],
     "created": 1519813948334,
+    "id": "6d31ca09-7831-47e6-81d6-7875fd16e6c3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "leap frame"
+                "name": "leap frame",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "hand index"
+                "name": "hand index",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "finger index"
+                "name": "finger index",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "btip x"
+                "name": "btip x",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "btip y"
+                "name": "btip y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "btip z"
+                "name": "btip z",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "tip x"
+                "name": "tip x",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "tip y"
+                "name": "tip y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "tip z"
+                "name": "tip z",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "pip x"
+                "name": "pip x",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "pip y"
+                "name": "pip y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "pip z"
+                "name": "pip z",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "joint x"
+                "name": "joint x",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "joint y"
+                "name": "joint y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "joint z"
+                "name": "joint z",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "carpal x"
+                "name": "carpal x",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "carpal y"
+                "name": "carpal y",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "carpal z"
+                "name": "carpal z",
+                "type": "0"
             }
         ]
     },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "updated": 1519813948333
 }

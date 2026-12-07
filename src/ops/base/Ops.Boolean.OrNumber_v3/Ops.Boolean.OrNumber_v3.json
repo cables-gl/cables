@@ -1,46 +1,57 @@
 {
-    "id": "aaf9c504-3c1f-43e4-b613-eebc5ffda890",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1599132769125,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "New version v3: Port will now show an arrow indicating which value is used",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1792576945483
+            "date": 1792576945483,
+            "message": "New version v3: Port will now show an arrow indicating which value is used",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1792576820119,
+    "docs": {
+        "ports": [
+            {
+                "name": "Result",
+                "text": "Selected string output"
+            }
+        ]
+    },
+    "exampleProjectId": "J4cYet",
+    "id": "aaf9c504-3c1f-43e4-b613-eebc5ffda890",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
-                "name": "Number 0",
-                "longPort": 2,
                 "group": "Number ",
-                "subType": "number"
+                "longPort": 2,
+                "name": "Number 0",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Number 1",
-                "uititle": "add port",
                 "group": "Number ",
-                "subType": "number"
+                "name": "Number 1",
+                "subType": "number",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Switch between multiple numbers with an index",
     "tags": [
         "select",
@@ -50,16 +61,5 @@
         "pick",
         "fallback",
         "or"
-    ],
-    "docs": {
-        "ports": [
-            {
-                "name": "Result",
-                "text": "Selected string output"
-            }
-        ]
-    },
-    "license": "MIT",
-    "isReleased": true,
-    "exampleProjectId": "J4cYet"
+    ]
 }

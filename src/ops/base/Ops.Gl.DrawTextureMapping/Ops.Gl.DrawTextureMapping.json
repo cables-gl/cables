@@ -1,32 +1,38 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "f61e47de-9156-4243-9a83-79002aeaf7be",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511946146997,
+    "exampleProjectId": "Nu7dJ5",
+    "id": "f61e47de-9156-4243-9a83-79002aeaf7be",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num Points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw texture mapping coordinates",
     "tags": [
         "uv",
@@ -35,11 +41,5 @@
         "debug",
         "unwrap",
         "visualize"
-    ],
-    "exampleProjectId": "Nu7dJ5",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

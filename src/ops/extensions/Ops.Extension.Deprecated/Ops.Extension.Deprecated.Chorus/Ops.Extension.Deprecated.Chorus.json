@@ -1,54 +1,54 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Stereo chorus effect",
+    "authorName": "pandur",
+    "changelog": [],
+    "created": 1558041223333,
+    "id": "0dfd97e6-7ac9-4de9-b895-a52ef2ca9cbb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Audio In"
+                "name": "Audio In",
+                "type": "2"
             },
             {
-                "type": "4",
-                "name": "Frequency"
+                "name": "Frequency",
+                "type": "4"
             },
             {
-                "type": "4",
-                "name": "Depth"
+                "name": "Depth",
+                "type": "4"
             },
             {
-                "type": "0",
-                "name": "Delay Time"
+                "name": "Delay Time",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Oscillator Type"
+                "name": "Oscillator Type",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Spread"
+                "name": "Spread",
+                "type": "0"
             },
             {
-                "type": "4",
-                "name": "Feedback"
+                "name": "Feedback",
+                "type": "4"
             },
             {
-                "type": "4",
-                "name": "Wet"
+                "name": "Wet",
+                "type": "4"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Audio Out"
+                "name": "Audio Out",
+                "type": "2"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "0dfd97e6-7ac9-4de9-b895-a52ef2ca9cbb",
-    "created": 1558041223333,
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Stereo chorus effect"
 }

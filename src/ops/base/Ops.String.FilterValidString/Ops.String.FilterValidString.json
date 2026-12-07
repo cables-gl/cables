@@ -1,24 +1,69 @@
 {
-    "id": "a522235d-f220-46ea-bc26-13a5b20ec8c6",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1584353579020
+            "date": 1584353579020,
+            "message": "created op"
         },
         {
-            "message": "Ops.String.IsNull renamed to Ops.String.IsValidString",
             "author": "pandur",
-            "date": 1584353819547
+            "date": 1584353819547,
+            "message": "Ops.String.IsNull renamed to Ops.String.IsValidString"
         },
         {
-            "message": "Ops.String.IsValidString renamed to Ops.String.FilterValidString",
             "author": "pandur",
-            "date": 1587047979555
+            "date": 1587047979555,
+            "message": "Ops.String.IsValidString renamed to Ops.String.FilterValidString"
         }
     ],
-    "authorName": "pandur",
     "created": 1584353798919,
+    "docs": {
+        "ports": []
+    },
+    "id": "a522235d-f220-46ea-bc26-13a5b20ec8c6",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Invalid if null",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Invalid if undefined",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Invalid if empty",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Invalid if 0",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Last Valid String",
+                "type": 5
+            },
+            {
+                "name": "Is Valid",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "filter valid strings (not null,undefined or empty)",
     "tags": [
         "hold",
@@ -29,50 +74,5 @@
         "null check",
         "undefined"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Invalid if null",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Invalid if undefined",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Invalid if empty",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Invalid if 0",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Last Valid String"
-            },
-            {
-                "type": 0,
-                "name": "Is Valid",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

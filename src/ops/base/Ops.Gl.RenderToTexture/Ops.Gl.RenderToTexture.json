@@ -1,4 +1,103 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1694675823213,
+            "message": "Ops.Gl.Render2Texture renamed to Ops.Gl.RenderToTexture",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510268440125,
+    "docs": {
+        "ports": []
+    },
+    "id": "d01fa820-396c-4cb5-9d78-6b14762852af",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "use viewport size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Auto Aspect",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "MSAA index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "HDR",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "Pixelformat Float 32bit"
+            },
+            {
+                "name": "Depth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "textureDepth",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Render the scene into a texture",
     "tags": [
         "framebuffer",
@@ -9,106 +108,7 @@
         "post processing",
         "capture scene"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "use viewport size",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "texture width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture height",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Auto Aspect",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "MSAA index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "HDR",
-                "uititle": "Pixelformat Float 32bit",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Depth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clear",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "textureDepth",
-                "objType": "texture"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "d01fa820-396c-4cb5-9d78-6b14762852af",
-    "created": 1510268440125,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
     "youtubeids": [
         "XmOk70epdf0"
-    ],
-    "changelog": [
-        {
-            "message": "Ops.Gl.Render2Texture renamed to Ops.Gl.RenderToTexture",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694675823213
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

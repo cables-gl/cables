@@ -1,28 +1,28 @@
 {
     "authorName": "andro",
-    "id": "a21cd004-5cdf-4da2-8866-d1372497c3ff",
     "created": 1537272426333,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Boolean in",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Boolean out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Is a template for creating Boolean ports",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "rWJICn",
+    "id": "a21cd004-5cdf-4da2-8866-d1372497c3ff",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Boolean in",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Boolean out",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is a template for creating Boolean ports"
 }

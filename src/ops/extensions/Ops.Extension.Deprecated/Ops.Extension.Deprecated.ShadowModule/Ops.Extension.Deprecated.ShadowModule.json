@@ -1,73 +1,73 @@
 {
-    "id": "8aa0c342-d5eb-4f7b-94d7-b8cb98f78bb9",
+    "authorName": "cables",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1588156361782
+            "date": 1588156361782,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.ShadowModule renamed to Ops.Admin.ShadowModule",
             "author": "cables",
-            "date": 1588166898814
+            "date": 1588166898814,
+            "message": "Ops.User.cables.ShadowModule renamed to Ops.Admin.ShadowModule"
         },
         {
-            "message": "Ops.Admin.ShadowModule renamed to Ops.Deprecated.Admin.ShadowModule",
             "author": "pandur",
-            "date": 1596056018705
+            "date": 1596056018705,
+            "message": "Ops.Admin.ShadowModule renamed to Ops.Deprecated.Admin.ShadowModule"
         },
         {
+            "author": "pandur",
+            "date": 1750154076020,
             "message": "op Deprecated.Admin.ShadowModule was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1750154076020
+            "type": "deprecation"
         }
     ],
-    "authorName": "cables",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1588156396111,
+    "id": "8aa0c342-d5eb-4f7b-94d7-b8cb98f78bb9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Trigger In"
+                "name": "Trigger In",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Cast Shadow",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Receive Shadow",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Algorithm index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Samples index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Sample Spread",
                 "group": "Shadow Settings",
-                "subType": "integer"
+                "name": "Sample Spread",
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger Out"
+                "name": "Trigger Out",
+                "type": "1"
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
     "license": "MIT"
 }

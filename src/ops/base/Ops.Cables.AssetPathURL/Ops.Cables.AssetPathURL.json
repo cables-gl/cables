@@ -1,28 +1,32 @@
 {
-    "id": "e502ae39-c87e-4516-9e78-cb71333bcfff",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550675120371
+            "date": 1550675120371,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1550675501300,
+    "docs": {},
+    "exampleProjectId": "mwhthf",
+    "id": "e502ae39-c87e-4516-9e78-cb71333bcfff",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Filename"
+                "name": "Filename",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get the asset URL for a filename",
     "tags": [
         "file path",
@@ -32,9 +36,5 @@
         "resolve",
         "location",
         "uploaded file"
-    ],
-    "docs": {},
-    "exampleProjectId": "mwhthf",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

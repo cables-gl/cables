@@ -1,37 +1,43 @@
 {
-    "id": "dae7416d-b130-487e-bdd3-ca5a18278d47",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1548778386865
+            "date": 1548778386865,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1548778392795,
+    "docs": {
+        "ports": []
+    },
+    "id": "dae7416d-b130-487e-bdd3-ca5a18278d47",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Elements",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Calculate"
+                "name": "Calculate",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Fill an XYZ array with existing duplicate points until it reaches the length ",
     "tags": [
         "pad",
@@ -41,11 +47,5 @@
         "resize",
         "points"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

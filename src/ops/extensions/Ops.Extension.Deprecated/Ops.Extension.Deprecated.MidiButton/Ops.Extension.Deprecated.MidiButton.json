@@ -1,64 +1,64 @@
 {
-    "updated": 1516046845216,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "62b1d1bc-6fb9-4293-97e8-3f05646348a5",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560334329264,
+            "message": "Ops.Devices.Midi.MidiButton renamed to Ops.Dreprecated.Devices.Midi.MidiButton"
+        },
+        {
+            "author": "pandur",
+            "date": 1567675245254,
+            "message": "Ops.Dreprecated.Devices.Midi.MidiButton renamed to Ops.Deprecated.Devices.Midi.MidiButton"
+        }
+    ],
     "created": 1515015855827,
+    "docs": {
+        "ports": []
+    },
+    "id": "62b1d1bc-6fb9-4293-97e8-3f05646348a5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event Input"
+                "name": "Event Input",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "note"
+                "name": "note",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Channel"
+                "name": "Channel",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "learn"
+                "name": "learn",
+                "type": "1"
             },
             {
-                "type": "0",
-                "name": "Light"
+                "name": "Light",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Event Output"
+                "name": "Event Output",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "pressed"
+                "name": "pressed",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "triggers when midi button is pressed",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "eDlaFD_d5lc",
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.MidiButton renamed to Ops.Dreprecated.Devices.Midi.MidiButton",
-            "author": "pandur",
-            "date": 1560334329264
-        },
-        {
-            "message": "Ops.Dreprecated.Devices.Midi.MidiButton renamed to Ops.Deprecated.Devices.Midi.MidiButton",
-            "author": "pandur",
-            "date": 1567675245254
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1516046845216,
+    "youtubeid": "eDlaFD_d5lc"
 }

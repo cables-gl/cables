@@ -1,65 +1,65 @@
 {
-    "id": "be0e2668-4a03-477b-993c-766aa53a904a",
-    "created": 1775112621120,
-    "license": "MIT",
     "authorName": "pandur",
-    "summary": "Create an array from multiple number inputs",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 0,
-                "name": "Edit",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Numbers_0",
-                "longPort": 2,
-                "group": "Numbers",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Numbers_1",
-                "uititle": "add port",
-                "group": "Numbers",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Num Values",
-                "subType": "number"
-            }
-        ]
-    },
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1775121233650,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1775406055249,
+            "message": "op Dev.SplineEditNew was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "cloneOf": "89d50b13-963c-4344-8047-2fb15377d7b0",
+    "created": 1775112621120,
     "docs": {
         "ports": []
     },
     "hasExample": false,
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1775121233650
-        },
-        {
-            "message": "op Dev.SplineEditNew was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1775406055249
-        }
-    ],
-    "cloneOf": "89d50b13-963c-4344-8047-2fb15377d7b0",
-    "isReleased": true
+    "id": "be0e2668-4a03-477b-993c-766aa53a904a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Edit",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Numbers",
+                "longPort": 2,
+                "name": "Numbers_0",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Numbers",
+                "name": "Numbers_1",
+                "subType": "number",
+                "type": 0,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Num Values",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create an array from multiple number inputs"
 }

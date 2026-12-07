@@ -1,55 +1,19 @@
 {
     "authorName": "stephan",
-    "id": "a1e9afb6-a0f8-4ec6-a86c-86f50a441bee",
-    "created": 1584698303551,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": 5,
-                "name": "topic"
-            },
-            {
-                "type": 0,
-                "name": "Receive Own Data",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Use named Trigger",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "client id"
-            },
-            {
-                "type": 5,
-                "name": "Trigger name"
-            },
-            {
-                "type": 1,
-                "name": "received"
-            }
-        ]
-    },
-    "summary": "Receives trigger from the socketcluster socket/topic",
-    "tags": [
-        "websocket",
-        "realtime",
-        "network",
-        "receive",
-        "listen",
-        "messaging",
-        "event",
-        "multiplayer"
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1671003660905,
+            "message": "Ops.Net.SocketCluster.SocketClusterRecieveTrigger renamed to Ops.Extension.SocketCluster.SocketClusterRecieveTrigger"
+        },
+        {
+            "author": "stephan",
+            "date": 1779111952573,
+            "message": "Unsubscribe from channel on socket change",
+            "type": "bugfix"
+        }
     ],
+    "created": 1584698303551,
     "docs": {
         "ports": [
             {
@@ -78,20 +42,56 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Net.SocketCluster.SocketClusterRecieveTrigger renamed to Ops.Extension.SocketCluster.SocketClusterRecieveTrigger",
-            "author": "stephan",
-            "date": 1671003660905
-        },
-        {
-            "message": "Unsubscribe from channel on socket change",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1779111952573
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "mecjP3",
-    "isReleased": true
+    "id": "a1e9afb6-a0f8-4ec6-a86c-86f50a441bee",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "socket",
+                "objType": "socketcluster",
+                "type": 2
+            },
+            {
+                "name": "topic",
+                "type": 5
+            },
+            {
+                "name": "Receive Own Data",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Use named Trigger",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "client id",
+                "type": 5
+            },
+            {
+                "name": "Trigger name",
+                "type": 5
+            },
+            {
+                "name": "received",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Receives trigger from the socketcluster socket/topic",
+    "tags": [
+        "websocket",
+        "realtime",
+        "network",
+        "receive",
+        "listen",
+        "messaging",
+        "event",
+        "multiplayer"
+    ]
 }

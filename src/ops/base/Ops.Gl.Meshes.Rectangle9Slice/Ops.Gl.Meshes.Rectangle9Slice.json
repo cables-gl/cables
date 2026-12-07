@@ -1,70 +1,93 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "40d98dbd-6c15-4852-a130-fcac19090ad8",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1695109910942,
+            "message": "cloned op from Ops.Gl.Meshes.Corner",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1766137930051,
+            "message": "fixed issues with scale influencing the texturecoords, resulting in stretched visuals at the bottom border",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1695109910941,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WkQpIG",
+    "id": "40d98dbd-6c15-4852-a130-fcac19090ad8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Width",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Height",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Border Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Align",
                 "name": "pivot x index",
-                "group": "Align",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "pivot y index",
                 "group": "Align",
-                "subType": "integer"
+                "name": "pivot y index",
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "nine slice image format texture mapped rectangle ",
     "tags": [
         "9-slice",
@@ -75,28 +98,5 @@
         "button",
         "border",
         "stretch"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "WkQpIG",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Meshes.Corner",
-            "author": "pandur",
-            "date": 1695109910942,
-            "type": "new"
-        },
-        {
-            "message": "fixed issues with scale influencing the texturecoords, resulting in stretched visuals at the bottom border",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1766137930051
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

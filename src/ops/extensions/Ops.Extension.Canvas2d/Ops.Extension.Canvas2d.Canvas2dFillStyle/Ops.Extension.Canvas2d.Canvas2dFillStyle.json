@@ -1,50 +1,55 @@
 {
-    "id": "3c8bf51e-c676-4d8e-910a-c5bf77953540",
-    "created": 1708358266712,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1708358266766
+            "date": 1708358266766,
+            "message": "created op",
+            "type": "new"
         }
     ],
+    "created": 1708358266712,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nc4BAy",
+    "id": "3c8bf51e-c676-4d8e-910a-c5bf77953540",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "a",
                 "group": "Color",
-                "subType": "number"
+                "name": "a",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
@@ -57,10 +62,5 @@
         "brush",
         "fillstyle",
         "gradient"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "nc4BAy",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

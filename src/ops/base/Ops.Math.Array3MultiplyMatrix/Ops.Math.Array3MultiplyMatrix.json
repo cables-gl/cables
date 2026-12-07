@@ -1,33 +1,48 @@
 {
     "authorName": "pandur",
-    "id": "a83aca4c-48ab-41ad-9943-3f4d03777ae8",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561119657386,
+            "message": "Ops.Math.Array3xMultiplyMatrix renamed to Ops.Math.Array3MultiplyMatrix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517319361414,
+    "docs": {
+        "ports": []
+    },
+    "id": "a83aca4c-48ab-41ad-9943-3f4d03777ae8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Matrix"
+                "name": "Matrix",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "multiply every XYZ coordinate with a matrix",
     "tags": [
         "transform",
@@ -37,20 +52,5 @@
         "mat4",
         "points"
     ],
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "Ops.Math.Array3xMultiplyMatrix renamed to Ops.Math.Array3MultiplyMatrix",
-            "author": "pandur",
-            "date": 1561119657386
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

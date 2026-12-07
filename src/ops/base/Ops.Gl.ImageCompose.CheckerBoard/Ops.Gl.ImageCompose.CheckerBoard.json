@@ -1,44 +1,72 @@
 {
+    "author": "5a0fe67d9641cedb39929853",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701856072778,
+            "message": "Ops.Gl.TextureEffects.CheckerBoard renamed to Ops.Gl.ImageComp.CheckerBoard",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1701856091561,
+            "message": "Ops.Gl.ImageComp.CheckerBoard renamed to Ops.Gl.ImageCompose.CheckerBoard",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1511080400344,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J4KL_4",
+    "id": "9a183b68-f62c-4ba5-aad6-c7976de5a51f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Blend Mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Amount",
                 "group": "Blending",
-                "subType": "number"
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Centered",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw a checkerboard pattern",
     "tags": [
         "checker",
@@ -48,33 +76,5 @@
         "pattern",
         "transparency grid"
     ],
-    "author": "5a0fe67d9641cedb39929853",
-    "authorName": "pandur",
-    "id": "9a183b68-f62c-4ba5-aad6-c7976de5a51f",
-    "created": 1511080400344,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "J4KL_4",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.CheckerBoard renamed to Ops.Gl.ImageComp.CheckerBoard",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856072778
-        },
-        {
-            "message": "Ops.Gl.ImageComp.CheckerBoard renamed to Ops.Gl.ImageCompose.CheckerBoard",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856091561
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

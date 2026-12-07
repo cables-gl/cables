@@ -1,10 +1,10 @@
 {
-    "name": "Ops.Extension.SocketCluster",
-    "summary": "Connect to a SocketCluster server and manage the connection",
+    "description": "",
     "licence": {
         "name": "MIT"
     },
-    "description": "",
-    "visibility": "public",
-    "license": "MIT"
+    "license": "MIT",
+    "name": "Ops.Extension.SocketCluster",
+    "summary": "Connect to a SocketCluster server and manage the connection",
+    "visibility": "public"
 }

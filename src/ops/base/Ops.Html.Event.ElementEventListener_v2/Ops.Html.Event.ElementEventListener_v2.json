@@ -1,64 +1,14 @@
 {
     "authorName": "pandur",
-    "id": "c20ac53e-7ec7-4ac6-8ab9-88c1ad1ea6ea",
-    "created": 1706603656087,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 5,
-                "name": "Event Name"
-            },
-            {
-                "type": 0,
-                "name": "Use Capture",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Prevent Default",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Stop Propagation",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element Passthrough"
-            },
-            {
-                "type": 1,
-                "name": "Event Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Event Object"
-            },
-            {
-                "type": 2,
-                "name": "Event Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Listen for browser or custom events on an HTML element",
-    "tags": [
-        "click",
-        "addeventlistener",
-        "mouse",
-        "dom events",
-        "keyboard",
-        "listen",
-        "callback",
-        "handler"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1736522253434,
+            "message": "Added passthrough of element",
+            "type": "improvement"
+        }
     ],
+    "created": 1706603656087,
     "docs": {
         "ports": [
             {
@@ -87,15 +37,65 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Added passthrough of element",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1736522253434
-        }
-    ],
     "exampleProjectId": "9ixt13",
+    "id": "c20ac53e-7ec7-4ac6-8ab9-88c1ad1ea6ea",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Event Name",
+                "type": 5
+            },
+            {
+                "name": "Use Capture",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Prevent Default",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Stop Propagation",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element Passthrough",
+                "type": 2
+            },
+            {
+                "name": "Event Trigger",
+                "type": 1
+            },
+            {
+                "name": "Event Object",
+                "type": 2
+            },
+            {
+                "name": "Event Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Listen for browser or custom events on an HTML element",
+    "tags": [
+        "click",
+        "addeventlistener",
+        "mouse",
+        "dom events",
+        "keyboard",
+        "listen",
+        "callback",
+        "handler"
+    ]
 }

@@ -1,52 +1,58 @@
 {
-    "id": "d2617561-986e-45bf-8cc0-a930a1c4a89c",
-    "created": 1793359640822,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1793259600837
+            "date": 1793259600837,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1793359640822,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cUnW6D",
+    "id": "d2617561-986e-45bf-8cc0-a930a1c4a89c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Hue",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Saturation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Brightness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
+    "summary": "HSB (hue/saturation/brightness) to RGB conversion",
     "tags": [
         "hsv",
         "hue",
@@ -55,11 +61,5 @@
         "convert",
         "color space",
         "hsl"
-    ],
-    "isReleased": true,
-    "summary": "HSB (hue/saturation/brightness) to RGB conversion",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "cUnW6D"
+    ]
 }

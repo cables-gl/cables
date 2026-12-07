@@ -1,30 +1,42 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1558014398331,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5GuHTy",
+    "id": "a9e7bda2-7f57-4df2-83e3-74cdf63371d7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "length of a vector",
     "tags": [
         "magnitude",
@@ -32,17 +44,5 @@
         "norm",
         "distance",
         "size"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "a9e7bda2-7f57-4df2-83e3-74cdf63371d7",
-    "created": 1558014398331,
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "5GuHTy"
+    ]
 }

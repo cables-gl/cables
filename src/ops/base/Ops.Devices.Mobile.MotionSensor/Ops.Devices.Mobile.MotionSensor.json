@@ -1,64 +1,82 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1559124082791,
+            "message": "added acceleration output without gravity"
+        }
+    ],
+    "created": 1507296025359,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dZ8wQ0",
+    "id": "3b15ad33-0117-4a33-975e-bca154a7f298",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Mul Orientation",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Orientation Alpha",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Orientation Beta",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Orientation Gamme",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration X no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration Y no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Acceleration Z no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Object"
+                "name": "Object",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "get values from the device motion sensor  mobile",
     "tags": [
         "accelerometer",
@@ -69,23 +87,5 @@
         "acceleration",
         "devicemotion"
     ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "3b15ad33-0117-4a33-975e-bca154a7f298",
-    "created": 1507296025359,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added acceleration output without gravity",
-            "author": "pandur",
-            "date": 1559124082791
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dZ8wQ0",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,111 +1,128 @@
 {
     "authorName": "pandur",
-    "id": "51f2207b-daaa-447f-bdbe-87fdd72f0c40",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560943431105,
+            "message": "use new switch ui element for alpha source"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1520863818836,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "SKCL88",
+    "id": "51f2207b-daaa-447f-bdbe-87fdd72f0c40",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "texture",
-                "group": "Color Texture"
-            },
-            {
-                "type": "0",
-                "name": "colorizeTexture",
                 "group": "Color Texture",
-                "subType": "boolean"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "2",
+                "group": "Color Texture",
+                "name": "colorizeTexture",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Opacity",
                 "name": "textureOpacity",
-                "group": "Opacity"
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Alpha Mask Source index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Opacity",
                 "name": "Opacity TexCoords Transform",
-                "group": "Opacity",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Opacity",
                 "name": "Discard Transparent Pixels",
-                "group": "Opacity",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transform",
                 "name": "diffuseRepeatX",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transform",
                 "name": "diffuseRepeatY",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transform",
                 "name": "Tex Offset X",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Texture Transform",
                 "name": "Tex Offset Y",
-                "group": "Texture Transform",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "billboard",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "shader"
+                "name": "shader",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "A material without shading",
     "tags": [
         "unlit",
@@ -118,24 +135,7 @@
         "no lighting",
         "diffuse color"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
     "youtubeids": [
         "F-CUdHq40Pc"
-    ],
-    "changelog": [
-        {
-            "message": "use new switch ui element for alpha source",
-            "author": "pandur",
-            "date": 1560943431105
-        }
-    ],
-    "exampleProjectId": "SKCL88",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,31 +1,35 @@
 {
-    "id": "cd684cea-79f5-41a9-bea1-618729d863bc",
-    "created": 1774950720717,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1774950720717
+            "date": 1774950720717,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1774950720717,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Bje8yn",
+    "id": "cd684cea-79f5-41a9-bea1-618729d863bc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Tag"
+                "name": "Tag",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Get a list of ops that have a specific tag",
     "tags": [
         "find ops",
@@ -35,9 +39,5 @@
         "query",
         "filter",
         "discover"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Bje8yn"
+    ]
 }

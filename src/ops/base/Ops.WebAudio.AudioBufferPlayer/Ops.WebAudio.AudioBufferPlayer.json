@@ -1,79 +1,8 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "05385277-92fc-4d49-b730-11f9ed5e5c0d",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio Buffer"
-            },
-            {
-                "type": "0",
-                "name": "Start / Stop",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Start Time",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Stop Time",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Autoplay",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Loop",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Detune",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Restart"
-            },
-            {
-                "type": "0",
-                "name": "Playback Rate",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            },
-            {
-                "type": "0",
-                "name": "Finished",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Plays back audio data stored in an AudioBuffer",
-    "tags": [
-        "sample player",
-        "play sound",
-        "sfx",
-        "one shot",
-        "trigger sound",
-        "playback",
-        "loop"
+    "coreLibs": [
+        "webaudio"
     ],
     "created": 1506598843485,
     "docs": {
@@ -121,9 +50,80 @@
         ]
     },
     "exampleProjectId": "5PFIfu",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "05385277-92fc-4d49-b730-11f9ed5e5c0d",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio Buffer",
+                "type": "2"
+            },
+            {
+                "name": "Start / Stop",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Start Time",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Stop Time",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Autoplay",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Loop",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Detune",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Restart",
+                "type": "1"
+            },
+            {
+                "name": "Playback Rate",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            },
+            {
+                "name": "Finished",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Plays back audio data stored in an AudioBuffer",
+    "tags": [
+        "sample player",
+        "play sound",
+        "sfx",
+        "one shot",
+        "trigger sound",
+        "playback",
+        "loop"
+    ]
 }

@@ -1,54 +1,25 @@
 {
     "authorName": "pandur",
-    "id": "e6ff2e1b-0c7a-4d0b-b1cf-720c2bbe3514",
-    "created": 1621603158288,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 5,
-                "name": "MimeType"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "encode a string to base64",
-    "tags": [
-        "encode",
-        "base64",
-        "btoa",
-        "convert",
-        "binary"
-    ],
     "changelog": [
         {
-            "message": "cloned op from Ops.String.Base64Encode",
             "author": "stephan",
-            "date": 1621603158289
+            "date": 1621603158289,
+            "message": "cloned op from Ops.String.Base64Encode"
         },
         {
+            "author": "pandur",
+            "date": 1715960909179,
             "message": "Always output data url",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715960909179
+            "type": "improvement"
         },
         {
-            "message": "Add mime input port, e.g. \"image/svg+xml\" or \"image/jpeg\"",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1715960934577
+            "date": 1715960934577,
+            "message": "Add mime input port, e.g. \"image/svg+xml\" or \"image/jpeg\"",
+            "type": "improvement"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1621603158288,
     "docs": {
         "ports": [
             {
@@ -61,6 +32,35 @@
             }
         ]
     },
+    "id": "e6ff2e1b-0c7a-4d0b-b1cf-720c2bbe3514",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "MimeType",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "encode a string to base64",
+    "tags": [
+        "encode",
+        "base64",
+        "btoa",
+        "convert",
+        "binary"
+    ],
+    "youtubeids": []
 }

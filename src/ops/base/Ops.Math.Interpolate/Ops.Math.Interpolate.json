@@ -1,4 +1,39 @@
 {
+    "authorName": "pandur",
+    "created": 1558014630016,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XuKATy",
+    "id": "d126e2c8-221e-428f-8ff4-8b8c5f6b8905",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Percentage",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Interpolate between values, lerp, linear interpolate",
     "tags": [
         "lerp",
@@ -7,40 +42,5 @@
         "tween",
         "transition",
         "linear"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value 2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Percentage",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "d126e2c8-221e-428f-8ff4-8b8c5f6b8905",
-    "created": 1558014630016,
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "XuKATy"
+    ]
 }

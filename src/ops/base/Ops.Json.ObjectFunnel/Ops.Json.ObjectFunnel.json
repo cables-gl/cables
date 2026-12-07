@@ -1,37 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "ff67d867-098e-4eb1-8b37-00ec0863ce5e",
     "created": 1519813843868,
+    "docs": {
+        "ports": []
+    },
+    "id": "ff67d867-098e-4eb1-8b37-00ec0863ce5e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object1"
+                "name": "Object1",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object2"
+                "name": "Object2",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object3"
+                "name": "Object3",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object4"
+                "name": "Object4",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Object5"
+                "name": "Object5",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Out Object"
+                "name": "Out Object",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "outputs the last changed object",
     "tags": [
         "last changed",
@@ -40,10 +45,5 @@
         "combine inputs",
         "most recent",
         "update"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

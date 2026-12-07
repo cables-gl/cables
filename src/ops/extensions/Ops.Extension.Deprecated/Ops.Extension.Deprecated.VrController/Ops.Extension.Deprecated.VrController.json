@@ -1,63 +1,63 @@
 {
-    "id": "62d07814-d8a9-4e86-a6a1-e8ce58140c0b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1558872106245
+            "date": 1558872106245,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.Vr.VrController renamed to Ops.Deprecated.Gl.Vr.VrController",
             "author": "pandur",
-            "date": 1665557343854
+            "date": 1665557343854,
+            "message": "Ops.Gl.Vr.VrController renamed to Ops.Deprecated.Gl.Vr.VrController"
         }
     ],
-    "authorName": "pandur",
     "created": 1558872158170,
+    "docs": {
+        "ports": []
+    },
+    "id": "62d07814-d8a9-4e86-a6a1-e8ce58140c0b",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "update"
+                "name": "update",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "Controller"
+                "name": "Controller",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Valid",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pos X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pos Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pos Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "VR Controller / Currently not being developed due to XR update",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,55 +1,55 @@
 {
-    "id": "2c976d3c-fd60-4c43-8e60-140aaf331b64",
-    "created": 1762813698224,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1762813698253
+            "date": 1762813698253,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            },
-            {
-                "type": 1,
-                "name": "Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Image dataUrl"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
+    "created": 1762813698224,
     "dependencies": [
         {
             "src": "https://unpkg.com/modern-screenshot/dist/index.js",
             "type": "commonjs"
         }
     ],
-    "exampleProjectId": "fPPga2",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "fPPga2",
+    "id": "2c976d3c-fd60-4c43-8e60-140aaf331b64",
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Image dataUrl",
+                "type": 5
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Render an HTML element into a texture",
     "tags": [
         "dom",

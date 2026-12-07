@@ -1,41 +1,47 @@
 {
-    "id": "ea957aae-c9c7-4d2a-a227-c2a10042f554",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1653203279586,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1653203366131,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "yeJETy",
+    "id": "ea957aae-c9c7-4d2a-a227-c2a10042f554",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gain",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Bias",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Custom easing curve via schlick bias and gain",
     "tags": [
         "bias",
@@ -44,11 +50,5 @@
         "curve",
         "schlick",
         "contrast"
-    ],
-    "exampleProjectId": "yeJETy",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

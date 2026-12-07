@@ -1,96 +1,102 @@
 {
-    "id": "1c2c6c2b-3a94-4e62-beed-56f6ef387b39",
-    "created": 1787555432343,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786440227951,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786440227951
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786539117109,
             "message": "Extension.MiniGpu.Sg.Var renamed to Ops.Extension.ShaderGraph.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539117109
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539281115,
             "message": "Extension.ShaderGraph.Var renamed to Ops.Extension.ShaderGraph.Lang.Var",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539281115
+            "type": "rename"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786543324018
+            "date": 1786543324018,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787555432343
+            "date": 1787555432343,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787555432343,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "1c2c6c2b-3a94-4e62-beed-56f6ef387b39",
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 2,
                 "name": "mvp",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "model",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "view",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "proj",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "res",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "time",
-                "objType": "sg_f32"
+                "objType": "sg_f32",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Default uniforms: MVP, model, view, projection, time",
     "tags": [
         "wgsl",
@@ -103,11 +109,5 @@
         "camera",
         "uniforms",
         "transform"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
     ]
 }

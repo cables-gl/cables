@@ -1,48 +1,58 @@
 {
-    "id": "a86a0bdc-dd09-458e-b1c9-31ca2cb36da7",
-    "created": 1706692165490,
     "authorName": "pandur",
+    "caniusequery": "pointerLock",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1706692165490
+            "date": 1706692165490,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.Pds6IV2.PointerLock renamed to Ops.Devices.Mouse.PointerLock",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706698541759
+            "date": 1706698541759,
+            "message": "Ops.Patch.Pds6IV2.PointerLock renamed to Ops.Devices.Mouse.PointerLock",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1706692165490,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ds6IV2",
+    "id": "a86a0bdc-dd09-458e-b1c9-31ca2cb36da7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "1",
-                "name": "Start"
+                "name": "Start",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Is Locked",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "locks the pointer to the canvas and hides the cursor",
     "tags": [
         "capture mouse",
@@ -51,15 +61,5 @@
         "mouse look",
         "first person",
         "lock"
-    ],
-    "caniusequery": "pointerLock",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ds6IV2",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

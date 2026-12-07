@@ -1,30 +1,46 @@
 {
     "authorName": "pandur",
-    "id": "ec2784ab-9174-4052-894b-744a18e0d348",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560333473339,
+            "message": "Ops.Gl.Matrix.multiplyModelMatrix renamed to Ops.Gl.Matrix.MultiplyModelMatrix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517219700410,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HkYpci",
+    "id": "ec2784ab-9174-4052-894b-744a18e0d348",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Identity",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "matrix"
+                "name": "matrix",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "multiply model matrix",
     "tags": [
         "transform",
@@ -33,21 +49,5 @@
         "apply",
         "mat4",
         "model"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Matrix.multiplyModelMatrix renamed to Ops.Gl.Matrix.MultiplyModelMatrix",
-            "author": "pandur",
-            "date": 1560333473339
-        }
-    ],
-    "license": "MIT",
-    "exampleProjectId": "HkYpci",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

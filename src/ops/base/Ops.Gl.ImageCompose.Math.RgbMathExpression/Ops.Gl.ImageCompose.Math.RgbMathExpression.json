@@ -1,4 +1,104 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1678981059161,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1708513766728,
+            "message": "Add parameter to set alpha channel",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1678981059161,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "tG4xFs",
+    "id": "ffce294c-be45-493b-96cb-05ce35af3588",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "R =",
+                "type": 5
+            },
+            {
+                "name": "G =",
+                "type": 5
+            },
+            {
+                "name": "B =",
+                "type": 5
+            },
+            {
+                "name": "A =",
+                "type": 5
+            },
+            {
+                "name": "Update Shader",
+                "type": 1
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "w",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "texA",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "texB",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "texC",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "code",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Execute a glsl code math expression in an image compose ",
     "tags": [
         "math",
@@ -9,105 +109,5 @@
         "shader",
         "custom"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 5,
-                "name": "R ="
-            },
-            {
-                "type": 5,
-                "name": "G ="
-            },
-            {
-                "type": 5,
-                "name": "B ="
-            },
-            {
-                "type": 5,
-                "name": "A ="
-            },
-            {
-                "type": 1,
-                "name": "Update Shader"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "w",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "texA",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "texB",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "texC",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 5,
-                "name": "code"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "ffce294c-be45-493b-96cb-05ce35af3588",
-    "created": 1678981059161,
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1678981059161,
-            "type": "new op"
-        },
-        {
-            "message": "Add parameter to set alpha channel",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1708513766728
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "tG4xFs",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

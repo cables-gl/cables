@@ -1,30 +1,44 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "fc75b841-a55f-4474-8746-61218588598d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771841444045,
+            "message": "Added trigger to toggle between play/pause",
+            "type": "feature"
+        }
+    ],
     "created": 1504850778646,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3F6DOe",
+    "id": "fc75b841-a55f-4474-8746-61218588598d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Play"
+                "name": "Play",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Pause"
+                "name": "Pause",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Toggle"
+                "name": "Toggle",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "start timeline",
     "tags": [
         "start",
@@ -32,19 +46,5 @@
         "run",
         "resume",
         "play"
-    ],
-    "exampleProjectId": "3F6DOe",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "Added trigger to toggle between play/pause",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1771841444045
-        }
-    ],
-    "isReleased": true
+    ]
 }

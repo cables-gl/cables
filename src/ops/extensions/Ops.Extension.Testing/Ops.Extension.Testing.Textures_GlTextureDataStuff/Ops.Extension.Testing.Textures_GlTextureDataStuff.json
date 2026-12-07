@@ -1,40 +1,40 @@
 {
-    "id": "668bf5fa-a520-44e0-8321-8ccd86032e52",
-    "created": 1716467448392,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716467448423,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716467448423
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1716467449035,
             "message": " updated core libs: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1716467449035
+            "type": ""
         },
         {
-            "message": "Extension.Testing.GlTextureDataStuff renamed to Ops.Extension.Testing.Textures_GlTextureDataStuff",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732491537
+            "date": 1740732491537,
+            "message": "Extension.Testing.GlTextureDataStuff renamed to Ops.Extension.Testing.Textures_GlTextureDataStuff",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1716467448392,
+    "id": "668bf5fa-a520-44e0-8321-8ccd86032e52",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "ibuji90r6",
+                "type": 1,
                 "uititle": "exe"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

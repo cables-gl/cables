@@ -1,32 +1,57 @@
 {
     "author": "5a0fe67d9641cedb39929853",
     "authorName": "pandur",
-    "id": "203a3bcd-7fff-4791-aab7-378f2b68bf29",
-    "created": 1637079875909,
-    "libs": [],
-    "credits": [
+    "changelog": [
         {
-            "title": "conway-heart",
-            "author": "mikolalysenko",
-            "url": "https://github.com/mikolalysenko/conway-hart",
-            "licence": "GPL"
+            "author": "stephan",
+            "date": 1637079875909,
+            "message": "cloned op from Ops.Gl.Meshes.Polyhedron"
+        },
+        {
+            "author": "stephan",
+            "date": 1646674582145,
+            "message": "fixed crash when using illegal seed"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1637079875909,
+    "credits": [
+        {
+            "author": "mikolalysenko",
+            "licence": "GPL",
+            "title": "conway-heart",
+            "url": "https://github.com/mikolalysenko/conway-hart"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./conway-hart.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "VRG6Q6",
+    "id": "203a3bcd-7fff-4791-aab7-378f2b68bf29",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Receipt"
+                "name": "Receipt",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "libs": [],
+    "license": "MIT",
     "summary": "Generate 3D polyhedron geometry",
     "tags": [
         "platonic solid",
@@ -38,30 +63,5 @@
         "dodecahedron",
         "crystal",
         "gem"
-    ],
-    "docs": {},
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Meshes.Polyhedron",
-            "author": "stephan",
-            "date": 1637079875909
-        },
-        {
-            "message": "fixed crash when using illegal seed",
-            "author": "stephan",
-            "date": 1646674582145
-        }
-    ],
-    "exampleProjectId": "VRG6Q6",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "dependencies": [
-        {
-            "type": "commonjs",
-            "src": "./conway-hart.js"
-        }
     ]
 }

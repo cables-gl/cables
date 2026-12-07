@@ -1,54 +1,77 @@
 {
     "authorName": "pandur",
-    "id": "f5078d64-2c77-42a4-bf24-4465068e5cc6",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1548415252635,
+            "message": "code cleanup",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1774384735727,
+            "message": "new version: multiport, dynamic number of input textures",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadergraph"
+    ],
     "created": 1774369978125,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "vS5fjz",
+    "id": "f5078d64-2c77-42a4-bf24-4465068e5cc6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Textures_0",
+                "group": "Textures",
                 "longPort": 6,
-                "group": "Textures"
+                "name": "Textures_0",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_1",
-                "group": "Textures"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_2",
-                "group": "Textures"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_3",
-                "group": "Textures"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_4",
-                "group": "Textures"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Textures_5",
-                "uititle": "add port",
-                "group": "Textures"
+                "type": 2,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Texture Array"
+                "name": "Texture Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Textures",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Combine multiple textures into an array",
     "tags": [
         "combine",
@@ -57,28 +80,5 @@
         "list",
         "array",
         "group"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup",
-            "author": "pandur",
-            "date": 1548415252635,
-            "type": "improvement"
-        },
-        {
-            "message": "new version: multiport, dynamic number of input textures",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1774384735727
-        }
-    ],
-    "exampleProjectId": "vS5fjz",
-    "coreLibs": [
-        "cgl_shadergraph"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

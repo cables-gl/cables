@@ -1,7 +1,37 @@
 {
     "authorName": "pandur",
-    "id": "333c6f6d-a9b2-47a5-9a0e-0bb3c6e7a0c1",
     "created": 1520334358051,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3hkdqX",
+    "id": "333c6f6d-a9b2-47a5-9a0e-0bb3c6e7a0c1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Config",
+                "type": 2
+            },
+            {
+                "name": "Name",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Patch Id",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Namespace",
+                "subType": "string",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "read patch config when embedding on another page",
     "tags": [
         "embed",
@@ -11,35 +41,5 @@
         "read",
         "parameters",
         "configuration"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Config"
-            },
-            {
-                "type": 0,
-                "name": "Name",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Patch Id",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Namespace",
-                "subType": "string"
-            }
-        ]
-    },
-    "exampleProjectId": "3hkdqX",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

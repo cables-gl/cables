@@ -1,42 +1,55 @@
 {
     "authorName": "pandur",
-    "id": "392e65eb-4ebe-4adb-8711-e4cfe059c6c9",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1556524546620,
+            "message": "fixed: bug when element faded in, when visible is set to false, when loading the page"
+        }
+    ],
     "created": 1520435372077,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Whj018",
+    "id": "392e65eb-4ebe-4adb-8711-e4cfe059c6c9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "HTML Element"
+                "name": "HTML Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Duration",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Opacity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "PassThrough",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Is Showing",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Fade an HTML element in or out",
     "tags": [
         "show hide",
@@ -46,18 +59,5 @@
         "fade",
         "animate",
         "appear"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "fixed: bug when element faded in, when visible is set to false, when loading the page",
-            "author": "pandur",
-            "date": 1556524546620
-        }
-    ],
-    "exampleProjectId": "Whj018",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

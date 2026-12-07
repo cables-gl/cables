@@ -1,53 +1,53 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560334347582,
+            "message": "Ops.Devices.Midi.MidiToggle renamed to Ops.Deprecated.Devices.Midi.MidiToggle"
+        }
+    ],
+    "created": 1516046806684,
+    "docs": {
+        "ports": []
+    },
+    "id": "b2aed468-d249-4e30-ad26-7902b15fe21c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event Input"
+                "name": "Event Input",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "note",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Channel",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "learn"
+                "name": "learn",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Event Output"
+                "name": "Event Output",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "pressed",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "updated": 1543956236033,
-    "authorName": "pandur",
-    "id": "b2aed468-d249-4e30-ad26-7902b15fe21c",
-    "created": 1516046806684,
+    "license": "MIT",
     "summary": "toggle a bool value by pressing a midi button",
-    "youtubeid": "eDlaFD_d5lc",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.MidiToggle renamed to Ops.Deprecated.Devices.Midi.MidiToggle",
-            "author": "pandur",
-            "date": 1560334347582
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1543956236033,
+    "youtubeid": "eDlaFD_d5lc"
 }

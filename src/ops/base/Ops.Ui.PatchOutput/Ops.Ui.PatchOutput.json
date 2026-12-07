@@ -1,16 +1,21 @@
 {
     "authorName": "pandur",
-    "id": "851b44cb-5667-4140-9800-5aeb7031f1d7",
     "created": 1519813611671,
+    "docs": {
+        "ports": []
+    },
+    "id": "851b44cb-5667-4140-9800-5aeb7031f1d7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 4,
-                "name": "create port"
+                "name": "create port",
+                "type": 4
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "Helper op for sub-patches",
     "tags": [
         "subpatch",
@@ -19,10 +24,5 @@
         "ports",
         "interface",
         "return"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

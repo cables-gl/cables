@@ -1,42 +1,10 @@
 {
-    "summary": "Contains a collection of nice color palettes output to texture or array via index",
-    "tags": [
-        "swatches",
-        "color scheme",
-        "presets",
-        "palette",
-        "theme",
-        "collection",
-        "harmony"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Smooth",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 3,
-                "name": "Color Array"
-            }
-        ]
-    },
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "31d33a1e-9a0a-49f7-8bc8-9e83ab71e23e",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1523828824965,
     "docs": {
         "ports": [
             {
@@ -53,13 +21,45 @@
             }
         ]
     },
-    "created": 1523828824965,
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "xRvD98",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "31d33a1e-9a0a-49f7-8bc8-9e83ab71e23e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Color Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Contains a collection of nice color palettes output to texture or array via index",
+    "tags": [
+        "swatches",
+        "color scheme",
+        "presets",
+        "palette",
+        "theme",
+        "collection",
+        "harmony"
+    ],
+    "youtubeids": []
 }

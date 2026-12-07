@@ -1,30 +1,64 @@
 {
     "authorName": "_LJ_",
-    "id": "7b81ed97-6fb9-4044-a731-962a2a11db27",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1606807781225,
+            "message": "Ops.Html.TransformCSS3DElement renamed to Ops.Deprecated.Html.TransformCSS3DElement"
+        },
+        {
+            "author": "pandur",
+            "date": 1680004830536,
+            "message": "Ops.Deprecated.Html.TransformCSS3DElement renamed to Ops.Html.TransformCSS3DElement",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1715862360389,
+            "message": "Fix problems with HDPI/Retina displays",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1730274090250,
+            "message": "Ops.Html.TransformCSS3DElement renamed to Ops.Html.CSS.TransformCSS3DElement",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1534245119396,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jC_6-u",
+    "id": "7b81ed97-6fb9-4044-a731-962a2a11db27",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "DOMElement"
+                "name": "DOMElement",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "origin index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Transform an Element in 3d space using CSS3D  ",
     "tags": [
         "3d",
@@ -33,39 +67,5 @@
         "dom 3d",
         "position in 3d",
         "html in 3d"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Html.TransformCSS3DElement renamed to Ops.Deprecated.Html.TransformCSS3DElement",
-            "author": "pandur",
-            "date": 1606807781225
-        },
-        {
-            "message": "Ops.Deprecated.Html.TransformCSS3DElement renamed to Ops.Html.TransformCSS3DElement",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680004830536
-        },
-        {
-            "message": "Fix problems with HDPI/Retina displays",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715862360389
-        },
-        {
-            "message": "Ops.Html.TransformCSS3DElement renamed to Ops.Html.CSS.TransformCSS3DElement",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730274090250
-        }
-    ],
-    "exampleProjectId": "jC_6-u",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

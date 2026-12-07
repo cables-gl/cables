@@ -1,38 +1,44 @@
 {
-    "id": "58e01e34-0f42-4861-ad9a-ed96e08f8565",
     "authorName": "pandur",
     "created": 1544711567131,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "44YITy",
+    "id": "58e01e34-0f42-4861-ad9a-ed96e08f8565",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Strategy index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Width Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Return the next values as power of two",
     "tags": [
         "pot",
@@ -43,11 +49,5 @@
         "128",
         "256",
         "512"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "44YITy"
+    ]
 }

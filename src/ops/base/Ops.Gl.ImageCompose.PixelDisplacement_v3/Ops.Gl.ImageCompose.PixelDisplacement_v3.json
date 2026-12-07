@@ -1,63 +1,80 @@
 {
     "authorName": "pandur",
-    "id": "c089646e-9324-48b2-8b32-81240408222e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701856198114,
+            "message": "Ops.Gl.TextureEffects.PixelDisplacement_v3 renamed to Ops.Gl.ImageCompose.PixelDisplacement_v3",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541486742328,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Qxb9W6",
+    "id": "c089646e-9324-48b2-8b32-81240408222e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "displaceTex"
+                "name": "displaceTex",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Blend Mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Amount",
                 "group": "Blending",
-                "subType": "number"
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Axis Displacement Strength",
                 "name": "amount X",
-                "group": "Axis Displacement Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Axis Displacement Strength",
                 "name": "amount Y",
-                "group": "Axis Displacement Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Input index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Zero Displace index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Changes color lookup for every pixel using a displacement map",
     "tags": [
         "displace",
@@ -67,22 +84,5 @@
         "refraction",
         "offset"
     ],
-    "youtubeid": "cc5Vlmvlq6A",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Qxb9W6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.PixelDisplacement_v3 renamed to Ops.Gl.ImageCompose.PixelDisplacement_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856198114
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "cc5Vlmvlq6A"
 }

@@ -1,49 +1,49 @@
 {
-    "id": "867f45b3-c26f-4f37-a1cd-d00b326134bb",
-    "created": 1793110704030,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1793110704039
+            "date": 1793110704039,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1793110704030,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Reuglz",
+    "id": "867f45b3-c26f-4f37-a1cd-d00b326134bb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Count",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "areaScopeBegin",
-                "objType": "areaScope"
+                "objType": "areaScope",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
-    "exampleProjectId": "Reuglz",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Loop, repeat trigger multiple times, stacking"
 }

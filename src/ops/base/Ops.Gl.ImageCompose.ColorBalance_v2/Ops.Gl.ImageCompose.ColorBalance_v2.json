@@ -1,42 +1,55 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650967446715,
+            "message": "cloned op from Ops.Gl.TextureEffects.ColorBalance"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650967446714,
+    "exampleProjectId": "FGVncy",
+    "id": "5af81475-2aa6-451b-a1f3-0980f641a72e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Tone index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "5af81475-2aa6-451b-a1f3-0980f641a72e",
-    "created": 1650967446714,
+    "license": "MIT",
     "summary": "change intensity of r,g,b channels",
     "tags": [
         "grading",
@@ -45,18 +58,5 @@
         "tint",
         "white balance",
         "color cast"
-    ],
-    "exampleProjectId": "FGVncy",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.ColorBalance",
-            "author": "pandur",
-            "date": 1650967446715
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

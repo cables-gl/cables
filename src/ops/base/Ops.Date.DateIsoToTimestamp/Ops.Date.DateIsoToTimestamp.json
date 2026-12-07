@@ -1,33 +1,6 @@
 {
     "authorName": "stephan",
-    "id": "cedf9c37-f864-4416-9675-ecc15f07025d",
     "created": 1572450058843,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "datetime"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "timestamp",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "parses a date and time in iso format and outputs a millisecond timestamp",
-    "tags": [
-        "parse",
-        "iso 8601",
-        "convert",
-        "unix time",
-        "epoch",
-        "date string"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -41,6 +14,33 @@
         ]
     },
     "exampleProjectId": "nsSRrU",
+    "id": "cedf9c37-f864-4416-9675-ecc15f07025d",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "datetime",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "timestamp",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "parses a date and time in iso format and outputs a millisecond timestamp",
+    "tags": [
+        "parse",
+        "iso 8601",
+        "convert",
+        "unix time",
+        "epoch",
+        "date string"
+    ],
+    "youtubeids": []
 }

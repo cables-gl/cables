@@ -1,41 +1,49 @@
 {
-    "id": "c36594f2-8fa1-4b5b-816e-32dbb097c522",
-    "created": 1749562386831,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1749562386832
+            "date": 1749562386832,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1749562386831,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WSi9iO",
+    "id": "c36594f2-8fa1-4b5b-816e-32dbb097c522",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Element out"
+                "name": "Element out",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Make a HTML element draggable to move it around with the mouse",
     "tags": [
         "drag",
@@ -46,13 +54,5 @@
         "pointer",
         "reposition",
         "grab"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "WSi9iO",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

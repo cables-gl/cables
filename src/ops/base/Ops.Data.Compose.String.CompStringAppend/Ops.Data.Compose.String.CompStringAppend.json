@@ -1,52 +1,58 @@
 {
-    "id": "20ed335d-fb41-459e-b1dc-34d1a92074b5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1689760588796
+            "date": 1689760588796,
+            "message": "created op"
         },
         {
-            "message": "Added option do add a linebreak at the end of the new string ",
-            "type": "feature",
             "author": "pandur",
-            "date": 1711547257415
+            "date": 1711547257415,
+            "message": "Added option do add a linebreak at the end of the new string ",
+            "type": "feature"
         }
     ],
+    "created": 1689760598014,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Yqj7eG",
+    "id": "20ed335d-fb41-459e-b1dc-34d1a92074b5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Direction index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "End",
                     "Begin"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Add Break",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1689760598014,
+    "license": "MIT",
     "summary": "Append a string to a string",
     "tags": [
         "add",
@@ -56,11 +62,5 @@
         "compose",
         "extend",
         "write"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Yqj7eG",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

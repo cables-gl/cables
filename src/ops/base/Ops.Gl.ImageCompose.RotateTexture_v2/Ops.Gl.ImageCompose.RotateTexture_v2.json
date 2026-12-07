@@ -1,12 +1,17 @@
 {
-    "summary": "Rotates a texture",
-    "tags": [
-        "rotate",
-        "turn",
-        "angle",
-        "spin",
-        "rotation"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650882742849,
+            "message": "new op",
+            "type": "new op"
+        }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650882742849,
     "docs": {
         "ports": [
             {
@@ -35,69 +40,64 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "flURFr",
     "id": "20b8a2e6-2419-474b-98a4-71a5e3178631",
-    "created": 1650882742849,
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Multiplier",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Crop",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "flURFr",
-    "changelog": [
-        {
-            "message": "new op",
-            "author": "pandur",
-            "date": 1650882742849,
-            "type": "new op"
-        }
+    "license": "MIT",
+    "summary": "Rotates a texture",
+    "tags": [
+        "rotate",
+        "turn",
+        "angle",
+        "spin",
+        "rotation"
     ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

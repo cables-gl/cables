@@ -1,45 +1,49 @@
 {
-    "id": "2c5e73b2-f67b-485e-bb5e-9d3aaa29dfad",
-    "created": 1790597545909,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1790597545910
+            "date": 1790597545910,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1790597545909,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Z16Kfx",
+    "id": "2c5e73b2-f67b-485e-bb5e-9d3aaa29dfad",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Overwrite a texture coming from GLTF file",
     "tags": [
         "replace texture",
@@ -48,9 +52,5 @@
         "change texture",
         "material",
         "custom image"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Z16Kfx"
+    ]
 }

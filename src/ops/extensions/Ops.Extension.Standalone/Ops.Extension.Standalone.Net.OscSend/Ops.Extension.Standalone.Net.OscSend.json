@@ -1,50 +1,60 @@
 {
-    "id": "333a0f10-3c3d-4e79-8127-595dd85509fd",
-    "created": 1724250126260,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724250126261
+            "date": 1724250126261,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724250126260,
+    "dependencies": [
+        {
+            "src": "osc",
+            "type": "npm"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "id": "333a0f10-3c3d-4e79-8127-595dd85509fd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Connection"
+                "name": "Connection",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Net Address"
+                "name": "Net Address",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Port",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "OSC Address"
+                "name": "OSC Address",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Send"
+                "name": "Send",
+                "type": 1
             }
         ],
         "portsOut": []
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "send data to a OSC device",
     "tags": [
         "open sound control",
@@ -54,15 +64,5 @@
         "touchosc",
         "max msp",
         "controller"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "dependencies": [
-        {
-            "type": "npm",
-            "src": "osc"
-        }
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,39 +1,44 @@
 {
-    "id": "f20d260e-f2e1-4277-850c-6b7526d41d22",
+    "authorName": "kikohs",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "kikohs",
-            "date": 1730822472048
+            "date": 1730822472048,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1730822472048,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aAaJgt",
+    "id": "f20d260e-f2e1-4277-850c-6b7526d41d22",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Input string"
+                "name": "Input string",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Random number count",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Random value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Random Numbers"
+                "name": "Random Numbers",
+                "type": 3
             }
         ]
     },
-    "authorName": "kikohs",
-    "created": 1730822472048,
     "license": "MIT",
     "summary": "Random number generator from a string seed",
     "tags": [
@@ -42,10 +47,5 @@
         "string seed",
         "hash",
         "deterministic"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "aAaJgt",
-    "isReleased": true
+    ]
 }

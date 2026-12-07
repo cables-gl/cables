@@ -1,4 +1,29 @@
 {
+    "authorName": "pandur",
+    "created": 1542698065793,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VWb2t7",
+    "id": "12573ba7-866d-40c4-9ddd-14d9331ffe6f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "returns the fractional part of a number",
     "tags": [
         "fractional",
@@ -6,30 +31,5 @@
         "remainder",
         "frac",
         "sawtooth"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "12573ba7-866d-40c4-9ddd-14d9331ffe6f",
-    "created": 1542698065793,
-    "exampleProjectId": "VWb2t7",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

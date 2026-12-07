@@ -1,44 +1,44 @@
 {
-    "id": "c521f240-25bb-4486-bfb9-7c9651123811",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1580310541911
+            "date": 1580310541911,
+            "message": "created op"
         },
         {
-            "message": "Ops.String.StringBreak_v3 renamed to Ops.Deprecated.String.StringBreak_v3",
             "author": "pandur",
-            "date": 1596094357463
+            "date": 1596094357463,
+            "message": "Ops.String.StringBreak_v3 renamed to Ops.Deprecated.String.StringBreak_v3"
         }
     ],
-    "authorName": "pandur",
     "created": 1580310557179,
+    "docs": {
+        "ports": []
+    },
+    "id": "c521f240-25bb-4486-bfb9-7c9651123811",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "5",
-                "name": "String"
+                "name": "String",
+                "type": "5"
             },
             {
-                "type": "0",
                 "name": "Max chars per line",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "5",
-                "name": "Result"
+                "name": "Result",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "insert linebreaks into a string after [num] chars",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

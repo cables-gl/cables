@@ -1,54 +1,54 @@
 {
-    "id": "d459bfa7-46fa-44fa-9f99-2188670cb584",
-    "created": 1771744932022,
-    "license": "MIT",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771744932022,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1771744932022,
+    "id": "d459bfa7-46fa-44fa-9f99-2188670cb584",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Method index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
+                "longPort": 5,
                 "name": "Trigger_0",
-                "longPort": 5
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger_1"
+                "name": "Trigger_1",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger_2"
+                "name": "Trigger_2",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Trigger_3"
+                "name": "Trigger_3",
+                "type": 1
             },
             {
-                "type": 1,
                 "name": "Trigger_4",
+                "type": 1,
                 "uititle": "add port"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1771744932022
-        }
-    ],
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Group OpenSCAD shapes together",
     "tags": [
         "openscad",

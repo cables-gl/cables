@@ -1,66 +1,71 @@
 {
-    "id": "2c7c97d1-3b4d-46d7-8298-c2e74f347746",
-    "created": 1724235837063,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724235837065
+            "date": 1724235837065,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "stephan",
+            "date": 1770826088390,
             "message": "resolve relative paths to patch directory, add output port",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1770826088390
+            "type": "improvement"
         },
         {
-            "message": "Extension.Standalone.Net.ReadTextFile renamed to Ops.Extension.Standalone.Files.ReadTextFile",
-            "type": "rename",
             "author": "stephan",
-            "date": 1794407137293
+            "date": 1794407137293,
+            "message": "Extension.Standalone.Net.ReadTextFile renamed to Ops.Extension.Standalone.Files.ReadTextFile",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724235837063,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PT9Aun",
+    "id": "2c7c97d1-3b4d-46d7-8298-c2e74f347746",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Filename"
+                "name": "Filename",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Read"
+                "name": "Read",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Content"
+                "name": "Content",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Resolved path"
+                "name": "Resolved path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Has Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Read a text file as string from the local file system",
     "tags": [
         "load",
@@ -71,10 +76,5 @@
         "import",
         "filesystem",
         "string"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "PT9Aun",
-    "isReleased": true
+    ]
 }

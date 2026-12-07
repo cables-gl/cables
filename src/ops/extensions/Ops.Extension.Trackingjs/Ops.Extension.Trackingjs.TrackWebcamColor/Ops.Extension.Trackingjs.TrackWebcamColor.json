@@ -1,82 +1,103 @@
 {
-    "id": "546beec8-fcf3-4456-a7f5-8fd81ca717ab",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1640086044368
+            "date": 1640086044368,
+            "message": "created op"
         },
         {
-            "message": " added lib: tracking.js",
             "author": "pandur",
-            "date": 1640086119086
+            "date": 1640086119086,
+            "message": " added lib: tracking.js"
         },
         {
-            "message": "Ops.User.pandur.TrackingColor renamed to Ops.Dev.TrackWebcamColor",
             "author": "pandur",
-            "date": 1640168655690
+            "date": 1640168655690,
+            "message": "Ops.User.pandur.TrackingColor renamed to Ops.Dev.TrackWebcamColor"
         },
         {
-            "message": "Ops.Dev.TrackWebcamColor renamed to Ops.Libs.Trackingjs.TrackWebcamColor",
             "author": "pandur",
-            "date": 1652089691556
+            "date": 1652089691556,
+            "message": "Ops.Dev.TrackWebcamColor renamed to Ops.Libs.Trackingjs.TrackWebcamColor"
         },
         {
+            "author": "pandur",
+            "date": 1686915193573,
             "message": "Ops.Libs.Trackingjs.TrackWebcamColor renamed to Ops.Extension.Trackingjs.TrackWebcamColor",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686915193573
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1640086074317,
+    "credits": [
+        {
+            "author": "Eduardo A. Lundgren Melo",
+            "date": 1790182592575,
+            "licence": "BSD",
+            "title": "tracking.js",
+            "url": "https://github.com/eduardolundgren/tracking.js/",
+            "username": "stephan",
+            "version": "20. jan 2021"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./tracking.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "vSwLsT",
+    "id": "546beec8-fcf3-4456-a7f5-8fd81ca717ab",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Video Element"
+                "name": "Video Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Threshold",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Resize Video",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Positions"
+                "name": "Positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Sizes"
+                "name": "Sizes",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Track a position of a specific color in the current webcam stream",
     "tags": [
         "computer vision",
@@ -87,26 +108,5 @@
         "camera",
         "detect color",
         "object tracking"
-    ],
-    "exampleProjectId": "vSwLsT",
-    "docs": {},
-    "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./tracking.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "tracking.js",
-            "author": "Eduardo A. Lundgren Melo",
-            "url": "https://github.com/eduardolundgren/tracking.js/",
-            "licence": "BSD",
-            "version": "20. jan 2021",
-            "username": "stephan",
-            "date": 1790182592575
-        }
-    ],
-    "license": "MIT"
+    ]
 }

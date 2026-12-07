@@ -1,75 +1,76 @@
 {
-    "id": "3a952a05-8b7b-4dab-9c08-f2c00f6cd899",
+    "authorName": "pandur",
+    "caniusequery": "webgpu",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
             "author": "pandur",
-            "date": 1738596528015
+            "date": 1738596528015,
+            "message": "created op",
+            "type": "new"
         },
         {
-            "message": "Extension.WebGpu.Dev.Texture renamed to Ops.Extension.WebGpu.Texture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744374983055
+            "date": 1744374983055,
+            "message": "Extension.WebGpu.Dev.Texture renamed to Ops.Extension.WebGpu.Texture",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
-    "created": 1666707407047,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "File"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "values": [
-                    "nearest",
-                    "linear"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pixelformat",
-                "subType": "number"
-            }
-        ]
-    },
-    "license": "MIT",
     "coreLibs": [
         "cgp_webgpuop",
         "cgp"
     ],
-    "exampleProjectId": "08iWKB",
+    "created": 1666707407047,
     "docs": {
         "ports": []
     },
-    "caniusequery": "webgpu",
+    "exampleProjectId": "08iWKB",
+    "id": "3a952a05-8b7b-4dab-9c08-f2c00f6cd899",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "File",
+                "type": 5
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear"
+                ]
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pixelformat",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Load an image file as a texture",
     "tags": [
         "webgpu",
@@ -82,6 +83,5 @@
         "jpg",
         "photo",
         "asset"
-    ],
-    "isReleased": true
+    ]
 }

@@ -1,56 +1,13 @@
 {
     "authorName": "tim",
-    "id": "36ab5430-daa0-4850-b4e5-22b5428164f7",
-    "created": 1606497313191,
-    "libs": [
-        "mqttws31-min.js"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671004957234,
+            "message": "Ops.Net.Mqtt.Mqtt_v2 renamed to Ops.Deprecated.Net.Mqtt.Mqtt_v2"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "Client Name"
-            },
-            {
-                "type": "5",
-                "name": "Broker URL"
-            },
-            {
-                "type": "5",
-                "name": "Username"
-            },
-            {
-                "type": "5",
-                "name": "Password"
-            },
-            {
-                "type": "0",
-                "name": "Port",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Use SSL",
-                "subType": "boolean"
-            },
-            {
-                "type": "1",
-                "name": "Reconnect"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "MQTT Object"
-            },
-            {
-                "type": "0",
-                "name": "Connected",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Creates a MQTT connection (IoT, messaging)",
+    "created": 1606497313191,
     "docs": {
         "ports": [
             {
@@ -92,13 +49,56 @@
         ]
     },
     "exampleProjectId": "_IZUSv",
-    "changelog": [
-        {
-            "message": "Ops.Net.Mqtt.Mqtt_v2 renamed to Ops.Deprecated.Net.Mqtt.Mqtt_v2",
-            "author": "pandur",
-            "date": 1671004957234
-        }
+    "id": "36ab5430-daa0-4850-b4e5-22b5428164f7",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Client Name",
+                "type": "5"
+            },
+            {
+                "name": "Broker URL",
+                "type": "5"
+            },
+            {
+                "name": "Username",
+                "type": "5"
+            },
+            {
+                "name": "Password",
+                "type": "5"
+            },
+            {
+                "name": "Port",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Use SSL",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Reconnect",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MQTT Object",
+                "type": "2"
+            },
+            {
+                "name": "Connected",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "mqttws31-min.js"
     ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Creates a MQTT connection (IoT, messaging)"
 }

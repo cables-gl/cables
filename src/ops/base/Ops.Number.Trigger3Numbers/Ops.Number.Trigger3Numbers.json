@@ -1,58 +1,24 @@
 {
     "authorName": "pandur",
-    "id": "d56326a2-6351-4261-898a-635ca0636dd0",
-    "created": 1519030581468,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "value x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "value y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "value z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "result y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "result z",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Stores a 3D coordinate (was Value3)",
-    "tags": [
-        "vec3",
-        "xyz",
-        "coordinate",
-        "position",
-        "store",
-        "on trigger",
-        "point",
-        "value3"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560411340628,
+            "message": "Ops.Value.Value3x renamed to Ops.Value.Value3"
+        },
+        {
+            "author": "pandur",
+            "date": 1567671912312,
+            "message": "Ops.Value.Value3 renamed to Ops.Value.Trigger3Numbers"
+        },
+        {
+            "author": "pandur",
+            "date": 1701853491251,
+            "message": "Ops.Value.Trigger3Numbers renamed to Ops.Number.Trigger3Numbers",
+            "type": "rename"
+        }
     ],
+    "created": 1519030581468,
     "docs": {
         "ports": [
             {
@@ -81,26 +47,60 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.Value3x renamed to Ops.Value.Value3",
-            "author": "pandur",
-            "date": 1560411340628
-        },
-        {
-            "message": "Ops.Value.Value3 renamed to Ops.Value.Trigger3Numbers",
-            "author": "pandur",
-            "date": 1567671912312
-        },
-        {
-            "message": "Ops.Value.Trigger3Numbers renamed to Ops.Number.Trigger3Numbers",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853491251
-        }
-    ],
+    "id": "d56326a2-6351-4261-898a-635ca0636dd0",
+    "isReleased": true,
     "issues": "",
-    "youtubeids": [],
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "value x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "result y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "result z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Stores a 3D coordinate (was Value3)",
+    "tags": [
+        "vec3",
+        "xyz",
+        "coordinate",
+        "position",
+        "store",
+        "on trigger",
+        "point",
+        "value3"
+    ],
+    "youtubeids": []
 }

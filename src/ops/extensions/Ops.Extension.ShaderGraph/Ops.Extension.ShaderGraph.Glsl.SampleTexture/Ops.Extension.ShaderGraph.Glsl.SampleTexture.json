@@ -1,40 +1,51 @@
 {
-    "id": "ce088af3-b0c4-4c88-a9c3-69c3aca9d0da",
-    "created": 1787927479058,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787927479058
+            "date": 1787927479058,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787927479058,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ZX2PuA",
+    "id": "ce088af3-b0c4-4c88-a9c3-69c3aca9d0da",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "sg_texture"
+                "objType": "sg_texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "coord",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
+    "license": "MIT",
     "summary": "Read a texture colour at a coordinate",
     "tags": [
         "shader graph",
@@ -47,16 +58,5 @@
         "sampler",
         "read pixel",
         "uv"
-    ],
-    "dependencies": [
-        {
-            "src": "shadergraph",
-            "type": "corelib"
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "ZX2PuA",
-    "docs": {
-        "ports": []
-    }
+    ]
 }

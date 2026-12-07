@@ -1,38 +1,13 @@
 {
     "authorName": "tim",
-    "id": "3bae3de8-886f-4058-b649-c2a0103a6e94",
-    "created": 1606497321694,
-    "libs": [
-        "mqttws31-min.js"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671004996257,
+            "message": "Ops.Net.Mqtt.MqttSend_v2 renamed to Ops.Deprecated.Net.Mqtt.MqttSend_v2"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "MQTT Object"
-            },
-            {
-                "type": "0",
-                "name": "Message",
-                "subType": "number"
-            },
-            {
-                "type": "5",
-                "name": "Channel"
-            },
-            {
-                "type": "1",
-                "name": "Send"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "MQTT Object - Out"
-            }
-        ]
-    },
-    "summary": "Sends a MQTT-message",
+    "created": 1606497321694,
     "docs": {
         "ports": [
             {
@@ -58,13 +33,38 @@
         ]
     },
     "exampleProjectId": "_IZUSv",
-    "changelog": [
-        {
-            "message": "Ops.Net.Mqtt.MqttSend_v2 renamed to Ops.Deprecated.Net.Mqtt.MqttSend_v2",
-            "author": "pandur",
-            "date": 1671004996257
-        }
-    ],
+    "id": "3bae3de8-886f-4058-b649-c2a0103a6e94",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "MQTT Object",
+                "type": "2"
+            },
+            {
+                "name": "Message",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Channel",
+                "type": "5"
+            },
+            {
+                "name": "Send",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MQTT Object - Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "mqttws31-min.js"
+    ],
+    "license": "MIT",
+    "summary": "Sends a MQTT-message"
 }

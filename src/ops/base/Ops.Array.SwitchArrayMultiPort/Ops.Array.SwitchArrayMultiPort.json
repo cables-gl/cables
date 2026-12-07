@@ -1,46 +1,52 @@
 {
-    "id": "01290762-1a13-4636-861f-46a630527384",
-    "created": 1716885055606,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716885055609
+            "date": 1716885055609,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1716885055606,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "L7sKrh",
+    "id": "01290762-1a13-4636-861f-46a630527384",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_0",
-                "group": "Arrays"
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_1",
-                "uititle": "add port",
-                "group": "Arrays"
+                "type": 3,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Number"
+                "name": "Number",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Switch between multiple input arrays",
     "tags": [
         "select",
@@ -50,11 +56,5 @@
         "pick",
         "index",
         "many inputs"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "L7sKrh",
-    "isReleased": true
+    ]
 }

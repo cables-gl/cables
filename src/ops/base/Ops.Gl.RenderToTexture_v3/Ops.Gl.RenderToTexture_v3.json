@@ -1,4 +1,140 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1687444885322,
+            "message": "cloned op from Ops.Gl.Render2Texture",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1774599831601,
+            "message": "Added output for framebuffer",
+            "type": "feature"
+        },
+        {
+            "author": "amajesticseaflapflap",
+            "date": 1785919311354,
+            "message": "Added DepthBuffer framebuffer input port, to reuse an existing depth buffer",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1687516885456,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "G2_my7",
+    "id": "41eec5c7-c480-477a-be81-04c3efac8357",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Canvas",
+                    "Manual"
+                ]
+            },
+            {
+                "group": "Size",
+                "name": "texture width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Auto Aspect",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear",
+                    "mipmap"
+                ]
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Clamp",
+                    "Repeat",
+                    "Mirror"
+                ]
+            },
+            {
+                "name": "MSAA index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "none",
+                    "2x",
+                    "4x",
+                    "8x"
+                ]
+            },
+            {
+                "name": "Pixel Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Depth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "textureDepth",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Framebuffer",
+                "objType": "framebuffer",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Render the scene into a texture",
     "tags": [
         "framebuffer",
@@ -9,143 +145,7 @@
         "post processing",
         "capture scene"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "values": [
-                    "Canvas",
-                    "Manual"
-                ],
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture height",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Auto Aspect",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "values": [
-                    "nearest",
-                    "linear",
-                    "mipmap"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "values": [
-                    "Clamp",
-                    "Repeat",
-                    "Mirror"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "MSAA index",
-                "values": [
-                    "none",
-                    "2x",
-                    "4x",
-                    "8x"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Depth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clear",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "textureDepth",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Framebuffer",
-                "objType": "framebuffer"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "41eec5c7-c480-477a-be81-04c3efac8357",
-    "created": 1687516885456,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
     "youtubeids": [
         "XmOk70epdf0"
-    ],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Render2Texture",
-            "author": "pandur",
-            "date": 1687444885322,
-            "type": "new op"
-        },
-        {
-            "message": "Added output for framebuffer",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1774599831601
-        },
-        {
-            "message": "Added DepthBuffer framebuffer input port, to reuse an existing depth buffer",
-            "type": "feature",
-            "author": "amajesticseaflapflap",
-            "date": 1785919311354
-        }
-    ],
-    "exampleProjectId": "G2_my7",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

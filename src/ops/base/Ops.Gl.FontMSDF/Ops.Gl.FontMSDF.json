@@ -1,65 +1,75 @@
 {
-    "id": "d0ee96d2-e8ef-4c9a-91e2-f35367cfb3aa",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587298230023
+            "date": 1587298230023,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.FontFileMSDF renamed to Ops.Gl.FontMSDF",
             "author": "pandur",
-            "date": 1587308524651
+            "date": 1587308524651,
+            "message": "Ops.User.pandur.FontFileMSDF renamed to Ops.Gl.FontMSDF"
         },
         {
+            "author": "pandur",
+            "date": 1793269918302,
             "message": "show error and finish loading when font data can not be loaded or is invalid",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1793269918302
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1587298300317,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9COr26",
+    "id": "d0ee96d2-e8ef-4c9a-91e2-f35367cfb3aa",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "5",
-                "name": "Font Data"
+                "name": "Font Data",
+                "type": "5"
             },
             {
-                "type": "5",
-                "name": "Font Image"
+                "name": "Font Image",
+                "type": "5"
             },
             {
-                "type": "5",
-                "name": "Font Image 1"
+                "name": "Font Image 1",
+                "type": "5"
             },
             {
-                "type": "5",
-                "name": "Font Image 2"
+                "name": "Font Image 2",
+                "type": "5"
             },
             {
-                "type": "5",
-                "name": "Font Image 3"
+                "name": "Font Image 3",
+                "type": "5"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Loaded",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Total Chars",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "5",
-                "name": "Chars"
+                "name": "Chars",
+                "type": "5"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Load MSDF Font data and texture to use ",
     "tags": [
         "msdf",
@@ -70,15 +80,5 @@
         "typography",
         "glyphs"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "9COr26",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

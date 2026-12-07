@@ -1,68 +1,75 @@
 {
     "authorName": "pandur",
-    "id": "84283526-5687-4bdc-92aa-22c81972a3a7",
-    "created": 1694610247814,
     "changelog": [
         {
-            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject",
             "author": "pandur",
-            "date": 1587020854846
+            "date": 1587020854846,
+            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject"
         },
         {
-            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject",
             "author": "pandur",
-            "date": 1623846340859
+            "date": 1623846340859,
+            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject"
         },
         {
-            "message": "cloned op from Ops.Json.ObjectSetObject",
             "author": "pandur",
-            "date": 1633094413451
+            "date": 1633094413451,
+            "message": "cloned op from Ops.Json.ObjectSetObject"
         },
         {
-            "message": "Ops.User.pandur.ObjectSetObjectSimple renamed to Ops.Json.ObjectSetObjectSimple",
             "author": "pandur",
-            "date": 1633094962089
+            "date": 1633094962089,
+            "message": "Ops.User.pandur.ObjectSetObjectSimple renamed to Ops.Json.ObjectSetObjectSimple"
         },
         {
-            "message": "cloned op from Ops.Json.ObjectSetObjectSimple",
             "author": "pandur",
-            "date": 1694610247815
+            "date": 1694610247815,
+            "message": "cloned op from Ops.Json.ObjectSetObjectSimple"
         },
         {
+            "author": "pandur",
+            "date": 1694610319270,
             "message": "Ops.Patch.PpiMxeG.ObjectSetObjectSimple_v2 renamed to Ops.Json.ObjectSetObjectSimple_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694610319270
+            "type": "rename"
         },
         {
-            "message": "Ops.Json.ObjectSetObjectSimple_v2 renamed to Ops.Json.ObjectSetObject_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694610764279
+            "date": 1694610764279,
+            "message": "Ops.Json.ObjectSetObjectSimple_v2 renamed to Ops.Json.ObjectSetObject_v2",
+            "type": "rename"
         }
     ],
+    "created": 1694610247814,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7X58nR",
+    "id": "84283526-5687-4bdc-92aa-22c81972a3a7",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Object Value"
+                "name": "Object Value",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "set object as value in an object",
     "tags": [
         "write",
@@ -74,12 +81,5 @@
         "store",
         "nested"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "7X58nR",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

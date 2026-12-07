@@ -1,13 +1,43 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1565466494033,
+            "message": "added worldspace option "
+        },
+        {
+            "author": "pandur",
+            "date": 1565466507120,
+            "message": "added absolute number option"
+        },
+        {
+            "author": "pandur",
+            "date": 1671032859102,
+            "message": "added texture coordinate input toggle"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1525434279614,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "bZEZGc",
+    "id": "2963fd23-a860-461a-a3cf-394b8261159f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Attribute index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Position",
                     "TexCoords",
@@ -16,34 +46,31 @@
                     "Normal Mat",
                     "Tangents",
                     "BiTangents"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Absolute",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "World Space",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Shader"
+                "name": "Shader",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "2963fd23-a860-461a-a3cf-394b8261159f",
-    "created": 1525434279614,
+    "license": "MIT",
     "summary": "render mesh normals as colors",
     "tags": [
         "debug",
@@ -52,32 +79,5 @@
         "visualize",
         "normal color"
     ],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added worldspace option ",
-            "author": "pandur",
-            "date": 1565466494033
-        },
-        {
-            "message": "added absolute number option",
-            "author": "pandur",
-            "date": 1565466507120
-        },
-        {
-            "message": "added texture coordinate input toggle",
-            "author": "pandur",
-            "date": 1671032859102
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "bZEZGc",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

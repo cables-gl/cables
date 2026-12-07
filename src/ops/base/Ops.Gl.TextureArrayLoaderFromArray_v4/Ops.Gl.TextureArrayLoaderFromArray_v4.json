@@ -1,72 +1,102 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a9bf3cd7-bb2c-44da-8c7e-beafad7b7529",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1677830842446,
+            "message": "cloned op from Ops.Gl.TextureArrayLoaderFromArray",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1757602023502,
+            "message": "New Version: Works now with data URLs, filenames that dont have changed are not loaded again when caching checkbox is on",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1774029959276,
+            "message": "Faster and less thread blocking loading of images",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1774029833792,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jFv097",
+    "id": "a9bf3cd7-bb2c-44da-8c7e-beafad7b7529",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "urls"
+                "name": "urls",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "unpackPreMultipliedAlpha",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Caching",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Asset in patch",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "TextureArray"
+                "name": "TextureArray",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "loading",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Aspect Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "load multiple texture from filenames given as an array",
     "tags": [
         "load",
@@ -77,35 +107,5 @@
         "image list",
         "urls"
     ],
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "jFv097",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureArrayLoaderFromArray",
-            "author": "pandur",
-            "date": 1677830842446,
-            "type": "new"
-        },
-        {
-            "message": "New Version: Works now with data URLs, filenames that dont have changed are not loaded again when caching checkbox is on",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1757602023502
-        },
-        {
-            "message": "Faster and less thread blocking loading of images",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1774029959276
-        }
-    ],
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

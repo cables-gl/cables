@@ -1,49 +1,49 @@
 {
-    "id": "d3d4971b-5d01-44ba-8982-979f5f0ce0ac",
-    "created": 1793177920981,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1793110704039
+            "date": 1793110704039,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1793177920981,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "faCKgz",
+    "id": "d3d4971b-5d01-44ba-8982-979f5f0ce0ac",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Count",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "areaScopeBegin",
-                "objType": "areaScope"
+                "objType": "areaScope",
+                "type": 2
             }
         ]
     },
-    "isReleased": true,
-    "docs": {
-        "ports": []
-    },
-    "summary": "Loop, repeat trigger multiple times, stacking",
-    "exampleProjectId": "faCKgz"
+    "license": "MIT",
+    "summary": "Loop, repeat trigger multiple times, stacking"
 }

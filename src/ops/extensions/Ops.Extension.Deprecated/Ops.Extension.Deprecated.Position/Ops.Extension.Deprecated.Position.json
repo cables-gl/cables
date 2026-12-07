@@ -1,74 +1,74 @@
 {
-    "id": "00aaeeb2-7956-4076-b01f-06b42120ecd9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1573218091032
+            "date": 1573218091032,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.Position renamed to Ops.Admin.Gl.Position",
             "author": "pandur",
-            "date": 1580122674777
+            "date": 1580122674777,
+            "message": "Ops.Gl.Position renamed to Ops.Admin.Gl.Position"
         },
         {
-            "message": "Ops.Admin.Gl.Position renamed to Ops.Deprecated.Gl.Position",
             "author": "pandur",
-            "date": 1623913573679
+            "date": 1623913573679,
+            "message": "Ops.Admin.Gl.Position renamed to Ops.Deprecated.Gl.Position"
         }
     ],
-    "authorName": "pandur",
     "created": 1573218144449,
+    "docs": {
+        "ports": []
+    },
+    "id": "00aaeeb2-7956-4076-b01f-06b42120ecd9",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Pos X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pos Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pos Z",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "XYZ Position Input",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

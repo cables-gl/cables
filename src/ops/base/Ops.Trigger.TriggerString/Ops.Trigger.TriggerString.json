@@ -1,48 +1,13 @@
 {
-    "id": "217482b8-2ee6-4609-b7ad-4550e6aaa371",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1584970208818
+            "date": 1584970208818,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1584970271852,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            },
-            {
-                "type": "5",
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            },
-            {
-                "type": "5",
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "trigger a string",
-    "tags": [
-        "send",
-        "output",
-        "emit",
-        "text",
-        "value",
-        "on trigger",
-        "constant"
-    ],
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -64,6 +29,41 @@
         ]
     },
     "exampleProjectId": "VHsHue",
+    "id": "217482b8-2ee6-4609-b7ad-4550e6aaa371",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            },
+            {
+                "name": "String",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            },
+            {
+                "name": "Result",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger a string",
+    "tags": [
+        "send",
+        "output",
+        "emit",
+        "text",
+        "value",
+        "on trigger",
+        "constant"
+    ],
+    "youtubeids": []
 }

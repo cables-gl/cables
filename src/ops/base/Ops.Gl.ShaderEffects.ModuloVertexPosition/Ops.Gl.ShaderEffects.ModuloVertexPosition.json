@@ -1,32 +1,66 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "5b657c67-2d43-43b7-855d-76c8aad90a0d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1658903351668,
+            "message": "cloned op from Ops.Gl.ShaderEffects.ClampVertexPosition"
+        },
+        {
+            "author": "pandur",
+            "date": 1658903801981,
+            "message": "Ops.User.pandur.ModuloVertexPosition renamed to Ops.Dev.ModuloVertexPosition"
+        },
+        {
+            "author": "pandur",
+            "date": 1665471132819,
+            "message": "Ops.Dev.ModuloVertexPosition renamed to Ops.Gl.ShaderEffects.ModuloVertexPosition"
+        },
+        {
+            "author": "pandur",
+            "date": 1673450564714,
+            "message": " added core lib: cgl_shadermodifier",
+            "type": ""
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1658903351667,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lMCl_8",
+    "id": "5b657c67-2d43-43b7-855d-76c8aad90a0d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Modulo",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "vertex shader modulo operation on vertex position ",
     "tags": [
         "mod",
@@ -38,39 +72,5 @@
         "glitch",
         "remainder"
     ],
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "lMCl_8",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.ShaderEffects.ClampVertexPosition",
-            "author": "pandur",
-            "date": 1658903351668
-        },
-        {
-            "message": "Ops.User.pandur.ModuloVertexPosition renamed to Ops.Dev.ModuloVertexPosition",
-            "author": "pandur",
-            "date": 1658903801981
-        },
-        {
-            "message": "Ops.Dev.ModuloVertexPosition renamed to Ops.Gl.ShaderEffects.ModuloVertexPosition",
-            "author": "pandur",
-            "date": 1665471132819
-        },
-        {
-            "message": " added core lib: cgl_shadermodifier",
-            "type": "",
-            "author": "pandur",
-            "date": 1673450564714
-        }
-    ],
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

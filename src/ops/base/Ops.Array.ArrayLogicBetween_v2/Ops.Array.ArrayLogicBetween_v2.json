@@ -1,52 +1,13 @@
 {
-    "id": "c109a5d0-3338-4d7b-9dac-7c948d4663b8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1586171333359
+            "date": 1586171333359,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1586171360228,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Min",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "pass value when true",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Set array values between Min and Max to 1, or keep their values when enabled",
-    "tags": [
-        "range",
-        "between",
-        "mask",
-        "threshold",
-        "inside",
-        "compare"
-    ],
     "docs": {
         "ports": [
             {
@@ -55,7 +16,46 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "jTqRet",
-    "isReleased": true
+    "id": "c109a5d0-3338-4d7b-9dac-7c948d4663b8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "pass value when true",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set array values between Min and Max to 1, or keep their values when enabled",
+    "tags": [
+        "range",
+        "between",
+        "mask",
+        "threshold",
+        "inside",
+        "compare"
+    ]
 }

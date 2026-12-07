@@ -1,35 +1,35 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "d046f0a0-a448-4f7b-9b53-02054c05fbcf",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1628150449447,
+            "message": "Ops.Exp.Ui.DisplayValue renamed to Ops.Deprecated.Exp.Ui.DisplayValue"
+        }
+    ],
     "created": 1504863503928,
+    "docs": {
+        "ports": []
+    },
+    "id": "d046f0a0-a448-4f7b-9b53-02054c05fbcf",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "summary": "show a value in the patchfield",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Exp.Ui.DisplayValue renamed to Ops.Deprecated.Exp.Ui.DisplayValue",
-            "author": "pandur",
-            "date": 1628150449447
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "show a value in the patchfield"
 }

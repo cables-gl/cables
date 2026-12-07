@@ -1,58 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "ScaledEnvelop is an envelope which can be scaled to any range",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "0",
-                "name": "Attack"
-            },
-            {
-                "type": "0",
-                "name": "Decay"
-            },
-            {
-                "type": "0",
-                "name": "Sustain"
-            },
-            {
-                "type": "0",
-                "name": "Release"
-            },
-            {
-                "type": "0",
-                "name": "Attack Curve"
-            },
-            {
-                "type": "0",
-                "name": "Release Curve"
-            },
-            {
-                "type": "0",
-                "name": "Min"
-            },
-            {
-                "type": "0",
-                "name": "Max"
-            },
-            {
-                "type": "0",
-                "name": "Exponent"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -90,11 +41,60 @@
         ]
     },
     "id": "179b2534-fd4d-4cff-a706-49e8e716282f",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Attack",
+                "type": "0"
+            },
+            {
+                "name": "Decay",
+                "type": "0"
+            },
+            {
+                "name": "Sustain",
+                "type": "0"
+            },
+            {
+                "name": "Release",
+                "type": "0"
+            },
+            {
+                "name": "Attack Curve",
+                "type": "0"
+            },
+            {
+                "name": "Release Curve",
+                "type": "0"
+            },
+            {
+                "name": "Min",
+                "type": "0"
+            },
+            {
+                "name": "Max",
+                "type": "0"
+            },
+            {
+                "name": "Exponent",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "ScaledEnvelop is an envelope which can be scaled to any range"
 }

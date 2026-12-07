@@ -1,57 +1,60 @@
 {
-    "id": "c99b3922-ad91-4d99-a6d6-651cd1f0f726",
-    "created": 1777292002030,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1777292002031
+            "date": 1777292002031,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1777292002030,
+    "docs": {
+        "ports": []
+    },
+    "id": "c99b3922-ad91-4d99-a6d6-651cd1f0f726",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Max Duration Button Down",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Max Movement Pixel",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Button index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Middle",
                     "Right"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Click Left"
+                "name": "Click Left",
+                "type": 1
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Configurable mouse click listener",
     "tags": [
         "click",
@@ -62,8 +65,5 @@
         "double click",
         "right click",
         "mouse events"
-    ],
-    "docs": {
-        "ports": []
-    }
+    ]
 }

@@ -1,99 +1,108 @@
 {
-    "id": "0679f203-3332-4dae-9676-9eeee4399088",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1587737466134,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Show warning when no nodes found",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1768302294446
+            "date": 1768302294446,
+            "message": "Show warning when no nodes found",
+            "type": "improvement"
         },
         {
-            "message": "Added an option to ignore all nodes that have a scale of 0,0,0",
-            "type": "feature",
             "author": "pandur",
-            "date": 1768474838066
+            "date": 1768474838066,
+            "message": "Added an option to ignore all nodes that have a scale of 0,0,0",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1682493073710,
+    "docs": {
+        "ports": []
+    },
+    "id": "0679f203-3332-4dae-9676-9eeee4399088",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Search"
+                "name": "Search",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Order index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "AlphaNumerical"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Space index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "GLTF",
                     "World"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Remove 0 Scale Nodes",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Force Update",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Positions"
+                "name": "Positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Scale"
+                "name": "Scale",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Rotation"
+                "name": "Rotation",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Names"
+                "name": "Names",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Gets transforms for matching glTF nodes.",
     "tags": [
         "positions",
@@ -104,16 +113,7 @@
         "matrices",
         "array"
     ],
-    "issues": "",
     "youtubeids": [
         "I_eD5nml_5A"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

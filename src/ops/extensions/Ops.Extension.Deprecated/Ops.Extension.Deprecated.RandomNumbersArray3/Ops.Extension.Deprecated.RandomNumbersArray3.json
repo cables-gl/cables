@@ -1,59 +1,28 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "numValues",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "random seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Last == First",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Integer",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "values"
-            },
-            {
-                "type": "0",
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generates a random array of numbers (was: RandomArray3x)",
     "authorName": "pandur",
-    "id": "7f981578-542e-417b-b304-8fbe41258772",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335739548,
+            "message": "Ops.Array.RandomArray3x renamed to Ops.Array.RandomArray3"
+        },
+        {
+            "author": "pandur",
+            "date": 1560416633631,
+            "message": "Ops.Array.RandomArray3 renamed to Ops.Array.RandomNumbersArray3"
+        },
+        {
+            "author": "andro",
+            "date": 1565014968027,
+            "message": "Outputs total points and array length"
+        },
+        {
+            "author": "pandur",
+            "date": 1685959082121,
+            "message": "Ops.Array.RandomNumbersArray3 renamed to Ops.Deprecated.Array.RandomNumbersArray3",
+            "type": "rename"
+        }
+    ],
     "created": 1515883841358,
     "docs": {
         "ports": [
@@ -91,34 +60,65 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.RandomArray3x renamed to Ops.Array.RandomArray3",
-            "author": "pandur",
-            "date": 1560335739548
-        },
-        {
-            "message": "Ops.Array.RandomArray3 renamed to Ops.Array.RandomNumbersArray3",
-            "author": "pandur",
-            "date": 1560416633631
-        },
-        {
-            "message": "Outputs total points and array length",
-            "author": "andro",
-            "date": 1565014968027
-        },
-        {
-            "message": "Ops.Array.RandomNumbersArray3 renamed to Ops.Deprecated.Array.RandomNumbersArray3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685959082121
-        }
-    ],
+    "exampleProjectId": "I7VhlJ",
+    "id": "7f981578-542e-417b-b304-8fbe41258772",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "numValues",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Min",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Max",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "random seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Last == First",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "values",
+                "type": "3"
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generates a random array of numbers (was: RandomArray3x)",
     "youtubeids": [
         "7xlElfbMWgw"
-    ],
-    "exampleProjectId": "I7VhlJ",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

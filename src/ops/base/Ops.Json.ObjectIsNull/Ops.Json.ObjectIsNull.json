@@ -1,22 +1,27 @@
 {
     "authorName": "pandur",
-    "id": "2fd858a8-3dff-43e4-bd85-a62c7d23b5a2",
     "created": 1534671620425,
+    "docs": {
+        "ports": []
+    },
+    "id": "2fd858a8-3dff-43e4-bd85-a62c7d23b5a2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "check if object is null or a valid object",
     "tags": [
         "null check",
@@ -26,10 +31,5 @@
         "exists",
         "test",
         "bool"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

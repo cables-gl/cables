@@ -1,4 +1,85 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1524500112159,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "iwaEwm",
+    "id": "ef451374-cbc2-49f1-a51c-5df5d71dc03d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Facing index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Facing",
+                "type": "5"
+            },
+            {
+                "name": "flip",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "fps",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "texture",
+                "type": "2"
+            },
+            {
+                "name": "Ratio",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Available",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Element Id",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "use your webcam camera as a texture",
     "tags": [
         "camera",
@@ -10,86 +91,5 @@
         "face",
         "stream"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Facing index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "Facing"
-            },
-            {
-                "type": "0",
-                "name": "flip",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "fps",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "texture"
-            },
-            {
-                "type": "0",
-                "name": "Ratio",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Available",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": "5",
-                "name": "Element Id"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "ef451374-cbc2-49f1-a51c-5df5d71dc03d",
-    "created": 1524500112159,
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "iwaEwm",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,65 +1,85 @@
 {
     "authorName": "pandur",
-    "id": "25feb18a-8df6-473f-b548-59c514c6f949",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671034457153,
+            "message": "z position for peaks",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1750154459362,
+            "message": "Gl.Meshes.Star renamed to Ops.Graphics.Meshes.Star",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517139637740,
+    "exampleProjectId": "eXhAY4",
+    "id": "25feb18a-8df6-473f-b548-59c514c6f949",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "segments",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Shape index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Peak Z Pos",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "percent",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fill",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Render Mesh",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "geometry"
+                "name": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw a star mesh (saw,gear)",
     "tags": [
         "spikes",
@@ -68,25 +88,5 @@
         "sparkle",
         "burst",
         "shape"
-    ],
-    "exampleProjectId": "eXhAY4",
-    "changelog": [
-        {
-            "message": "z position for peaks",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1671034457153
-        },
-        {
-            "message": "Gl.Meshes.Star renamed to Ops.Graphics.Meshes.Star",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750154459362
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

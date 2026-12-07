@@ -1,88 +1,16 @@
 {
     "authorName": "pandur",
-    "id": "d3114ea4-9202-45ca-8fb2-415c5ce48ede",
-    "created": 1575284644612,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Multiply x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Multiply y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Multiply z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.AreaTranslateObjects renamed to Ops.Gl.ShaderEffects.AreaTranslateMeshes",
             "author": "pandur",
-            "date": 1575370353668
+            "date": 1575370353668,
+            "message": "Ops.User.pandur.AreaTranslateObjects renamed to Ops.Gl.ShaderEffects.AreaTranslateMeshes"
         }
     ],
-    "summary": "Change the position of all meshes inside of the area of influence",
-    "tags": [
-        "move",
-        "offset",
-        "push",
-        "volume",
-        "influence",
-        "local translate",
-        "vertex"
+    "coreLibs": [
+        "cgl"
     ],
-    "issues": "",
-    "youtubeids": [],
+    "created": 1575284644612,
     "docs": {
         "ports": [
             {
@@ -120,9 +48,81 @@
         ]
     },
     "exampleProjectId": "yWVQC-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "d3114ea4-9202-45ca-8fb2-415c5ce48ede",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Multiply x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Multiply y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Multiply z",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Change the position of all meshes inside of the area of influence",
+    "tags": [
+        "move",
+        "offset",
+        "push",
+        "volume",
+        "influence",
+        "local translate",
+        "vertex"
+    ],
+    "youtubeids": []
 }

@@ -1,37 +1,18 @@
 {
-    "summary": "Copy only every x point from an array",
-    "tags": [
-        "decimate",
-        "thin",
-        "downsample",
-        "simplify",
-        "remove points",
-        "every nth"
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560412313194,
+            "message": "Ops.Array.ReduceArray3x renamed to Ops.Array.ReduceArray3"
+        },
+        {
+            "author": "pandur",
+            "date": 1588935083065,
+            "message": "Ops.Array.ReduceArray3 renamed to Ops.Array.ReduceArray3_v2"
+        }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "3",
-                "name": "Array"
-            },
-            {
-                "type": "0",
-                "name": "Every xth Item",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Max Index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Result Array"
-            }
-        ]
-    },
+    "created": 1542698796041,
     "docs": {
         "ports": [
             {
@@ -52,23 +33,42 @@
             }
         ]
     },
-    "authorName": "pandur",
     "id": "8a9b80c3-dd51-47f1-8a64-1d26da48fec7",
-    "created": 1542698796041,
-    "changelog": [
-        {
-            "message": "Ops.Array.ReduceArray3x renamed to Ops.Array.ReduceArray3",
-            "author": "pandur",
-            "date": 1560412313194
-        },
-        {
-            "message": "Ops.Array.ReduceArray3 renamed to Ops.Array.ReduceArray3_v2",
-            "author": "pandur",
-            "date": 1588935083065
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": "3"
+            },
+            {
+                "name": "Every xth Item",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Max Index",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Array",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Copy only every x point from an array",
+    "tags": [
+        "decimate",
+        "thin",
+        "downsample",
+        "simplify",
+        "remove points",
+        "every nth"
+    ],
+    "youtubeids": []
 }

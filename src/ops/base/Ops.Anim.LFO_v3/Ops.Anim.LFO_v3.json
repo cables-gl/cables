@@ -1,66 +1,68 @@
 {
-    "id": "5bdbe26b-dea3-4266-850c-1b66ed29936e",
-    "created": 1723816290994,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "added range min/max inputs ",
-            "type": "feature",
             "author": "pandur",
-            "date": 1711374926839
+            "date": 1711374926839,
+            "message": "added range min/max inputs ",
+            "type": "feature"
         },
         {
-            "message": "Adjusted amplitudes",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1724338994688
+            "date": 1724338994688,
+            "message": "Adjusted amplitudes",
+            "type": "improvement"
         }
     ],
+    "created": 1723816290994,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9EOrS8",
+    "id": "5bdbe26b-dea3-4266-850c-1b66ed29936e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Frequency",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Phase",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Range Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Range Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
     "license": "MIT",
-    "docs": {
-        "ports": []
-    },
     "summary": "Low-frequency oscillation for animations",
     "tags": [
         "oscillator",
@@ -73,7 +75,5 @@
         "modulation",
         "periodic",
         "tremolo"
-    ],
-    "exampleProjectId": "9EOrS8",
-    "isReleased": true
+    ]
 }

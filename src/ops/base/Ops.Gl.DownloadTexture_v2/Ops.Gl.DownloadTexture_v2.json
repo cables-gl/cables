@@ -1,61 +1,16 @@
 {
-    "id": "00d2a6ea-5843-43d0-9428-dbc47c112e6e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1599663115666
+            "date": 1599663115666,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1599663137521,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 1,
-                "name": "Download"
-            },
-            {
-                "type": 0,
-                "name": "Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Quality",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Filename"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Finished",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Download a texture as png file",
-    "tags": [
-        "save image",
-        "export",
-        "png",
-        "jpeg",
-        "file",
-        "save texture"
-    ],
-    "issues": "",
-    "youtubeids": [
-        "YFvVsEPirRc"
-    ],
     "docs": {
         "ports": [
             {
@@ -77,9 +32,54 @@
         ]
     },
     "exampleProjectId": "15LaTs",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "00d2a6ea-5843-43d0-9428-dbc47c112e6e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Download",
+                "type": 1
+            },
+            {
+                "name": "Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Quality",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Finished",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Download a texture as png file",
+    "tags": [
+        "save image",
+        "export",
+        "png",
+        "jpeg",
+        "file",
+        "save texture"
+    ],
+    "youtubeids": [
+        "YFvVsEPirRc"
+    ]
 }

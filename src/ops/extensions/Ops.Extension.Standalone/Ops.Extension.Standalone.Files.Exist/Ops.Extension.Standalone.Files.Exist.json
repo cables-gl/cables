@@ -1,38 +1,43 @@
 {
-    "id": "c67f656a-0028-4ad2-894a-fb6c903e30e3",
-    "created": 1724231959419,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724229085946
+            "date": 1724229085946,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724231959419,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XlQrun",
+    "id": "c67f656a-0028-4ad2-894a-fb6c903e30e3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Exists",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Check if a file exists on the local file system",
     "tags": [
         "file check",
@@ -42,10 +47,5 @@
         "disk",
         "filesystem",
         "find"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "XlQrun",
-    "isReleased": true
+    ]
 }

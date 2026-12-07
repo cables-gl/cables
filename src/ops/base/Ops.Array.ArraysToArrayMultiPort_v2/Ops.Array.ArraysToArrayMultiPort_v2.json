@@ -1,42 +1,47 @@
 {
-    "id": "5386fd0e-14da-4893-86f4-f12aa0ed0fb6",
-    "created": 1767775425734,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1751441495159
+            "date": 1751441495159,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1767775425734,
+    "docs": {
+        "ports": []
+    },
+    "id": "5386fd0e-14da-4893-86f4-f12aa0ed0fb6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Arrays_0",
+                "group": "Arrays",
                 "longPort": 2,
-                "group": "Arrays"
+                "name": "Arrays_0",
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_1",
-                "uititle": "add port",
-                "group": "Arrays"
+                "type": 3,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create an array from multiple string input ports",
     "tags": [
         "combine",
@@ -44,10 +49,5 @@
         "collect",
         "group",
         "many inputs"
-    ],
-    "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    ]
 }

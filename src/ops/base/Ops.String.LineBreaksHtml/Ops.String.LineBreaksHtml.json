@@ -1,45 +1,52 @@
 {
-    "id": "bac20d9b-15c2-424b-9b6b-fd0a9af14f48",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1584356190476,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added active toggle ",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1776155627389
+            "date": 1776155627389,
+            "message": "Added active toggle ",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1584356265847,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "M0BG16",
+    "id": "bac20d9b-15c2-424b-9b6b-fd0a9af14f48",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Add Num Breaks",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "HTML"
+                "name": "HTML",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert linebreaks to html breaks",
     "tags": [
         "newline",
@@ -49,12 +56,5 @@
         "\\n",
         "paragraph"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "M0BG16",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,47 +1,13 @@
 {
     "authorName": "tim",
-    "id": "f8c30313-4251-4d39-bff3-fb1cc9234d54",
-    "created": 1520268708150,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Array Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Active Index",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Inactive Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Active Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "State Array"
-            }
-        ]
-    },
-    "summary": "Array filled with `0`, only one can be `1`",
-    "tags": [
-        "radio",
-        "one hot",
-        "selection",
-        "exclusive",
-        "toggle",
-        "state",
-        "switch"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560415525362,
+            "message": "Ops.Array.ExclusiveBoolStateArray renamed to Ops.Array.BoolStateArray"
+        }
     ],
+    "created": 1520268708150,
     "docs": {
         "ports": [
             {
@@ -66,16 +32,50 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.ExclusiveBoolStateArray renamed to Ops.Array.BoolStateArray",
-            "author": "pandur",
-            "date": 1560415525362
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "9oowlJ",
+    "id": "f8c30313-4251-4d39-bff3-fb1cc9234d54",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Active Index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Inactive Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Active Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "State Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Array filled with `0`, only one can be `1`",
+    "tags": [
+        "radio",
+        "one hot",
+        "selection",
+        "exclusive",
+        "toggle",
+        "state",
+        "switch"
+    ],
+    "youtubeids": []
 }

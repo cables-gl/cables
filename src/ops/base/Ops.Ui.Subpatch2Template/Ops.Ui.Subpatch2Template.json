@@ -1,31 +1,36 @@
 {
-    "id": "3e5e6eb2-756a-4e5e-b157-29526cefeb7a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1677081476989
+            "date": 1677081476989,
+            "message": "created op"
         },
         {
-            "message": "op was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1715764457631
+            "date": 1715764457631,
+            "message": "op was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1677081482942,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "patchId"
-            }
-        ]
-    },
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1677081482942,
+    "docs": {
+        "ports": []
+    },
+    "id": "3e5e6eb2-756a-4e5e-b157-29526cefeb7a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "patchId",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "internal template when creating new subpatches",
     "tags": [
         "internal",
@@ -33,10 +38,5 @@
         "subpatch",
         "new subpatch",
         "boilerplate"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

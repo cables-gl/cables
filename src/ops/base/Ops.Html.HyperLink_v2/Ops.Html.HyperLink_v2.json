@@ -1,39 +1,45 @@
 {
-    "id": "a669d4f7-1e35-463c-bf8b-08c9f1b68e04",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1556293017309
+            "date": 1556293017309,
+            "message": "created op"
         },
         {
-            "message": "Ops.Html.HyperLink2 renamed to Ops.Html.HyperLink_v2",
             "author": "pandur",
-            "date": 1560335627816
+            "date": 1560335627816,
+            "message": "Ops.Html.HyperLink2 renamed to Ops.Html.HyperLink_v2"
         }
     ],
-    "authorName": "pandur",
     "created": 1556293022756,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ilts7O",
+    "id": "a669d4f7-1e35-463c-bf8b-08c9f1b68e04",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Open"
+                "name": "Open",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Target Name"
+                "name": "Target Name",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Specs"
+                "name": "Specs",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Open a URL in a new browser tab or window",
     "tags": [
         "url",
@@ -45,11 +51,5 @@
         "website",
         "a tag",
         "redirect"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "ilts7O",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

@@ -1,4 +1,30 @@
 {
+    "authorName": "pandur",
+    "created": 1542700173818,
+    "id": "b28c1e66-1c88-4394-bf73-327c0e82ea34",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Number of Values",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Calculate the Average of the last X values",
     "tags": [
         "smooth",
@@ -7,31 +33,5 @@
         "mean",
         "window",
         "lowpass"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Number of Values",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "id": "b28c1e66-1c88-4394-bf73-327c0e82ea34",
-    "created": 1542700173818,
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

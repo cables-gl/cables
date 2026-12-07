@@ -1,32 +1,60 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561037914528,
+            "message": "fixed file loading problems when viewing outside of the editor"
+        },
+        {
+            "author": "pandur",
+            "date": 1561037915170,
+            "message": "fixed file loading problems when viewing outside of the editor"
+        },
+        {
+            "author": "pandur",
+            "date": 1561037917742,
+            "message": "fixed file loading problems when viewing outside of the editor"
+        },
+        {
+            "author": "pandur",
+            "date": 1561037918153,
+            "message": "fixed file loading problems when viewing outside of the editor"
+        }
+    ],
+    "created": 1518009204879,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "xR9zIR",
+    "id": "0cf90109-cccd-4633-9c77-8aaf53eae15c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "file",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "family",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Loaded",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Loaded Trigger"
+                "name": "Loaded Trigger",
+                "type": "1"
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "0cf90109-cccd-4633-9c77-8aaf53eae15c",
-    "created": 1518009204879,
+    "license": "MIT",
     "summary": "load a font file like .otf, .ttf, .woff",
     "tags": [
         "typeface",
@@ -39,33 +67,5 @@
         "typography",
         "custom font"
     ],
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "fixed file loading problems when viewing outside of the editor",
-            "author": "pandur",
-            "date": 1561037914528
-        },
-        {
-            "message": "fixed file loading problems when viewing outside of the editor",
-            "author": "pandur",
-            "date": 1561037915170
-        },
-        {
-            "message": "fixed file loading problems when viewing outside of the editor",
-            "author": "pandur",
-            "date": 1561037917742
-        },
-        {
-            "message": "fixed file loading problems when viewing outside of the editor",
-            "author": "pandur",
-            "date": 1561037918153
-        }
-    ],
-    "exampleProjectId": "xR9zIR",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

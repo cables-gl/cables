@@ -1,69 +1,77 @@
 {
-    "id": "91f30465-4a4c-4447-9b16-072252f0a977",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "added pixelformat selection",
-            "type": "feature",
             "author": "pandur",
-            "date": 1765974967213
+            "date": 1765974967213,
+            "message": "added pixelformat selection",
+            "type": "feature"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1643797752609,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nMBUVW",
+    "id": "91f30465-4a4c-4447-9b16-072252f0a977",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "RGBE Texture",
-                "uititle": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2,
+                "uititle": "Texture"
             },
             {
-                "type": 0,
                 "name": "Aspect",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Threshold",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pixel Format index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeats",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Repeats Spacing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "HDR Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "convert a texture to a 3d coordinate grid storing coordinates in texture RGB channels",
     "tags": [
         "positions",
@@ -74,15 +82,7 @@
         "data",
         "convert"
     ],
-    "issues": "",
-    "caniusequery": "",
     "youtubeids": [
         "PrkdnENo8wQ"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "nMBUVW",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

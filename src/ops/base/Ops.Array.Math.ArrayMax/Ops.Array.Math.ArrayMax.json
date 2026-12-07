@@ -1,33 +1,7 @@
 {
     "authorName": "andro",
-    "id": "3bf1ead6-e8d2-43dd-a631-93f7a15fc270",
+    "changelog": [],
     "created": 1540369896196,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array In"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array Out"
-            }
-        ]
-    },
-    "summary": "Apply a max operation to all values in an array",
-    "tags": [
-        "larger",
-        "maximum",
-        "highest",
-        "clamp"
-    ],
     "docs": {
         "ports": [
             {
@@ -44,10 +18,36 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "bc0xTn",
+    "id": "3bf1ead6-e8d2-43dd-a631-93f7a15fc270",
     "isReleased": true,
-    "changelog": [],
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array In",
+                "type": 3
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array Out",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Apply a max operation to all values in an array",
+    "tags": [
+        "larger",
+        "maximum",
+        "highest",
+        "clamp"
+    ],
+    "youtubeids": []
 }

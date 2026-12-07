@@ -1,115 +1,24 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger 0"
-            },
-            {
-                "type": 0,
-                "name": "Value 0",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 1"
-            },
-            {
-                "type": 0,
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 2"
-            },
-            {
-                "type": 0,
-                "name": "Value 2",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 3"
-            },
-            {
-                "type": 0,
-                "name": "Value 3",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 4"
-            },
-            {
-                "type": 0,
-                "name": "Value 4",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 5"
-            },
-            {
-                "type": 0,
-                "name": "Value 5",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 6"
-            },
-            {
-                "type": 0,
-                "name": "Value 6",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Trigger 7"
-            },
-            {
-                "type": 0,
-                "name": "Value 7",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Default Value",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Last Value",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Triggered"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "338032c5-bf47-454b-8ae1-cd91f17e5c5b",
-    "created": 1520685565879,
-    "summary": "Sets a specific output value on trigger",
-    "tags": [
-        "select",
-        "choose",
-        "multiplexer",
-        "mux",
-        "pick",
-        "index",
-        "on trigger",
-        "set"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335276355,
+            "message": "Ops.Value.ValueSwitcherTrigger renamed to Ops.Value.SwitchNumberByTrigger"
+        },
+        {
+            "author": "pandur",
+            "date": 1560335334259,
+            "message": "Ops.Value.SwitchNumberByTrigger renamed to Ops.Value.SwitchNumberOnTrigger"
+        },
+        {
+            "author": "pandur",
+            "date": 1701853463675,
+            "message": "Ops.Value.SwitchNumberOnTrigger renamed to Ops.Number.SwitchNumberOnTrigger",
+            "type": "rename"
+        }
     ],
+    "created": 1520685565879,
     "docs": {
         "ports": [
             {
@@ -194,24 +103,115 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueSwitcherTrigger renamed to Ops.Value.SwitchNumberByTrigger",
-            "author": "pandur",
-            "date": 1560335276355
-        },
-        {
-            "message": "Ops.Value.SwitchNumberByTrigger renamed to Ops.Value.SwitchNumberOnTrigger",
-            "author": "pandur",
-            "date": 1560335334259
-        },
-        {
-            "message": "Ops.Value.SwitchNumberOnTrigger renamed to Ops.Number.SwitchNumberOnTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853463675
-        }
-    ],
+    "id": "338032c5-bf47-454b-8ae1-cd91f17e5c5b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger 0",
+                "type": 1
+            },
+            {
+                "name": "Value 0",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 1",
+                "type": 1
+            },
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 2",
+                "type": 1
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 3",
+                "type": 1
+            },
+            {
+                "name": "Value 3",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 4",
+                "type": 1
+            },
+            {
+                "name": "Value 4",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 5",
+                "type": 1
+            },
+            {
+                "name": "Value 5",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 6",
+                "type": 1
+            },
+            {
+                "name": "Value 6",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger 7",
+                "type": 1
+            },
+            {
+                "name": "Value 7",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Default Value",
+                "subType": "string",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Last Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Triggered",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sets a specific output value on trigger",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "on trigger",
+        "set"
+    ]
 }

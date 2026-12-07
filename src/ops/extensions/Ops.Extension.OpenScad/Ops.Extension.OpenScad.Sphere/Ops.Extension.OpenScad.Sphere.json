@@ -1,53 +1,53 @@
 {
-    "id": "8710df09-d328-4f1c-867c-b5792efef87b",
-    "created": 1771742992682,
-    "license": "MIT",
     "authorName": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771742992682,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1771742992682,
+    "id": "8710df09-d328-4f1c-867c-b5792efef87b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fragments",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Modifier index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "Debug",
                     "Disable",
                     "Only",
                     "Transp"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1771742992682
-        }
-    ],
-    "isReleased": true,
+    "license": "MIT",
     "summary": "OpenSCAD sphere shape",
     "tags": [
         "openscad",

@@ -1,28 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "33c9fe75-5527-41ef-8aa6-6ac238170724",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792757546412,
+            "message": "new version v2: fixed formula and other problems/renamed influence to smooth",
+            "type": "bugfix"
+        }
+    ],
     "created": 1792757537112,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ZEGfSy",
+    "id": "33c9fe75-5527-41ef-8aa6-6ac238170724",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Smooth",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Smooths a changing number: blends each new value into the previous result",
     "tags": [
         "smooth",
@@ -33,19 +47,5 @@
         "lag",
         "filter",
         "mean"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "changelog": [
-        {
-            "message": "new version v2: fixed formula and other problems/renamed influence to smooth",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1792757546412
-        }
-    ],
-    "isReleased": false,
-    "exampleProjectId": "ZEGfSy"
+    ]
 }

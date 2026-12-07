@@ -1,61 +1,13 @@
 {
     "authorName": "pandur",
-    "id": "b4be3f11-20ed-43a0-865d-2b88f0879a6f",
-    "created": 1515970216234,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Formula index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "A",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "B",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "C",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "D",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Result"
-            },
-            {
-                "type": "0",
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generate spline using lissajous formulas",
-    "tags": [
-        "lissajous",
-        "curve",
-        "parametric",
-        "oscilloscope",
-        "spline",
-        "knot"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560417827056,
+            "message": "Ops.Math.LissajouseSpline renamed to Ops.Array.LissajouseSpline"
+        }
     ],
+    "created": 1515970216234,
     "docs": {
         "ports": [
             {
@@ -84,16 +36,64 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "Ops.Math.LissajouseSpline renamed to Ops.Array.LissajouseSpline",
-            "author": "pandur",
-            "date": 1560417827056
-        }
-    ],
     "exampleProjectId": "Wa8TS3",
+    "id": "b4be3f11-20ed-43a0-865d-2b88f0879a6f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Formula index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "A",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "B",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "C",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "D",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "3"
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate spline using lissajous formulas",
+    "tags": [
+        "lissajous",
+        "curve",
+        "parametric",
+        "oscilloscope",
+        "spline",
+        "knot"
+    ],
+    "youtubeids": []
 }

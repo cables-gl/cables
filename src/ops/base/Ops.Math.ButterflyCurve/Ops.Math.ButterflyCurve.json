@@ -1,28 +1,34 @@
 {
     "authorName": "pandur",
-    "id": "d9023bba-8122-4eed-8d61-32461cad8aba",
     "created": 1519024012236,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "rmDnRy",
+    "id": "d9023bba-8122-4eed-8d61-32461cad8aba",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Point on a butterfly curve for a given value",
     "tags": [
         "butterfly",
@@ -31,11 +37,5 @@
         "spline",
         "shape",
         "points"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT",
-    "exampleProjectId": "rmDnRy"
+    ]
 }

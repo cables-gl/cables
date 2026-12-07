@@ -1,31 +1,32 @@
 {
-    "updated": 1512513899607,
     "author": "5a0fe67d9641cedb39929853",
     "authorName": "pandur",
-    "id": "d0b2d550-1a80-49b9-a77d-6aa2f53c0f0e",
     "created": 1512512927473,
+    "id": "d0b2d550-1a80-49b9-a77d-6aa2f53c0f0e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "chars"
+                "name": "chars",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Length"
+                "name": "Length",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Generate"
+                "name": "Generate",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "generate a random string of given characters",
     "tags": [
         "random",
@@ -37,6 +38,5 @@
         "text",
         "noise"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1512513899607
 }
