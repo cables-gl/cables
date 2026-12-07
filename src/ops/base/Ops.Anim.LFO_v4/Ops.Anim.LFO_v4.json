@@ -15,12 +15,6 @@
         },
         {
             "author": "pandur",
-            "date": 1792050731703,
-            "message": "created as a new version of Ops.Anim.LFO_v3",
-            "type": "new op"
-        },
-        {
-            "author": "pandur",
             "date": 1792050977385,
             "message": "Rework op, added built-in timer, timeline, various improvements and fixes",
             "type": "feature"
@@ -32,7 +26,7 @@
     },
     "exampleProjectId": "9EOrS8",
     "id": "b0619d22-99fc-47be-b077-5643ab0ce880",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -123,7 +117,7 @@
         ]
     },
     "license": "MIT",
-    "summary": "Low frequency oscillator (sine, triangle, ramp, square, random) with built-in timer, frequency in Hz, output range -1 to 1 by default",
+    "summary": "Low frequency oscillator ",
     "tags": [
         "oscillator",
         "sine",

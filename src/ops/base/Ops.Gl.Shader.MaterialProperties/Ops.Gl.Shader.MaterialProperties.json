@@ -3,19 +3,18 @@
     "changelog": [
         {
             "author": "pandur",
-            "date": 1783079337389,
+            "date": 1796648525864,
             "message": "op created",
             "type": "new op"
-        },
-        {
-            "author": "pandur",
-            "date": 1793804180864,
-            "message": "Dev.Gl.MaterialProperties renamed to Ops.Gl.Shader.MaterialProperties",
-            "type": "rename"
         }
     ],
     "created": 1783079337366,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "AvtJ7D",
     "id": "23a29d93-2417-4d5e-a451-d250d0329e71",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -166,5 +165,6 @@
             }
         ]
     },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Overwrite and set material properties"
 }

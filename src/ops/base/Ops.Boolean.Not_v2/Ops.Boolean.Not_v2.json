@@ -20,6 +20,7 @@
     },
     "exampleProjectId": "1dAfW2",
     "id": "b5b1960b-9de4-4300-9846-74cb44234be7",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -37,7 +38,7 @@
         ]
     },
     "license": "MIT",
-    "summary": "result is false if input is true and vice versa (negate/toggle/switch/!=)",
+    "summary": "Result is false if input is true and vice versa (negate/toggle/switch/!=)",
     "tags": [
         "!",
         "invert",

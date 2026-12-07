@@ -36,9 +36,12 @@
             "type": "commonjs"
         }
     ],
-    "docs": {},
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "QjlEo-",
     "id": "ee94a1b8-bc80-416a-9501-7f86dbc43d52",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

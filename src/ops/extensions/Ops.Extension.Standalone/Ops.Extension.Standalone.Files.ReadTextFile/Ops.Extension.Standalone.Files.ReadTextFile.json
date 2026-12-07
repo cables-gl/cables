@@ -12,12 +12,6 @@
             "date": 1770826088390,
             "message": "resolve relative paths to patch directory, add output port",
             "type": "improvement"
-        },
-        {
-            "author": "stephan",
-            "date": 1794407137293,
-            "message": "Extension.Standalone.Net.ReadTextFile renamed to Ops.Extension.Standalone.Files.ReadTextFile",
-            "type": "rename"
         }
     ],
     "coreLibs": [

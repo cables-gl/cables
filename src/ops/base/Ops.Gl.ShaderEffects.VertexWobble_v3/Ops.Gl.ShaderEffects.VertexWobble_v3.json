@@ -31,6 +31,7 @@
     },
     "exampleProjectId": "0PxhuO",
     "id": "0d4b4aba-c7b3-4040-b1fd-e5f4ad95d88e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -148,6 +149,5 @@
         "displace",
         "flag",
         "cloth"
-    ],
-    "youtubeid": ""
+    ]
 }

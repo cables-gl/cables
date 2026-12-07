@@ -208,5 +208,6 @@
             }
         ]
     },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Physics car/vehicle simulation"
 }

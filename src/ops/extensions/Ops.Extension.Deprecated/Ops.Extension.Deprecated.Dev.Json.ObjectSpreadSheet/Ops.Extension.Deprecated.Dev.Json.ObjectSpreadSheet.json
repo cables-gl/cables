@@ -1,0 +1,48 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1615465506770,
+            "message": "created op"
+        },
+        {
+            "author": "pandur",
+            "date": 1615828334864,
+            "message": "Ops.User.pandur.ObjectSpreadSheet renamed to Ops.Json.ObjectSpreadSheet"
+        },
+        {
+            "author": "pandur",
+            "date": 1618469079720,
+            "message": "Ops.Json.ObjectSpreadSheet renamed to Ops.Dev.Json.ObjectSpreadSheet"
+        },
+        {
+            "author": "pandur",
+            "date": 1793784150144,
+            "message": "op Dev.Json.ObjectSpreadSheet was deprecated",
+            "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1796647954705,
+            "message": "op Deprecated.Dev.Json.ObjectSpreadSheet was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "created": 1615465511488,
+    "docs": {
+        "ports": []
+    },
+    "id": "09667032-43c9-4f7c-8740-76a90f8ac356",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "convenient object data editor"
+}

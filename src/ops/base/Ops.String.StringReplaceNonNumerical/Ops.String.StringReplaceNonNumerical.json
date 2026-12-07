@@ -22,8 +22,9 @@
             }
         ]
     },
+    "exampleProjectId": "fXAB7D",
     "id": "1a35f640-46f0-4a69-82f4-056b6b28f9af",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

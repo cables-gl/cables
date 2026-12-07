@@ -1,0 +1,75 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1770304453113,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793720259278,
+            "message": "op Extension.Deprecated.GltfMaterialUseProperties was deprecated",
+            "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1796647998126,
+            "message": "op Deprecated.GltfMaterialUseProperties was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1770304453113,
+    "docs": {
+        "ports": []
+    },
+    "id": "9d51eb58-90ee-4d0f-8e78-623c41a3a533",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Material Name",
+                "type": 5
+            },
+            {
+                "name": "Name Match index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "exact",
+                    "starts with"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Properties",
+                "type": 2
+            },
+            {
+                "name": "Tex Diffuse",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Use GLTF material properties of a material on the current shader "
+}

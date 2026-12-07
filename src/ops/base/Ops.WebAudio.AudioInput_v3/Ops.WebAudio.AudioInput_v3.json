@@ -28,20 +28,16 @@
     "docs": {
         "ports": [
             {
-                "name": "Start",
-                "text": "Trigger in to activate microphone"
-            },
-            {
-                "name": "Audio Input",
-                "text": "list of audio input devices"
-            },
-            {
                 "name": "Volume",
                 "text": "volume of the microphone"
             },
             {
                 "name": "Mute",
                 "text": "check to mute the microphone"
+            },
+            {
+                "name": "Start",
+                "text": "Trigger in to activate microphone"
             },
             {
                 "name": "Audio Out",
@@ -59,7 +55,7 @@
     },
     "exampleProjectId": "xjHACp",
     "id": "d6aa0481-b610-442c-8181-7a7f573916a8",
-    "issues": "",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -115,6 +111,5 @@
         "live audio",
         "sound input",
         "getusermedia"
-    ],
-    "youtubeids": []
+    ]
 }

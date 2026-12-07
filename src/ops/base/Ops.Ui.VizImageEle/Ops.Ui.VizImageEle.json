@@ -13,8 +13,9 @@
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "qMTA7D",
     "id": "dfc090b7-d5c7-4b28-9b00-f0d90d719fb4",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

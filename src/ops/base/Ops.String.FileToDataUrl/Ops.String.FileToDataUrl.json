@@ -13,7 +13,7 @@
         "ports": []
     },
     "id": "d045ddf9-aa35-466c-9ec2-df9821382be1",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
