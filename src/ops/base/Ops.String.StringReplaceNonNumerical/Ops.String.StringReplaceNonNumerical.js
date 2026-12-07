@@ -13,7 +13,7 @@ function update()
     let str = inStr.get();
     try
     {
-        str = str.replace(/\D/g, "x");
+        str = str.replace(/[^\d.]/g, "x");
         while (str.indexOf("xx") > -1) str = str.replaceAll("xx", "x");
         str = str.replaceAll("x", inRepl.get());
     }
