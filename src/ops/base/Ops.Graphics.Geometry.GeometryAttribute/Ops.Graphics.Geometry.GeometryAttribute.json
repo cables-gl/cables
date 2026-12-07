@@ -9,7 +9,11 @@
         }
     ],
     "created": 1792056753677,
+    "docs": {
+        "ports": []
+    },
     "id": "1b8f223c-5aaf-4c99-afef-a9979019b3c6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

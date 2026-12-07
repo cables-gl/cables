@@ -26,7 +26,6 @@
             "version": "2012-03-09"
         }
     ],
-    "dependencies": [],
     "docs": {
         "ports": [
             {
@@ -57,6 +56,7 @@
     },
     "exampleProjectId": "gOCdhL",
     "id": "d3b12819-e966-4976-8379-ae90eb29bc08",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

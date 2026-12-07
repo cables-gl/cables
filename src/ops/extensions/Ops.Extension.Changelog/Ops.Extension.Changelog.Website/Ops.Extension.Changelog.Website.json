@@ -243,7 +243,7 @@
             "date": 1794414415757,
             "message": "Big update of cables-cl (export, upload, import from commandline)",
             "type": "feature",
-            "url": "https://npmjs.com/package/@cables/cables"
+            "url": "https://cables.gl/docs/6_3_commandline/0_cli/cli"
         },
         {
             "author": "pandur",
@@ -266,20 +266,61 @@
         {
             "author": "pandur",
             "date": 1795694771527,
-            "message": "Docs: how to work with subpatchops https://dev.cables.gl/docs/5_writing_ops/patchingops/subpatchops",
-            "type": "feature"
+            "message": "Docs: how to work with subpatchops ",
+            "type": "feature",
+            "url": "https://cables.gl/docs/5_writing_ops/patchingops/subpatchops"
         },
         {
             "author": "pandur",
             "date": 1795694818023,
-            "message": "Docs: How to navigate with keyboard: https://dev.cables.gl/docs/0_howtouse/keysnav/keynav",
-            "type": "feature"
+            "message": "Docs: How to navigate with keyboard:",
+            "type": "feature",
+            "url": "https://cables.gl/docs/0_howtouse/keysnav/keynav"
         },
         {
             "author": "pandur",
             "date": 1795694837923,
-            "message": "Docs: Loops and stacking ops: https://dev.cables.gl/docs/2_intermediate/loops_and_stacking/loops_and_stacking",
-            "type": "feature"
+            "message": "Docs: Loops and stacking ops: ",
+            "type": "feature",
+            "url": "https://cables.gl/docs/2_intermediate/loops_and_stacking/loops_and_stacking"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647792588,
+            "message": "Fixed pagination for patchlists and search",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647874814,
+            "message": "New workflow for resetting password and changing email address",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647899085,
+            "message": "Publishing a team needs a summary and ops/patches",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647921822,
+            "message": "Added check that all ops are available when publishing a patch",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647973993,
+            "message": "Docs: How to run headless patches",
+            "type": "feature",
+            "url": "https://cables.gl/docs/6_3_commandline/1_headless/headless"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647998521,
+            "message": "Docs: Building patches/exports locally",
+            "type": "feature",
+            "url": "https://cables.gl/docs/6_3_commandline/2_builder/builder"
         }
     ],
     "created": 1773656563587,

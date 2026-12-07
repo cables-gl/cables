@@ -12,8 +12,9 @@
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "2nlB7D",
     "id": "6f7bea47-1c3f-4b88-8653-5b522b3ddc94",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsOut": [
             {

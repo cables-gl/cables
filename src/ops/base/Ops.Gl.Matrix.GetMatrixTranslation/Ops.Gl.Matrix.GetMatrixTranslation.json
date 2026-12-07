@@ -1,13 +1,6 @@
 {
     "authorName": "pandur",
-    "changelog": [
-        {
-            "author": "pandur",
-            "date": 1796203468659,
-            "message": "Gl.Matrix.MatrixTranslation renamed to Ops.Gl.Matrix.GetMatrixTranslation",
-            "type": "rename"
-        }
-    ],
+    "changelog": [],
     "coreLibs": [
         "cgl"
     ],

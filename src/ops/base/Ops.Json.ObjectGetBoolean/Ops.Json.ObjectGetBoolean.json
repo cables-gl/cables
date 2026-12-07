@@ -3,11 +3,6 @@
     "changelog": [
         {
             "author": "pandur",
-            "date": 1567760939682,
-            "message": "created op"
-        },
-        {
-            "author": "pandur",
             "cloneOf": "a7335e79-046e-40da-9e9c-db779b0a5e53",
             "date": 1796642894178,
             "message": "cloned op from Ops.Json.ObjectGetNumber_v2",
@@ -19,7 +14,7 @@
         "ports": []
     },
     "id": "d28406fe-80fe-453f-af8c-fc59c6b0c2c1",
-    "issues": "",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

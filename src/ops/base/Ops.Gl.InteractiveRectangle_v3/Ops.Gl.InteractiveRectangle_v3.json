@@ -4,7 +4,8 @@
         {
             "author": "pandur",
             "date": 1599663936812,
-            "message": "created op"
+            "message": "created op",
+            "type": "new op"
         },
         {
             "author": "pandur",
@@ -29,7 +30,7 @@
     },
     "exampleProjectId": "P_SED0",
     "id": "1e06629d-434b-4923-b67f-8b53a3e9b63a",
-    "issues": "",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -168,6 +169,5 @@
         "ui",
         "hotspot",
         "clickable"
-    ],
-    "youtubeids": []
+    ]
 }

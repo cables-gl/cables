@@ -223,6 +223,30 @@
             "date": 1794300374374,
             "message": "Fix navigation items not working",
             "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647694421,
+            "message": "Move Ops from one op-directory to another (e.g. via manage op)",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647722444,
+            "message": "Added more environment lightmaps to library",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647744203,
+            "message": "Fixed handling of links to cables.gl in many places",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647763099,
+            "message": "Added cables icon to application on windows",
+            "type": "bugfix"
         }
     ],
     "created": 1773656452899,

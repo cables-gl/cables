@@ -42,10 +42,6 @@
                 "text": "enable to loop animation back and forth"
             },
             {
-                "name": "easing",
-                "text": "Easing mode applied to value"
-            },
-            {
                 "name": "Next",
                 "text": "Trigger out"
             },
@@ -65,7 +61,7 @@
     },
     "exampleProjectId": "dOlV9L",
     "id": "84f48208-dc8e-486d-9862-bcbcd571ea7c",
-    "issues": "",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -142,6 +138,5 @@
         "interpolate",
         "a to b",
         "lerp"
-    ],
-    "youtubeid": ""
+    ]
 }

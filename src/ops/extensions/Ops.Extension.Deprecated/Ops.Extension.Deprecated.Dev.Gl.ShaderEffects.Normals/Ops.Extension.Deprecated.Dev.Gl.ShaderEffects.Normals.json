@@ -1,0 +1,48 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1741688762470,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793784493654,
+            "message": "op Dev.Gl.ShaderEffects.Normals was deprecated",
+            "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1796647936585,
+            "message": "op Deprecated.Dev.Gl.ShaderEffects.Normals was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1741688762469,
+    "docs": {
+        "ports": []
+    },
+    "id": "f0927dcc-a3c5-4d4b-813a-e421b4fed240",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "recalculate face normals in vertex shader"
+}

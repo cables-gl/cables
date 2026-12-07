@@ -15,9 +15,12 @@
         }
     ],
     "created": 1796211670569,
+    "docs": {
+        "ports": []
+    },
     "id": "ab1e0bd4-20c8-46eb-8f88-ba57b4ad2fa2",
+    "isReleased": true,
     "layout": {
-        "portsIn": [],
         "portsOut": [
             {
                 "name": "Next",
@@ -25,5 +28,6 @@
             }
         ]
     },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Trigger on rendered frame"
 }

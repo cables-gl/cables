@@ -12,12 +12,6 @@
             "date": 1793783907475,
             "message": "cleanup dev namespace",
             "type": "feature"
-        },
-        {
-            "author": "pandur",
-            "date": 1793784313288,
-            "message": "Dev.GltfExplodeNodes renamed to Ops.Gl.GLTF.GltfExplodeNodes",
-            "type": "rename"
         }
     ],
     "coreLibs": [
@@ -29,7 +23,7 @@
     },
     "exampleProjectId": "8JssJY",
     "id": "5652c2ef-2a9f-48f6-80ef-70e154db04b5",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -103,5 +97,6 @@
             }
         ]
     },
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Animate GLTF objects away from the scenes center"
 }

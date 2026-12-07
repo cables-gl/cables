@@ -26,10 +26,6 @@
                 "text": "round up (ceil) or down (floor)"
             },
             {
-                "name": "Mode",
-                "text": "round up (ceil) or down (floor)"
-            },
-            {
                 "name": "Result",
                 "text": "the rounded output"
             }
@@ -37,7 +33,7 @@
     },
     "exampleProjectId": "a0z7hL",
     "id": "ab859b13-0828-4100-ba98-6db1a3f1be5b",
-    "issues": "",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -64,12 +60,11 @@
         ]
     },
     "license": "MIT",
-    "summary": "round to the next even number",
+    "summary": "Round to the next even number",
     "tags": [
         "even number",
         "rounding",
         "integer",
         "snap"
-    ],
-    "youtubeids": []
+    ]
 }

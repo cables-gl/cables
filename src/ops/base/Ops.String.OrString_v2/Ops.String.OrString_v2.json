@@ -33,7 +33,7 @@
     },
     "exampleProjectId": "I6O77D",
     "id": "5e2d1f5e-ce62-45b0-b081-4dee351a9bee",
-    "isReleased": false,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -57,7 +57,7 @@
         ]
     },
     "license": "MIT",
-    "summary": "Switch between multiple strings with an index",
+    "summary": "Fallback to another string if the first is not a string",
     "tags": [
         "select",
         "choose",

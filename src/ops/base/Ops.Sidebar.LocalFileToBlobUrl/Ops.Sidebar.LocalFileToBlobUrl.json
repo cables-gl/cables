@@ -6,22 +6,15 @@
             "date": 1792582640037,
             "message": "op created",
             "type": "new op"
-        },
-        {
-            "author": "pandur",
-            "date": 1792582716943,
-            "message": "Local.LocalFileToBlob renamed to Ops.Local.LocalFileToBlobUrl",
-            "type": "rename"
-        },
-        {
-            "author": "pandur",
-            "date": 1792582748309,
-            "message": "Local.LocalFileToBlobUrl renamed to Ops.Sidebar.LocalFileToBlobUrl",
-            "type": "rename"
         }
     ],
     "created": 1792582640019,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MrBC7D",
     "id": "18030da9-210f-4852-b9e4-72d28b69f940",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {

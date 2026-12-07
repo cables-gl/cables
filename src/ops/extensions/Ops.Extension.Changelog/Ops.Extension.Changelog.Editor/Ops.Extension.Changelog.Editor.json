@@ -690,6 +690,12 @@
             "date": 1795692527599,
             "message": "Fixed problems with subpatch ops not creating/linking cables ",
             "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796648092183,
+            "message": "Fixed loading order of opdependency libraries",
+            "type": "bugfix"
         }
     ],
     "created": 1773655929509,
