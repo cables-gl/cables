@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1793110704039
-        },
-        {
-            "message": "Local.Loop renamed to Ops.Dev.Trigger.Loop",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1793110708887
         }
     ],
     "layout": {
@@ -45,5 +39,11 @@
                 "subType": "number"
             }
         ]
-    }
+    },
+    "isReleased": true,
+    "exampleProjectId": "Reuglz",
+    "docs": {
+        "ports": []
+    },
+    "summary": "Loop, repeat trigger multiple times, stacking"
 }

@@ -15,6 +15,10 @@
             {
                 "type": 0,
                 "name": "Sorting mode index",
+                "values": [
+                    "Sort ascending",
+                    "Sort descending"
+                ],
                 "subType": "integer"
             }
         ],

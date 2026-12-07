@@ -9,12 +9,10 @@
             "type": "new op",
             "author": "pandur",
             "date": 1793110704580
-        },
-        {
-            "message": "Local.LoopEnd renamed to Ops.Dev.Trigger.LoopEnd",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1793110707959
         }
-    ]
+    ],
+    "isReleased": true,
+    "docs": {
+        "ports": []
+    }
 }

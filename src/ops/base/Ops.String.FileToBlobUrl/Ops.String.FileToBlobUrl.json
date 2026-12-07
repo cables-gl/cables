@@ -9,12 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1792582692476
-        },
-        {
-            "message": "Local.FileToBlobUrl renamed to Ops.String.FileToBlobUrl",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1792582874803
         }
     ],
     "layout": {

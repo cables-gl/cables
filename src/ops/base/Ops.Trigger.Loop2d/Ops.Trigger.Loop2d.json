@@ -9,19 +9,6 @@
             "type": "new op",
             "author": "pandur",
             "date": 1793110704039
-        },
-        {
-            "message": "Local.Loop renamed to Ops.Dev.Trigger.Loop",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1793110708887
-        },
-        {
-            "message": "cloned op from Ops.Dev.Trigger.Loop",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1793177920981,
-            "cloneOf": "867f45b3-c26f-4f37-a1cd-d00b326134bb"
         }
     ],
     "layout": {
@@ -52,5 +39,11 @@
                 "objType": "areaScope"
             }
         ]
-    }
+    },
+    "isReleased": true,
+    "docs": {
+        "ports": []
+    },
+    "summary": "Loop, repeat trigger multiple times, stacking",
+    "exampleProjectId": "faCKgz"
 }

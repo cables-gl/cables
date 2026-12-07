@@ -55,9 +55,10 @@
         "convert",
         "tone"
     ],
-    "isReleased": false,
+    "isReleased": true,
     "summary": "Color in linear color space to SRGB",
     "docs": {
         "ports": []
-    }
+    },
+    "exampleProjectId": "kYsT6D"
 }

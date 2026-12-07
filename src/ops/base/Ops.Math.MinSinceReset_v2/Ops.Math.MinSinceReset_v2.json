@@ -34,5 +34,5 @@
         "ports": []
     },
     "license": "MIT",
-    "changelog": []
+    "isReleased": true
 }

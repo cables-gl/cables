@@ -4,28 +4,10 @@
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "new",
-            "author": "pandur",
-            "date": 1708357534149
-        },
-        {
-            "message": "Dev.Graphics.Canvas2d.Canvas2dCircle renamed to Ops.Team.Canvas2d.Canvas2dCircle",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750159022657
-        },
-        {
             "message": "op created",
             "type": "new op",
             "author": "pandur",
             "date": 1787036695630
-        },
-        {
-            "message": "Team.Canvas2d.Canvas2dText renamed to Ops.Extension.Canvas2d.Canvas2dText",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1792409006728
         }
     ],
     "layout": {

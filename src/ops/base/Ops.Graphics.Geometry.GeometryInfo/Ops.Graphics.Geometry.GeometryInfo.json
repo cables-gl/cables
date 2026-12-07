@@ -78,7 +78,6 @@
         "size",
         "triangles"
     ],
-    "youtubeid": "",
     "docs": {
         "ports": []
     },
@@ -91,5 +90,6 @@
         }
     ],
     "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "exampleProjectId": "d9777D"
 }

@@ -56,9 +56,10 @@
         "color space",
         "hsl"
     ],
-    "isReleased": false,
+    "isReleased": true,
     "summary": "HSB (hue/saturation/brightness) to RGB conversion",
     "docs": {
         "ports": []
-    }
+    },
+    "exampleProjectId": "cUnW6D"
 }
