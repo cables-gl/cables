@@ -4,6 +4,6 @@ const
 op.patch.on("preRenderFrame", () =>
 {
 
-    next.trigger()
+    next.trigger();
 
-})
+});
