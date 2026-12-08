@@ -46,6 +46,7 @@
         "portsIn": [
             {
                 "name": "Geometry",
+                "objType": "geometry",
                 "type": 2
             },
             {
@@ -85,6 +86,7 @@
         "portsOut": [
             {
                 "name": "Result",
+                "objType": "geometry",
                 "type": 2
             }
         ]

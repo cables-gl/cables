@@ -1,9 +1,9 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     x = op.inSwitch("X", ["Ignore", "Center", "Max", "Min"], "Ignore"),
     y = op.inSwitch("Y", ["Ignore", "Center", "Max", "Min"], "Ignore"),
     z = op.inSwitch("Z", ["Ignore", "Center", "Max", "Min"], "Ignore"),
-    outGeom = op.outObject("Result");
+    outGeom = op.outObject("Result", null, "geometry");
 
 op.toWorkPortsNeedToBeLinked(geometry);
 
@@ -45,7 +45,8 @@ function update()
 
     for (let axi = 0; axi < 3; axi++)
     {
-        let min = 0, max = 0;
+        let min = 0,
+            max = 0;
         if (axi === 0)
         {
             min = bounds.minX;
