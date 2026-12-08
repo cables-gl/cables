@@ -20,8 +20,9 @@ function exec()
     if (d)
     {
         const val = d[key.get()];
-        result.set(!!val);
-        outFound.set(1);
+        result.set(parseFloat(val));
+        if (val === undefined) outFound.set(0);
+        else outFound.set(1);
     }
     else
     {
