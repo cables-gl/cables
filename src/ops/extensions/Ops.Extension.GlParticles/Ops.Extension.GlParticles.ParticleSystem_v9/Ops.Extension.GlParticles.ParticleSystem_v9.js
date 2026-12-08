@@ -338,7 +338,6 @@ exec.onTriggered = () =>
 
 function preWarm()
 {
-    console.log("prewarm");
     uniReset.setValue(1);
     renderFrame(0, 0.01);
     uniReset.setValue(0);

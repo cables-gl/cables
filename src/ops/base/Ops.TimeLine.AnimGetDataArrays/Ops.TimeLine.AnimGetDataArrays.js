@@ -15,7 +15,6 @@ function update()
     {
         for (let i = 0; i < anim.keys.length; i++)
         {
-            console.log(anim.keys[i]);
             arrTimes.push(anim.keys[i].time);
             arrValues.push(anim.keys[i].value);
         }

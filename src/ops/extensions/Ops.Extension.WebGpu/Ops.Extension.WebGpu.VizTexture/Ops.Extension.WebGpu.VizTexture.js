@@ -54,7 +54,7 @@ function updateShader()
 
 function renderFsRectMesh(cgp)
 {
-    if (!cgp) return console.log("no cgp");
+    if (!cgp) return;
 
     if (!shader)
     {
@@ -110,8 +110,6 @@ function renderFsRectMesh(cgp)
         if (mesh)mesh.render(cgp.getShader());
     }
 
-    if (!mesh)console.log("no");
-
     cgp.popPMatrix();
     cgp.popModelMatrix();
     cgp.popViewMatrix();
@@ -121,10 +119,9 @@ function renderFsRectMesh(cgp)
 
 function rebuildMesh(cgp)
 {
-    if (!cgp)
-        return console.log("no cgp2");
+    if (!cgp) return;
 
-    if (cgp.viewPort[2] == w && cgp.viewPort[3] == h && mesh) return console.log("same same");
+    if (cgp.viewPort[2] == w && cgp.viewPort[3] == h && mesh) return;
 
     let xx = 0, xy = 0;
 
