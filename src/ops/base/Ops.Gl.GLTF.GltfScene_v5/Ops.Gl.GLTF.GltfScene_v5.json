@@ -211,6 +211,12 @@
             "message": "Correcly load colors in UINT8 format",
             "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/pull/8716"
+        },
+        {
+            "author": "pandur",
+            "date": 1796746651821,
+            "message": "Fix broken tangents when bad uv mapping",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [
