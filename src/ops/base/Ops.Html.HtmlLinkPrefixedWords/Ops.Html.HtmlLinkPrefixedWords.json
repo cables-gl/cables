@@ -1,50 +1,59 @@
 {
-    "id": "74c6636d-7c9a-4a9a-b5f6-bba8bab4f6cc",
-    "created": 1791204737469,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1791204737470
+            "date": 1791204737470,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1791204737469,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Ge5Lfx",
+    "id": "74c6636d-7c9a-4a9a-b5f6-bba8bab4f6cc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Prefix"
+                "name": "Prefix",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "BaseURL"
+                "name": "BaseURL",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Classname"
+                "name": "Classname",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Target"
+                "name": "Target",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "isReleased": true,
+    "license": "MIT",
     "summary": "Create links from words with a prefix to a url as suffix",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "Ge5Lfx"
+    "tags": [
+        "hashtag",
+        "mention",
+        "url",
+        "hyperlink",
+        "auto link",
+        "text",
+        "social"
+    ]
 }

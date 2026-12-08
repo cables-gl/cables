@@ -1,45 +1,53 @@
 {
-    "id": "e828a0e1-cd24-4dfb-a0cf-6c944ca88ed4",
-    "created": 1716289161901,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1716289161933,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1716289161933
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1738067676482,
             "message": "added shortname output",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1738067676482
+            "type": "improvement"
         },
         {
-            "message": "updates when subpatch was cloned and recreated",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1738067704351
+            "date": 1738067704351,
+            "message": "updates when subpatch was cloned and recreated",
+            "type": "improvement"
         }
     ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Name"
-            },
-            {
-                "type": 5,
-                "name": "ShortName"
-            }
-        ]
-    },
-    "summary": "Outputs the current subpatch op name",
-    "license": "MIT",
+    "created": 1716289161901,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "20tMrh",
-    "isReleased": true
+    "id": "e828a0e1-cd24-4dfb-a0cf-6c944ca88ed4",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "ShortName",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs the current subpatch op name",
+    "tags": [
+        "subpatch",
+        "name",
+        "current",
+        "identifier",
+        "context",
+        "read"
+    ]
 }

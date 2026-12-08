@@ -1,65 +1,23 @@
 {
-    "id": "8fd2ed9b-02e5-4349-b7bc-6665ca240ffa",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1561449100201
+            "date": 1561449100201,
+            "message": "created op"
         },
         {
-            "message": "Ops.Array.AverageInterpolationArray renamed to Ops.Array.SmoothArray",
             "author": "pandur",
-            "date": 1562580268917
+            "date": 1562580268917,
+            "message": "Ops.Array.AverageInterpolationArray renamed to Ops.Array.SmoothArray"
         },
         {
-            "message": "Now updates parameter names depending on selected mode",
             "author": "andro",
-            "date": 1565014751787
+            "date": 1565014751787,
+            "message": "Now updates parameter names depending on selected mode"
         }
     ],
-    "authorName": "andro",
     "created": 1561449111438,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 3,
-                "name": "Array In"
-            },
-            {
-                "type": 0,
-                "name": "Separate inc/dec",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Inc factor",
-                "uititle": "Inc factor",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dec factor",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 3,
-                "name": "Array Out"
-            }
-        ]
-    },
-    "summary": "Smooth out changes in values of an array",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -77,6 +35,58 @@
         ]
     },
     "exampleProjectId": "BgtGZK",
+    "id": "8fd2ed9b-02e5-4349-b7bc-6665ca240ffa",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Array In",
+                "type": 3
+            },
+            {
+                "name": "Separate inc/dec",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Inc factor",
+                "subType": "number",
+                "type": 0,
+                "uititle": "Inc factor"
+            },
+            {
+                "name": "Dec factor",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Array Out",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Smooth out changes in values of an array",
+    "tags": [
+        "filter",
+        "lowpass",
+        "ease",
+        "damping",
+        "inertia",
+        "lag",
+        "average",
+        "blur"
+    ],
+    "youtubeids": []
 }

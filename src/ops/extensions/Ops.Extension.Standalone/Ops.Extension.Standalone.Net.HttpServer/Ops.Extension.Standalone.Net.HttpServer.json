@@ -1,59 +1,69 @@
 {
-    "id": "da8622ba-5b7d-4f6d-9ff8-588ee06e418e",
-    "created": 1724238219266,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724238219267
+            "date": 1724238219267,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Hostname"
-            },
-            {
-                "type": 0,
-                "name": "Port",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Request"
-            },
-            {
-                "type": 2,
-                "name": "Response"
-            },
-            {
-                "type": 5,
-                "name": "Request URL"
-            },
-            {
-                "type": 2,
-                "name": "Request"
-            },
-            {
-                "type": 0,
-                "name": "Running",
-                "subType": "boolean"
-            }
-        ]
-    },
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "Create a Web/Http server locally ",
+    "created": 1724238219266,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "lke9pn",
-    "isReleased": true
+    "id": "da8622ba-5b7d-4f6d-9ff8-588ee06e418e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Hostname",
+                "type": 5
+            },
+            {
+                "name": "Port",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Request",
+                "type": 1
+            },
+            {
+                "name": "Response",
+                "type": 2
+            },
+            {
+                "name": "Request URL",
+                "type": 5
+            },
+            {
+                "name": "Request",
+                "type": 2
+            },
+            {
+                "name": "Running",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a Web/Http server locally ",
+    "tags": [
+        "web server",
+        "api",
+        "localhost",
+        "listen",
+        "rest",
+        "port",
+        "webhook",
+        "backend"
+    ]
 }

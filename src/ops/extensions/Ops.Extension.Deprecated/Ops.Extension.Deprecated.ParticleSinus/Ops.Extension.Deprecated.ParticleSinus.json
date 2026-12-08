@@ -1,26 +1,26 @@
 {
-    "updated": 1519810931608,
     "authorName": "pandur",
-    "id": "ba4e1337-7d07-47f5-b31e-49a4f6ae47ab",
-    "created": 1519810931609,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519810931609,
+    "id": "ba4e1337-7d07-47f5-b31e-49a4f6ae47ab",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "updated": 1519810931608
 }

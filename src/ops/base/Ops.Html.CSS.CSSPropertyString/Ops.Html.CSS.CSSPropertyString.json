@@ -1,74 +1,38 @@
 {
-    "id": "a7abdfb9-4c2a-4ddb-8fc6-55b3fdfbdaf3",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
             "date": 1594657868344,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1721829720969,
             "message": "Added active toggle to temporary remove property from element",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1721829720969
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1730124373050,
             "message": "Fix problem with element propery not updating correctly in some cases",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1730124373050
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1730273930983,
             "message": "Ops.Html.CSSPropertyString renamed to Ops.Html.CSS.CSSPropertyString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730273930983
+            "type": "rename"
         },
         {
-            "message": "Show property in extended title",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1773055913230
+            "date": 1773055913230,
+            "message": "Show property in extended title",
+            "type": "improvement"
         }
     ],
-    "authorName": "andro",
     "created": 1594657882461,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "group": "Element"
-            },
-            {
-                "type": 5,
-                "name": "Property",
-                "group": "Attributes"
-            },
-            {
-                "type": 5,
-                "name": "Value",
-                "group": "Attributes"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "HTML Element"
-            }
-        ]
-    },
-    "summary": "Modify a css property of an element with a string",
-    "issues": "",
-    "youtubeids": [
-        "qnPFY8qYBUQ"
-    ],
     "docs": {
         "ports": [
             {
@@ -86,6 +50,50 @@
         ]
     },
     "exampleProjectId": "6leHfe",
+    "id": "a7abdfb9-4c2a-4ddb-8fc6-55b3fdfbdaf3",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Element",
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "group": "Attributes",
+                "name": "Property",
+                "type": 5
+            },
+            {
+                "group": "Attributes",
+                "name": "Value",
+                "type": 5
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML Element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Modify a css property of an element with a string",
+    "tags": [
+        "style",
+        "css",
+        "set property",
+        "element style",
+        "styling",
+        "custom"
+    ],
+    "youtubeids": [
+        "qnPFY8qYBUQ"
+    ]
 }

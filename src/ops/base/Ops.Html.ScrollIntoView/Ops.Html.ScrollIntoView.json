@@ -1,49 +1,58 @@
 {
-    "id": "69c16334-5f9d-4286-84b5-7ac12aa54e37",
-    "created": 1724765849078,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724765849080
+            "date": 1724765849080,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1724765849078,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KmnVEm",
+    "id": "69c16334-5f9d-4286-84b5-7ac12aa54e37",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Behaviour index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "smooth",
                     "instant"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 1,
-                "name": "Scroll Into View"
+                "name": "Scroll Into View",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
-    "exampleProjectId": "KmnVEm",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Scroll an area, so the html element is visible/in view",
-    "isReleased": true
+    "tags": [
+        "scroll to",
+        "jump to",
+        "anchor",
+        "navigate",
+        "visible",
+        "focus",
+        "bring into view"
+    ]
 }

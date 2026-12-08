@@ -1,57 +1,75 @@
 {
-    "id": "f66c03d1-0a14-458d-bb6f-78b95b49a46a",
-    "created": 1787818649508,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1787818649522,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1787818649522
-        },
-        {
-            "message": "Extension.ShaderGraph.ShaderGraphMaterial renamed to Ops.Extension.ShaderGraph.Glsl.ShaderGraphMaterial",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1787820954186
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1787818649508,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "f1CIuA",
+    "id": "f66c03d1-0a14-458d-bb6f-78b95b49a46a",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Vertex"
+                "name": "Vertex",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Fragment"
+                "name": "Fragment",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Code Vertex"
+                "name": "Code Vertex",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Code Fragment"
+                "name": "Code Fragment",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Shader"
+                "name": "Shader",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
+    "license": "MIT",
+    "summary": "GLSL material built from a shader graph",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "material",
+        "custom material",
+        "mesh shader",
+        "surface",
+        "render",
+        "node material"
     ]
 }

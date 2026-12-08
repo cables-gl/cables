@@ -1,69 +1,20 @@
 {
     "authorName": "tim",
-    "id": "e744a32a-8734-46bb-bba2-841355763031",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1773568673124,
+            "message": "Sidebar.ColorPicker_v2 renamed to Ops.Sidebar.ColorPickerNative",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1773568716318,
+            "message": "Add option to toggle visibility",
+            "type": "improvement"
+        }
+    ],
     "created": 1591883103443,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Link"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Input Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Blue",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Set Default"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Children"
-            },
-            {
-                "type": 0,
-                "name": "Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blue",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Hex"
-            }
-        ]
-    },
-    "summary": "Shows a color-picker in the sidebar",
     "docs": {
         "ports": [
             {
@@ -97,20 +48,79 @@
         ]
     },
     "exampleProjectId": "8-XQ5d",
+    "id": "e744a32a-8734-46bb-bba2-841355763031",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Input Red",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Green",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Blue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Set Default",
+                "type": 1
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": 2
+            },
+            {
+                "name": "Red",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Green",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Hex",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "Sidebar.ColorPicker_v2 renamed to Ops.Sidebar.ColorPickerNative",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1773568673124
-        },
-        {
-            "message": "Add option to toggle visibility",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773568716318
-        }
-    ],
-    "isReleased": true
+    "summary": "Shows a color-picker in the sidebar",
+    "tags": [
+        "color",
+        "swatch",
+        "ui",
+        "gui",
+        "control panel",
+        "rgb",
+        "system picker",
+        "interface"
+    ]
 }

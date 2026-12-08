@@ -1,56 +1,63 @@
 {
-    "summary": "Draw a simple grid of lines",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1535149946140,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VxPlQ6",
+    "id": "677a7c03-6885-46b4-8a64-e4ea54ee5d7f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Spacing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Center",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "XY",
                     "XZ"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "677a7c03-6885-46b4-8a64-e4ea54ee5d7f",
-    "created": 1535149946140,
-    "exampleProjectId": "VxPlQ6",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Draw a grid of lines on an axis plane",
+    "tags": [
+        "lines",
+        "helper",
+        "graph paper",
+        "wireframe",
+        "mesh grid"
+    ],
+    "youtubeids": []
 }

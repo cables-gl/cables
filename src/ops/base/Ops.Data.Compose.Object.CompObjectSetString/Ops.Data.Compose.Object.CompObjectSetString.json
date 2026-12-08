@@ -1,71 +1,81 @@
 {
-    "id": "b5a24d4c-4b1d-44c7-b6ef-a38cc71b9ad1",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1680618576281
+            "date": 1680618576281,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1680625557888,
             "message": "Ops.Patch.PqYKyct.CreateObjectSetString renamed to Ops.Team.CompOps.CompObjectSetString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680625557888
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1680684550067,
             "message": "Ops.Team.CompOps.CompObjectSetString renamed to Ops.Team.CompOps.Dev.CompObjectSetString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680684550067
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1686661460340,
             "message": "Ops.Team.CompOps.Dev.CompObjectSetString renamed to Ops.Team.CompOps.CompObjectSetString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686661460340
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1687167348066,
             "message": "Ops.Team.CompOps.CompObjectSetString renamed to Ops.Data.Compose.CompObjectSetString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687167348066
+            "type": "rename"
         },
         {
-            "message": "Ops.Data.Compose.CompObjectSetString renamed to Ops.Data.Compose.Object.CompObjectSetString",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706776323469
+            "date": 1706776323469,
+            "message": "Ops.Data.Compose.CompObjectSetString renamed to Ops.Data.Compose.Object.CompObjectSetString",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 5,
-                "name": "Key"
-            },
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1680618631596,
-    "summary": "set string as object property",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Theojz",
+    "id": "b5a24d4c-4b1d-44c7-b6ef-a38cc71b9ad1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Key",
+                "type": 5
+            },
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set string as object property",
+    "tags": [
+        "property",
+        "key",
+        "write",
+        "set",
+        "assign",
+        "json",
+        "compose",
+        "text"
+    ]
 }

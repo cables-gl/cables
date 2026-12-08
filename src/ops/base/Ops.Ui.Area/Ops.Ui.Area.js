@@ -5,7 +5,7 @@ const
 inTitle.setUiAttribs({ "hidePort": true });
 inDelete.setUiAttribs({ "hidePort": true });
 
-op.setUiAttrib({ "hasArea": true });
+op.setUiAttrib({ "hasArea": true, "selectChildsOnClick": true });
 
 op.init =
     inTitle.onChange =
@@ -18,10 +18,10 @@ function update()
     if (CABLES.UI)
     {
         gui.savedState.setUnSaved("areaOp", op.getSubPatch());
-        op.uiAttr(
-            {
-                "comment_title": inTitle.get() || " "
-            });
+        op.setUiAttribs(
+        {
+            "comment_title": inTitle.get() || " "
+        });
 
         op.name = inTitle.get();
     }

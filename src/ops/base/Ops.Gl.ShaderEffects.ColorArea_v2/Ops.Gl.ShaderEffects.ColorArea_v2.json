@@ -1,126 +1,135 @@
 {
     "authorName": "pandur",
-    "id": "dcd60899-34e5-4504-802a-90bba2c3a63e",
-    "created": 1582532653633,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "0",
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Area",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Blend  index",
-                "subType": "integer"
-            },
-            {
-                "type": "5",
-                "name": "Blend ",
-                "group": "Color"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "WorldSpace",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.ColorArea2 renamed to Ops.Gl.ShaderEffects.ColorArea_v2",
             "author": "pandur",
-            "date": 1587104858014
+            "date": 1587104858014,
+            "message": "Ops.User.pandur.ColorArea2 renamed to Ops.Gl.ShaderEffects.ColorArea_v2"
         }
     ],
-    "summary": "colorize all meshes around current position",
-    "issues": "",
-    "youtubeids": [
-        "cUU0fNw3rEg"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1582532653633,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0Ti2gT",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dcd60899-34e5-4504-802a-90bba2c3a63e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Area",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Blend  index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "Blend ",
+                "type": "5"
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Size X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "colorize all meshes around current position",
+    "tags": [
+        "tint",
+        "paint",
+        "colorize",
+        "spotlight",
+        "volume",
+        "highlight",
+        "influence"
+    ],
+    "youtubeids": [
+        "cUU0fNw3rEg"
+    ]
 }

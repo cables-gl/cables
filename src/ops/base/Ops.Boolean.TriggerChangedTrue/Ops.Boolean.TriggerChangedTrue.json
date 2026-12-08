@@ -1,23 +1,6 @@
 {
-    "summary": "Triggers next only after value has changed to `true`",
     "authorName": "pandur",
-    "id": "385197e1-8b34-4d1c-897f-d1386d99e3b3",
     "created": 1518604076114,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -30,7 +13,33 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "UWCvS8",
-    "isReleased": true
+    "id": "385197e1-8b34-4d1c-897f-d1386d99e3b3",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers next only after value has changed to `true`",
+    "tags": [
+        "rising edge",
+        "went true",
+        "on",
+        "press",
+        "change",
+        "detect",
+        "edge"
+    ]
 }

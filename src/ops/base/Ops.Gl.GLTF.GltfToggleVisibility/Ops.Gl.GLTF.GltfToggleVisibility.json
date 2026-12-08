@@ -1,50 +1,59 @@
 {
-    "id": "cc95ded5-c4d1-455d-92df-3a14e28ec99c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1777447940210
+            "date": 1777447940210,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1777447940209,
+    "docs": {
+        "ports": []
+    },
+    "id": "cc95ded5-c4d1-455d-92df-3a14e28ec99c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "Toggle visibility of GLTF nodes ",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Toggle visibility of GLTF nodes ",
+    "tags": [
+        "show hide",
+        "visible",
+        "hide node",
+        "toggle",
+        "switch parts",
+        "variants",
+        "enable disable"
+    ]
 }

@@ -1,32 +1,14 @@
 {
-    "id": "5199b608-e895-420f-9391-da8e10370b2e",
     "authorName": "stephan",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1751295273164,
+            "message": "add \"found\" outport, return empty string when not found",
+            "type": "improvement"
+        }
+    ],
     "created": 1751294569456,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Get a string from an array at [index]",
     "docs": {
         "ports": [
             {
@@ -43,15 +25,41 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "aHNk8i",
-    "changelog": [
-        {
-            "message": "add \"found\" outport, return empty string when not found",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1751295273164
-        }
-    ],
-    "isReleased": true
+    "id": "5199b608-e895-420f-9391-da8e10370b2e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get a string from an array by index and report whether it was found",
+    "tags": [
+        "element",
+        "index",
+        "item",
+        "text",
+        "access",
+        "lookup"
+    ]
 }

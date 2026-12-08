@@ -1,89 +1,98 @@
 {
-    "id": "7b9626db-536b-4bb4-85c3-95401bc60d1b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1586273422836,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Fix bug with area could not be \"document\"",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1757845225167
+            "date": 1757845225167,
+            "message": "Fix bug with area could not be \"document\"",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1586273436875,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "prevent scroll",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip Direction",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Simple Delta",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Area index",
-                "values": [
-                    "Canvas",
-                    "Document",
-                    "Parent"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "delta",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "delta X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "browser event delta",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Wheel Action"
-            }
-        ]
-    },
-    "summary": "outputs delta values controlled by the mousewheel (scroll, zoom)",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "hH8f_6",
+    "id": "7b9626db-536b-4bb4-85c3-95401bc60d1b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "prevent scroll",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip Direction",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Simple Delta",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Canvas",
+                    "Document",
+                    "Parent"
+                ]
+            },
+            {
+                "name": "active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "delta",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "delta X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "browser event delta",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Wheel Action",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "outputs delta values controlled by the mousewheel (scroll, zoom)",
+    "tags": [
+        "scroll",
+        "zoom",
+        "wheel",
+        "delta",
+        "scrolling",
+        "spin",
+        "trackpad"
+    ]
 }

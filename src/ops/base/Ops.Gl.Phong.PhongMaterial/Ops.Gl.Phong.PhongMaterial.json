@@ -1,103 +1,114 @@
 {
-    "summary": "a shaded material for lighting objects",
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1504885115768,
+    "exampleProjectId": "L3HqYa",
+    "id": "0d951d8a-5a69-45b4-876a-92aa1139ed5a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Specular Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Shininess",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Fresnel",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Normal Texture Intensity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse a",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "colorize texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "texture"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "AO Texture"
+                "name": "AO Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Specular Texture"
+                "name": "Specular Texture",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Normal Texture"
+                "name": "Normal Texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "diffuseRepeatX",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuseRepeatY",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "shader"
+                "name": "shader",
+                "type": "2"
             }
         ]
     },
-    "updated": 1524478381491,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "0d951d8a-5a69-45b4-876a-92aa1139ed5a",
-    "created": 1504885115768,
-    "exampleProjectId": "L3HqYa",
-    "coreLibs": [
-        "cgl"
+    "license": "MIT",
+    "summary": "a shaded material for lighting objects",
+    "tags": [
+        "shaded",
+        "lighting",
+        "lit",
+        "specular",
+        "shiny",
+        "glossy",
+        "blinn",
+        "standard material",
+        "diffuse"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1524478381491
 }

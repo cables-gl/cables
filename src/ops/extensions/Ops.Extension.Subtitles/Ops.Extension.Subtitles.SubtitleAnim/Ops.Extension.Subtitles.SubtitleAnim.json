@@ -1,37 +1,14 @@
 {
-    "id": "8a8f3375-fddf-4d60-8f3b-c61c495bb450",
-    "created": 1768838038335,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1768566313254
+            "date": 1768566313254,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Structure",
-                "objType": "subtitles"
-            },
-            {
-                "type": 0,
-                "name": "Offset",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Anim",
-                "objType": "anim"
-            }
-        ]
-    },
+    "created": 1768838038335,
     "docs": {
         "ports": [
             {
@@ -44,7 +21,41 @@
             }
         ]
     },
-    "summary": "Create timeline animation form subtitle data",
     "exampleProjectId": "3rB4t8",
-    "isReleased": true
+    "id": "8a8f3375-fddf-4d60-8f3b-c61c495bb450",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Structure",
+                "objType": "subtitles",
+                "type": 2
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Anim",
+                "objType": "anim",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create timeline animation form subtitle data",
+    "tags": [
+        "srt",
+        "vtt",
+        "captions",
+        "timeline",
+        "lyrics",
+        "sync",
+        "timing",
+        "transcript",
+        "keyframes"
+    ]
 }

@@ -1,95 +1,104 @@
 {
-    "id": "ebc8c92c-5fa6-4598-a9c6-b8e12f22f7c2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1622527751528,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "react properly to disconnecting parent",
             "author": "stephan",
             "date": 1643888132724,
+            "message": "react properly to disconnecting parent",
             "type": "bugfix"
         },
         {
-            "message": "Added trigger output, triggered  on change",
-            "type": "feature",
             "author": "pandur",
-            "date": 1712755323798
+            "date": 1712755323798,
+            "message": "Added trigger output, triggered  on change",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1622527754652,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "link"
-            },
-            {
-                "type": 3,
-                "name": "Names"
-            },
-            {
-                "type": 0,
-                "name": "Style index",
-                "values": [
-                    "Tabs",
-                    "Switch"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Input",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Set Default",
-                "group": "Default Item"
-            },
-            {
-                "type": 0,
-                "name": "Grey Out",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Default",
-                "group": "Default Item",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "childs"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ]
-    },
-    "summary": "add tabs or switchbar to a sidebar",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "7uuz6D",
+    "id": "ebc8c92c-5fa6-4598-a9c6-b8e12f22f7c2",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "link",
+                "type": 2
+            },
+            {
+                "name": "Names",
+                "type": 3
+            },
+            {
+                "name": "Style index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Tabs",
+                    "Switch"
+                ]
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Input",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Default Item",
+                "name": "Set Default",
+                "type": 1
+            },
+            {
+                "name": "Grey Out",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Default Item",
+                "name": "Default",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "childs",
+                "type": 2
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "String",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "add tabs or switchbar to a sidebar",
+    "tags": [
+        "tabs",
+        "tab bar",
+        "segmented control",
+        "switch",
+        "pages",
+        "navigation",
+        "gui"
+    ],
+    "youtubeids": []
 }

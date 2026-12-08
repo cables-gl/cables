@@ -15,9 +15,6 @@
         }
     ],
     "created": 1765449292451,
-    "docs": {
-        "ports": []
-    },
     "exampleProjectId": "zC9iWh",
     "id": "9b62ed37-249e-4e3b-af05-13d5e176a2f0",
     "isReleased": true,
@@ -32,21 +29,25 @@
                 "group": "Childs",
                 "longPort": 4,
                 "name": "Childs_0",
+                "objType": "element",
                 "type": 2
             },
             {
                 "group": "Childs",
                 "name": "Childs_1",
+                "objType": "element",
                 "type": 2
             },
             {
                 "group": "Childs",
                 "name": "Childs_2",
+                "objType": "element",
                 "type": 2
             },
             {
                 "group": "Childs",
                 "name": "Childs_3",
+                "objType": "element",
                 "type": 2,
                 "uititle": "add port"
             }
@@ -65,5 +66,20 @@
         ]
     },
     "license": "MIT",
-    "summary": "add child elements to another HTML Element"
+    "summary": "add child elements to another HTML Element""docs": {
+        "ports": []
+    },
+    "summary": "add child elements to another HTML Element",
+    "exampleProjectId": "zC9iWh",
+    "isReleased": true
+    "tags": [
+        "children",
+        "append",
+        "nest",
+        "parent",
+        "dom",
+        "hierarchy",
+        "add elements",
+        "appendchild"
+    ]
 }

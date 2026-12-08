@@ -1,38 +1,38 @@
 {
-    "id": "1b13e06c-b2f6-40d4-a4ae-c023955e5c50",
-    "created": 1789739637473,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1789739637484
+            "date": 1789739637484,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1789739637473,
+    "docs": {
+        "ports": []
+    },
+    "id": "1b13e06c-b2f6-40d4-a4ae-c023955e5c50",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "areaScopeEnd",
-                "objType": "areaScope"
+                "objType": "areaScope",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Finished"
+                "name": "Finished",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Comp Result"
+                "name": "Comp Result",
+                "type": 3
             }
         ]
     },
-    "isReleased": true,
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Finish a comp array and output array"
 }

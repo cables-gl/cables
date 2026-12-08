@@ -1,24 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Function Name",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "trigger from external function when embedded into a website",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1678265589989,
+            "message": "Ops.Patch.Function renamed to Ops.Cables.Function",
+            "type": "rename"
+        }
+    ],
+    "created": 1540980283574,
     "docs": {
         "ports": [
             {
@@ -31,26 +21,46 @@
             }
         ]
     },
-    "authorName": "pandur",
     "id": "b13d13a2-ab06-4c4c-afa3-5d506ecf327a",
-    "created": 1540980283574,
-    "youtubeid": "",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Function Name",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger from external function when embedded into a website",
+    "tags": [
+        "javascript",
+        "external",
+        "embed",
+        "interop",
+        "call from js",
+        "api",
+        "integration",
+        "expose"
+    ],
     "todos": [
         {
-            "message": "needs new version with new string type input",
             "author": "pandur",
+            "date": 1560257368945,
             "id": "334b6761-9e53-4547-8e6b-cb668e3b6dea",
-            "date": 1560257368945
+            "message": "needs new version with new string type input"
         }
     ],
-    "changelog": [
-        {
-            "message": "Ops.Patch.Function renamed to Ops.Cables.Function",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678265589989
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

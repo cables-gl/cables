@@ -1,40 +1,20 @@
 {
-    "id": "3260b71f-9d9e-41fa-8a7f-7f57785a938e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1769502105851
+            "date": 1769502105851,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1792057171140,
+            "message": "Option to mirror each axis",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1769502105850,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Geometry"
-            },
-            {
-                "type": 0,
-                "name": "Axis 1 index",
-                "values": [
-                    "NONE",
-                    "XY",
-                    "YZ",
-                    "ZX"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -47,8 +27,59 @@
             }
         ]
     },
+    "exampleProjectId": "Cxxq9a",
+    "id": "3260b71f-9d9e-41fa-8a7f-7f57785a938e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Geometry",
+                "type": 2
+            },
+            {
+                "name": "Axis 1 index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "NONE",
+                    "XY",
+                    "YZ",
+                    "ZX"
+                ]
+            },
+            {
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip Z",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
     "summary": "Flip/exchange two axis in a whole geometry, e.g. XYZ to XZY",
-    "exampleProjectId": "Cxxq9a",
-    "isReleased": true
+    "tags": [
+        "swap axes",
+        "exchange",
+        "y up",
+        "z up",
+        "rotate coordinate system",
+        "xyz",
+        "convert"
+    ]
 }

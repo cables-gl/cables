@@ -1,89 +1,22 @@
 {
-    "id": "68d557e4-f218-4fed-a675-7299997b97dd",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1575998200027
+            "date": 1575998200027,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.TextureEffects.LensScratches renamed to Ops.Gl.ImageCompose.LensScratches",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701856269013
+            "date": 1701856269013,
+            "message": "Ops.Gl.TextureEffects.LensScratches renamed to Ops.Gl.ImageCompose.LensScratches",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Wavyness",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "scale",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Layers",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "AA iterations",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Frequency",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Frequency step size",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "authorName": "andro",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1575998270324,
-    "summary": "Creates a procedural texture simulating scratches on a lens",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -137,9 +70,83 @@
         ]
     },
     "exampleProjectId": "ucr5NX",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "68d557e4-f218-4fed-a675-7299997b97dd",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Wavyness",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Layers",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "AA iterations",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Frequency step size",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a procedural texture simulating scratches on a lens",
+    "tags": [
+        "scratches",
+        "dirty lens",
+        "dust",
+        "camera",
+        "grunge"
+    ],
+    "youtubeids": []
 }

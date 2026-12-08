@@ -1,82 +1,6 @@
 {
     "authorName": "simod",
-    "id": "5eea2f30-4e10-42a7-a761-63fb274cdb4f",
     "created": 1559654386342,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event In"
-            },
-            {
-                "type": 0,
-                "name": "Timing index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "MIDI Event Out"
-            },
-            {
-                "type": 1,
-                "name": "Tick Out"
-            },
-            {
-                "type": 1,
-                "name": "Clock Start"
-            },
-            {
-                "type": 1,
-                "name": "Clock Stop"
-            },
-            {
-                "type": 1,
-                "name": "Clock Continue"
-            },
-            {
-                "type": 0,
-                "name": "BPM",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Tick Duration",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Sub Tick",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "1/1"
-            },
-            {
-                "type": 1,
-                "name": "1/2"
-            },
-            {
-                "type": 1,
-                "name": "1/4"
-            },
-            {
-                "type": 1,
-                "name": "1/8"
-            },
-            {
-                "type": 1,
-                "name": "1/16"
-            }
-        ]
-    },
-    "summary": "sends out midi clock signals as triggers",
-    "issues": "",
-    "youtubeids": [
-        "ieozmhPy8jc"
-    ],
     "docs": {
         "ports": [
             {
@@ -142,6 +66,92 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
+    "id": "5eea2f30-4e10-42a7-a761-63fb274cdb4f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "MIDI Event In",
+                "type": 2
+            },
+            {
+                "name": "Timing index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": 2
+            },
+            {
+                "name": "Tick Out",
+                "type": 1
+            },
+            {
+                "name": "Clock Start",
+                "type": 1
+            },
+            {
+                "name": "Clock Stop",
+                "type": 1
+            },
+            {
+                "name": "Clock Continue",
+                "type": 1
+            },
+            {
+                "name": "BPM",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Tick Duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Sub Tick",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "1/1",
+                "type": 1
+            },
+            {
+                "name": "1/2",
+                "type": 1
+            },
+            {
+                "name": "1/4",
+                "type": 1
+            },
+            {
+                "name": "1/8",
+                "type": 1
+            },
+            {
+                "name": "1/16",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "sends out midi clock signals as triggers",
+    "tags": [
+        "tempo",
+        "sync",
+        "bpm",
+        "beat clock",
+        "timing",
+        "midi sync",
+        "transport",
+        "tick"
+    ],
+    "youtubeids": [
+        "ieozmhPy8jc"
+    ]
 }

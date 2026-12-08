@@ -1,28 +1,37 @@
 {
-    "id": "5c072a3d-c307-4bcd-8f3b-7487e30f4d73",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1704727925915
+            "date": 1704727925915,
+            "message": "created op"
         }
     ],
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Font Loaded"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1704727937128,
-    "summary": "triggers when asynchronous requests finised loading",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "xP04r1",
+    "id": "5c072a3d-c307-4bcd-8f3b-7487e30f4d73",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Font Loaded",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers when asynchronous requests finised loading",
+    "tags": [
+        "font ready",
+        "loading",
+        "wait",
+        "preload",
+        "typeface",
+        "done",
+        "webfont"
+    ]
 }

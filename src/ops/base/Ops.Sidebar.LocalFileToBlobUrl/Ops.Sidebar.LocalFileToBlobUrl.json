@@ -1,0 +1,111 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792582640037,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792582640019,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MrBC7D",
+    "id": "18030da9-210f-4852-b9e4-72d28b69f940",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "link",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Button Text",
+                "type": 5
+            },
+            {
+                "name": "Accept Files",
+                "type": 5
+            },
+            {
+                "name": "Allow Multiple Files",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Id",
+                "type": 5
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Grey Out",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Show Dialog",
+                "type": 1
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "childs",
+                "type": 2
+            },
+            {
+                "name": "Blob URL",
+                "type": 5
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "File Object",
+                "type": 2
+            },
+            {
+                "name": "Num Files",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blob URLs",
+                "type": 3
+            },
+            {
+                "name": "Filenames",
+                "type": 3
+            },
+            {
+                "name": "File Changed",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Add a sidebar file picker that outputs blob URLs and filenames.",
+    "tags": [
+        "file picker",
+        "upload",
+        "open file",
+        "load",
+        "choose file",
+        "input",
+        "gui"
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708357534149,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1792411924082,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6lTIAy",
+    "id": "c0e2d029-8eb9-4251-9149-358532120d0a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "font",
+                "type": 5
+            },
+            {
+                "name": "weight",
+                "type": 5
+            },
+            {
+                "name": "align index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "left",
+                    "center",
+                    "right"
+                ]
+            },
+            {
+                "name": "Baseline index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "top",
+                    "middle",
+                    "alphabetic",
+                    "bottom"
+                ]
+            },
+            {
+                "name": "fontSize",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width Mode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "None",
+                    "Wrap",
+                    "Fit"
+                ]
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Line Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Fill",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Stroke",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Text Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Text Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Drawn Font Size",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws text on a canvas",
+    "tags": [
+        "text",
+        "font",
+        "type",
+        "typography",
+        "fillText",
+        "string",
+        "label",
+        "letters"
+    ]
+}

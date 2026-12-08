@@ -1,0 +1,59 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1786691304688,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796205258649,
+            "message": "Extension.ShaderGraph.Glsl.Uv renamed to Ops.Extension.ShaderGraph.Glsl.Input.Uv",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1796205305992,
+            "message": "Extension.ShaderGraph.Glsl.Input.Uv renamed to Ops.Extension.ShaderGraph.Glsl.Input.Attrib.Uv",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786691304688,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {},
+    "exampleProjectId": "YrUfnv",
+    "id": "3dc9970a-81c0-4031-8530-8d4080b665c7",
+    "isReleased": false,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec2",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "UV coordinates in a GLSL shader",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "texture coordinates",
+        "uv map",
+        "st",
+        "coordinates",
+        "texcoord"
+    ]
+}

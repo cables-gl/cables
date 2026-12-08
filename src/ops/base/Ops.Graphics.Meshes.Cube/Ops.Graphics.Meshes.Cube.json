@@ -1,58 +1,16 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "width",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "height",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "length",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "center",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Mapping index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "2",
-                "name": "geometry"
-            }
-        ]
-    },
-    "summary": "draw a cube",
     "authorName": "pandur",
-    "id": "ff0535e2-603a-4c07-9ce6-e9e0db857dfe",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1750154558156,
+            "message": "Gl.Meshes.Cube renamed to Ops.Graphics.Meshes.Cube",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1516270987894,
     "docs": {
         "ports": [
@@ -79,17 +37,70 @@
         ]
     },
     "exampleProjectId": "0ghhQ6",
-    "changelog": [
-        {
-            "message": "Gl.Meshes.Cube renamed to Ops.Graphics.Meshes.Cube",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750154558156
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "ff0535e2-603a-4c07-9ce6-e9e0db857dfe",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Geometry",
+                "name": "width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Geometry",
+                "name": "height",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Geometry",
+                "name": "length",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "center",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Mapping index",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "geometry",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draw a cube",
+    "tags": [
+        "box",
+        "dice",
+        "die",
+        "block",
+        "hexahedron",
+        "brick",
+        "crate",
+        "square 3d",
+        "3d box"
+    ]
 }

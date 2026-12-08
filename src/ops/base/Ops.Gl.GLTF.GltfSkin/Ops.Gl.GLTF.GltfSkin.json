@@ -1,85 +1,37 @@
 {
-    "id": "0ce62e9b-d990-4ae2-b40f-a036a021aa9c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1633347466268
+            "date": 1633347466268,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.Gltfskeleton renamed to Ops.User.pandur.GltfHierarchy",
             "author": "pandur",
-            "date": 1633349746011
+            "date": 1633349746011,
+            "message": "Ops.User.pandur.Gltfskeleton renamed to Ops.User.pandur.GltfHierarchy"
         },
         {
-            "message": "cloned op from Ops.User.pandur.GltfHierarchy",
             "author": "pandur",
-            "date": 1633440350131
+            "date": 1633440350131,
+            "message": "cloned op from Ops.User.pandur.GltfHierarchy"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1633445590008
+            "date": 1633445590008,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "Ops.User.pandur.GltfRig renamed to Ops.Gl.GLTF.GltfSkin",
             "author": "pandur",
-            "date": 1634109850994
+            "date": 1634109850994,
+            "message": "Ops.User.pandur.GltfRig renamed to Ops.Gl.GLTF.GltfSkin"
         }
     ],
-    "authorName": "pandur",
-    "created": 1633440350130,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 5,
-                "name": "Node Name"
-            },
-            {
-                "type": 0,
-                "name": "Scene Time",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Blend Anims"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Found Node",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Found Skin",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "render a skinned mesh (bone/rigging/rigged animation)",
-    "issues": "",
-    "youtubeids": [
-        "I_eD5nml_5A"
-    ],
+    "created": 1633440350130,
     "docs": {
         "ports": [
             {
@@ -97,6 +49,64 @@
         ]
     },
     "exampleProjectId": "TWBC-N",
+    "id": "0ce62e9b-d990-4ae2-b40f-a036a021aa9c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Node Name",
+                "type": 5
+            },
+            {
+                "name": "Scene Time",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blend Anims",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Found Node",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Found Skin",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "render a skinned mesh (bone/rigging/rigged animation)",
+    "tags": [
+        "skinned mesh",
+        "bones",
+        "rigging",
+        "skeleton",
+        "character",
+        "armature",
+        "animation",
+        "skeletal"
+    ],
+    "youtubeids": [
+        "I_eD5nml_5A"
+    ]
 }

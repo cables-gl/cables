@@ -1,33 +1,41 @@
 {
-    "id": "57c31044-0670-4d48-bc4d-723c7c154d4c",
-    "created": 1752507068862,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1752507068885
+            "date": 1752507068885,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1752507068862,
+    "docs": {
+        "ports": []
+    },
+    "id": "57c31044-0670-4d48-bc4d-723c7c154d4c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String Input"
+                "name": "String Input",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "String Output"
+                "name": "String Output",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Removes data URL prefix from a string",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "base64",
+        "data uri",
+        "strip",
+        "clean",
+        "mime",
+        "header"
+    ]
 }

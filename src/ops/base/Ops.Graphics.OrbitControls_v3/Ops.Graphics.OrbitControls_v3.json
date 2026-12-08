@@ -1,131 +1,53 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "min distance",
-                "group": "Boundaries",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max distance",
-                "group": "Boundaries",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "min rot y",
-                "group": "Boundaries",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max rot y",
-                "group": "Boundaries",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "initial radius",
-                "group": "Initial Values",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "initial axis y",
-                "group": "Initial Values",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "initial axis x",
-                "group": "Initial Values",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Smoothness",
-                "group": "Interaction",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed X",
-                "group": "Interaction",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed Y",
-                "group": "Interaction",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Allow Panning",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Allow Zooming",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Allow Rotation",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "restricted",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Identity",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "radius",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot Y",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "rotate your object by clicking and dragging the mouse",
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "0655b098-d2a8-4ce2-a0b9-ecb2c78f873a",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1562767457075,
+            "message": "reset now also resets position from panning",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1712740231919,
+            "message": "Fix bug with zooming in was stopping too soon",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1719244314300,
+            "message": "Fixed bug with initial \"axis x\" default value not being used properly",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1723563990927,
+            "message": "fix with active toggle not working when value is false and it was never triggered before",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1750154114921,
+            "message": "Gl.Matrix.OrbitControls_v3 renamed to Ops.Graphics.OrbitControls_v3",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1791663215639,
+            "message": "Fix bug not registering mouse button states when toggling active while mousebutton is down",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1795530718834,
+            "message": "Stop calculating / animating after a while when op is not triggered",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1719244226730,
     "docs": {
         "ports": [
@@ -151,42 +73,145 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "reset now also resets position from panning",
-            "author": "pandur",
-            "date": 1562767457075,
-            "type": "improvement"
-        },
-        {
-            "message": "Fix bug with zooming in was stopping too soon",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1712740231919
-        },
-        {
-            "message": "Fixed bug with initial \"axis x\" default value not being used properly",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1719244314300
-        },
-        {
-            "message": "fix with active toggle not working when value is false and it was never triggered before",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1723563990927
-        },
-        {
-            "message": "Gl.Matrix.OrbitControls_v3 renamed to Ops.Graphics.OrbitControls_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750154114921
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "Krorsh",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "0655b098-d2a8-4ce2-a0b9-ecb2c78f873a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Boundaries",
+                "name": "min distance",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Boundaries",
+                "name": "max distance",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Boundaries",
+                "name": "min rot y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Boundaries",
+                "name": "max rot y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Initial Values",
+                "name": "initial radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Initial Values",
+                "name": "initial axis y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Initial Values",
+                "name": "initial axis x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Interaction",
+                "name": "Smoothness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Interaction",
+                "name": "Speed X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Interaction",
+                "name": "Speed Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Allow Panning",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Allow Zooming",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Allow Rotation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "restricted",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Identity",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rot X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rot Y",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "rotate your object by clicking and dragging the mouse",
+    "tags": [
+        "camera",
+        "mouse",
+        "drag",
+        "rotate",
+        "turntable",
+        "arcball",
+        "trackball",
+        "zoom",
+        "pan",
+        "navigation",
+        "inspect"
+    ]
 }

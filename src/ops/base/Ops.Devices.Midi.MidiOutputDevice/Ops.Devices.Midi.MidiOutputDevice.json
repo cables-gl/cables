@@ -1,56 +1,27 @@
 {
-    "id": "a874a81a-4416-4ed5-bea9-66531ed83376",
+    "authorName": "simod",
+    "caniusequery": "Web MIDI API",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
             "date": 1571218830424,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Retry getting midi devices when midi api silently fails",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1728638909189
+            "date": 1728638909189,
+            "message": "Retry getting midi devices when midi api silently fails",
+            "type": "improvement"
         },
         {
-            "message": "Fixed problem when changing computers and having different devices, it was not possible to select the one current device",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1764246947256
+            "date": 1764246947256,
+            "message": "Fixed problem when changing computers and having different devices, it was not possible to select the one current device",
+            "type": "bugfix"
         }
     ],
-    "authorName": "simod",
     "created": 1571218864323,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Device index",
-                "group": "Device",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Note",
-                "group": "Midi Events"
-            },
-            {
-                "type": 2,
-                "name": "CC",
-                "group": "Midi Events"
-            },
-            {
-                "type": 2,
-                "name": "NRPN",
-                "group": "Midi Events"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "Connect to MIDI device input port",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -67,8 +38,47 @@
             }
         ]
     },
-    "caniusequery": "Web MIDI API",
     "exampleProjectId": "VbaQXU",
+    "id": "a874a81a-4416-4ed5-bea9-66531ed83376",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Device",
+                "name": "Device index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Midi Events",
+                "name": "Note",
+                "type": 2
+            },
+            {
+                "group": "Midi Events",
+                "name": "CC",
+                "type": 2
+            },
+            {
+                "group": "Midi Events",
+                "name": "NRPN",
+                "type": 2
+            }
+        ],
+        "portsOut": []
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Connect to MIDI device input port",
+    "tags": [
+        "midi out",
+        "synth",
+        "send",
+        "connect",
+        "device",
+        "output",
+        "port",
+        "usb"
+    ],
+    "youtubeids": []
 }

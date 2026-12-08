@@ -1,51 +1,60 @@
 {
-    "id": "3890b676-9ba6-42c1-9a57-659b74958e20",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1662735327505
+            "date": 1662735327505,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.GeometryToObj renamed to Ops.Gl.Geometry.GeometryToObj",
             "author": "pandur",
-            "date": 1662737594529
+            "date": 1662737594529,
+            "message": "Ops.User.pandur.GeometryToObj renamed to Ops.Gl.Geometry.GeometryToObj"
         },
         {
+            "author": "pandur",
+            "date": 1685950860569,
             "message": "Ops.Gl.Geometry.GeometryToObj renamed to Ops.Graphics.Geometry.GeometryAttributes",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950860569
+            "type": "rename"
         },
         {
-            "message": "Ops.Graphics.Geometry.GeometryAttributes renamed to Ops.Graphics.Geometry.GeometryToObj",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685950980889
+            "date": 1685950980889,
+            "message": "Ops.Graphics.Geometry.GeometryAttributes renamed to Ops.Graphics.Geometry.GeometryToObj",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1662735362236,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BwxY2f",
+    "id": "3890b676-9ba6-42c1-9a57-659b74958e20",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Obj"
+                "name": "Obj",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "Generate an .obj file as string from a geometry",
-    "exampleProjectId": "BwxY2f",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "export",
+        "wavefront",
+        "obj file",
+        "save",
+        "convert",
+        "3d file",
+        "string"
+    ]
 }

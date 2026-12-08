@@ -1,73 +1,82 @@
 {
-    "id": "4d901c72-b8dc-45dc-ac2e-608e5da40677",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1647541367044,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added support for line breaks, added line height parameter",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1770292038171
+            "date": 1770292038171,
+            "message": "Added support for line breaks, added line height parameter",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1647541416783,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Opentype Font"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Letter Spacing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Line Height",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Path String"
-            }
-        ]
-    },
-    "summary": "get svg path from (OTF) OpentypeFont using the opentype library",
-    "relatedops": [
-        "Ops.Libs.OpenType.OpentypeFont",
-        "Ops.Gl.Geometry.SvgPathToGeometry"
+    "credits": [
+        {
+            "author": "Frederik De Bleser",
+            "date": 1790247797748,
+            "licence": "MIT",
+            "title": "opentype",
+            "url": "https://github.com/opentypejs/opentype.js",
+            "username": "stephan",
+            "version": "1.3.4"
+        }
     ],
-    "exampleProjectId": "Cp5VS3",
-    "docs": {},
-    "license": "MIT",
-    "isReleased": true,
     "dependencies": [
         {
             "src": "f85574bb-3869-4a14-8dcc-70414bd8cfcd",
             "type": "op"
         }
     ],
-    "credits": [
-        {
-            "title": "opentype",
-            "author": "Frederik De Bleser",
-            "url": "https://github.com/opentypejs/opentype.js",
-            "licence": "MIT",
-            "version": "1.3.4",
-            "username": "stephan",
-            "date": 1790247797748
-        }
+    "docs": {},
+    "exampleProjectId": "Cp5VS3",
+    "id": "4d901c72-b8dc-45dc-ac2e-608e5da40677",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Opentype Font",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Letter Spacing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Line Height",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Path String",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Libs.OpenType.OpentypeFont",
+        "Ops.Gl.Geometry.SvgPathToGeometry"
+    ],
+    "summary": "get svg path from (OTF) OpentypeFont using the opentype library",
+    "tags": [
+        "font",
+        "text to path",
+        "outline",
+        "svg",
+        "vector text",
+        "glyphs",
+        "typography"
     ]
 }

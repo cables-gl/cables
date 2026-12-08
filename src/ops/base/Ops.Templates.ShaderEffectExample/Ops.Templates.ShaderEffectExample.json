@@ -1,33 +1,33 @@
 {
     "authorName": "pandur",
-    "id": "a0df10ce-7ae5-49a4-83df-6afc1f5a3f3a",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1537260020630,
+    "docs": {
+        "ports": []
+    },
+    "id": "a0df10ce-7ae5-49a4-83df-6afc1f5a3f3a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "summary": "shader effect example template",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "shader effect example template"
 }

@@ -1,52 +1,65 @@
 {
-    "summary": "request a json file from another server (ajax, url, json)",
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1699428561904,
+            "message": "Ops.Json.AjaxRequest renamed to Ops.Json.HttpRequest",
+            "type": "rename"
+        }
+    ],
+    "created": 1510041274265,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "54330e4d-cdfb-47bd-9c5a-b54751392123",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "file"
+                "name": "file",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "JsonP"
+                "name": "JsonP",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "data"
+                "name": "data",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Is Loading"
+                "name": "Is Loading",
+                "type": "0"
             }
         ]
     },
-    "updated": 1539170196705,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "54330e4d-cdfb-47bd-9c5a-b54751392123",
-    "created": 1510041274265,
+    "license": "MIT",
+    "summary": "request a json file from another server (ajax, url, json)",
+    "tags": [
+        "ajax",
+        "fetch",
+        "xhr",
+        "api",
+        "rest",
+        "load json",
+        "url",
+        "get",
+        "network",
+        "download",
+        "web request"
+    ],
     "todos": [
         {
-            "message": "needs new version with new string type ports",
             "author": "pandur",
+            "date": 1558104567923,
             "id": "0e182438-e98d-48e2-8f19-a36ef785ed51",
-            "date": 1558104567923
+            "message": "needs new version with new string type ports"
         }
     ],
-    "exampleProjectId": "",
-    "changelog": [
-        {
-            "message": "Ops.Json.AjaxRequest renamed to Ops.Json.HttpRequest",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1699428561904
-        }
-    ],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1539170196705
 }

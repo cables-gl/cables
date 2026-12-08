@@ -1,43 +1,20 @@
 {
-    "authorName": "tim",
-    "id": "071ebf92-100e-4348-b120-a08dca8dfc8e",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1680075853075,
+            "message": "do not crash when setting floats as begin/size, round down to next int",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1791451672666,
+            "message": "new version: v2 fix circular",
+            "type": "bugfix"
+        }
+    ],
     "created": 1791451672666,
-    "isReleased":true,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Input Array"
-            },
-            {
-                "type": 0,
-                "name": "Begin Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Chunk Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Circular",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Output Array"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Extracts x elements from an array",
     "docs": {
         "ports": [
             {
@@ -63,19 +40,50 @@
         ]
     },
     "exampleProjectId": "yGR5GA",
-    "changelog": [
-        {
-            "message": "do not crash when setting floats as begin/size, round down to next int",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1680075853075
-        },
-        {
-            "message": "created as a new version of Ops.Array.ArrayChunk",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1791451672666
-        }
-    ],
-    "license": "MIT"
+    "id": "071ebf92-100e-4348-b120-a08dca8dfc8e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input Array",
+                "type": 3
+            },
+            {
+                "name": "Begin Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Chunk Size",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Circular",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Output Array",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Extracts x elements from an array",
+    "tags": [
+        "slice",
+        "extract",
+        "subarray",
+        "part",
+        "range",
+        "segment"
+    ]
 }

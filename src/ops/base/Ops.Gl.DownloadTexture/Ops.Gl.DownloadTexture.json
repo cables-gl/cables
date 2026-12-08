@@ -1,33 +1,9 @@
 {
     "authorName": "pandur",
-    "id": "654bb341-fbae-4ac4-bf95-6f8292e707d9",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1542216824352,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Texture"
-            },
-            {
-                "type": "1",
-                "name": "Download"
-            },
-            {
-                "type": "0",
-                "name": "Filename",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Finished",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "download a texture as png file",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -48,11 +24,43 @@
             }
         ]
     },
-    "issues": "",
     "exampleProjectId": "15LaTs",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "654bb341-fbae-4ac4-bf95-6f8292e707d9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "type": "2"
+            },
+            {
+                "name": "Download",
+                "type": "1"
+            },
+            {
+                "name": "Filename",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Finished",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "download a texture as png file",
+    "tags": [
+        "save image",
+        "export",
+        "png",
+        "jpeg",
+        "file",
+        "save texture"
+    ],
+    "youtubeid": ""
 }

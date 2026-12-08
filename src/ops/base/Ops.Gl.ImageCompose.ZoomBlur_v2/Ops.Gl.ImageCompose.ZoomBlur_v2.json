@@ -1,84 +1,92 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Samples",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Strength Map",
-                "group": "Strengh Map",
-                "objType": "texture"
-            },
-            {
-                "type": "0",
-                "name": "Source Strength Map index",
-                "group": "Strengh Map",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Invert Strength Map",
-                "group": "Strengh Map",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "b720a2f5-5501-48ef-90de-94a280ba6fbd",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650522070432,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1707223987620,
+            "message": "fixed problem with masks",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650522070431,
-    "summary": "Directional blur effect",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "qjtoT6",
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1650522070432,
-            "type": "new op"
-        },
-        {
-            "message": "fixed problem with masks",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1707223987620
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "b720a2f5-5501-48ef-90de-94a280ba6fbd",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Samples",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Strengh Map",
+                "name": "Strength Map",
+                "objType": "texture",
+                "type": "2"
+            },
+            {
+                "group": "Strengh Map",
+                "name": "Source Strength Map index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Strengh Map",
+                "name": "Invert Strength Map",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Directional blur effect",
+    "tags": [
+        "radial blur",
+        "motion blur",
+        "speed",
+        "zoom",
+        "directional blur",
+        "rush"
+    ],
+    "youtubeids": []
 }

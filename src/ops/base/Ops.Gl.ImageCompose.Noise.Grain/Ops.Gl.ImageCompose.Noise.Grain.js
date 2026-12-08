@@ -2,13 +2,13 @@ const
     render = op.inTrigger("Render"),
     blendMode = CGL.TextureEffect.AddBlendSelect(op, "Blend Mode", "normal"),
     maskAlpha = CGL.TextureEffect.AddBlendAlphaMask(op),
-    amount = op.inValueSlider("Amount", 0.24),
+    amount = op.inFloatSlider("Amount", 0.24),
     animated = op.inBool("Animated", true),
     normalize = op.inBool("Normalize", false),
     inTexMul = op.inTexture("Multiply"),
     trigger = op.outTrigger("Next"),
-    inmean = op.inValueSlider("Mean", 0),
-    variance = op.inValueSlider("Variance", 0.5),
+    inmean = op.inFloatSlider("Mean", 0),
+    variance = op.inFloatSlider("Variance", 0.5),
     speed = op.inFloat("Speed", 5);
 
 const
@@ -18,7 +18,6 @@ const
     timeUniform = new CGL.Uniform(shader, "f", "time", 1.0),
     varianceUni = new CGL.Uniform(shader, "f", "variance", variance),
     meanUni = new CGL.Uniform(shader, "f", "mean", inmean),
-    speedUni = new CGL.Uniform(shader, "f", "speed", speed),
     textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
     mulUniform = new CGL.Uniform(shader, "t", "texMul", 1);
 
@@ -29,11 +28,11 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, amount, maskAlpha);
 op.toWorkPortsNeedToBeLinked(render);
 
 inTexMul.onChange =
-normalize.onChange = function ()
-{
-    shader.toggleDefine("HAS_MULMASK", inTexMul.get());
-    shader.toggleDefine("NORMALIZE", normalize.get());
-};
+    normalize.onChange = function ()
+    {
+        shader.toggleDefine("HAS_MULMASK", inTexMul.get());
+        shader.toggleDefine("NORMALIZE", normalize.get());
+    };
 
 render.onTriggered = function ()
 {
@@ -45,7 +44,7 @@ render.onTriggered = function ()
     cgl.pushShader(shader);
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (inTexMul.get())cgl.setTexture(1, inTexMul.get().tex);
+    if (inTexMul.get()) cgl.setTexture(1, inTexMul.get().tex);
 
     cgl.currentTextureEffect.bind();
 

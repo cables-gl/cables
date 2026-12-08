@@ -1,38 +1,47 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "486d5713-5292-47af-bbd3-df81fb7cd3ca",
     "created": 1511297702633,
+    "docs": {
+        "ports": []
+    },
+    "id": "486d5713-5292-47af-bbd3-df81fb7cd3ca",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Portrait",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Landscape",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Locked",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "locks orientation to landscape or portrait mode",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "landscape",
+        "portrait",
+        "rotate",
+        "screen rotation",
+        "phone",
+        "tablet",
+        "fixed"
+    ]
 }

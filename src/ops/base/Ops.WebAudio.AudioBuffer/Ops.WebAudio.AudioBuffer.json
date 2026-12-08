@@ -1,48 +1,10 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "2cf4b0a1-b657-405b-8bf9-8555dbd5c231",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "URL",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Buffer"
-            },
-            {
-                "type": "0",
-                "name": "Finished Loading",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Sample Rate",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Length",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Duration",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Number of Channels",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Holds an audio file / sample",
+    "coreLibs": [
+        "webaudio"
+    ],
+    "created": 1540451511431,
     "docs": {
         "ports": [
             {
@@ -75,11 +37,59 @@
             }
         ]
     },
-    "created": 1540451511431,
     "exampleProjectId": "xEL0rn",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "2cf4b0a1-b657-405b-8bf9-8555dbd5c231",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "URL",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Buffer",
+                "type": "2"
+            },
+            {
+                "name": "Finished Loading",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Sample Rate",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Length",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Number of Channels",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Holds an audio file / sample",
+    "tags": [
+        "load",
+        "sample",
+        "sound file",
+        "mp3",
+        "wav",
+        "ogg",
+        "audio file",
+        "decode"
+    ]
 }

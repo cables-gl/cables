@@ -1,63 +1,27 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "b7482d75-913d-4564-92ae-81f8dbead3ce",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1555423838907,
+            "message": "added more axis options"
+        },
+        {
+            "author": "pandur",
+            "date": 1555495594918,
+            "message": "added sine animation"
+        },
+        {
+            "author": "pandur",
+            "date": 1596093630339,
+            "message": "Ops.Exp.Gl.ShaderEffects.LimitMeshByTexCoord renamed to Ops.Gl.ShaderEffects.LimitMeshByTexCoord"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1513777600653,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Axis index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "treshhold",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Sine Animation",
-                "group": "Sine Animation",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Time",
-                "group": "Sine Animation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Sine Source index",
-                "group": "Sine Animation",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "group": "Sine Animation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Amplitude",
-                "group": "Sine Animation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "discard pixel if texture coordinate is below threshold",
     "docs": {
         "ports": [
             {
@@ -98,58 +62,104 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added more axis options",
-            "author": "pandur",
-            "date": 1555423838907
-        },
-        {
-            "message": "added sine animation",
-            "author": "pandur",
-            "date": 1555495594918
-        },
-        {
-            "message": "Ops.Exp.Gl.ShaderEffects.LimitMeshByTexCoord renamed to Ops.Gl.ShaderEffects.LimitMeshByTexCoord",
-            "author": "pandur",
-            "date": 1596093630339
-        }
-    ],
-    "youtubeid": "",
+    "exampleProjectId": "pHfgJ5",
+    "id": "b7482d75-913d-4564-92ae-81f8dbead3ce",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "treshhold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Sine Animation",
+                "name": "Sine Animation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sine Animation",
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Sine Animation",
+                "name": "Sine Source index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Sine Animation",
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Sine Animation",
+                "name": "Amplitude",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "discard pixel if texture coordinate is below threshold",
+    "tags": [
+        "cut",
+        "clip",
+        "reveal",
+        "wipe",
+        "uv",
+        "threshold",
+        "mask",
+        "hide"
+    ],
     "todos": [
         {
-            "message": "Treshhold port name is incorrect should be Threshhold ",
             "author": "andro",
-            "id": "94662ea6-0201-481d-9960-44d7b9229928",
             "date": 1558012659008,
             "deleted": true,
             "deletedBy": "cables",
-            "deletedDate": 1605511815860
+            "deletedDate": 1605511815860,
+            "id": "94662ea6-0201-481d-9960-44d7b9229928",
+            "message": "Treshhold port name is incorrect should be Threshhold "
         },
         {
-            "message": "Whoops Treshhold port name is incorrect should be Threshold",
             "author": "andro",
-            "id": "d5888278-366c-44ae-859e-e34e90803dbb",
             "date": 1558012676684,
             "deleted": true,
             "deletedBy": "cables",
-            "deletedDate": 1605511815422
+            "deletedDate": 1605511815422,
+            "id": "d5888278-366c-44ae-859e-e34e90803dbb",
+            "message": "Whoops Treshhold port name is incorrect should be Threshold"
         },
         {
-            "message": "Sine source checkbox doesn't seem to affect anything",
             "author": "andro",
-            "id": "3f56824a-7601-4b63-8945-53420f057eb7",
             "date": 1558012834607,
             "deleted": true,
             "deletedBy": "cables",
-            "deletedDate": 1605511816392
+            "deletedDate": 1605511816392,
+            "id": "3f56824a-7601-4b63-8945-53420f057eb7",
+            "message": "Sine source checkbox doesn't seem to affect anything"
         }
     ],
-    "exampleProjectId": "pHfgJ5",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

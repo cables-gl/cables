@@ -1,114 +1,123 @@
 {
-    "id": "c4ed075b-c897-4788-9cc0-2df638671f67",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1555057855316
+            "date": 1555057855316,
+            "message": "created op"
         },
         {
-            "message": " added lib: lottie.js",
             "author": "stephan",
-            "date": 1626104391335
+            "date": 1626104391335,
+            "message": " added lib: lottie.js"
         },
         {
-            "message": "Ops.Lottie.LottieSVGPlayer renamed to Ops.Libs.Lottie.LottieSVGPlayer",
             "author": "pandur",
-            "date": 1655965703061
+            "date": 1655965703061,
+            "message": "Ops.Lottie.LottieSVGPlayer renamed to Ops.Libs.Lottie.LottieSVGPlayer"
         },
         {
+            "author": "pandur",
+            "date": 1686915348039,
             "message": "Ops.Libs.Lottie.LottieSVGPlayer renamed to Ops.Extension.Lottie.LottieSVGPlayer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686915348039
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1555057857873,
-    "libs": [
-        "lottie.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "HTML Element",
-                "objType": "element"
-            },
-            {
-                "type": 2,
-                "name": "JSON Data"
-            },
-            {
-                "type": 0,
-                "name": "Play Mode index",
-                "values": [
-                    "Auto",
-                    "Frame"
-                ],
-                "group": "Timing",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Render Frame",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Loop",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Play",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Play Backward",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Rewind",
-                "group": "Timing"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Completed",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Total Frames",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Play Bodymovin/Lottie animations as SVG in a HTML element",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "3ezRZH",
+    "id": "c4ed075b-c897-4788-9cc0-2df638671f67",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "HTML Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "JSON Data",
+                "type": 2
+            },
+            {
+                "group": "Timing",
+                "name": "Play Mode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Auto",
+                    "Frame"
+                ]
+            },
+            {
+                "group": "Timing",
+                "name": "Render Frame",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Loop",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Play",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Play Backward",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Rewind",
+                "type": 1
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Completed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Total Frames",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "libs": [
+        "lottie.js"
+    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Play Bodymovin/Lottie animations as SVG in a HTML element",
+    "tags": [
+        "after effects",
+        "bodymovin",
+        "vector animation",
+        "json animation",
+        "svg",
+        "motion graphics",
+        "play"
+    ],
+    "youtubeids": []
 }

@@ -1,11 +1,11 @@
 const
     exec = op.inTrigger("Exec"),
     inPoints = op.inArray("Points"),
-    inParticles = op.inValue("Num Particles", 500),
+    inParticles = op.inFloat("Num Particles", 500),
     inLength = op.inFloat("Length", 20),
     inSpread = op.inFloat("Spread", 0.2),
     inOffset = op.inFloat("Offset"),
-    inMaxDistance = op.inValue("Max Distance", 0),
+    inMaxDistance = op.inFloat("Max Distance", 0),
     inRandomSpeed = op.inBool("RandomSpeed"),
     next = op.outTrigger("Next"),
     outPoints = op.outArray("Result");
@@ -23,12 +23,12 @@ let pathPoints = [0, 0, 0];
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.addModule(
-    {
-        "title": op.objName,
-        "name": "MODULE_VERTEX_POSITION",
-        "srcHeadVert": attachments.pathfollow_head_vert,
-        "srcBodyVert": attachments.pathfollow_vert
-    });
+{
+    "title": op.objName,
+    "name": "MODULE_VERTEX_POSITION",
+    "srcHeadVert": attachments.pathfollow_head_vert,
+    "srcBodyVert": attachments.pathfollow_vert
+});
 
 mod.addUniform("f", "MOD_maxDistance", inMaxDistance);
 mod.addUniform("f", "MOD_offset", inOffset);
@@ -87,7 +87,6 @@ function getRandomVec(size)
 
 function rebuild()
 {
-    op.log("rebuild");
 
     mesh = null;
     needsRebuild = false;

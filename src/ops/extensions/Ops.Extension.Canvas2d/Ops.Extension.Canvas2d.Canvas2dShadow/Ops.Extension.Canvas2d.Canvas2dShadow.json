@@ -1,0 +1,77 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792412135079,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "created": 1792412135079,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "hz4MAy",
+    "id": "eea4863a-a006-4d38-aa7f-6cc3c42821f7",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blur",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Adds a drop shadow to everything drawn by the canvas2d ops below it",
+    "tags": [
+        "drop shadow",
+        "glow",
+        "blur",
+        "shadowblur",
+        "offset",
+        "depth"
+    ]
+}

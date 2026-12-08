@@ -1,45 +1,45 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685949945518,
+            "message": "Ops.Api.SoundCloud.SoundCloud renamed to Ops.Deprecated.Api.SoundCloud.SoundCloud",
+            "type": "rename"
+        }
+    ],
+    "created": 1511161981049,
+    "exampleProjectId": "YTdw2n",
+    "id": "56eb1fbf-de90-4d64-9ad5-5514cf84440d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "SoundCloud URL"
+                "name": "SoundCloud URL",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Stream URL"
+                "name": "Stream URL",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Artwork URL"
+                "name": "Artwork URL",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Title"
+                "name": "Title",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get infos / stream URL from a regular Soundcloud-track URL",
-    "updated": 1511161981763,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "56eb1fbf-de90-4d64-9ad5-5514cf84440d",
-    "created": 1511161981049,
-    "exampleProjectId": "YTdw2n",
-    "changelog": [
-        {
-            "message": "Ops.Api.SoundCloud.SoundCloud renamed to Ops.Deprecated.Api.SoundCloud.SoundCloud",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685949945518
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1511161981763
 }

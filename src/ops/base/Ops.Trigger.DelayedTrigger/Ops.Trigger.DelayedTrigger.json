@@ -1,48 +1,58 @@
 {
-    "summary": "delay triggering next port by x seconds",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854084684,
+            "message": "Ops.Time.DelayedTrigger renamed to Ops.Trigger.DelayedTrigger",
+            "type": "rename"
+        }
+    ],
+    "created": 1558014639272,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "VgtMji",
+    "id": "f4ff66b0-8500-46f7-9117-832aea0c2750",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "delay",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Cancel"
+                "name": "Cancel",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Delaying",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "f4ff66b0-8500-46f7-9117-832aea0c2750",
-    "created": 1558014639272,
-    "changelog": [
-        {
-            "message": "Ops.Time.DelayedTrigger renamed to Ops.Trigger.DelayedTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854084684
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "VgtMji",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "summary": "delay triggering next port by x seconds",
+    "tags": [
+        "wait",
+        "timeout",
+        "later",
+        "lag",
+        "postpone",
+        "timer",
+        "setTimeout",
+        "schedule"
+    ]
 }

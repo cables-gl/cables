@@ -1,0 +1,71 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "c760cd5e-0b4f-4c78-bd6c-c1dd87f4759e",
+            "date": 1792409358008,
+            "message": "cloned op from Ops.Html.Elements.ImageElement_v3",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1792409358008,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "F2emyQ",
+    "id": "f477fe8a-51ba-4160-b62b-b9cb4603491f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "File",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Image Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Error",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Loaded",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "image(img) element op",
+    "tags": [
+        "image",
+        "picture",
+        "html image",
+        "img",
+        "element",
+        "texture"
+    ]
+}

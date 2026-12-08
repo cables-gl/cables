@@ -1,60 +1,69 @@
 {
-    "id": "22dd3a12-79ff-49ce-abe6-d3b5a3b06ff3",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1563310768761
+            "date": 1563310768761,
+            "message": "created op"
         },
         {
-            "message": "Ops.Color.RGBtoHSV renamed to Ops.Color.RGBtoHSB",
             "author": "pandur",
-            "date": 1563311152990
+            "date": 1563311152990,
+            "message": "Ops.Color.RGBtoHSV renamed to Ops.Color.RGBtoHSB"
         }
     ],
-    "authorName": "pandur",
     "created": 1563310785990,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Up7r8i",
+    "id": "22dd3a12-79ff-49ce-abe6-d3b5a3b06ff3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Hue",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Saturation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Brightness",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "convert RGB color to HSB Hue, Saturation, Brightness",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "Up7r8i",
-    "isReleased": true
+    "summary": "convert RGB color to HSB Hue, Saturation, Brightness",
+    "tags": [
+        "hsv",
+        "hue",
+        "saturation",
+        "brightness",
+        "convert",
+        "color space",
+        "hsl"
+    ]
 }

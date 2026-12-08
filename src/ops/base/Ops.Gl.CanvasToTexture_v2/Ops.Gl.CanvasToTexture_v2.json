@@ -1,0 +1,90 @@
+{
+    "authorName": "_LJ_",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1713787642100,
+            "message": "Added workaround for detecting correct size of video elements",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1713787664221,
+            "message": "Add trigger input to force an update of the texture, needed for video elements",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1792407393731,
+            "message": "New version v2: normal cables trigger flow and change way when to update the texture",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1792407393731,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QjlEo-",
+    "id": "97713266-8f4c-4ea8-b92e-a584ca31312f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "canvas",
+                "type": 2
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Force Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Use a 2D canvas or video frame as a texture",
+    "tags": [
+        "2d canvas",
+        "video frame",
+        "html canvas",
+        "texture",
+        "upload",
+        "drawing"
+    ]
+}

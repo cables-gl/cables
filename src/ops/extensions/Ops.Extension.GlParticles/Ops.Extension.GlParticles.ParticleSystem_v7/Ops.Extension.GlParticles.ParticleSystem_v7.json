@@ -1,270 +1,283 @@
 {
-    "id": "bac57ee6-e93b-49de-9bc5-58a836f1df57",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1642868426174,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1704979030668,
             "message": "Added Precision Switch to switch between 32/16bit textures",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1704979030668
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1705055024898,
             "message": "added Pre-render/warm up functionality",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1705055024898
+            "type": "feature"
         },
         {
-            "message": "Extension.GlParticles.Dev.ParticleSystem_v7 renamed to Ops.Extension.GlParticles.ParticleSystem_v7",
-            "type": "rename",
             "author": "pandur",
-            "date": 1791379918252
+            "date": 1791379918252,
+            "message": "Extension.GlParticles.Dev.ParticleSystem_v7 renamed to Ops.Extension.GlParticles.ParticleSystem_v7",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1704716647247,
+    "docs": {
+        "ports": []
+    },
+    "id": "bac57ee6-e93b-49de-9bc5-58a836f1df57",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Play",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Num Particles",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Speed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Spawn Rate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Particle Properties",
                 "name": "Min Lifetime",
-                "group": "Particle Properties",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Particle Properties",
                 "name": "Max Lifetime",
-                "group": "Particle Properties",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Particle Properties",
                 "name": "Reset Randomize Age",
-                "group": "Particle Properties",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Particle Properties",
                 "name": "Particles Lifetime",
-                "group": "Particle Properties",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Particle Properties",
                 "name": "Mass Min",
-                "group": "Particle Properties",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Particle Properties",
                 "name": "Mass Max",
-                "group": "Particle Properties",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Particle Properties",
                 "name": "Particles Mass",
-                "group": "Particle Properties",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity X",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity Y",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Constant Velocity",
                 "name": "Velocity Z",
-                "group": "Constant Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Gravity",
                 "name": "Gravity X",
-                "group": "Gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Gravity",
                 "name": "Gravity Y",
-                "group": "Gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Gravity",
                 "name": "Gravity Z",
-                "group": "Gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Position Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Spawn Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Spawn Energy",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Spawn Directions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Inherit Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Pass Through 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Pass Through 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Pre Warm Seconds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset+Prewarm"
+                "name": "Reset+Prewarm",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Respawn",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Precision index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "32 Bit",
                     "16 Bit"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Timing",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Timing Internal",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Feedback Velocity Out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Absolute Velocity",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Result Pass Through 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Result Pass Through 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Tex Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "GPU Particle System ",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "GPU Particle System ",
+    "tags": [
+        "particles",
+        "emitter",
+        "gpu",
+        "simulation",
+        "sparks",
+        "smoke",
+        "fire",
+        "dust",
+        "swarm",
+        "effects",
+        "fountain"
+    ]
 }

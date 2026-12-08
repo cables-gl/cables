@@ -1,146 +1,28 @@
 {
     "author": "59d794f763898eb73bd67a7e",
     "authorName": "pandur",
-    "id": "f94b5136-61fd-4558-8348-e7c8db5a6348",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1549557373535,
+            "message": "added Aspect Ratio Fix Checkbox"
+        },
+        {
+            "author": "andro",
+            "date": 1558958277669,
+            "message": "code cleanup ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1701854591018,
+            "message": "Ops.Gl.TextureEffects.DrawImage_v2 renamed to Ops.Gl.ImageCompose.DrawImage_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1510248525000,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "blendMode index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "blendMode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "image"
-            },
-            {
-                "type": "0",
-                "name": "removeAlphaSrc",
-                "subType": "boolean"
-            },
-            {
-                "type": "2",
-                "name": "imageAlpha",
-                "group": "Mask"
-            },
-            {
-                "type": "0",
-                "name": "alphaSrc index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "alphaSrc",
-                "group": "Mask",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "invert alpha channel",
-                "group": "Mask",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Aspect Ratio",
-                "group": "Aspect Ratio",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Stretch Axis index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Stretch Axis",
-                "group": "Aspect Ratio",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Position",
-                "group": "Aspect Ratio",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Crop",
-                "group": "Aspect Ratio",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "flip x",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "flip y",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Transform",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Scale X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scale Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Position X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Position Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Clip Repeat",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Draws an image into a composition",
-    "youtubeid": "Ww04Cw9wArM",
     "docs": {
         "ports": [
             {
@@ -149,40 +31,169 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added Aspect Ratio Fix Checkbox",
-            "author": "pandur",
-            "date": 1549557373535
-        },
-        {
-            "message": "code cleanup ports",
-            "author": "andro",
-            "date": 1558958277669
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.DrawImage_v2 renamed to Ops.Gl.ImageCompose.DrawImage_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854591018
-        }
-    ],
+    "exampleProjectId": "k6ttde",
+    "id": "f94b5136-61fd-4558-8348-e7c8db5a6348",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "blendMode index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "blendMode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "image",
+                "type": "2"
+            },
+            {
+                "name": "removeAlphaSrc",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Mask",
+                "name": "imageAlpha",
+                "type": "2"
+            },
+            {
+                "name": "alphaSrc index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Mask",
+                "name": "alphaSrc",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Mask",
+                "name": "invert alpha channel",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Aspect Ratio",
+                "name": "Aspect Ratio",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Stretch Axis index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Aspect Ratio",
+                "name": "Stretch Axis",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Aspect Ratio",
+                "name": "Position",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Aspect Ratio",
+                "name": "Crop",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "flip x",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "flip y",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Transform",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Scale X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scale Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Position X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Position Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Rotation",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Clip Repeat",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws an image into a composition",
+    "tags": [
+        "image",
+        "picture",
+        "sprite",
+        "blit",
+        "place",
+        "layer",
+        "composite",
+        "texture",
+        "logo"
+    ],
     "todos": [
         {
-            "message": "Add docs",
             "author": "andro",
-            "id": "14943411-86e6-46c9-99f0-87c9058df9b7",
             "date": 1558365798814,
             "deleted": true,
             "deletedBy": "cables",
-            "deletedDate": 1605511996751
+            "deletedDate": 1605511996751,
+            "id": "14943411-86e6-46c9-99f0-87c9058df9b7",
+            "message": "Add docs"
         }
     ],
-    "exampleProjectId": "k6ttde",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "Ww04Cw9wArM"
 }

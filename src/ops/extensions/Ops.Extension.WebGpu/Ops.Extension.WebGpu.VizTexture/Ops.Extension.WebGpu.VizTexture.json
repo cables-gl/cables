@@ -1,41 +1,52 @@
 {
-    "id": "30527328-7d50-4220-9f88-7a0d27100345",
-    "created": 1738247518351,
-    "license": "MIT",
     "authorName": "pandur",
+    "caniusequery": "webgpu",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1738247518352
+            "date": 1738247518352,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.VizTexture renamed to Ops.Extension.WebGpu.VizTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744377916534
+            "date": 1744377916534,
+            "message": "Extension.WebGpu.Dev.VizTexture renamed to Ops.Extension.WebGpu.VizTexture",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture In",
-                "objType": "texture"
-            }
-        ]
-    },
     "coreLibs": [
         "cgp_webgpuop",
         "cgl",
         "cgp"
     ],
-    "exampleProjectId": "tk5uLB",
+    "created": 1738247518351,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "tk5uLB",
+    "id": "30527328-7d50-4220-9f88-7a0d27100345",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture In",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Vizualize a webgpu texture on the patchfield",
-    "caniusequery": "webgpu",
-    "isReleased": true
+    "tags": [
+        "webgpu",
+        "gpu",
+        "debug",
+        "preview",
+        "image",
+        "patch",
+        "inspect",
+        "visualize",
+        "thumbnail"
+    ]
 }

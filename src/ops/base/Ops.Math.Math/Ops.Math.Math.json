@@ -1,43 +1,13 @@
 {
-    "id": "e9fdcaca-a007-4563-8a4d-e94e08506e0f",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1561047420006
+            "date": 1561047420006,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1561047442391,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number 0",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "math mode index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Allows different mathematical operations to be applied to two numbers",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -59,6 +29,46 @@
         ]
     },
     "exampleProjectId": "mTqdVJ",
+    "id": "e9fdcaca-a007-4563-8a4d-e94e08506e0f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number 0",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "math mode index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Allows different mathematical operations to be applied to two numbers",
+    "tags": [
+        "calculator",
+        "add",
+        "subtract",
+        "multiply",
+        "divide",
+        "operations",
+        "arithmetic",
+        "formula"
+    ],
+    "youtubeids": []
 }

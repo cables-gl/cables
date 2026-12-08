@@ -1,0 +1,40 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "327d79c6-e41f-4744-879d-01ad4872e9b9",
+            "date": 1792423497722,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792423497722,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qMTA7D",
+    "id": "dfc090b7-d5c7-4b28-9b00-f0d90d719fb4",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "preview an image/canvas/webcam drawable dom element",
+    "tags": [
+        "preview",
+        "debug",
+        "visualize",
+        "image",
+        "canvas",
+        "webcam",
+        "video",
+        "dom element"
+    ]
+}

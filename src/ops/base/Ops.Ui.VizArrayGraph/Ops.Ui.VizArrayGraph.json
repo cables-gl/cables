@@ -1,39 +1,49 @@
 {
-    "id": "afc587e0-d2a9-455d-821e-325065740de1",
-    "created": 1725286828739,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1725286828740
+            "date": 1725286828740,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array Numbers"
-            },
-            {
-                "type": 0,
-                "name": "Curve",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Passthrough Array"
-            }
-        ]
-    },
-    "summary": "Visualize Array as line graph",
+    "created": 1725286828739,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "gCl1ws",
-    "isReleased": true
+    "id": "afc587e0-d2a9-455d-821e-325065740de1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array Numbers",
+                "type": 3
+            },
+            {
+                "name": "Curve",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Passthrough Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Visualize Array as line graph",
+    "tags": [
+        "plot",
+        "line chart",
+        "debug",
+        "visualize",
+        "curve",
+        "graph",
+        "waveform",
+        "array values"
+    ]
 }

@@ -1,98 +1,17 @@
 {
     "authorName": "andro",
-    "id": "a9fc6f3e-c439-48a2-b96f-ce5c34063930",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701855998727,
+            "message": "Ops.Gl.TextureEffects.GridTexture renamed to Ops.Gl.ImageCompose.GridTexture",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1558014478462,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Line thickness X",
-                "group": "LineThickness",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Line thickness Y",
-                "group": "LineThickness",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Cells X",
-                "group": "Cells",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Cells Y",
-                "group": "Cells",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Rotate",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Invert color",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Line red",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Line green",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Line Blue",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Creates a grid texture",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -158,17 +77,105 @@
         ]
     },
     "exampleProjectId": "pG_qUH",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.GridTexture renamed to Ops.Gl.ImageCompose.GridTexture",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855998727
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a9fc6f3e-c439-48a2-b96f-ce5c34063930",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "LineThickness",
+                "name": "Line thickness X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "LineThickness",
+                "name": "Line thickness Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Cells",
+                "name": "Cells X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Cells",
+                "name": "Cells Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Rotate",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Offset X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Offset Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Invert color",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Line red",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Line green",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Line Blue",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a grid texture",
+    "tags": [
+        "grid",
+        "lines",
+        "graph paper",
+        "pattern",
+        "squares"
+    ],
+    "youtubeids": []
 }

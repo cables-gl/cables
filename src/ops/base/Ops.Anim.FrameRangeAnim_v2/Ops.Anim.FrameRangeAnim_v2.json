@@ -1,60 +1,14 @@
 {
     "authorName": "pandur",
-    "id": "c0613f9e-5ddb-479e-bc90-4ffc23f97860",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1615829783109,
+            "message": "cloned op from Ops.Anim.FrameRangeAnim"
+        }
+    ],
     "created": 1615829783108,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Frames"
-            },
-            {
-                "type": 0,
-                "name": "Loop",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Rewind"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result time",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Expanded Frames"
-            },
-            {
-                "type": 0,
-                "name": "Finished",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Finished Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Anim Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Parses string containing ranges of frames and play as coherent animation",
     "docs": {
         "ports": [
             {
@@ -63,16 +17,72 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Anim.FrameRangeAnim",
-            "author": "pandur",
-            "date": 1615829783109
-        }
-    ],
+    "id": "c0613f9e-5ddb-479e-bc90-4ffc23f97860",
+    "isReleased": true,
     "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frames",
+                "type": 5
+            },
+            {
+                "name": "Loop",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Rewind",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Expanded Frames",
+                "type": 3
+            },
+            {
+                "name": "Finished",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Finished Trigger",
+                "type": 1
+            },
+            {
+                "name": "Anim Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Parses string containing ranges of frames and play as coherent animation",
+    "tags": [
+        "frames",
+        "range",
+        "timeline",
+        "clips",
+        "sequence",
+        "gltf",
+        "playback",
+        "sections"
+    ],
+    "youtubeids": []
 }

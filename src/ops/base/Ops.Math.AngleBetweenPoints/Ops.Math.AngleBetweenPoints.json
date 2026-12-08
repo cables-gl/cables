@@ -1,40 +1,48 @@
 {
-    "summary": "outputs the angle between two points (degree)",
+    "authorName": "pandur",
+    "created": 1527697177118,
+    "exampleProjectId": "aMsTGc",
+    "id": "03e20aba-a22a-40de-9287-a32fc495a643",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Point 1 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point 1 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point 2 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point 2 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Angle",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "03e20aba-a22a-40de-9287-a32fc495a643",
-    "created": 1527697177118,
-    "exampleProjectId": "aMsTGc",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "outputs the angle between two points (degree)",
+    "tags": [
+        "angle",
+        "direction",
+        "atan",
+        "degrees",
+        "heading",
+        "bearing"
+    ]
 }

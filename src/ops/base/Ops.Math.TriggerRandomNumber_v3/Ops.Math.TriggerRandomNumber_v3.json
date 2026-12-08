@@ -1,73 +1,81 @@
 {
-    "id": "d082beaf-ef4b-4e57-a900-9ee87c0c9fe4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1579793372912,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fix infinite loop bug, when activated no dupes and min max is the same number",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1671034348389
+            "date": 1671034348389,
+            "message": "fix infinite loop bug, when activated no dupes and min max is the same number",
+            "type": "bugfix"
         },
         {
-            "message": "do not generate new random number when changing parameters, only on trigger",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1734628107689
+            "date": 1734628107689,
+            "message": "do not generate new random number when changing parameters, only on trigger",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1734628024646,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Generate"
-            },
-            {
-                "type": 0,
-                "name": "min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Integer",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "No consecutive duplicates",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "next"
-            },
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generate random number between min and max",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "s3FP7f",
+    "id": "d082beaf-ef4b-4e57-a900-9ee87c0c9fe4",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Generate",
+                "type": 1
+            },
+            {
+                "group": "Value Range",
+                "name": "min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "No consecutive duplicates",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": 1
+            },
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Generate random number between min and max",
+    "tags": [
+        "random",
+        "rand",
+        "dice",
+        "on trigger",
+        "chance",
+        "range"
+    ]
 }

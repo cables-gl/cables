@@ -1,0 +1,39 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792916311377,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792916311376,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "2nlB7D",
+    "id": "6f7bea47-1c3f-4b88-8653-5b522b3ddc94",
+    "isReleased": true,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Trigger one time, when the patch is started",
+    "tags": [
+        "init",
+        "initialize",
+        "startup",
+        "start",
+        "on load",
+        "first frame",
+        "begin",
+        "once",
+        "boot"
+    ]
+}

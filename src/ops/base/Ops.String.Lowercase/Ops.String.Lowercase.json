@@ -1,24 +1,32 @@
 {
-    "summary": "convert all characters to small letters",
-    "updated": 1518873479380,
     "authorName": "pandur",
-    "id": "faf1f821-ec22-44db-8b9e-c4b032c58ad4",
     "created": 1518873479060,
+    "exampleProjectId": "a8qVz6",
+    "id": "faf1f821-ec22-44db-8b9e-c4b032c58ad4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "String"
+                "name": "String",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
-    "exampleProjectId": "a8qVz6",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "convert all characters to small letters",
+    "tags": [
+        "small letters",
+        "tolower",
+        "case",
+        "convert",
+        "minuscule",
+        "lower case"
+    ],
+    "updated": 1518873479380
 }

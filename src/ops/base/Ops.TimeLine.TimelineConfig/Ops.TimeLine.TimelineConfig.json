@@ -1,45 +1,54 @@
 {
-    "id": "a3d3d166-415b-45c7-9ded-e8d1bdd81ff1",
-    "created": 1745998109340,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1745593645483
+            "date": 1745593645483,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1745998109340,
+    "docs": {
+        "ports": []
+    },
+    "id": "a3d3d166-415b-45c7-9ded-e8d1bdd81ff1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "FPS",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Restrict to frames",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fade in Frames",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Duration Seconds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "configure the timeline for the current patch",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "settings",
+        "fps",
+        "length",
+        "duration",
+        "loop",
+        "setup",
+        "patch timeline"
+    ]
 }

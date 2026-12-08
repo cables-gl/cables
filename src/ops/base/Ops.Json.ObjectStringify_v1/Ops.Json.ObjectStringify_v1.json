@@ -1,42 +1,51 @@
 {
-    "updated": 1519028076261,
     "authorName": "pandur",
-    "id": "c8c84e44-9f18-44f8-89fd-39e58cc77d4e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1654583976568,
+            "message": "Ops.Json.ObjectToJSON renamed to Ops.Json.ObjectStringify_v0"
+        },
+        {
+            "author": "pandur",
+            "date": 1665557241345,
+            "message": "Ops.Json.ObjectStringify_v0 renamed to Ops.Json.ObjectStringify_v1"
+        }
+    ],
     "created": 1519028073803,
+    "docs": {
+        "ports": []
+    },
+    "id": "c8c84e44-9f18-44f8-89fd-39e58cc77d4e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Object"
+                "name": "Object",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Pretty Print"
+                "name": "Pretty Print",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "convert an object to a JSON string (stringify)",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Json.ObjectToJSON renamed to Ops.Json.ObjectStringify_v0",
-            "author": "pandur",
-            "date": 1654583976568
-        },
-        {
-            "message": "Ops.Json.ObjectStringify_v0 renamed to Ops.Json.ObjectStringify_v1",
-            "author": "pandur",
-            "date": 1665557241345
-        }
+    "tags": [
+        "json to string",
+        "serialize",
+        "text",
+        "debug",
+        "dump",
+        "convert",
+        "stringify"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519028076261
 }

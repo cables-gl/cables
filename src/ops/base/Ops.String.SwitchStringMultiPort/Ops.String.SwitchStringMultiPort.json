@@ -1,51 +1,60 @@
 {
-    "id": "cf8a883f-cf09-44a6-ba1c-7f9c1220b618",
-    "created": 1716884678361,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716884678364
+            "date": 1716884678364,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Strings_0",
-                "group": "Strings"
-            },
-            {
-                "type": 5,
-                "name": "Strings_1",
-                "uititle": "add port",
-                "group": "Strings"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Num Values",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "switch between multiple string inputs",
-    "license": "MIT",
+    "created": 1716884678361,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "TwZ1sh",
-    "isReleased": true
+    "id": "cf8a883f-cf09-44a6-ba1c-7f9c1220b618",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Strings",
+                "name": "Strings_0",
+                "type": 5
+            },
+            {
+                "group": "Strings",
+                "name": "Strings_1",
+                "type": 5,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Num Values",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "switch between multiple string inputs",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "many inputs"
+    ]
 }

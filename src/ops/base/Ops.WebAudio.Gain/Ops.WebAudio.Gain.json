@@ -1,31 +1,9 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "audio in",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "gain",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mute",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "audio out",
-                "objType": "audioNode"
-            }
-        ]
-    },
-    "summary": "Changes the gain / volume",
+    "authorName": "pandur",
+    "coreLibs": [
+        "webaudio"
+    ],
+    "created": 1542058207488,
     "docs": {
         "ports": [
             {
@@ -46,15 +24,46 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "29402bba-48ee-4f28-94f0-bdc345e6bb67",
-    "created": 1542058207488,
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "JeKgDp",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "29402bba-48ee-4f28-94f0-bdc345e6bb67",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "audio in",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mute",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "objType": "audioNode",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Changes the gain / volume",
+    "tags": [
+        "volume",
+        "loudness",
+        "amplify",
+        "level",
+        "fader",
+        "attenuate",
+        "mute"
+    ],
+    "youtubeids": []
 }

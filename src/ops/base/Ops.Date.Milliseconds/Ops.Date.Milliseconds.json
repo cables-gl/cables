@@ -1,47 +1,57 @@
 {
-    "id": "2f447fcb-3c20-4c2f-9527-84daed3a6b0e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1578320041848
+            "date": 1578320041848,
+            "message": "created op"
         },
         {
-            "message": "Ops.Admin.PerformanceNow renamed to Ops.Time.Milliseconds",
             "author": "pandur",
-            "date": 1623914022607
+            "date": 1623914022607,
+            "message": "Ops.Admin.PerformanceNow renamed to Ops.Time.Milliseconds"
         },
         {
+            "author": "pandur",
+            "date": 1701854046721,
             "message": "Ops.Time.Milliseconds renamed to Ops.Date.Milliseconds",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854046721
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1578320093120,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Value since the time origin in milliseconds (performance.now())",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "dJzVbI",
+    "id": "2f447fcb-3c20-4c2f-9527-84daed3a6b0e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "update",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Value since the time origin in milliseconds (performance.now())",
+    "tags": [
+        "performance.now",
+        "time",
+        "clock",
+        "uptime",
+        "elapsed",
+        "ms",
+        "timer",
+        "since start"
+    ],
+    "youtubeids": []
 }

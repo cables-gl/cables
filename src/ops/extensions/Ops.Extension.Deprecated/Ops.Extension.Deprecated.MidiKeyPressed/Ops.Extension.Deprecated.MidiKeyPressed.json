@@ -1,63 +1,63 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "329c458d-e8fe-4226-9d76-4b696f761fc8",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572947852944,
+            "message": "Ops.Devices.Midi.MidiKeyPressed renamed to Ops.Deprecated.Devices.Midi.MidiKeyPressed"
+        }
+    ],
     "created": 1515015863752,
+    "docs": {
+        "ports": []
+    },
+    "id": "329c458d-e8fe-4226-9d76-4b696f761fc8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event Input"
+                "name": "Event Input",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Event Output"
+                "name": "Event Output",
+                "type": "2"
             },
             {
-                "type": "1",
-                "name": "Key Pressed"
+                "name": "Key Pressed",
+                "type": "1"
             },
             {
-                "type": "1",
-                "name": "Key Released"
+                "name": "Key Released",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Note",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Channel",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Device",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "read midi key press events",
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.MidiKeyPressed renamed to Ops.Deprecated.Devices.Midi.MidiKeyPressed",
-            "author": "pandur",
-            "date": 1572947852944
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

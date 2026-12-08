@@ -1,53 +1,53 @@
 {
-    "id": "c6b2d1a1-d7b4-4c43-9a0b-1f3dc2ea2441",
-    "created": 1720035181997,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720035182051
+            "date": 1720035182051,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op Dev.ChromeAi was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1791389214110
+            "date": 1791389214110,
+            "message": "op Dev.ChromeAi was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1720035181997,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "fAaHuh",
+    "id": "c6b2d1a1-d7b4-4c43-9a0b-1f3dc2ea2441",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Prompt"
+                "name": "Prompt",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Working",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "fAaHuh",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": false
+    "license": "MIT"
 }

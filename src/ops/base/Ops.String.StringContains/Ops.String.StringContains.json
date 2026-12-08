@@ -1,34 +1,44 @@
 {
+    "authorName": "pandur",
+    "created": 1558039688432,
+    "id": "9621424b-76f1-4000-9cd4-acc46da06a5d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "SearchValue",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Found",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "check if string contains another string (find,search,indexOf)",
-    "authorName": "pandur",
-    "id": "9621424b-76f1-4000-9cd4-acc46da06a5d",
-    "created": 1558039688432,
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "find",
+        "search",
+        "indexof",
+        "includes",
+        "has",
+        "test",
+        "substring",
+        "match"
+    ]
 }

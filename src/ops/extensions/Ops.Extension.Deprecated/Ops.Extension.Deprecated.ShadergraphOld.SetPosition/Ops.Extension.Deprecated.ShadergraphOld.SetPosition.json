@@ -1,70 +1,70 @@
 {
-    "id": "8772c543-f2f6-4684-8792-2a615cf861b0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663334784358
+            "date": 1663334784358,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663686975347
+            "date": 1663686975347,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_fragColor renamed to Ops.Gl.ShaderGraph.FragColor",
             "author": "pandur",
-            "date": 1663688573149
+            "date": 1663688573149,
+            "message": "Ops.User.pandur.SG_fragColor renamed to Ops.Gl.ShaderGraph.FragColor"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderGraph.FragColor",
             "author": "pandur",
-            "date": 1663917559671
+            "date": 1663917559671,
+            "message": "cloned op from Ops.Gl.ShaderGraph.FragColor"
         },
         {
-            "message": "Ops.User.pandur.SetPosition renamed to Ops.Gl.ShaderGraph.SetPosition",
             "author": "pandur",
-            "date": 1663929475098
+            "date": 1663929475098,
+            "message": "Ops.User.pandur.SetPosition renamed to Ops.Gl.ShaderGraph.SetPosition"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.SetPosition renamed to Ops.Dev.Gl.ShaderGraph.SetPosition",
             "author": "pandur",
-            "date": 1666621439655
+            "date": 1666621439655,
+            "message": "Ops.Gl.ShaderGraph.SetPosition renamed to Ops.Dev.Gl.ShaderGraph.SetPosition"
         },
         {
+            "author": "pandur",
+            "date": 1688465554144,
             "message": "Ops.Dev.Gl.ShaderGraph.SetPosition renamed to Ops.Team.ShaderGraph.SetPosition",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1688465554144
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.SetPosition was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536598115
+            "date": 1786536598115,
+            "message": "op Team.ShaderGraph.SetPosition was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1663917559671,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "pos",
-                "objType": "sg_vec4"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result",
-                "objType": "sg_void"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1663917559671,
+    "id": "8772c543-f2f6-4684-8792-2a615cf861b0",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "pos",
+                "objType": "sg_vec4",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "objType": "sg_void",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

@@ -1,74 +1,84 @@
 {
     "authorName": "pandur",
-    "id": "7b08dea1-a05b-422e-a1de-7832058bee51",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701851017423,
+            "message": "Ops.Game.PersonController renamed to Ops.Devices.Keyboard.PersonController",
+            "type": "rename"
+        }
+    ],
     "created": 1519816303489,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exe"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "North",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "East",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "South",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "West",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "simple controller example op for game characters",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "m5V6VB",
-    "changelog": [
-        {
-            "message": "Ops.Game.PersonController renamed to Ops.Devices.Keyboard.PersonController",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701851017423
-        }
-    ],
+    "id": "7b08dea1-a05b-422e-a1de-7832058bee51",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exe",
+                "type": 1
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "North",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "East",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "South",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "West",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simple controller example op for game characters",
+    "tags": [
+        "character controller",
+        "walk",
+        "fps",
+        "movement",
+        "player",
+        "game",
+        "wasd",
+        "keyboard"
+    ]
 }

@@ -1,46 +1,54 @@
 {
     "authorName": "pandur",
-    "id": "fa36a56b-a64d-4269-9a9e-addc16493006",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1715764434517,
+            "message": "Renamed Ops.String.ParseFloat to Ops.String.StringToNumber",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1720682705836,
+            "message": "Added output if string is not a number",
+            "type": "improvement"
+        }
+    ],
     "created": 1541835372873,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XMEwci",
+    "id": "fa36a56b-a64d-4269-9a9e-addc16493006",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Not a number",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "Parses a string and returns a floating point number / string to number",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Renamed Ops.String.ParseFloat to Ops.String.StringToNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1715764434517
-        },
-        {
-            "message": "Added output if string is not a number",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1720682705836
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "XMEwci",
-    "isReleased": true
+    "summary": "Parses a string and returns a floating point number / string to number",
+    "tags": [
+        "convert",
+        "parse",
+        "parsefloat",
+        "cast",
+        "number",
+        "text to number"
+    ]
 }

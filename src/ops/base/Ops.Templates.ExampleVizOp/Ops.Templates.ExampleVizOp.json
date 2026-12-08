@@ -1,37 +1,37 @@
 {
-    "id": "08f3a509-1cad-4dfc-961c-2bd925e066dd",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1655384307866
+            "date": 1655384307866,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ExampleVizOp renamed to Ops.Templates.ExampleVizOp",
             "author": "pandur",
-            "date": 1655384939013
+            "date": 1655384939013,
+            "message": "Ops.User.pandur.ExampleVizOp renamed to Ops.Templates.ExampleVizOp"
         }
     ],
-    "authorName": "pandur",
     "created": 1655384346929,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "08f3a509-1cad-4dfc-961c-2bd925e066dd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": []
     },
+    "license": "MIT",
     "summary": "example how to code a viz layer op",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

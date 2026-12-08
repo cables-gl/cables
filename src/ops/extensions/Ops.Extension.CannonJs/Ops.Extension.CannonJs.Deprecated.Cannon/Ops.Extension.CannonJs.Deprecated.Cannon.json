@@ -1,110 +1,33 @@
 {
     "author": "59d794f763898eb73bd67a7e",
     "authorName": "pandur",
-    "id": "c529ee2b-87cb-4631-82c6-a84a61271d17",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596093468549,
+            "message": "Ops.Exp.Gl.Physics.Cannon renamed to Ops.Physics.Cannon"
+        },
+        {
+            "author": "pandur",
+            "date": 1654585624773,
+            "message": "Ops.Physics.Cannon renamed to Ops.Physics.Cannon.Cannon"
+        },
+        {
+            "author": "pandur",
+            "date": 1671007287519,
+            "message": "Ops.Physics.Cannon.Cannon renamed to Ops.Deprecated.Physics.Cannon.Cannon"
+        },
+        {
+            "author": "pandur",
+            "date": 1729511148550,
+            "message": "op Ops.Extension.CannonJs.Cannon was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1510070485832,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            },
-            {
-                "type": 0,
-                "name": "Mass",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Render",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "dir X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "dir Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "dir Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            },
-            {
-                "type": 1,
-                "name": "Spawn"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Out Radius",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Collision"
-            }
-        ]
-    },
-    "summary": "shoot physics objects",
     "docs": {
         "ports": [
             {
@@ -169,38 +92,115 @@
             }
         ]
     },
+    "exampleProjectId": "amF0KQ",
+    "id": "c529ee2b-87cb-4631-82c6-a84a61271d17",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Mass",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Render",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pos Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "dir X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "dir Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "dir Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            },
+            {
+                "name": "Spawn",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Out Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Collision",
+                "type": 1
+            }
+        ]
+    },
     "libs": [
         "cannon.js"
     ],
-    "changelog": [
-        {
-            "message": "Ops.Exp.Gl.Physics.Cannon renamed to Ops.Physics.Cannon",
-            "author": "pandur",
-            "date": 1596093468549
-        },
-        {
-            "message": "Ops.Physics.Cannon renamed to Ops.Physics.Cannon.Cannon",
-            "author": "pandur",
-            "date": 1654585624773
-        },
-        {
-            "message": "Ops.Physics.Cannon.Cannon renamed to Ops.Deprecated.Physics.Cannon.Cannon",
-            "author": "pandur",
-            "date": 1671007287519
-        },
-        {
-            "message": "op Ops.Extension.CannonJs.Cannon was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1729511148550
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "amF0KQ",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "shoot physics objects",
+    "youtubeids": []
 }

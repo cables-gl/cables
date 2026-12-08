@@ -1,57 +1,30 @@
 {
-    "id": "d6432fde-9bc5-4183-a9be-bd87ffcb5392",
     "authorName": "simod",
-    "created": 1602764204882,
     "changelog": [
         {
-            "message": "cloned op from Ops.Html.BrowserSpecificFile",
             "author": "simod",
-            "date": 1602764204882
+            "date": 1602764204882,
+            "message": "cloned op from Ops.Html.BrowserSpecificFile"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "Chrome File"
-            },
-            {
-                "type": "5",
-                "name": "Firefox File"
-            },
-            {
-                "type": "5",
-                "name": "Safari File"
-            },
-            {
-                "type": "5",
-                "name": "IE <= 11 File"
-            },
-            {
-                "type": "5",
-                "name": "Edge File"
-            },
-            {
-                "type": "5",
-                "name": "Opera File"
-            },
-            {
-                "type": "5",
-                "name": "Default File"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "Browser Specific File"
-            },
-            {
-                "type": "5",
-                "name": "Detected Browser"
-            }
-        ]
-    },
-    "summary": "set file dependant on browser",
+    "created": 1602764204882,
+    "credits": [
+        {
+            "author": "Benjamin Tan",
+            "date": 1790247362091,
+            "licence": "MIT",
+            "title": "Platform.js",
+            "url": "https://github.com/bestiejs/platform.js/",
+            "username": "stephan",
+            "version": "1.3.6"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "ec3e0121-b2c2-4c31-bbda-a6982080f73f",
+            "type": "op"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -93,23 +66,59 @@
         ]
     },
     "exampleProjectId": "CfJkIk",
+    "id": "d6432fde-9bc5-4183-a9be-bd87ffcb5392",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "ec3e0121-b2c2-4c31-bbda-a6982080f73f",
-            "type": "op"
-        }
-    ],
-    "credits": [
-        {
-            "title": "Platform.js",
-            "author": "Benjamin Tan",
-            "url": "https://github.com/bestiejs/platform.js/",
-            "licence": "MIT",
-            "version": "1.3.6",
-            "username": "stephan",
-            "date": 1790247362091
-        }
-    ],
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Chrome File",
+                "type": "5"
+            },
+            {
+                "name": "Firefox File",
+                "type": "5"
+            },
+            {
+                "name": "Safari File",
+                "type": "5"
+            },
+            {
+                "name": "IE <= 11 File",
+                "type": "5"
+            },
+            {
+                "name": "Edge File",
+                "type": "5"
+            },
+            {
+                "name": "Opera File",
+                "type": "5"
+            },
+            {
+                "name": "Default File",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Browser Specific File",
+                "type": "5"
+            },
+            {
+                "name": "Detected Browser",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Select a file based on the detected browser (Chrome, Firefox, Safari, ...)",
+    "tags": [
+        "safari",
+        "chrome",
+        "firefox",
+        "detect browser",
+        "fallback",
+        "compatibility",
+        "codec"
+    ]
 }

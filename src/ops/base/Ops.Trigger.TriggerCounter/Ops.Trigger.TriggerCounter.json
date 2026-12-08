@@ -1,30 +1,12 @@
 {
-    "summary": "Counts how often the port was triggered",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 1,
-                "name": "reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "timesTriggered",
-                "subType": "number"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "e640619f-235c-4543-bbf8-b358e0283180",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643887791013,
+            "message": "add current count in extended title"
+        }
+    ],
     "created": 1516481646742,
     "docs": {
         "ports": [
@@ -46,14 +28,40 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "add current count in extended title",
-            "author": "stephan",
-            "date": 1643887791013
-        }
-    ],
     "exampleProjectId": "WNh8pc",
+    "id": "e640619f-235c-4543-bbf8-b358e0283180",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "timesTriggered",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Counts how often the port was triggered",
+    "tags": [
+        "count",
+        "counter",
+        "number of times",
+        "tally",
+        "increment",
+        "clicks"
+    ]
 }

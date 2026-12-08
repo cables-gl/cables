@@ -1,59 +1,59 @@
 {
-    "id": "a5583bca-cb79-4713-9a63-db365cb5e1da",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1704363880148
+            "date": 1704363880148,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber",
             "author": "pandur",
-            "date": 1704364444906
+            "date": 1704364444906,
+            "message": "cloned op from Ops.Team.Dev.StackValueSetNumber"
         },
         {
+            "author": "pandur",
+            "date": 1706629155748,
             "message": "Ops.Dev.StackValues.StackGetNumber renamed to Ops.Data.StackValues.StackGetNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1706629155748
+            "type": "rename"
         },
         {
-            "message": "op Data.StackValues.StackGetNumber was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1771153555692
+            "date": 1771153555692,
+            "message": "op Data.StackValues.StackGetNumber was deprecated",
+            "type": "deprecation"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1704364444905,
-    "summary": "read a value from the stack to use it later in the trigger branch",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "NT30kP",
+    "id": "a5583bca-cb79-4713-9a63-db365cb5e1da",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "read a value from the stack to use it later in the trigger branch"
 }

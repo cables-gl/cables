@@ -1,53 +1,13 @@
 {
     "authorName": "andro",
-    "id": "6030193b-089c-4565-a7b8-d837501ded52",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559136995246,
+            "message": "fixed - now correctly creates a ointField when the op is created"
+        }
+    ],
     "created": 1552466843918,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "num x",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "num y",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "num z",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "mul",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "center",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array out"
-            },
-            {
-                "type": 0,
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generate a 3d point field with controllable amount of xyz points / cube,box",
     "docs": {
         "ports": [
             {
@@ -80,17 +40,66 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "fixed - now correctly creates a ointField when the op is created",
-            "author": "andro",
-            "date": 1559136995246
-        }
+    "exampleProjectId": "_SC2JB",
+    "id": "6030193b-089c-4565-a7b8-d837501ded52",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "num x",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "num y",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "num z",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "mul",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "center",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": 3
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate a 3d point field with controllable amount of xyz points / cube,box",
+    "tags": [
+        "box",
+        "grid",
+        "volume",
+        "lattice",
+        "3d grid",
+        "field",
+        "dice"
     ],
     "youtubeids": [
         "tVphEMCXDb4"
-    ],
-    "exampleProjectId": "_SC2JB",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

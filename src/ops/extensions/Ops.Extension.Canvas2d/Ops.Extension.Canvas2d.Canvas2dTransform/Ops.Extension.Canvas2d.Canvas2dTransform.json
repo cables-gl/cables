@@ -1,0 +1,66 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708944583951,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1708944583908,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "c9ITAy",
+    "id": "faf8aae1-bd9c-4522-86b5-34f7a0a3606d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Translates, rotates and scales the canvas2d ops below it",
+    "tags": [
+        "translate",
+        "rotate",
+        "scale",
+        "move",
+        "matrix",
+        "position",
+        "transformation"
+    ]
+}

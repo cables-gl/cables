@@ -1,96 +1,103 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Old Min",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Old Max",
-                "group": "Input Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "New Min",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "New Max",
-                "group": "Output Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Clamp",
-                "group": "Output Range",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "A",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Map the range of color number values to another",
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "a1452720-dc08-4195-983b-7949aac33055",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1652079766271,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1657276183967,
+            "message": "set shaderdefines on op load"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1652079766270,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "TgoiV6",
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1652079766271,
-            "type": "new op"
-        },
-        {
-            "message": "set shaderdefines on op load",
-            "author": "stephan",
-            "date": 1657276183967
-        }
-    ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a1452720-dc08-4195-983b-7949aac33055",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Input Range",
+                "name": "Old Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input Range",
+                "name": "Old Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output Range",
+                "name": "New Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output Range",
+                "name": "New Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output Range",
+                "name": "Clamp",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "R",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "A",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Map the range of color number values to another",
+    "tags": [
+        "remap",
+        "range",
+        "map",
+        "scale values",
+        "normalize"
+    ],
+    "youtubeids": []
 }

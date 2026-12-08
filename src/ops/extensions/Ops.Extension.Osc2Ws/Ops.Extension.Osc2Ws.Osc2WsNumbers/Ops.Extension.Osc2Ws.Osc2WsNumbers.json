@@ -1,83 +1,30 @@
 {
-    "id": "252f4360-6994-4081-b6c4-e573c68c40c5",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1570543160420
+            "date": 1570543160420,
+            "message": "created op"
         },
         {
-            "message": "Ops.Devices.OSC.OscNumbers renamed to Ops.Extension.Osc.OscNumbers",
             "author": "stephan",
-            "date": 1671009419895
+            "date": 1671009419895,
+            "message": "Ops.Devices.OSC.OscNumbers renamed to Ops.Extension.Osc.OscNumbers"
         },
         {
+            "author": "pandur",
+            "date": 1765105136996,
             "message": "Extension.Osc.OscNumbers renamed to Ops.Extension.Osc.Osc2WsNumbers",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1765105136996
+            "type": "rename"
         },
         {
-            "message": "Extension.Osc.Osc2WsNumbers renamed to Ops.Extension.Osc2Ws.Osc2WsNumbers",
-            "type": "rename",
             "author": "pandur",
-            "date": 1765105191763
+            "date": 1765105191763,
+            "message": "Extension.Osc.Osc2WsNumbers renamed to Ops.Extension.Osc2Ws.Osc2WsNumbers",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
     "created": 1570543177180,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Message in"
-            },
-            {
-                "type": "5",
-                "name": "Osc Address"
-            },
-            {
-                "type": "1",
-                "name": "Learn"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Message through"
-            },
-            {
-                "type": "1",
-                "name": "Received"
-            },
-            {
-                "type": "0",
-                "name": "Number 0",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Number 1",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Number 2",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Number 3",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Outputs up to 4 numbers from a user defined OSC address",
-    "issues": "",
-    "relatedops": [
-        "Ops.Net.WebSocket.WebSocket"
-    ],
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -119,6 +66,69 @@
         ]
     },
     "exampleProjectId": "F77YvQ",
+    "id": "252f4360-6994-4081-b6c4-e573c68c40c5",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Message in",
+                "type": "2"
+            },
+            {
+                "name": "Osc Address",
+                "type": "5"
+            },
+            {
+                "name": "Learn",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Message through",
+                "type": "2"
+            },
+            {
+                "name": "Received",
+                "type": "1"
+            },
+            {
+                "name": "Number 0",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Number 1",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Number 2",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Number 3",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Net.WebSocket.WebSocket"
+    ],
+    "summary": "Outputs up to 4 numbers from a user defined OSC address",
+    "tags": [
+        "osc",
+        "open sound control",
+        "websocket",
+        "touchosc",
+        "max msp",
+        "network",
+        "controller",
+        "values"
+    ],
+    "youtubeids": []
 }

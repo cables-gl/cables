@@ -1,56 +1,66 @@
 {
-    "id": "f90c2267-50b7-4127-85f5-e48139c2c80b",
-    "created": 1732780988420,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1732780988444
+            "date": 1732780988444,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 5,
-                "name": "Value"
-            },
-            {
-                "type": 0,
-                "name": "Type index",
-                "values": [
-                    "HTML",
-                    "Text"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Clear"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "HTML Element"
-            }
-        ]
-    },
-    "summary": "Set innerHTML or innerTEXT of an HTML element",
+    "created": 1732780988420,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "jgArsw",
-    "isReleased": true
+    "id": "f90c2267-50b7-4127-85f5-e48139c2c80b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Value",
+                "type": 5
+            },
+            {
+                "name": "Type index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "HTML",
+                    "Text"
+                ]
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML Element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set innerHTML or innerTEXT of an HTML element",
+    "tags": [
+        "text",
+        "content",
+        "html",
+        "set text",
+        "innertext",
+        "write",
+        "label",
+        "markup"
+    ]
 }

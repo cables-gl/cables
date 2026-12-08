@@ -1,37 +1,47 @@
 {
-    "id": "b5249226-6095-4828-8a1c-080654e192fa",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1587021606549,
+            "message": "created op",
             "type": "new"
         }
-    ],
-    "authorName": "pandur",
-    "created": 1587021615034,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "set a variable number",
-    "issues": "",
-    "youtubeids": [
-        "sUR6b0zvuSY"
     ],
     "coreLibs": [
         "vargetset"
     ],
+    "created": 1587021615034,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "1tfFT6",
+    "id": "b5249226-6095-4828-8a1c-080654e192fa",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": []
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "set a variable number",
+    "tags": [
+        "write",
+        "variable",
+        "store",
+        "wireless",
+        "global",
+        "send",
+        "value",
+        "save"
+    ],
+    "youtubeids": [
+        "sUR6b0zvuSY"
+    ]
 }

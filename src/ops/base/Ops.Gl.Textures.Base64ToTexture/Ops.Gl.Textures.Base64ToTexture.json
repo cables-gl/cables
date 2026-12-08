@@ -1,65 +1,23 @@
 {
     "authorName": "b2renger",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1704977847595,
+            "message": "added parameters for anisotropic and alpha premultiply",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1757579441043,
+            "message": "Show a UI message, when an Error happened while loading, also has how ah \"Has Error\" output",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1524902340627,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Base64 / Data URI"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "values": [
-                    "nearest",
-                    "linear",
-                    "mipmap"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "wrap index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Anisotropic index",
-                "values": [
-                    "0",
-                    "1",
-                    "2",
-                    "4",
-                    "8",
-                    "16"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Pre Multiplied Alpha",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Has Error",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Converts a base-64 image string into a texture",
     "docs": {
         "ports": [
             {
@@ -76,27 +34,78 @@
             }
         ]
     },
-    "id": "cd07e587-432a-4a81-a2b7-51273cf32171",
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "dNuMWr",
-    "changelog": [
-        {
-            "message": "added parameters for anisotropic and alpha premultiply",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1704977847595
-        },
-        {
-            "message": "Show a UI message, when an Error happened while loading, also has how ah \"Has Error\" output",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1757579441043
-        }
-    ],
+    "id": "cd07e587-432a-4a81-a2b7-51273cf32171",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Base64 / Data URI",
+                "type": 5
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear",
+                    "mipmap"
+                ]
+            },
+            {
+                "name": "wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "0",
+                    "1",
+                    "2",
+                    "4",
+                    "8",
+                    "16"
+                ]
+            },
+            {
+                "name": "Pre Multiplied Alpha",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Has Error",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Converts a base-64 image string into a texture",
+    "tags": [
+        "decode",
+        "data url",
+        "embed",
+        "inline image",
+        "convert",
+        "base64",
+        "image string"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

@@ -1,63 +1,19 @@
 {
-    "id": "2894cca0-0c06-4034-9d38-04b72afad277",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1611058934698
+            "date": 1611058934698,
+            "message": "created op"
         },
         {
-            "message": "Add support for sessionStorage",
-            "type": "feature",
             "author": "stephan",
-            "date": 1779895183223
+            "date": 1779895183223,
+            "message": "Add support for sessionStorage",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1611059028808,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Key"
-            },
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Storage index",
-                "values": [
-                    "Local",
-                    "Session"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Store"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Stored Number",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Storage type"
-            },
-            {
-                "type": 0,
-                "name": "Storage Support",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Store and retrieve a number in browser storage",
     "docs": {
         "ports": [
             {
@@ -86,7 +42,61 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "9di48i",
-    "isReleased": true
+    "id": "2894cca0-0c06-4034-9d38-04b72afad277",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Key",
+                "type": 5
+            },
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Storage index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Local",
+                    "Session"
+                ]
+            },
+            {
+                "name": "Store",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Stored Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Storage type",
+                "type": 5
+            },
+            {
+                "name": "Storage Support",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Store and retrieve a number in browser storage",
+    "tags": [
+        "browser storage",
+        "persist",
+        "save",
+        "remember",
+        "settings",
+        "localstorage",
+        "number",
+        "store"
+    ]
 }

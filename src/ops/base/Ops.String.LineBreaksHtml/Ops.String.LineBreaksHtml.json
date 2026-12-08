@@ -1,52 +1,60 @@
 {
-    "id": "bac20d9b-15c2-424b-9b6b-fd0a9af14f48",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1584356190476,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Added active toggle ",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1776155627389
+            "date": 1776155627389,
+            "message": "Added active toggle ",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1584356265847,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Add Num Breaks",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "HTML"
-            }
-        ]
-    },
-    "summary": "Convert linebreaks to html breaks",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "M0BG16",
+    "id": "bac20d9b-15c2-424b-9b6b-fd0a9af14f48",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Add Num Breaks",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Convert linebreaks to html breaks",
+    "tags": [
+        "newline",
+        "<br>",
+        "html",
+        "convert",
+        "\\n",
+        "paragraph"
+    ],
+    "youtubeids": []
 }

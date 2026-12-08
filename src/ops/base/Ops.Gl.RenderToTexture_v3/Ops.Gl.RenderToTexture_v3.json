@@ -1,142 +1,151 @@
 {
-    "summary": "Render into an Image",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1687444885322,
+            "message": "cloned op from Ops.Gl.Render2Texture",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1774599831601,
+            "message": "Added output for framebuffer",
+            "type": "feature"
+        },
+        {
+            "author": "amajesticseaflapflap",
+            "date": 1785919311354,
+            "message": "Added DepthBuffer framebuffer input port, to reuse an existing depth buffer",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1687516885456,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "G2_my7",
+    "id": "41eec5c7-c480-477a-be81-04c3efac8357",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Canvas",
                     "Manual"
-                ],
-                "group": "Size",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "texture width",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "texture height",
-                "group": "Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Auto Aspect",
-                "group": "Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "filter index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "nearest",
                     "linear",
                     "mipmap"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Wrap index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Clamp",
                     "Repeat",
                     "Mirror"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "MSAA index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "none",
                     "2x",
                     "4x",
                     "8x"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Pixel Format index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Depth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "textureDepth",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Framebuffer",
-                "objType": "framebuffer"
+                "objType": "framebuffer",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "41eec5c7-c480-477a-be81-04c3efac8357",
-    "created": 1687516885456,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
+    "license": "MIT",
+    "summary": "Render the scene into a texture",
+    "tags": [
+        "framebuffer",
+        "fbo",
+        "offscreen",
+        "render target",
+        "buffer",
+        "post processing",
+        "capture scene"
+    ],
     "youtubeids": [
         "XmOk70epdf0"
-    ],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Render2Texture",
-            "author": "pandur",
-            "date": 1687444885322,
-            "type": "new op"
-        },
-        {
-            "message": "Added output for framebuffer",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1774599831601
-        },
-        {
-            "message": "Added DepthBuffer framebuffer input port, to reuse an existing depth buffer",
-            "type": "feature",
-            "author": "amajesticseaflapflap",
-            "date": 1785919311354
-        }
-    ],
-    "exampleProjectId": "G2_my7",
-    "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

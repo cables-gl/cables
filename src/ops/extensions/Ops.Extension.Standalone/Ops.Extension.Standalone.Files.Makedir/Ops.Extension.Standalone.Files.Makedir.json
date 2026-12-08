@@ -1,41 +1,50 @@
 {
-    "id": "e8482a86-93f6-44f2-8ed7-d2dfd8688201",
-    "created": 1724234360520,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724229085946
+            "date": 1724229085946,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Path"
-            },
-            {
-                "type": 1,
-                "name": "Create"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "Create a directory on the local file system",
+    "created": 1724234360520,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "q5evun",
-    "isReleased": true
+    "id": "e8482a86-93f6-44f2-8ed7-d2dfd8688201",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Path",
+                "type": 5
+            },
+            {
+                "name": "Create",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a directory on the local file system",
+    "tags": [
+        "folder",
+        "mkdir",
+        "directory",
+        "create",
+        "new folder",
+        "disk",
+        "filesystem"
+    ]
 }

@@ -1,64 +1,23 @@
 {
-    "summary": "Transform objects in 3d space (rotate, translate, scale)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "posX",
-                "group": "Translation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posY",
-                "group": "Translation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posZ",
-                "group": "Translation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scale",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotX",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotY",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotZ",
-                "group": "Rotation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "650baeb1-db2d-4781-9af6-ab4e9d4277be",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1750154175508,
+            "message": "Gl.Matrix.Transform renamed to Ops.Graphics.Transform",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1778586199413,
+            "message": "Overlay dot will now display the op comment",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1504813928558,
     "docs": {
         "ports": [
@@ -72,27 +31,81 @@
             }
         ]
     },
+    "exampleProjectId": "o741ft",
+    "id": "650baeb1-db2d-4781-9af6-ab4e9d4277be",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Translation",
+                "name": "posX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Translation",
+                "name": "posY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Translation",
+                "name": "posZ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotZ",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
+    "summary": "Transform objects in 3d space (rotate, translate, scale)",
+    "tags": [
+        "move",
+        "rotate",
+        "scale",
+        "translate",
+        "position",
+        "rotation",
+        "size",
+        "srt",
+        "xyz",
+        "object matrix",
+        "place"
+    ],
     "youtubeids": [
         "5pucC-GuDcs"
-    ],
-    "exampleProjectId": "o741ft",
-    "changelog": [
-        {
-            "message": "Gl.Matrix.Transform renamed to Ops.Graphics.Transform",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750154175508
-        },
-        {
-            "message": "Overlay dot will now display the op comment",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1778586199413
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

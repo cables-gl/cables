@@ -1,58 +1,58 @@
 {
     "authorName": "pandur",
-    "id": "ba7cad72-f226-4c27-b5e6-b20dabb8a3a4",
-    "created": 1587020829460,
     "changelog": [
         {
-            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject",
             "author": "pandur",
-            "date": 1587020854846
+            "date": 1587020854846,
+            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject"
         },
         {
-            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject",
             "author": "pandur",
-            "date": 1623846340859
+            "date": 1623846340859,
+            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject"
         },
         {
+            "author": "pandur",
+            "date": 1694610733817,
             "message": "Ops.Json.ObjectSetObject renamed to Ops.Deprecated.Json.ObjectSetObject",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694610733817
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object"
-            },
-            {
-                "type": 5,
-                "name": "Key"
-            },
-            {
-                "type": 2,
-                "name": "Object Value"
-            },
-            {
-                "type": 1,
-                "name": "Set Object"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result Object"
-            }
-        ]
-    },
-    "summary": "set object as value in an object",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1587020829460,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "uA23cI",
+    "id": "ba7cad72-f226-4c27-b5e6-b20dabb8a3a4",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object",
+                "type": 2
+            },
+            {
+                "name": "Key",
+                "type": 5
+            },
+            {
+                "name": "Object Value",
+                "type": 2
+            },
+            {
+                "name": "Set Object",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Object",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set object as value in an object",
+    "youtubeids": []
 }

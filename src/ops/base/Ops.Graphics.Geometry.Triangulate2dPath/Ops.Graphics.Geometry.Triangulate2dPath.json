@@ -1,88 +1,88 @@
 {
-    "id": "6165a15f-abf3-4398-87f7-541bedc109e5",
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1567930392101,
             "message": "created op",
-            "author": "pandur",
-            "date": 1567930392101
+            "type": "new op"
         },
         {
-            "message": "Ops.Admin.Tess2 renamed to Ops.Mesh.Triangulate2dPath",
             "author": "pandur",
-            "date": 1571077585233
-        },
-        {
-            "message": "Ops.Mesh.Triangulate2dPath renamed to Ops.Geometry.Triangulate2dPath",
-            "author": "pandur",
-            "date": 1671005295649
-        },
-        {
-            "message": "Ops.Geometry.Triangulate2dPath renamed to Ops.Graphics.Geometry.Triangulate2dPath",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951650738
+            "date": 1794398316329,
+            "message": "added combine mode subtract",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
-    "created": 1567930396375,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 0,
-                "name": "Combine index",
-                "subType": "integer"
-            },
-            {
-                "type": 3,
-                "name": "2d Point Path"
-            },
-            {
-                "type": 3,
-                "name": "Path 2"
-            },
-            {
-                "type": 3,
-                "name": "Path 3"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Geometry"
-            }
-        ]
-    },
-    "summary": "Triangulate a 2d path to a flat and filled 3d geometry",
-    "docs": {},
-    "exampleProjectId": "LzTAeT",
-    "license": "MIT",
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": true,
+    "created": 1567930396375,
+    "credits": [
+        {
+            "author": "memononen",
+            "date": 1790181952483,
+            "licence": "SGI-B-2.0",
+            "title": "tess2",
+            "url": "https://github.com/memononen/tess2.js",
+            "username": "stephan",
+            "version": "5 Apr 2016"
+        }
+    ],
     "dependencies": [
         {
             "src": "./tess2.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "tess2",
-            "author": "memononen",
-            "url": "https://github.com/memononen/tess2.js",
-            "licence": "SGI-B-2.0",
-            "version": "5 Apr 2016",
-            "username": "stephan",
-            "date": 1790181952483
-        }
+    "docs": {},
+    "exampleProjectId": "LzTAeT",
+    "id": "6165a15f-abf3-4398-87f7-541bedc109e5",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Combine index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "2d Point Path",
+                "type": 3
+            },
+            {
+                "name": "Path 2",
+                "type": 3
+            },
+            {
+                "name": "Path 3",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triangulate a 2d path to a flat and filled 3d geometry",
+    "tags": [
+        "fill shape",
+        "polygon",
+        "outline to mesh",
+        "flat shape",
+        "earcut",
+        "2d to 3d",
+        "tessellate"
     ]
 }

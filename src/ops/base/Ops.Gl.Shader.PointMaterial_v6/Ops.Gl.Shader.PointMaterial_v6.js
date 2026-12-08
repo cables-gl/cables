@@ -2,16 +2,16 @@ const cgl = op.patch.cgl;
 
 const
     render = op.inTrigger("render"),
-    pointSize = op.inValueFloat("PointSize", 3),
+    pointSize = op.inFloat("PointSize", 3),
     inPixelSize = op.inBool("Size in Pixels", false),
-    randomSize = op.inValue("Random Size", 0),
+    randomSize = op.inFloat("Random Size", 0),
     makeRound = op.inBool("Round", true),
     makeRoundAA = op.inBool("Round Antialias", false),
     doScale = op.inBool("Scale by Distance", false),
-    r = op.inValueSlider("r", Math.random()),
-    g = op.inValueSlider("g", Math.random()),
-    b = op.inValueSlider("b", Math.random()),
-    a = op.inValueSlider("a", 1),
+    r = op.inFloatSlider("r", Math.random()),
+    g = op.inFloatSlider("g", Math.random()),
+    b = op.inFloatSlider("b", Math.random()),
+    a = op.inFloatSlider("a", 1),
     vertCols = op.inBool("Vertex Colors", false),
     texture = op.inTexture("texture"),
     textureMulColor = op.inBool("Colorize Texture"),
@@ -30,7 +30,7 @@ const
     inAtlasRepeatX = op.inFloat("Atlas Repeat X ", 1),
     inAtlasLookupTex = op.inTexture("Atlas Lookup"),
     inRotTex = op.inTexture("Rotate Texture"),
-    minPointSize = op.inValueFloat("Min Point Size", 0),
+    minPointSize = op.inFloat("Min Point Size", 0),
 
     trigger = op.outTrigger("trigger"),
     shaderOut = op.outObject("shader", null, "shader");
@@ -98,7 +98,7 @@ updateUi();
 
 op.preRender = function ()
 {
-    if (shader)shader.bind();
+    if (shader) shader.bind();
     doRender();
 };
 
@@ -108,8 +108,8 @@ function doRender()
     uniHeight.setValue(cgl.canvasHeight);
     op.checkGraphicsApi();
 
-    cgl.pushShader(shader);
     shader.popTextures();
+    // textures must be pushed before pushShader: with forced shader mods (e.g. RenderToTextures) pushShader binds a copy of the shader which copies the texture stack
     if (texture.get() && !texture.get().deleted) shader.pushTexture(textureUniform, texture.get());
     if (textureMask.get()) shader.pushTexture(textureMaskUniform, textureMask.get());
     if (textureColorize.get()) shader.pushTexture(textureColorizeUniform, textureColorize.get());
@@ -117,6 +117,7 @@ function doRender()
     if (texturePointSize.get()) shader.pushTexture(texturePointSizeUniform, texturePointSize.get());
     if (inAtlasLookupTex.get()) shader.pushTexture(textureAtlasLookupUniform, inAtlasLookupTex.get());
     if (inRotTex.get()) shader.pushTexture(texRotUni, inRotTex.get());
+    cgl.pushShader(shader);
 
     uniDpr.set(cgl.pixelDensity);
 

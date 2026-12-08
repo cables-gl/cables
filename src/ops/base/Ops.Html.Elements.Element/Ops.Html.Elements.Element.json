@@ -1,126 +1,137 @@
 {
-    "id": "d1a54269-2c4b-4b48-934a-8fff74b3e0ae",
-    "created": 1723564156098,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1723564156100
+            "date": 1723564156100,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Html.Element renamed to Ops.Html.Elements.Element",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734352686365
+            "date": 1734352686365,
+            "message": "Html.Element renamed to Ops.Html.Elements.Element",
+            "type": "rename"
         }
     ],
+    "created": 1723564156098,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KmnVEm",
+    "id": "d1a54269-2c4b-4b48-934a-8fff74b3e0ae",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Position index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Absolute",
                     "Static",
                     "Relative",
                     "Fixed"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Interactive",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Set Size",
-                "group": "Area",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Width",
-                "group": "Area",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Height",
-                "group": "Area",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Overflow index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Visible",
                     "Hidden",
                     "Scroll",
                     "Auto"
-                ],
-                "group": "Area",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "Inline Style",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "CSS Class",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "Disable CSS Props",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Display index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Opacity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Propagate Click-Events",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "DOM Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Hovering",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Clicked"
+                "name": "Clicked",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "A more convinient version of div element op, that can be used for creating html without writing much css code",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "KmnVEm",
-    "isReleased": true
+    "tags": [
+        "div",
+        "span",
+        "dom",
+        "html",
+        "container",
+        "box",
+        "tag",
+        "create element",
+        "node"
+    ]
 }

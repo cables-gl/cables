@@ -1,43 +1,52 @@
 {
-    "id": "37575d2e-4ba6-4d2b-b00c-c503666867c5",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1651689654181
+            "date": 1651689654181,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.VizNumberBar renamed to Ops.Ui.VizNumberBar",
             "author": "pandur",
-            "date": 1651741113229
+            "date": 1651741113229,
+            "message": "Ops.User.pandur.VizNumberBar renamed to Ops.Ui.VizNumberBar"
         }
     ],
-    "authorName": "pandur",
     "created": 1651689657343,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "-yFlq4",
+    "id": "37575d2e-4ba6-4d2b-b00c-c503666867c5",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Passthrough",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Visualize numbers as a bar in patch, useful for debugging",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "-yFlq4",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Visualize numbers as a bar in patch, useful for debugging",
+    "tags": [
+        "meter",
+        "debug",
+        "visualize",
+        "progress bar",
+        "level",
+        "slider display",
+        "gauge"
+    ],
+    "youtubeids": []
 }

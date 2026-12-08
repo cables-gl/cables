@@ -1,0 +1,55 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792745146407,
+            "message": "new version v2: fixed formula to match the butterfly curve",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1792745146958,
+            "message": "Wave Amount, Wave Frequency and Power inputs to vary the shape",
+            "type": "feature"
+        }
+    ],
+    "created": 1792744696310,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "rmDnRy",
+    "id": "8fd1eb69-3ed4-47be-aac5-d51f773a08dc",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "generate coordinates of a butterfly curve",
+    "tags": [
+        "butterfly",
+        "curve",
+        "parametric",
+        "spline",
+        "shape",
+        "points"
+    ]
+}

@@ -1,50 +1,59 @@
 {
-    "id": "5d8a3a4f-02fe-4e27-b474-0b0ab1a32739",
-    "created": 1763997616750,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1763997616751
+            "date": 1763997616751,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Added switch to select between DOM element outerHTML or XML Serializer API",
-            "type": "feature",
             "author": "pandur",
-            "date": 1782651285184
+            "date": 1782651285184,
+            "message": "Added switch to select between DOM element outerHTML or XML Serializer API",
+            "type": "feature"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Parent",
-                "objType": "element"
-            },
-            {
-                "type": 0,
-                "name": "Method index",
-                "values": [
-                    "outerHtml",
-                    "XML Serializer"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "HTML String"
-            }
-        ]
-    },
-    "summary": "Serialize HTML/SVG elements to a string",
+    "created": 1763997616750,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "3kGgr5",
-    "isReleased": true
+    "id": "5d8a3a4f-02fe-4e27-b474-0b0ab1a32739",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Parent",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Method index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "outerHtml",
+                    "XML Serializer"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML String",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Serialize HTML/SVG elements to a string",
+    "tags": [
+        "serialize",
+        "outerhtml",
+        "svg",
+        "markup",
+        "export",
+        "convert",
+        "source"
+    ]
 }

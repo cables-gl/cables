@@ -1,76 +1,85 @@
 {
-    "id": "1bc0f780-6473-41e5-8e8b-6c509cafc99b",
-    "created": 1736434074993,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1710844490022,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1710844490022
+            "type": "new op"
         },
         {
-            "message": "remove patch-library, load from oplibs",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1736436543586
+            "date": 1736436543586,
+            "message": "remove patch-library, load from oplibs",
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1739870048851,
             "message": "Syntax highlighter",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1739870048851
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1760600591802,
             "message": "Added array input, no need to wrap arrays into objects this way, is accessible in the template as \"array\"",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1760600591802
+            "type": "improvement"
         },
         {
-            "message": "Inline parsing error diagnostics display",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1788334867930
+            "date": 1788334867930,
+            "message": "Inline parsing error diagnostics display",
+            "type": "improvement"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Template"
-            },
-            {
-                "type": 2,
-                "name": "Data"
-            },
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            },
-            {
-                "type": 5,
-                "name": "Errors"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "summary": "string conversion using handlebars template engine",
-    "license": "MIT",
+    "created": 1736434074993,
     "dependencies": [
         {
             "src": "./lib_handlebars-v4.7.8.js",
             "type": "commonjs"
         }
     ],
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "TKQIs7",
-    "isReleased": true
+    "id": "1bc0f780-6473-41e5-8e8b-6c509cafc99b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Template",
+                "type": 5
+            },
+            {
+                "name": "Data",
+                "type": 2
+            },
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            },
+            {
+                "name": "Errors",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "string conversion using handlebars template engine",
+    "tags": [
+        "template",
+        "mustache",
+        "html",
+        "format",
+        "placeholder",
+        "render",
+        "variables"
+    ]
 }

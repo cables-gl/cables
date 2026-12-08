@@ -1,29 +1,19 @@
 {
     "authorName": "tim",
-    "id": "50cc64bf-e062-4f4c-b689-0599ddb71501",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671006045575,
+            "message": "Ops.Math.Max2 renamed to Ops.Deprecated.Math.Max2"
+        },
+        {
+            "author": "pandur",
+            "date": 1671035342912,
+            "message": "se Ops.Math.Max",
+            "type": "deprecation"
+        }
+    ],
     "created": 1521136763776,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value 1",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Value 2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Maximum",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Returns the biggest number",
     "docs": {
         "ports": [
             {
@@ -40,19 +30,29 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Math.Max2 renamed to Ops.Deprecated.Math.Max2",
-            "author": "pandur",
-            "date": 1671006045575
-        },
-        {
-            "message": "se Ops.Math.Max",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1671035342912
-        }
-    ],
+    "id": "50cc64bf-e062-4f4c-b689-0599ddb71501",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value 1",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Value 2",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Maximum",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Returns the biggest number"
 }

@@ -1,155 +1,166 @@
 {
     "authorName": "pandur",
-    "id": "626a44cd-a8c1-4a2a-8c14-f401fe13d4e0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1583935523715,
+            "message": "Ops.User.pandur.TextMeshMSDF renamed to Ops.Admin.TextMeshMSDF"
+        },
+        {
+            "author": "pandur",
+            "date": 1587308548076,
+            "message": "Ops.Admin.TextMeshMSDF renamed to Ops.Gl.TextMeshMSDF"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1583313486174,
+    "exampleProjectId": "9COr26",
+    "id": "626a44cd-a8c1-4a2a-8c14-f401fe13d4e0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "5",
-                "name": "Text"
+                "name": "Text",
+                "type": "5"
             },
             {
-                "type": "2",
+                "group": "Font",
                 "name": "Texture",
-                "group": "Font"
+                "type": "2"
             },
             {
-                "type": "2",
+                "group": "Font",
                 "name": "Font Data",
-                "group": "Font"
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Letter Spacing",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Line Height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "SDF",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Align index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Vertical Align index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "r",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "g",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "b",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Color",
                 "name": "a",
-                "group": "Color",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Shadow",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Texture Color"
+                "name": "Texture Color",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Texture Mask"
+                "name": "Texture Mask",
+                "type": "2"
             },
             {
-                "type": "3",
-                "name": "Positions"
+                "name": "Positions",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Scalings"
+                "name": "Scalings",
+                "type": "3"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "3",
-                "name": "Positions Original"
+                "name": "Positions Original",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "Num Lines",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Start Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num Chars",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.User.pandur.TextMeshMSDF renamed to Ops.Admin.TextMeshMSDF",
-            "author": "pandur",
-            "date": 1583935523715
-        },
-        {
-            "message": "Ops.Admin.TextMeshMSDF renamed to Ops.Gl.TextMeshMSDF",
-            "author": "pandur",
-            "date": 1587308548076
-        }
-    ],
-    "exampleProjectId": "9COr26",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Render text as a 3D mesh using MSDF fonts",
+    "tags": [
+        "text",
+        "font",
+        "msdf",
+        "sdf",
+        "typography",
+        "letters",
+        "3d text",
+        "string"
+    ]
 }

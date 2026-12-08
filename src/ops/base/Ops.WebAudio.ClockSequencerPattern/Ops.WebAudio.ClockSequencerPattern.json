@@ -1,69 +1,23 @@
 {
-    "id": "3b9b9ff5-4c25-42e3-9897-262b11c9cb94",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1612889555546
+            "date": 1612889555546,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.ClockArrayTrigger renamed to Ops.WebAudio.ClockArrayTrigger",
             "author": "simod",
-            "date": 1612889858875
+            "date": 1612889858875,
+            "message": "Ops.User.simod.ClockArrayTrigger renamed to Ops.WebAudio.ClockArrayTrigger"
         },
         {
-            "message": "Ops.WebAudio.ClockArrayTrigger renamed to Ops.WebAudio.ClockSequencerPattern",
             "author": "cables",
-            "date": 1612951479854
+            "date": 1612951479854,
+            "message": "Ops.WebAudio.ClockArrayTrigger renamed to Ops.WebAudio.ClockSequencerPattern"
         }
     ],
-    "authorName": "simod",
     "created": 1612889557426,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Clock Trigger Input"
-            },
-            {
-                "type": 3,
-                "name": "Sequence Array"
-            },
-            {
-                "type": 0,
-                "name": "Steps index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Steps",
-                "subType": "string"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Sequence Trigger Output"
-            },
-            {
-                "type": 0,
-                "name": "Sequenced Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Current Step",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "sequence triggers by defining a pattern (like a drum machine)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -97,6 +51,62 @@
         ]
     },
     "exampleProjectId": "KM0Dgu",
+    "id": "3b9b9ff5-4c25-42e3-9897-262b11c9cb94",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Clock Trigger Input",
+                "type": 1
+            },
+            {
+                "name": "Sequence Array",
+                "type": 3
+            },
+            {
+                "name": "Steps index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Steps",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Sequence Trigger Output",
+                "type": 1
+            },
+            {
+                "name": "Sequenced Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Current Step",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "sequence triggers by defining a pattern (like a drum machine)",
+    "tags": [
+        "drum machine",
+        "pattern",
+        "beats",
+        "rhythm",
+        "steps",
+        "sequencer",
+        "bpm",
+        "grid"
+    ],
+    "youtubeids": []
 }

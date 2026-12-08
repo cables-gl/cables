@@ -1,42 +1,50 @@
 {
     "authorName": "pandur",
-    "id": "9d4c1066-6a38-48f5-9a10-59e8aae9f58c",
-    "created": 1562514666366,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "Texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.VertexPositionFromTexture renamed to Ops.Gl.ShaderEffects.VertexPositionFromTexture",
             "author": "pandur",
-            "date": 1562515452832
+            "date": 1562515452832,
+            "message": "Ops.User.pandur.VertexPositionFromTexture renamed to Ops.Gl.ShaderEffects.VertexPositionFromTexture"
         }
     ],
-    "summary": "set vertex positions from texture color values",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1562514666366,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "LDfZgL",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "9d4c1066-6a38-48f5-9a10-59e8aae9f58c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Texture",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set vertex positions from texture color values",
+    "tags": [
+        "positions",
+        "data texture",
+        "gpgpu",
+        "particles",
+        "vertex fetch",
+        "texture driven"
+    ],
+    "youtubeids": []
 }

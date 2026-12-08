@@ -1,45 +1,53 @@
 {
-    "id": "a2f90e82-a907-4984-a3a1-8e036cf2eee5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1550742030262,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Show time in extended op title",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1790753162795
+            "date": 1790753162795,
+            "message": "Show time in extended op title",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1550742072171,
+    "docs": {},
+    "exampleProjectId": "phTYCu",
+    "id": "a2f90e82-a907-4984-a3a1-8e036cf2eee5",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Execute"
+                "name": "Execute",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Childs"
+                "name": "Childs",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Time Used",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Measure the time used to execute all child ops",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
     "license": "MIT",
-    "exampleProjectId": "phTYCu"
+    "summary": "Measure the time used to execute all child ops / profiling",
+    "tags": [
+        "profile",
+        "timing",
+        "benchmark",
+        "cpu time",
+        "optimize",
+        "ms",
+        "stopwatch",
+        "cost"
+    ]
 }

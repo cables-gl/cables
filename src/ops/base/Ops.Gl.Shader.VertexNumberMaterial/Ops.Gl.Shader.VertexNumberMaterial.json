@@ -1,31 +1,39 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "732ff263-1aeb-4f39-969f-c781d7776cc8",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1537519830894,
-    "summary": "visually debug vertices of your 3D geometry ",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "x2PmHf",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "732ff263-1aeb-4f39-969f-c781d7776cc8",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "visually debug vertices of your 3D geometry ",
+    "tags": [
+        "debug",
+        "vertex index",
+        "vertex id",
+        "numbers",
+        "visualize",
+        "topology"
+    ],
+    "youtubeids": []
 }

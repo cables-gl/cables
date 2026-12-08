@@ -1,29 +1,38 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "css code"
-            }
-        ]
-    },
-    "summary": "Define a custom stylesheet",
-    "updated": 1517495748523,
     "authorName": "pandur",
-    "id": "0cf06684-c5cd-4ab1-b9aa-f3fad93a32dc",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1730273998076,
+            "message": "Ops.Html.CSS renamed to Ops.Html.CSS.CSS",
+            "type": "rename"
+        }
+    ],
     "created": 1517495641208,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "z_3M4y",
-    "changelog": [
-        {
-            "message": "Ops.Html.CSS renamed to Ops.Html.CSS.CSS",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730273998076
-        }
-    ],
+    "id": "0cf06684-c5cd-4ab1-b9aa-f3fad93a32dc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "css code",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Define a custom CSS stylesheet",
+    "tags": [
+        "stylesheet",
+        "style",
+        "style tag",
+        "custom css",
+        "code",
+        "styling",
+        "rules"
+    ],
+    "updated": 1517495748523
 }

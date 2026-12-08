@@ -1,45 +1,19 @@
 {
-    "id": "9989b1c0-1073-4d5f-bfa0-36dd98b66e27",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1551085749888
+            "date": 1551085749888,
+            "message": "created op"
         },
         {
-            "message": "Ops.Trigger.SetNumberOnTrigger renamed to Ops.Trigger.TriggerNumber",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694676552717
+            "date": 1694676552717,
+            "message": "Ops.Trigger.SetNumberOnTrigger renamed to Ops.Trigger.TriggerNumber",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1551085774736,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Set"
-            },
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Out Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Outputs a number when triggered",
     "docs": {
         "ports": [
             {
@@ -56,7 +30,42 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "Qq3Y7i",
-    "isReleased": true
+    "id": "9989b1c0-1073-4d5f-bfa0-36dd98b66e27",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Set",
+                "type": 1
+            },
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Out Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs a number when triggered",
+    "tags": [
+        "send",
+        "output",
+        "emit",
+        "number",
+        "value",
+        "on trigger",
+        "constant"
+    ]
 }

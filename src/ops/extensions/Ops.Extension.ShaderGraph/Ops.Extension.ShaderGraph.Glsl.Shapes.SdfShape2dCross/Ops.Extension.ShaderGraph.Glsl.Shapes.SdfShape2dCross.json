@@ -1,0 +1,73 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "0c188b97-fc47-4182-b764-c50034807d69",
+            "date": 1789040543349,
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dCross",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796204933784,
+            "message": "Extension.ShaderGraph.Glsl.Shape2dCross renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dCross",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789040543349,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DY5LuA",
+    "id": "396bbaf1-f86a-4d94-817a-964d7e0b5308",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "uv",
+                "objType": "sg_vec2",
+                "type": 2
+            },
+            {
+                "name": "w",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "r",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "2D cross shape",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "plus",
+        "x",
+        "sdf",
+        "2d shape",
+        "symbol"
+    ]
+}

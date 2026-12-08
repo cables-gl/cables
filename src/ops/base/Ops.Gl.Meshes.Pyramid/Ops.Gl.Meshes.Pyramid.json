@@ -1,59 +1,65 @@
 {
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "22b175c4-591b-47be-9ac7-2eaf5ebaf641",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1504644354122,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            }
-        ]
-    },
-    "summary": "render a pyramid mesh",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Y09mQ6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "22b175c4-591b-47be-9ac7-2eaf5ebaf641",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw a 3D pyramid mesh",
+    "tags": [
+        "tetrahedron",
+        "cone",
+        "triangle",
+        "spike"
+    ]
 }

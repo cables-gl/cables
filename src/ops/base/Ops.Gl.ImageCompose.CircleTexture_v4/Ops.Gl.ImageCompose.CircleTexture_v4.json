@@ -1,171 +1,180 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Inner",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Stretch X",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Stretch Y",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "fallOff index",
-                "group": "Style",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "fade Out",
-                "group": "Style",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "warn overflow",
-                "group": "Style",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "Ops.User.pandur.Circle22 renamed to Ops.Gl.TextureEffects.Circle_v2",
             "author": "pandur",
-            "date": 1567700120980
+            "date": 1567700120980,
+            "message": "Ops.User.pandur.Circle22 renamed to Ops.Gl.TextureEffects.Circle_v2"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Circle_v2 renamed to Ops.Gl.TextureEffects.CircleTexture_v2",
             "author": "pandur",
-            "date": 1572941333007
+            "date": 1572941333007,
+            "message": "Ops.Gl.TextureEffects.Circle_v2 renamed to Ops.Gl.TextureEffects.CircleTexture_v2"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v2",
             "author": "pandur",
-            "date": 1606497805971
+            "date": 1606497805971,
+            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v2"
         },
         {
-            "message": "Ops.User.pandur.MyCircleTexture3 renamed to Ops.Gl.TextureEffects.CircleTexture_v3",
             "author": "pandur",
-            "date": 1606731339940
+            "date": 1606731339940,
+            "message": "Ops.User.pandur.MyCircleTexture3 renamed to Ops.Gl.TextureEffects.CircleTexture_v3"
         },
         {
-            "message": "Warn Overflow is disabled by default",
             "author": "pandur",
-            "date": 1644235715948
+            "date": 1644235715948,
+            "message": "Warn Overflow is disabled by default"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v3",
             "author": "pandur",
-            "date": 1646838589132
+            "date": 1646838589132,
+            "message": "cloned op from Ops.Gl.TextureEffects.CircleTexture_v3"
         },
         {
-            "message": "Ops.User.pandur.CircleTexturev4 renamed to Ops.Dev.CircleTextureV4",
             "author": "pandur",
-            "date": 1646846849613
+            "date": 1646846849613,
+            "message": "Ops.User.pandur.CircleTexturev4 renamed to Ops.Dev.CircleTextureV4"
         },
         {
-            "message": "Ops.Dev.CircleTextureV4 renamed to Ops.Gl.TextureEffects.CircleTexture_v4",
             "author": "pandur",
-            "date": 1651849553903
+            "date": 1651849553903,
+            "message": "Ops.Dev.CircleTextureV4 renamed to Ops.Gl.TextureEffects.CircleTexture_v4"
         },
         {
+            "author": "pandur",
+            "date": 1701854967824,
             "message": "Ops.Gl.TextureEffects.CircleTexture_v4 renamed to Ops.Gl.ImageCompose.CircleTexture_v4",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854967824
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
-    "id": "9738c421-1ee0-42bf-be0b-f4a481385fbf",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1646838589132,
-    "summary": "Draw 2d circle into texture",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "asslT6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "9738c421-1ee0-42bf-be0b-f4a481385fbf",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Inner",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Stretch X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Stretch Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Style",
+                "name": "fallOff index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Style",
+                "name": "fade Out",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Style",
+                "name": "warn overflow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws a circle into a texture.",
+    "tags": [
+        "disc",
+        "disk",
+        "dot",
+        "round",
+        "ellipse",
+        "shape",
+        "2d"
+    ],
+    "youtubeids": []
 }

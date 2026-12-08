@@ -1,65 +1,73 @@
 {
-    "id": "28607c74-fa98-423e-a6b6-14305d159eac",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "new op",
             "author": "pandur",
             "date": 1712655589998,
+            "message": "new op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1712655589997,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HjHdQc",
+    "id": "28607c74-fa98-423e-a6b6-14305d159eac",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Num Quadruplets",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "W",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total Quadruplets",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Create an array of num quadruples set to default values xyz  ",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "HjHdQc",
-    "isReleased": true
+    "summary": "Create an array of num quadruples set to default values xyz  ",
+    "tags": [
+        "xyzw",
+        "rgba",
+        "vec4",
+        "quadruples",
+        "create",
+        "color"
+    ]
 }

@@ -1,83 +1,20 @@
 {
     "authorName": "pandur",
-    "id": "282203ae-8e8c-4ff7-a0a6-f0cb0ec1ca25",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1598544310528,
+            "message": "added max num of frames, if atlas has blank frames at the end",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1714470655184,
+            "message": "Added parameter option to flip Y coordinate",
+            "type": "improvement"
+        }
+    ],
     "created": 1516721369528,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Unit index",
-                "values": [
-                    "Seconds",
-                    "Frames"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "FPS",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max Frames",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Repeat X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Repeat Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frame",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "play an image sprite animation",
     "docs": {
         "ports": [
             {
@@ -122,23 +59,95 @@
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
-    "changelog": [
-        {
-            "message": "added max num of frames, if atlas has blank frames at the end",
-            "author": "pandur",
-            "date": 1598544310528,
-            "type": "improvement"
-        },
-        {
-            "message": "Added parameter option to flip Y coordinate",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1714470655184
-        }
-    ],
     "exampleProjectId": "n0iMSq",
+    "id": "282203ae-8e8c-4ff7-a0a6-f0cb0ec1ca25",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Unit index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Seconds",
+                    "Frames"
+                ]
+            },
+            {
+                "name": "FPS",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max Frames",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Repeat X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Repeat Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frame",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "play an image sprite animation",
+    "tags": [
+        "sprite sheet",
+        "flipbook",
+        "frames",
+        "atlas",
+        "animation",
+        "spritesheet",
+        "tile animation"
+    ],
+    "youtubeid": ""
 }

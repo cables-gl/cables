@@ -1,61 +1,71 @@
 {
     "authorName": "pandur",
-    "id": "334bcf18-e2d0-46ad-bf7a-0d36c3d29af9",
     "created": 1518203702644,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "link"
-            },
-            {
-                "type": "0",
-                "name": "Text",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Input",
-                "subType": "boolean"
-            },
-            {
-                "type": "1",
-                "name": "Set Default"
-            },
-            {
-                "type": "0",
-                "name": "Default",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Grey Out",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Visible",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "childs"
-            },
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "sidebar boolean toggle/switch element",
-    "youtubeid": "cpRVswVdvI0",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "aDgYX5",
+    "id": "334bcf18-e2d0-46ad-bf7a-0d36c3d29af9",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "link",
+                "type": "2"
+            },
+            {
+                "name": "Text",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Input",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Set Default",
+                "type": "1"
+            },
+            {
+                "name": "Default",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Grey Out",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "childs",
+                "type": "2"
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "sidebar boolean toggle/switch element",
+    "tags": [
+        "checkbox",
+        "switch",
+        "boolean",
+        "on off",
+        "ui",
+        "gui",
+        "control",
+        "interface"
+    ],
+    "youtubeid": "cpRVswVdvI0"
 }

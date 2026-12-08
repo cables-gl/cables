@@ -1,68 +1,77 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "eae9a731-3712-4891-9c22-dc7f4d80ce66",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1548264683950,
+            "message": "fixed: now works on ios again"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1504901445752,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PAvm26",
+    "id": "eae9a731-3712-4891-9c22-dc7f4d80ce66",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "execute"
+                "name": "execute",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "diffuse r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "diffuse a",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Double Sided",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "next"
+                "name": "next",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "Shader"
+                "name": "Shader",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "simple shaded material",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "fixed: now works on ios again",
-            "author": "pandur",
-            "date": 1548264683950
-        }
+    "tags": [
+        "diffuse",
+        "matte",
+        "shaded",
+        "lighting",
+        "lit",
+        "simple lighting",
+        "flat shading"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "PAvm26",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

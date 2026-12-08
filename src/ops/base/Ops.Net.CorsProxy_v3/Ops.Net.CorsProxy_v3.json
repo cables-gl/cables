@@ -1,50 +1,60 @@
 {
     "authorName": "stephan",
-    "id": "160dd983-e533-4b34-bc55-72abd73e9713",
-    "created": 1747755462207,
     "changelog": [
         {
-            "message": "add active/inactive toggle, restrict usage to cables editor/patchpage",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1747755601416
+            "date": 1747755601416,
+            "message": "add active/inactive toggle, restrict usage to cables editor/patchpage",
+            "type": "improvement"
         },
         {
-            "message": "check for valid url, output empty string if invalid, show error",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1750765253431
+            "date": 1750765253431,
+            "message": "check for valid url, output empty string if invalid, show error",
+            "type": "improvement"
         }
     ],
+    "created": 1747755462207,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PAedBi",
+    "id": "160dd983-e533-4b34-bc55-72abd73e9713",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Use in export",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "CORS URL"
+                "name": "CORS URL",
+                "type": 5
             }
         ]
     },
-    "summary": "create a cables.gl CORS proxy URL",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "PAedBi",
-    "isReleased": true
+    "summary": "Creates a CORS proxy URL to load content from another site.",
+    "tags": [
+        "cross origin",
+        "cors",
+        "proxy",
+        "fetch",
+        "load external",
+        "api",
+        "workaround",
+        "remote content"
+    ]
 }

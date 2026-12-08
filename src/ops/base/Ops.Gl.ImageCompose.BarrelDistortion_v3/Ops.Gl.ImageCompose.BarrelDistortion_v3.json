@@ -1,76 +1,83 @@
 {
-    "id": "d5efa9e4-d552-42f8-a345-d49e5e861602",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579615567550
+            "date": 1579615567550,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.BarrelDistortion_v2",
             "author": "pandur",
-            "date": 1650964935238
+            "date": 1650964935238,
+            "message": "cloned op from Ops.Gl.TextureEffects.BarrelDistortion_v2"
         },
         {
-            "message": "Ops.User.pandur.BarrelDistortion renamed to Ops.Dev.BarrelDistortionV3",
             "author": "pandur",
-            "date": 1650964956987
+            "date": 1650964956987,
+            "message": "Ops.User.pandur.BarrelDistortion renamed to Ops.Dev.BarrelDistortionV3"
         },
         {
-            "message": "Ops.Dev.BarrelDistortionV3 renamed to Ops.Gl.TextureEffects.BarrelDistortion_v3",
             "author": "pandur",
-            "date": 1653286575892
+            "date": 1653286575892,
+            "message": "Ops.Dev.BarrelDistortionV3 renamed to Ops.Gl.TextureEffects.BarrelDistortion_v3"
         },
         {
+            "author": "pandur",
+            "date": 1701855467994,
             "message": "Ops.Gl.TextureEffects.BarrelDistortion_v3 renamed to Ops.Gl.ImageCompose.BarrelDistortion_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855467994
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Intensity",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650964935237,
-    "summary": "Simulate fisheye effect",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "qIOrS-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "d5efa9e4-d552-42f8-a345-d49e5e861602",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Intensity",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Applies a fisheye distortion to an image.",
+    "tags": [
+        "fisheye",
+        "lens distortion",
+        "wide angle",
+        "warp",
+        "pincushion"
+    ],
+    "youtubeids": []
 }

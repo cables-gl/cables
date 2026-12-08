@@ -1,57 +1,36 @@
 {
-    "id": "77f63f34-258b-4140-b4ce-c9ffa87db127",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
-            "date": 1611826715780
+            "date": 1611826715780,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.stephan.CustomOp renamed to Ops.Cables.CustomOp",
             "author": "stephan",
-            "date": 1611840239729
+            "date": 1611840239729,
+            "message": "Ops.User.stephan.CustomOp renamed to Ops.Cables.CustomOp"
         },
         {
-            "message": "Ops.Cables.CustomOp renamed to Ops.Deprecated.Cables.CustomOp",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694676419838
+            "date": 1694676419838,
+            "message": "Ops.Cables.CustomOp renamed to Ops.Deprecated.Cables.CustomOp",
+            "type": "rename"
         },
         {
+            "author": "stephan",
+            "date": 1719915871534,
             "message": "op was deprecated",
-            "type": "deprecation",
-            "author": "stephan",
-            "date": 1719915871534
+            "type": "deprecation"
         },
         {
-            "message": "refactor to use new op class",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1737112559414
+            "date": 1737112559414,
+            "message": "refactor to use new op class",
+            "type": "improvement"
         }
     ],
-    "authorName": "stephan",
     "created": 1611826749281,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "JavaScript"
-            },
-            {
-                "type": 5,
-                "name": "Library"
-            },
-            {
-                "type": 1,
-                "name": "name"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "code a custom op that will only be available in the current patch",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -65,6 +44,27 @@
         ]
     },
     "exampleProjectId": "5Joi9t",
+    "id": "77f63f34-258b-4140-b4ce-c9ffa87db127",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "JavaScript",
+                "type": 5
+            },
+            {
+                "name": "Library",
+                "type": 5
+            },
+            {
+                "name": "name",
+                "type": 1
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "code a custom op that will only be available in the current patch",
+    "youtubeids": []
 }

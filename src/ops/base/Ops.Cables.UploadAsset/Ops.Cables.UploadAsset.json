@@ -1,64 +1,26 @@
 {
-    "id": "97d1b76e-6fbd-44c6-a1bb-e88e823c7916",
-    "created": 1711106597194,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1711106597196,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1711106597196
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1715960888304,
             "message": "Fix problems with data urls",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715960888304
+            "type": "improvement"
         },
         {
-            "message": "Added option to upload assets to other patches",
-            "type": "feature",
             "author": "stephan",
-            "date": 1789051397917
+            "date": 1789051397917,
+            "message": "Added option to upload assets to other patches",
+            "type": "feature"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Filename"
-            },
-            {
-                "type": 5,
-                "name": "Base64 String"
-            },
-            {
-                "type": 5,
-                "name": "Patch ID"
-            },
-            {
-                "type": 1,
-                "name": "Upload"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Error",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "Upload a file into the cables patch assets using a base64 string",
-    "license": "MIT",
+    "created": 1711106597194,
     "docs": {
         "ports": [
             {
@@ -76,5 +38,53 @@
         ]
     },
     "exampleProjectId": "6vDCsh",
-    "isReleased": true
+    "id": "97d1b76e-6fbd-44c6-a1bb-e88e823c7916",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "Base64 String",
+                "type": 5
+            },
+            {
+                "name": "Patch ID",
+                "type": 5
+            },
+            {
+                "name": "Upload",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            },
+            {
+                "name": "Error",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Upload a file into the cables patch assets using a base64 string",
+    "tags": [
+        "upload",
+        "file",
+        "save",
+        "store",
+        "asset",
+        "server",
+        "user upload",
+        "cloud"
+    ]
 }

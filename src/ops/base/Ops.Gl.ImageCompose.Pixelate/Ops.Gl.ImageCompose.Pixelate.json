@@ -1,70 +1,79 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "Multiplier",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "59d794f763898eb73bd67a7e",
     "authorName": "pandur",
-    "id": "c76d3d21-e6d8-4b6c-af3d-0f0a5ecbdaa8",
-    "created": 1510252784235,
-    "summary": "Pixelate an image",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "1w_9W6",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.Pixelate renamed to Ops.Gl.ImageCompose.Pixelate",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701856304286
+            "date": 1701856304286,
+            "message": "Ops.Gl.TextureEffects.Pixelate renamed to Ops.Gl.ImageCompose.Pixelate",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1510252784235,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1w_9W6",
+    "id": "c76d3d21-e6d8-4b6c-af3d-0f0a5ecbdaa8",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Multiplier",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Pixelate an image",
+    "tags": [
+        "mosaic",
+        "8bit",
+        "retro",
+        "lowres",
+        "low resolution",
+        "blocks",
+        "pixel art"
+    ]
 }

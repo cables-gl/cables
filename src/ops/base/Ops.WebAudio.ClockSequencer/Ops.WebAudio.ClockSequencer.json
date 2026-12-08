@@ -1,151 +1,21 @@
 {
-    "id": "7994c33f-d4ca-455b-af72-83dcbf5ae83f",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1612888621204
+            "date": 1612888621204,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.ClockSequencer renamed to Ops.WebAudio.ClockSequencer",
             "author": "simod",
-            "date": 1612889212600
+            "date": 1612889212600,
+            "message": "Ops.User.simod.ClockSequencer renamed to Ops.WebAudio.ClockSequencer"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "BPM",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Start"
-            },
-            {
-                "type": 1,
-                "name": "Stop"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "1/1 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/2 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/4 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/8 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/16 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/32 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/64 Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/1 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/2 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/4 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/8 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/16 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/32 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/64 Triplet Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/1 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/2 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/4 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/8 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/16 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/32 Dotted Note Trigger"
-            },
-            {
-                "type": 1,
-                "name": "1/64 Dotted Note Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Sequencer Running",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "BPM Out",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Start Out"
-            },
-            {
-                "type": 1,
-                "name": "Stop Out"
-            },
-            {
-                "type": 1,
-                "name": "Reset Out"
-            }
-        ]
-    },
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1612888673498,
-    "summary": "send bpm based triggers like a clocked trigger sequencer / clock divider",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -271,9 +141,150 @@
         ]
     },
     "exampleProjectId": "J8Uccu",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "7994c33f-d4ca-455b-af72-83dcbf5ae83f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "BPM",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Start",
+                "type": 1
+            },
+            {
+                "name": "Stop",
+                "type": 1
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "1/1 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/2 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/4 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/8 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/16 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/32 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/64 Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/1 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/2 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/4 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/8 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/16 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/32 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/64 Triplet Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/1 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/2 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/4 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/8 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/16 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/32 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "1/64 Dotted Note Trigger",
+                "type": 1
+            },
+            {
+                "name": "Sequencer Running",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "BPM Out",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Start Out",
+                "type": 1
+            },
+            {
+                "name": "Stop Out",
+                "type": 1
+            },
+            {
+                "name": "Reset Out",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "send bpm based triggers like a clocked trigger sequencer / clock divider",
+    "tags": [
+        "bpm",
+        "tempo",
+        "metronome",
+        "beat",
+        "step sequencer",
+        "rhythm",
+        "clock",
+        "timing",
+        "drum machine"
+    ],
+    "youtubeids": []
 }

@@ -1,28 +1,36 @@
 {
-    "id": "caef039b-295d-476e-9617-46eb5b091975",
-    "created": 1787209341172,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787209341184
+            "date": 1787209341184,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1787209341172,
+    "docs": {
+        "ports": []
+    },
+    "id": "caef039b-295d-476e-9617-46eb5b091975",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Minimize patch json",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "isReleased": false,
+    "license": "MIT",
     "summary": "sending reduuced patch data to the server by ignoring default values that are unchanged",
-    "docs": {
-        "ports": []
-    }
+    "tags": [
+        "patch size",
+        "optimize",
+        "server",
+        "sync",
+        "defaults",
+        "reduce data"
+    ]
 }

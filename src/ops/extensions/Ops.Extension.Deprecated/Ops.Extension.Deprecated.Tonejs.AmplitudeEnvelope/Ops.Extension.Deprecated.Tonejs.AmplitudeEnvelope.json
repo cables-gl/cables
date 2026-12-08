@@ -1,46 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Like an Envelope with an Audio Input",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "0",
-                "name": "Attack"
-            },
-            {
-                "type": "0",
-                "name": "Decay"
-            },
-            {
-                "type": "0",
-                "name": "Sustain"
-            },
-            {
-                "type": "0",
-                "name": "Release"
-            },
-            {
-                "type": "0",
-                "name": "Attack Curve"
-            },
-            {
-                "type": "0",
-                "name": "Release Curve"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -74,11 +37,48 @@
         ]
     },
     "id": "47096504-66d2-4e26-b9a3-a2eb89f7de37",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Attack",
+                "type": "0"
+            },
+            {
+                "name": "Decay",
+                "type": "0"
+            },
+            {
+                "name": "Sustain",
+                "type": "0"
+            },
+            {
+                "name": "Release",
+                "type": "0"
+            },
+            {
+                "name": "Attack Curve",
+                "type": "0"
+            },
+            {
+                "name": "Release Curve",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Like an Envelope with an Audio Input"
 }

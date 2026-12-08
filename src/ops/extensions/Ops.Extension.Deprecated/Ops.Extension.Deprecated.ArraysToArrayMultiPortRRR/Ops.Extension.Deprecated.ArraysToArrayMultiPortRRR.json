@@ -1,63 +1,63 @@
 {
-    "id": "f7b4fe33-9b5a-4a7d-8ecb-e38a7f395b3f",
-    "created": 1751441970041,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1751441495159
+            "date": 1751441495159,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1751441970041
+            "date": 1751441970041,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1751442054266,
             "message": "op Array.ArraysToArrayMultiPortRRR was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1751442054266
+            "type": "deprecation"
         }
     ],
+    "created": 1751441970041,
+    "docs": {
+        "ports": []
+    },
+    "id": "f7b4fe33-9b5a-4a7d-8ecb-e38a7f395b3f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Arrays_0",
+                "group": "Arrays",
                 "longPort": 3,
-                "group": "Arrays"
+                "name": "Arrays_0",
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_1",
-                "group": "Arrays"
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_2",
-                "uititle": "add port",
-                "group": "Arrays"
+                "type": 3,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "create an array from multiple string input ports",
     "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "summary": "create an array from multiple string input ports"
 }

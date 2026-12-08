@@ -1,45 +1,53 @@
 {
     "authorName": "_LJ_",
-    "id": "9b39dd02-9558-4297-ba8a-8f21f690d128",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1539269021984,
+    "docs": {
+        "ports": []
+    },
+    "id": "9b39dd02-9558-4297-ba8a-8f21f690d128",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Normal X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normal Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normal Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "recalculate"
+                "name": "recalculate",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "RotationMatrix"
+                "name": "RotationMatrix",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Create rotation matrix from normal",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "orientation",
+        "normal",
+        "lookat",
+        "matrix",
+        "direction",
+        "align"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

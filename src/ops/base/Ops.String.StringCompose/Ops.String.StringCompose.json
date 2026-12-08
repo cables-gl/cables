@@ -1,57 +1,68 @@
 {
-    "summary": "Combine multiple Values to a new String",
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "created": 1504873220576,
+    "exampleProjectId": "U4M4J5",
+    "id": "046f9917-939c-4007-8116-6ab1a1f1d9d0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Format",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String A",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String B",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String C",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String D",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String E",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "String F",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "updated": 1541806985445,
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "046f9917-939c-4007-8116-6ab1a1f1d9d0",
-    "created": 1504873220576,
-    "exampleProjectId": "U4M4J5",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Combine multiple Values to a new String",
+    "tags": [
+        "format",
+        "template",
+        "combine",
+        "build",
+        "join",
+        "placeholders",
+        "sprintf",
+        "printf",
+        "interpolate"
+    ],
+    "updated": 1541806985445
 }

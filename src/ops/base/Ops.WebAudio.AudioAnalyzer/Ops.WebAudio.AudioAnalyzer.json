@@ -1,58 +1,70 @@
 {
     "authorName": "pandur",
-    "id": "22523fae-a623-401d-b952-a57c26de4b4e",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1540296698793,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "22523fae-a623-401d-b952-a57c26de4b4e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "refresh"
+                "name": "refresh",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "FFT size index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Audio In"
+                "name": "Audio In",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Data index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Next"
+                "name": "Next",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "Audio Out"
+                "name": "Audio Out",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "average volume",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "3",
-                "name": "fft"
+                "name": "fft",
+                "type": "3"
             }
         ]
     },
-    "summary": "Extracts FFT or Waveform data from the incoming audio signal",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
     "license": "MIT",
-    "coreLibs": [
-        "webaudio"
+    "summary": "Extracts FFT or Waveform data from the incoming audio signal",
+    "tags": [
+        "fft",
+        "rms",
+        "level",
+        "volume",
+        "spectrum",
+        "waveform",
+        "beat",
+        "frequency",
+        "meter",
+        "visualizer"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

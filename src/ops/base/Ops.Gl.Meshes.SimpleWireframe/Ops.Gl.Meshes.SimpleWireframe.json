@@ -1,71 +1,79 @@
 {
-    "id": "89264e0a-512f-48a4-a7bb-ec8f12aa19c1",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1558096764115,
+            "message": "addded: now also contains normals and texture coordinates",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1560512021060,
+            "message": "now works also with not-indexed geometries",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1567174544877,
+            "message": "fixed bug with non indexed meshes",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1769008877088,
+            "message": "added output of the resulting line geometry",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1547245681217,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gt0cay",
+    "id": "89264e0a-512f-48a4-a7bb-ec8f12aa19c1",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Wire Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "summary": "Simple Wireframe Line Renderer",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "addded: now also contains normals and texture coordinates",
-            "author": "pandur",
-            "date": 1558096764115,
-            "type": "improvement"
-        },
-        {
-            "message": "now works also with not-indexed geometries",
-            "author": "pandur",
-            "date": 1560512021060,
-            "type": "bugfix"
-        },
-        {
-            "message": "fixed bug with non indexed meshes",
-            "author": "pandur",
-            "date": 1567174544877,
-            "type": "bugfix"
-        },
-        {
-            "message": "added output of the resulting line geometry",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1769008877088
-        }
-    ],
-    "exampleProjectId": "gt0cay",
-    "coreLibs": [
-        "cgl"
-    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Simple Wireframe Line Renderer",
+    "tags": [
+        "wireframe",
+        "lines",
+        "edges",
+        "outline",
+        "mesh",
+        "debug"
+    ]
 }

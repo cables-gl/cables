@@ -1,58 +1,58 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "277123eb-f75b-4f51-984e-49d7d7031081",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572947984690,
+            "message": "Ops.Devices.Midi.MidiSend renamed to Ops.Deprecated.Devices.Midi.MidiSend"
+        }
+    ],
     "created": 1515015834447,
+    "docs": {
+        "ports": []
+    },
+    "id": "277123eb-f75b-4f51-984e-49d7d7031081",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Event Input"
+                "name": "Event Input",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "note",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "learn"
+                "name": "learn",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Controll Value",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Event Output"
+                "name": "Event Output",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Send a midi event to another device",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.MidiSend renamed to Ops.Deprecated.Devices.Midi.MidiSend",
-            "author": "pandur",
-            "date": 1572947984690
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

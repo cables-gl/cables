@@ -1,73 +1,82 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "sharp",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Aspect",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "358e95af-bab4-4ef2-8b47-bb482577ca9b",
-    "created": 1508866208695,
-    "summary": "simulating an old camera effect of fading away the edges of the image",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "WDPlT6",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.Vignette renamed to Ops.Gl.ImageCompose.Vignette",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855879865
+            "date": 1701855879865,
+            "message": "Ops.Gl.TextureEffects.Vignette renamed to Ops.Gl.ImageCompose.Vignette",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1508866208695,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WDPlT6",
+    "id": "358e95af-bab4-4ef2-8b47-bb482577ca9b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "sharp",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simulating an old camera effect of fading away the edges of the image",
+    "tags": [
+        "dark corners",
+        "edges",
+        "fade",
+        "camera",
+        "lens",
+        "spotlight",
+        "frame"
+    ]
 }

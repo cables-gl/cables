@@ -1,20 +1,28 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            }
-        ]
-    },
-    "summary": "reload the website",
     "authorName": "pandur",
-    "id": "d0060a4e-ffed-4a8d-8f6d-bfd9a23319de",
     "created": 1558014677907,
-    "license": "MIT",
-    "exampleProjectId": "BPeCci",
     "docs": {
         "ports": []
     },
-    "isReleased": true
+    "exampleProjectId": "BPeCci",
+    "id": "d0060a4e-ffed-4a8d-8f6d-bfd9a23319de",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Reload the current web page",
+    "tags": [
+        "refresh",
+        "restart",
+        "reset",
+        "reload",
+        "location.reload",
+        "f5"
+    ]
 }

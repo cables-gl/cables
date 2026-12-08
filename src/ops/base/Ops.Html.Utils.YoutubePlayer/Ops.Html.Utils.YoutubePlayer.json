@@ -1,97 +1,106 @@
 {
-    "id": "b60ad395-d6ad-4309-86c5-c6bbffaf176c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1583493046745
+            "date": 1583493046745,
+            "message": "created op"
         },
         {
-            "message": "Html.YoutubePlayer renamed to Ops.Html.Utils.YoutubePlayer",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734353051997
+            "date": 1734353051997,
+            "message": "Html.YoutubePlayer renamed to Ops.Html.Utils.YoutubePlayer",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1583493050766,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Video Id"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Style"
-            },
-            {
-                "type": 5,
-                "name": "ElementID"
-            },
-            {
-                "type": 0,
-                "name": "Autoplay",
-                "group": "Youtube Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Display Captions",
-                "group": "Youtube Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Loop",
-                "group": "Youtube Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Allow Fullscreen",
-                "group": "Youtube Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Hide Controls",
-                "group": "Youtube Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Start at Second",
-                "group": "Youtube Options",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 5,
-                "name": "Direct Link"
-            }
-        ]
-    },
-    "summary": "play a youtube video in a HTML element",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "aMkD16",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "b60ad395-d6ad-4309-86c5-c6bbffaf176c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Video Id",
+                "type": 5
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Style",
+                "type": 5
+            },
+            {
+                "name": "ElementID",
+                "type": 5
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Autoplay",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Display Captions",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Loop",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Allow Fullscreen",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Hide Controls",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Youtube Options",
+                "name": "Start at Second",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Direct Link",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "play a youtube video in a HTML element",
+    "tags": [
+        "video",
+        "embed",
+        "youtube",
+        "player",
+        "stream",
+        "iframe",
+        "movie"
+    ],
+    "youtubeids": []
 }

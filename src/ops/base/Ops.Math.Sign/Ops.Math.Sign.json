@@ -1,34 +1,41 @@
 {
-    "id": "a0d6ed0e-9b6b-4d84-a599-882feeadd769",
     "authorName": "action",
     "created": 1543617110426,
-    "summary": "get sign of value",
-    "youtubeid": "",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "pixllg",
+    "id": "a0d6ed0e-9b6b-4d84-a599-882feeadd769",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Remove zero",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "pixllg",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "get sign of value",
+    "tags": [
+        "positive",
+        "negative",
+        "-1",
+        "1",
+        "signum"
+    ],
+    "youtubeid": ""
 }

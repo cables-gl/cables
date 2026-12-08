@@ -1,0 +1,51 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792757546412,
+            "message": "new version v2: fixed formula and other problems/renamed influence to smooth",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1792757537112,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ZEGfSy",
+    "id": "33c9fe75-5527-41ef-8aa6-6ac238170724",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Smooths a changing number: blends each new value into the previous result",
+    "tags": [
+        "smooth",
+        "lowpass",
+        "ease",
+        "damping",
+        "inertia",
+        "lag",
+        "filter",
+        "mean"
+    ]
+}

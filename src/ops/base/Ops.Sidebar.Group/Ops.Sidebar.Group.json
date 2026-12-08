@@ -1,57 +1,66 @@
 {
     "authorName": "pandur",
-    "id": "86ea2333-b51c-48ed-94c2-8b7b6e9ff34c",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643888105549,
+            "message": "react properly to disconnecting parent"
+        }
+    ],
     "created": 1518205018582,
+    "docs": {
+        "ports": []
+    },
+    "id": "86ea2333-b51c-48ed-94c2-8b7b6e9ff34c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Show Title",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Default Minimized",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "next"
+                "name": "next",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "organize sidebar elements into groups",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888105549
-        }
+    "tags": [
+        "folder",
+        "section",
+        "collapse",
+        "organize",
+        "panel",
+        "container",
+        "gui"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

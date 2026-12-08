@@ -1,80 +1,89 @@
 {
-    "id": "24019675-1b22-451f-bb23-ddf552620b34",
-    "created": 1720431466542,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1730379840346
+            "date": 1730379840346,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Dev.Sidebar.SidebarDateTime renamed to Ops.Sidebar.SidebarDateTime",
-            "type": "rename",
             "author": "pandur",
-            "date": 1730379848367
+            "date": 1730379848367,
+            "message": "Ops.Dev.Sidebar.SidebarDateTime renamed to Ops.Sidebar.SidebarDateTime",
+            "type": "rename"
         }
     ],
+    "created": 1720431466542,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Bkzmci",
+    "id": "24019675-1b22-451f-bb23-ddf552620b34",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Link"
+                "name": "Link",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Default"
+                "name": "Default",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Min"
+                "name": "Min",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Max"
+                "name": "Max",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Grey Out",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Children"
+                "name": "Children",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Focus",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "date or datetime picker in the sidebar",
-    "exampleProjectId": "Bkzmci",
-    "isReleased": true
+    "tags": [
+        "calendar",
+        "date picker",
+        "time picker",
+        "datetime",
+        "input",
+        "ui",
+        "gui"
+    ]
 }

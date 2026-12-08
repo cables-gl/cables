@@ -1,55 +1,21 @@
 {
-    "id": "ea58834d-55af-4afb-9629-d48d145d11cf",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1770111678838
+            "date": 1770111678838,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Cache elements of last query to not update on every change",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1785498249275
+            "date": 1785498249275,
+            "message": "Cache elements of last query to not update on every change",
+            "type": "improvement"
         }
     ],
-    "authorName": "stephan",
+    "cloneOf": "1a1d80e0-0de8-4c4d-8eaa-e2a0eac6239a",
     "created": 1768910001433,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Parent Element",
-                "objType": "element"
-            },
-            {
-                "type": 5,
-                "name": "Query"
-            },
-            {
-                "type": 1,
-                "name": "Force Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "First element",
-                "objType": "element"
-            },
-            {
-                "type": 3,
-                "name": "Elements"
-            },
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Find all matching elements by query in the DOM",
     "docs": {
         "ports": [
             {
@@ -66,8 +32,51 @@
             }
         ]
     },
-    "license": "MIT",
-    "cloneOf": "1a1d80e0-0de8-4c4d-8eaa-e2a0eac6239a",
     "exampleProjectId": "OFEKW8",
-    "isReleased": true
+    "id": "ea58834d-55af-4afb-9629-d48d145d11cf",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Parent Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Query",
+                "type": 5
+            },
+            {
+                "name": "Force Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "First element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Elements",
+                "type": 3
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Find all matching elements by query in the DOM",
+    "tags": [
+        "queryselector",
+        "find",
+        "select",
+        "dom",
+        "get elements",
+        "css selector",
+        "lookup"
+    ]
 }

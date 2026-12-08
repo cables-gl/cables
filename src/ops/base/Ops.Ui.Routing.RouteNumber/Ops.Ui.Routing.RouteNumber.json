@@ -1,20 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1719846544682,
+            "message": "",
+            "type": "new"
+        }
+    ],
+    "created": 1717614747783,
     "docs": {
         "ports": [
             {
@@ -27,19 +21,35 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "CLMeDg",
     "id": "afff634a-b581-4449-b6f7-9ec7863c5d4d",
-    "created": 1717614747783,
-    "changelog": [
-        {
-            "message": "",
-            "type": "new",
-            "author": "pandur",
-            "date": 1719846544682
-        }
-    ],
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
     "summary": "Patchfield cable routing helper for number cables",
-    "exampleProjectId": "CLMeDg",
-    "isReleased": true
+    "tags": [
+        "cable",
+        "reroute",
+        "knot",
+        "tidy",
+        "organize",
+        "patch layout",
+        "waypoint",
+        "helper"
+    ]
 }

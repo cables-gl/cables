@@ -1,104 +1,31 @@
 {
-    "id": "de1f1d82-49b3-47e3-840e-2ab75ffc0045",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1606833397274
+            "date": 1606833397274,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.EqualizerNew renamed to Ops.WebAudio.ThreeBandEqualizer",
             "author": "cables",
-            "date": 1606835908399
+            "date": 1606835908399,
+            "message": "Ops.User.cables.EqualizerNew renamed to Ops.WebAudio.ThreeBandEqualizer"
         },
         {
-            "message": "cloned op from Ops.WebAudio.ThreeBandEqualizer",
             "author": "cables",
-            "date": 1606840411979
+            "date": 1606840411979,
+            "message": "cloned op from Ops.WebAudio.ThreeBandEqualizer"
         },
         {
-            "message": "Ops.User.cables.CutFilter renamed to Ops.WebAudio.CutFilter",
             "author": "cables",
-            "date": 1606843806038
+            "date": 1606843806038,
+            "message": "Ops.User.cables.CutFilter renamed to Ops.WebAudio.CutFilter"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1606840411979,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio In",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Highpass active ",
-                "group": "Highpass / Lowcut",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Highpass Slope (in dB) index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Highpass Slope (in dB)",
-                "group": "Highpass / Lowcut"
-            },
-            {
-                "type": 0,
-                "name": "Low Frequency",
-                "group": "Highpass / Lowcut",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Low Q",
-                "group": "Highpass / Lowcut",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Lowpass active ",
-                "group": "Lowpass / Highcut",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Lowpass Slope (in dB) index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Lowpass Slope (in dB)",
-                "group": "Lowpass / Highcut"
-            },
-            {
-                "type": 0,
-                "name": "High Frequency",
-                "group": "Lowpass / Highcut",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "High Q",
-                "group": "Lowpass / Highcut",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Audio Out",
-                "objType": "audioNode"
-            }
-        ]
-    },
-    "summary": "dj style filter (lowpass and highpass)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -144,9 +71,91 @@
         ]
     },
     "exampleProjectId": "6SsZxp",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "de1f1d82-49b3-47e3-840e-2ab75ffc0045",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Highpass / Lowcut",
+                "name": "Highpass active ",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Highpass Slope (in dB) index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Highpass / Lowcut",
+                "name": "Highpass Slope (in dB)",
+                "type": 5
+            },
+            {
+                "group": "Highpass / Lowcut",
+                "name": "Low Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Highpass / Lowcut",
+                "name": "Low Q",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Lowpass / Highcut",
+                "name": "Lowpass active ",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Lowpass Slope (in dB) index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Lowpass / Highcut",
+                "name": "Lowpass Slope (in dB)",
+                "type": 5
+            },
+            {
+                "group": "Lowpass / Highcut",
+                "name": "High Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Lowpass / Highcut",
+                "name": "High Q",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "dj style filter (lowpass and highpass)",
+    "tags": [
+        "dj filter",
+        "lowpass",
+        "highpass",
+        "sweep",
+        "cutoff",
+        "eq",
+        "kill"
+    ],
+    "youtubeids": []
 }

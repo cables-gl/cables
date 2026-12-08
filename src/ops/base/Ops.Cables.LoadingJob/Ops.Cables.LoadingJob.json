@@ -1,29 +1,39 @@
 {
-    "id": "12d74371-c63d-4044-a4ff-3a4481c6e1e5",
-    "created": 1762202585509,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1762202585535
+            "date": 1762202585535,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Loading Active",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Create a loading job while input is true",
+    "created": 1762202585509,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "bzn9z1",
-    "isReleased": true
+    "id": "12d74371-c63d-4044-a4ff-3a4481c6e1e5",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Loading Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a loading job while input is true",
+    "tags": [
+        "loading",
+        "preloader",
+        "wait",
+        "progress",
+        "asset loading",
+        "job",
+        "async",
+        "loading screen"
+    ]
 }

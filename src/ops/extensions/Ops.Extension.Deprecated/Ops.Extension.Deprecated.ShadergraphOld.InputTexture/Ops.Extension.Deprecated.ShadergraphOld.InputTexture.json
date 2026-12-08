@@ -1,63 +1,63 @@
 {
-    "id": "00f858e1-0c1a-47f2-897a-d75695213f30",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663593858618
+            "date": 1663593858618,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.SG_UniformTexture renamed to Ops.Gl.ShaderGraph.Texture",
             "author": "pandur",
-            "date": 1663763636855
+            "date": 1663763636855,
+            "message": "Ops.User.pandur.SG_UniformTexture renamed to Ops.Gl.ShaderGraph.Texture"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.Texture renamed to Ops.Gl.ShaderGraph.InputTexture",
             "author": "pandur",
-            "date": 1663763790899
+            "date": 1663763790899,
+            "message": "Ops.Gl.ShaderGraph.Texture renamed to Ops.Gl.ShaderGraph.InputTexture"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.InputTexture renamed to Ops.Dev.Gl.ShaderGraph.InputTexture",
             "author": "pandur",
-            "date": 1666621331689
+            "date": 1666621331689,
+            "message": "Ops.Gl.ShaderGraph.InputTexture renamed to Ops.Dev.Gl.ShaderGraph.InputTexture"
         },
         {
+            "author": "pandur",
+            "date": 1679585063706,
             "message": "Ops.Dev.Gl.ShaderGraph.InputTexture renamed to Ops.Team.ShaderGraph.InputTexture",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679585063706
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.InputTexture was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536505431
+            "date": 1786536505431,
+            "message": "op Team.ShaderGraph.InputTexture was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1663593893657,
+    "id": "00f858e1-0c1a-47f2-897a-d75695213f30",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "vec4",
-                "objType": "sg_sampler2D"
+                "objType": "sg_sampler2D",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
     "license": "MIT"
 }

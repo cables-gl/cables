@@ -1,45 +1,53 @@
 {
     "authorName": "pandur",
-    "id": "42401bdb-8646-46e0-8429-9533c229e3bc",
+    "changelog": [],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1770816426095,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "zCDlTi",
+    "id": "42401bdb-8646-46e0-8429-9533c229e3bc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Texture 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Threshold",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "summary": "render the difference of two textures",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [],
     "license": "MIT",
-    "exampleProjectId": "zCDlTi",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "render the difference of two textures",
+    "tags": [
+        "difference",
+        "subtract",
+        "compare",
+        "delta",
+        "diff",
+        "motion"
+    ]
 }

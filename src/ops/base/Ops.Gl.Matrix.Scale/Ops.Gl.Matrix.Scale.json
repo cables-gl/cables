@@ -1,45 +1,17 @@
 {
-    "summary": "Scale all child objects (scaleXYZ)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "group": "Axis",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "group": "Axis",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "group": "Axis",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "50e7f565-0cdb-47ca-912b-87c04e2f00e3",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1711468368093,
+            "message": "added non uniform axis scaling parameters for convinience",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1506603608787,
     "docs": {
         "ports": [
@@ -57,21 +29,59 @@
             }
         ]
     },
+    "exampleProjectId": "au9U7i",
+    "id": "50e7f565-0cdb-47ca-912b-87c04e2f00e3",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
+    "summary": "Scale all child objects (scaleXYZ)",
+    "tags": [
+        "size",
+        "resize",
+        "grow",
+        "shrink",
+        "zoom",
+        "scaling",
+        "enlarge",
+        "transform"
+    ],
     "youtubeids": [
         "5pucC-GuDcs"
-    ],
-    "changelog": [
-        {
-            "message": "added non uniform axis scaling parameters for convinience",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1711468368093
-        }
-    ],
-    "exampleProjectId": "au9U7i",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    ]
 }

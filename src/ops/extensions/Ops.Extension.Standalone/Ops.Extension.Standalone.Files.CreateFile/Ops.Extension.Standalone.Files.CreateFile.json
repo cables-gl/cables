@@ -1,45 +1,54 @@
 {
-    "id": "8606df01-51c5-47ca-8a52-cdee77cce043",
-    "created": 1725887828570,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1725887828571
+            "date": 1725887828571,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Default Path"
-            },
-            {
-                "type": 1,
-                "name": "Create File"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Path"
-            },
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "Create a new empty file on your local harddrive",
+    "created": 1725887828570,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "dhvNAs",
-    "isReleased": true
+    "id": "8606df01-51c5-47ca-8a52-cdee77cce043",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Default Path",
+                "type": 5
+            },
+            {
+                "name": "Create File",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Path",
+                "type": 5
+            },
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a new empty file on your local harddrive",
+    "tags": [
+        "new file",
+        "touch",
+        "write",
+        "empty file",
+        "disk",
+        "filesystem",
+        "save"
+    ]
 }

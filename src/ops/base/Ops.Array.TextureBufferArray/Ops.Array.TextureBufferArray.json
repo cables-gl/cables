@@ -1,42 +1,21 @@
 {
     "authorName": "pandur",
-    "id": "04dc13d2-e339-4e1d-82c5-9c9ff1b175b8",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1608539502722,
+            "message": "Ops.Array.RingBufferTextures renamed to Ops.Array.TextureBufferArray"
+        },
+        {
+            "author": "pandur",
+            "date": 1645516714215,
+            "message": "array seemed not being updated"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519509615864,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Write"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Order",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clear",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Store various textures in an array, starts at the beginning again when end reached",
     "docs": {
         "ports": [
             {
@@ -57,21 +36,52 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.RingBufferTextures renamed to Ops.Array.TextureBufferArray",
-            "author": "pandur",
-            "date": 1608539502722
-        },
-        {
-            "message": "array seemed not being updated",
-            "author": "pandur",
-            "date": 1645516714215
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "04dc13d2-e339-4e1d-82c5-9c9ff1b175b8",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Write",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Order",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Store various textures in an array, starts at the beginning again when end reached",
+    "tags": [
+        "collect",
+        "store",
+        "images",
+        "list",
+        "texture list",
+        "sequence",
+        "frames",
+        "history"
+    ]
 }

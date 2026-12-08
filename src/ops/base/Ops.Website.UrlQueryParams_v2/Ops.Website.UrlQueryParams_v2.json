@@ -1,33 +1,13 @@
 {
-    "id": "2e1b645c-c463-465d-abec-bf06ee4b970c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1559051871955
+            "date": 1559051871955,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1559051875098,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "parameter"
-            },
-            {
-                "type": 5,
-                "name": "Default"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "result"
-            }
-        ]
-    },
-    "summary": "Returns a URL query parameter",
     "docs": {
         "ports": [
             {
@@ -44,7 +24,36 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "2SE58i",
-    "isReleased": true
+    "id": "2e1b645c-c463-465d-abec-bf06ee4b970c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "parameter",
+                "type": 5
+            },
+            {
+                "name": "Default",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Returns a URL query parameter",
+    "tags": [
+        "url parameters",
+        "get parameter",
+        "query string",
+        "?param",
+        "read",
+        "arguments",
+        "deep link"
+    ]
 }

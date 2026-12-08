@@ -1,173 +1,182 @@
 {
     "authorName": "pandur",
-    "id": "83a4b2b8-23ff-4491-b538-e89ac7934d1a",
-    "created": 1647945952281,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Blend  index",
-                "group": "Color",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Change Size",
-                "group": "Scale",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size X",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size Y",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size Z",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "WorldSpace",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Priority",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1591626936196
+            "date": 1591626936196,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "Ops.User.pandur.ColorAreaAsShaderModule renamed to Ops.Gl.ShaderEffects.ColorArea_v3",
             "author": "pandur",
-            "date": 1591627475894
+            "date": 1591627475894,
+            "message": "Ops.User.pandur.ColorAreaAsShaderModule renamed to Ops.Gl.ShaderEffects.ColorArea_v3"
         },
         {
-            "message": " removed core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1637743799055
+            "date": 1637743799055,
+            "message": " removed core lib: cgl_shadermodifier"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1637743918180
+            "date": 1637743918180,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.ColorArea_v3",
             "author": "pandur",
-            "date": 1647945952282
+            "date": 1647945952282,
+            "message": "cloned op from Ops.Gl.ShaderEffects.ColorArea_v3"
         },
         {
-            "message": "Ops.User.pandur.ColorArea4 renamed to Ops.Gl.ShaderEffects.ColorArea_v4",
             "author": "pandur",
-            "date": 1647948028954
+            "date": 1647948028954,
+            "message": "Ops.User.pandur.ColorArea4 renamed to Ops.Gl.ShaderEffects.ColorArea_v4"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "Colorize all meshes around current position",
-    "issues": "",
-    "youtubeids": [
-        "cUU0fNw3rEg"
-    ],
+    "created": 1647945952281,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0Ti2gT",
-    "caniusequery": "",
+    "id": "83a4b2b8-23ff-4491-b538-e89ac7934d1a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "Blend  index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Change Size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Priority",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Colorize all meshes around current position",
+    "tags": [
+        "tint",
+        "paint",
+        "colorize",
+        "spotlight",
+        "volume",
+        "highlight",
+        "influence"
+    ],
+    "youtubeids": [
+        "cUU0fNw3rEg"
+    ]
 }

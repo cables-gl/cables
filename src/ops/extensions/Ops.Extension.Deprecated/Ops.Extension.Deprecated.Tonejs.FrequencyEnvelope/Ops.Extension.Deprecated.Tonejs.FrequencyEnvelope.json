@@ -1,54 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Like a ScaledEnvelope with frequency",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Base Frequency"
-            },
-            {
-                "type": "0",
-                "name": "Octaves"
-            },
-            {
-                "type": "0",
-                "name": "Attack"
-            },
-            {
-                "type": "0",
-                "name": "Decay"
-            },
-            {
-                "type": "0",
-                "name": "Sustain"
-            },
-            {
-                "type": "0",
-                "name": "Release"
-            },
-            {
-                "type": "0",
-                "name": "Attack Curve"
-            },
-            {
-                "type": "0",
-                "name": "Release Curve"
-            },
-            {
-                "type": "0",
-                "name": "Exponent"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -94,11 +49,56 @@
         ]
     },
     "id": "7349aeaa-c73d-4762-affb-d7e163a4e724",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Base Frequency",
+                "type": "0"
+            },
+            {
+                "name": "Octaves",
+                "type": "0"
+            },
+            {
+                "name": "Attack",
+                "type": "0"
+            },
+            {
+                "name": "Decay",
+                "type": "0"
+            },
+            {
+                "name": "Sustain",
+                "type": "0"
+            },
+            {
+                "name": "Release",
+                "type": "0"
+            },
+            {
+                "name": "Attack Curve",
+                "type": "0"
+            },
+            {
+                "name": "Release Curve",
+                "type": "0"
+            },
+            {
+                "name": "Exponent",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Like a ScaledEnvelope with frequency"
 }

@@ -1,37 +1,45 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "e8a27786-bd11-4818-88a6-74eeb52018bd",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685951287726,
+            "message": "Ops.Gl.RandomizeTriangles renamed to Ops.Graphics.Geometry.RandomizeTriangles",
+            "type": "rename"
+        }
+    ],
     "created": 1505074673882,
+    "exampleProjectId": "gLrrJV",
+    "id": "e8a27786-bd11-4818-88a6-74eeb52018bd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "randomize order of triangles in a geometry",
-    "exampleProjectId": "gLrrJV",
-    "changelog": [
-        {
-            "message": "Ops.Gl.RandomizeTriangles renamed to Ops.Graphics.Geometry.RandomizeTriangles",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951287726
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "shuffle",
+        "random order",
+        "scramble",
+        "triangle order",
+        "glitch",
+        "sort"
+    ]
 }

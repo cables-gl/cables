@@ -1,31 +1,6 @@
 {
-    "summary": "Position in audio timeline, connect this to the Position-port of a Transport-op",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Bars:Beats:Sixteenth"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Bars"
-            },
-            {
-                "type": "0",
-                "name": "Beats"
-            },
-            {
-                "type": "0",
-                "name": "Sixteenth"
-            },
-            {
-                "type": "0",
-                "name": "Sixteenth (Precise)"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [],
     "docs": {
         "ports": [
             {
@@ -51,8 +26,33 @@
         ]
     },
     "id": "bb07a2b8-33cf-41a0-8e26-eea1579deabc",
-    "authorName": "pandur",
-    "changelog": [],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Bars:Beats:Sixteenth",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Bars",
+                "type": "0"
+            },
+            {
+                "name": "Beats",
+                "type": "0"
+            },
+            {
+                "name": "Sixteenth",
+                "type": "0"
+            },
+            {
+                "name": "Sixteenth (Precise)",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Position in audio timeline, connect this to the Position-port of a Transport-op"
 }

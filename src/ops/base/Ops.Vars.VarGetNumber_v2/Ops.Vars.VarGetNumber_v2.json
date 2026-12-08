@@ -1,37 +1,46 @@
 {
     "authorName": "pandur",
-    "id": "421f5b52-c0fa-47c4-8b7a-012b9e1c864a",
-    "created": 1587327233386,
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "read a variable number",
-    "issues": "",
-    "youtubeids": [
-        "sUR6b0zvuSY"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1779349967206,
+            "message": "Add button to directly assign the used variable to the connected port",
+            "type": "feature"
+        }
     ],
     "coreLibs": [
         "vargetset"
     ],
+    "created": 1587327233386,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "1tfFT6",
-    "license": "MIT",
+    "id": "421f5b52-c0fa-47c4-8b7a-012b9e1c864a",
     "isReleased": true,
-    "changelog": [
-        {
-            "message": "Add button to directly assign the used variable to the connected port",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1779349967206
-        }
+    "issues": "",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "read a variable number",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "wireless",
+        "global",
+        "receive",
+        "value"
+    ],
+    "youtubeids": [
+        "sUR6b0zvuSY"
     ]
 }

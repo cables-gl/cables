@@ -1,120 +1,38 @@
 {
-    "id": "a1d57718-20a0-4d18-89d3-69947b0d1acf",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1583496113544
+            "date": 1583496113544,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.Stripes_v3",
             "author": "pandur",
-            "date": 1650440014993
+            "date": 1650440014993,
+            "message": "cloned op from Ops.Gl.TextureEffects.Stripes_v3"
         },
         {
-            "message": "Ops.User.pandur.StripesV4 renamed to Ops.Dev.StripesV4",
             "author": "pandur",
-            "date": 1650440141037
+            "date": 1650440141037,
+            "message": "Ops.User.pandur.StripesV4 renamed to Ops.Dev.StripesV4"
         },
         {
-            "message": "Ops.Dev.StripesV4 renamed to Ops.Gl.TextureEffects.Stripes_v4",
             "author": "pandur",
-            "date": 1653286040990
+            "date": 1653286040990,
+            "message": "Ops.Dev.StripesV4 renamed to Ops.Gl.TextureEffects.Stripes_v4"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Stripes_v4 renamed to Ops.Gl.ImageCompose.Stripes_v4",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701856048797
+            "date": 1701856048797,
+            "message": "Ops.Gl.TextureEffects.Stripes_v4 renamed to Ops.Gl.ImageCompose.Stripes_v4",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650440014992,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gradients",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Circular",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Create a texture of stripes /lines",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -175,11 +93,101 @@
             }
         ]
     },
-    "caniusequery": "",
     "exampleProjectId": "dYhlT6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a1d57718-20a0-4d18-89d3-69947b0d1acf",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Num",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gradients",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Circular",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a texture of stripes /lines",
+    "tags": [
+        "lines",
+        "bars",
+        "stripes",
+        "pattern",
+        "zebra",
+        "hatch"
+    ],
+    "youtubeids": []
 }

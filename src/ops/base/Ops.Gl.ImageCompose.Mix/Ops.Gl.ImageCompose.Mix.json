@@ -1,46 +1,56 @@
 {
-    "summary": "simple mix/fade of two input images ",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "2",
-                "name": "Texture 1",
-                "objType": "texture"
-            },
-            {
-                "type": "0",
-                "name": "Fade",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Texture 2",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "dbd68d4d-60ff-427f-8a76-c931fb8bb59b",
-    "created": 1705930771662,
     "changelog": [],
-    "issues": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1705930771662,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "CDaQK2",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dbd68d4d-60ff-427f-8a76-c931fb8bb59b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "Texture 1",
+                "objType": "texture",
+                "type": "2"
+            },
+            {
+                "name": "Fade",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Texture 2",
+                "objType": "texture",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simple mix/fade of two input images ",
+    "tags": [
+        "blend",
+        "crossfade",
+        "fade",
+        "dissolve",
+        "lerp",
+        "transition",
+        "combine",
+        "blend mode"
+    ]
 }

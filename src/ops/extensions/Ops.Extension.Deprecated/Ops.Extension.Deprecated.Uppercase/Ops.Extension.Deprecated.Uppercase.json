@@ -1,31 +1,31 @@
 {
-    "id": "f344c48e-1647-4508-9eb7-3a1c6ad6cb81",
     "authorName": "chunna",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1724836846418,
+            "message": "op Ops.Deprecated.String.Uppercase was deprecated",
+            "type": "deprecation"
+        }
+    ],
     "created": 1565654380180,
+    "id": "f344c48e-1647-4508-9eb7-3a1c6ad6cb81",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op Ops.Deprecated.String.Uppercase was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1724836846418
-        }
-    ],
-    "isReleased": true,
     "license": "MIT"
 }

@@ -148,9 +148,9 @@ if (cgl.glVersion == 1)
 buildShader();
 // uniforms
 
-const inAlbedoUniform = new CGL.Uniform(PBRShader, "t", "_AlbedoMap", -1);
-const inAOUniform = new CGL.Uniform(PBRShader, "t", "_AOMap", -2);
-const inRMUniform = new CGL.Uniform(PBRShader, "t", "_RMMap", -2);
+const inAlbedoUniform = new CGL.Uniform(PBRShader, "t", "_AlbedoMap");
+const inAOUniform = new CGL.Uniform(PBRShader, "t", "_AOMap");
+const inRMUniform = new CGL.Uniform(PBRShader, "t", "_RMMap");
 const inNormalUniform = new CGL.Uniform(PBRShader, "t", "_NormalMap");
 const inEmissionUniform = new CGL.Uniform(PBRShader, "t", "_EmissionMap");
 const inCCNormalUniform = new CGL.Uniform(PBRShader, "t", "_CCNormalMap");
@@ -447,7 +447,7 @@ function doRender()
     if ((!cgl.tempData.pbrEnvStack || cgl.tempData.pbrEnvStack.length == 0) && !inLightmap.isLinked() && numLights == 0)
     {
         useDefaultLight = true;
-        op.setUiError("deflight", "Default light is enabled. Please add lights or PBREnvironmentLights to your patch to make this warning disappear.", 1);
+        op.setUiError("deflight", "Default light is enabled. Please add lights or PBREnvironmentLights to your patch to make this warning disappear.", 0);
     }
     else op.setUiError("deflight", null);
 

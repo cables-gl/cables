@@ -1,89 +1,9 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Calc Normals",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Output index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll Z",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "WorldSpace",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "e4432ebd-d67c-46e2-b302-619d4f97daab",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1553854782879,
-    "summary": "Displace vertices using perlin noise animation",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -145,9 +65,98 @@
         ]
     },
     "exampleProjectId": "8RexP8",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "e4432ebd-d67c-46e2-b302-619d4f97daab",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Calc Normals",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Output index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Displace vertices using perlin noise animation",
+    "tags": [
+        "noise",
+        "displace",
+        "organic",
+        "wobble",
+        "wave",
+        "vertex",
+        "volume"
+    ],
+    "youtubeid": ""
 }

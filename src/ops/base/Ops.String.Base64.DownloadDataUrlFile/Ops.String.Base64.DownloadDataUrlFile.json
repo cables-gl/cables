@@ -1,0 +1,56 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1712065810639,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1792491638825,
+            "message": "String.Base64.DownloadBase64File renamed to Ops.String.Base64.DownloadDataUrlFile",
+            "type": "rename"
+        }
+    ],
+    "created": 1712065810638,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jE9zO8",
+    "id": "7f601f11-6d44-4c0a-842a-51b4fa8ccd6b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Data URL",
+                "type": 5
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "Download",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger a download of a base64 binary file",
+    "tags": [
+        "save",
+        "download",
+        "export",
+        "data url",
+        "file",
+        "binary"
+    ]
+}

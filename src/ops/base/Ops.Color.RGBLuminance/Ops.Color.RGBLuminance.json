@@ -1,61 +1,70 @@
 {
-    "id": "e144f418-2fc4-436a-a9b7-c16c598fe9e7",
-    "created": 1727787401117,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1727787401141
+            "date": 1727787401141,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Luminance",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Calculate the luminance of a RGB color",
-    "docs": {},
-    "exampleProjectId": "Du0rvs",
-    "isReleased": true,
+    "created": 1727787401117,
+    "credits": [
+        {
+            "author": "Gregor Aisch",
+            "date": 1790246950306,
+            "licence": "Apache-2.0",
+            "title": "chroma.js",
+            "url": "https://github.com/gka/chroma.js",
+            "username": "stephan",
+            "version": "2.4.2"
+        }
+    ],
     "dependencies": [
         {
             "src": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
             "type": "op"
         }
     ],
-    "credits": [
-        {
-            "title": "chroma.js",
-            "author": "Gregor Aisch",
-            "url": "https://github.com/gka/chroma.js",
-            "licence": "Apache-2.0",
-            "version": "2.4.2",
-            "username": "stephan",
-            "date": 1790246950306
-        }
+    "docs": {},
+    "exampleProjectId": "Du0rvs",
+    "id": "e144f418-2fc4-436a-a9b7-c16c598fe9e7",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Luminance",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Calculate the luminance of a RGB color",
+    "tags": [
+        "brightness",
+        "lightness",
+        "grey",
+        "gray",
+        "perceived",
+        "luma",
+        "value"
     ]
 }

@@ -1,36 +1,7 @@
 {
-    "updated": 1524938095849,
     "authorName": "tim",
-    "id": "bb4debc5-642c-4d9f-b4ea-570212e102a5",
+    "changelog": [],
     "created": 1524935546806,
-    "libs": [
-        "tone.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Values"
-            },
-            {
-                "type": "0",
-                "name": "Start Value",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Next"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Next Value",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "Represents a Markov Chain",
     "docs": {
         "ports": [
             {
@@ -51,7 +22,36 @@
             }
         ]
     },
-    "changelog": [],
+    "id": "bb4debc5-642c-4d9f-b4ea-570212e102a5",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Values",
+                "type": "2"
+            },
+            {
+                "name": "Start Value",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Next",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next Value",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Represents a Markov Chain",
+    "updated": 1524938095849
 }

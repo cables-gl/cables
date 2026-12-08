@@ -1,166 +1,21 @@
 {
-    "summary": "Mix audio signals together",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio In 0",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 1",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 2",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 3",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 4",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 5",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 6",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Audio In 7",
-                "group": "Audio Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "In 0 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 1 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 2 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 3 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 4 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 5 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 6 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 7 Gain",
-                "group": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 0 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 1 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 2 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 3 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 4 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 5 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 6 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "In 7 Pan",
-                "group": "Panning",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Output Gain",
-                "group": "Output ",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Audio Out",
-                "objType": "audioNode"
-            }
-        ]
-    },
+    "authorName": "simod",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1605633000662,
+            "message": "cloned op from Ops.WebAudio.MultiIn"
+        },
+        {
+            "author": "cables",
+            "date": 1605633042176,
+            "message": "Ops.User.cables.Mixer2 renamed to Ops.WebAudio.Mixer"
+        }
+    ],
+    "coreLibs": [
+        "webaudio"
+    ],
+    "created": 1605633000662,
     "docs": {
         "ports": [
             {
@@ -269,27 +124,182 @@
             }
         ]
     },
-    "authorName": "simod",
-    "id": "363980dc-39b8-4690-8b8d-bff954f65d49",
-    "created": 1605633000662,
-    "changelog": [
-        {
-            "message": "cloned op from Ops.WebAudio.MultiIn",
-            "author": "cables",
-            "date": 1605633000662
-        },
-        {
-            "message": "Ops.User.cables.Mixer2 renamed to Ops.WebAudio.Mixer",
-            "author": "cables",
-            "date": 1605633042176
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "J7YdCp",
+    "id": "363980dc-39b8-4690-8b8d-bff954f65d49",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 0",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 1",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 2",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 3",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 4",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 5",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 6",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Audio Inputs",
+                "name": "Audio In 7",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Input",
+                "name": "In 0 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 1 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 2 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 3 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 4 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 5 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 6 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Input",
+                "name": "In 7 Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 0 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 1 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 2 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 3 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 4 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 5 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 6 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Panning",
+                "name": "In 7 Pan",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output ",
+                "name": "Output Gain",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "webaudio"
+    "summary": "Mix audio signals together",
+    "tags": [
+        "combine",
+        "sum",
+        "blend",
+        "mix audio",
+        "channels",
+        "merge",
+        "summing",
+        "fader"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

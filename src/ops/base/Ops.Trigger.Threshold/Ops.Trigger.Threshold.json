@@ -1,39 +1,71 @@
 {
     "authorName": "andro",
-    "id": "ef0891db-6053-42ba-b7d5-29c7cf6d8208",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1568277658158,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "franck",
+            "date": 1793709422339,
+            "message": "Added toggle for above/below direction , output whether the threshold condition is currently met.",
+            "type": "improvement",
+            "url": "https://github.com/cables-gl/cables/pull/8846"
+        }
+    ],
     "created": 1536324321936,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ilDpxz",
+    "id": "ef0891db-6053-42ba-b7d5-29c7cf6d8208",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Input",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Threshold",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Trigger index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Below",
+                    "Above"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Output"
+                "name": "Output",
+                "type": 1
+            },
+            {
+                "name": "Triggered",
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "Triggers only once when threshold is crossed",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Trigger.Past renamed to Ops.Trigger.Threshold",
-            "author": "pandur",
-            "date": 1568277658158
-        }
-    ],
-    "exampleProjectId": "pG-Mwq",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Triggers once above or below a threshold and outputs the current threshold state",
+    "tags": [
+        "limit",
+        "crossing",
+        "above",
+        "below",
+        "level",
+        "trigger on value",
+        "schmitt",
+        "comparator"
+    ]
 }

@@ -1,92 +1,17 @@
 {
-    "summary": "apply simple mathematical functions on pixels color values",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Operation index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "R Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "G Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "B Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "A Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Texture",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "dc858e71-1f12-4de5-89f5-67fb41ebfa39",
-    "created": 1620994204234,
     "changelog": [
         {
-            "message": "new op",
             "author": "pandur",
             "date": 1620994204234,
+            "message": "new op",
             "type": "new op"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1620994204234,
     "docs": {
         "ports": [
             {
@@ -96,9 +21,94 @@
         ]
     },
     "exampleProjectId": "H3cEpX",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dc858e71-1f12-4de5-89f5-67fb41ebfa39",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Operation index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "R Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "G Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "B Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "A Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Texture",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "apply simple mathematical functions on pixels color values",
+    "tags": [
+        "math",
+        "add",
+        "subtract",
+        "multiply",
+        "divide",
+        "arithmetic",
+        "operations",
+        "pixels"
+    ],
+    "youtubeids": []
 }

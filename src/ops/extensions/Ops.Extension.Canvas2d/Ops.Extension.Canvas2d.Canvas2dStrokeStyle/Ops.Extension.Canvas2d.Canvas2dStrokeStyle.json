@@ -1,0 +1,126 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708358895781,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "created": 1708358895732,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "uWCEAy",
+    "id": "398dc4c6-9d9b-4983-8cc1-a07c6807281f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Line",
+                "name": "LineWidth",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Line",
+                "name": "Cap index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "butt",
+                    "round",
+                    "square"
+                ]
+            },
+            {
+                "group": "Line",
+                "name": "Join index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "miter",
+                    "round",
+                    "bevel"
+                ]
+            },
+            {
+                "group": "Line",
+                "name": "Miter Limit",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dash",
+                "name": "Dashed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Dash",
+                "name": "Dash Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dash",
+                "name": "Gap Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dash",
+                "name": "Dash Offset",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sets stroke color, line width, caps, joins and dashes for the canvas2d ops below it",
+    "tags": [
+        "outline",
+        "stroke",
+        "line width",
+        "line cap",
+        "line join",
+        "dash",
+        "color",
+        "pen"
+    ]
+}

@@ -1,101 +1,110 @@
 {
-    "id": "250c8d79-2b83-419f-8c23-910d95936f2c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550643918720
+            "date": 1550643918720,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1615474741499,
-    "summary": "switch between filenames",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "unutii",
+    "id": "250c8d79-2b83-419f-8c23-910d95936f2c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "File 0"
+                "name": "File 0",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 1"
+                "name": "File 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 2"
+                "name": "File 2",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 3"
+                "name": "File 3",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 4"
+                "name": "File 4",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 5"
+                "name": "File 5",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 6"
+                "name": "File 6",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 7"
+                "name": "File 7",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 8"
+                "name": "File 8",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 9"
+                "name": "File 9",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 10"
+                "name": "File 10",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 11"
+                "name": "File 11",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 12"
+                "name": "File 12",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 13"
+                "name": "File 13",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 14"
+                "name": "File 14",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "File 15"
+                "name": "File 15",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
+    "summary": "switch between filenames",
+    "tags": [
+        "select",
+        "choose",
+        "files",
+        "filenames",
+        "switch",
+        "index",
+        "asset"
+    ],
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "unutii",
-    "isReleased": true
+    ]
 }

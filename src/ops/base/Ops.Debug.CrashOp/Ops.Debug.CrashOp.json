@@ -1,73 +1,82 @@
 {
-    "id": "33be8bf2-94e9-42e1-9987-9cc4f7448df6",
-    "created": 1721381123452,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1721381123452
+            "date": 1721381123452,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Async crash"
-            },
-            {
-                "type": 1,
-                "name": "Undefined crash"
-            },
-            {
-                "type": 1,
-                "name": "Throw Exception"
-            },
-            {
-                "type": 0,
-                "name": "Float",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Array Exception"
-            },
-            {
-                "type": 1,
-                "name": "Promise Fail"
-            },
-            {
-                "type": 1,
-                "name": "Shader Error"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "NaN",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "string in float",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Infinity",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Crash the editor in many ways ",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1721381123452,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "9TvUBq",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "33be8bf2-94e9-42e1-9987-9cc4f7448df6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Async crash",
+                "type": 1
+            },
+            {
+                "name": "Undefined crash",
+                "type": 1
+            },
+            {
+                "name": "Throw Exception",
+                "type": 1
+            },
+            {
+                "name": "Float",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array Exception",
+                "type": 1
+            },
+            {
+                "name": "Promise Fail",
+                "type": 1
+            },
+            {
+                "name": "Shader Error",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "NaN",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "string in float",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Infinity",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Crash the editor in many ways ",
+    "tags": [
+        "test",
+        "error",
+        "exception",
+        "throw",
+        "stress test",
+        "editor test",
+        "break"
+    ]
 }

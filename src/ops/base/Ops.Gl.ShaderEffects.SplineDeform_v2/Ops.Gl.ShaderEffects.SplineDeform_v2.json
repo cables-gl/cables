@@ -1,71 +1,85 @@
 {
     "authorName": "pandur",
-    "id": "d0cac165-2146-4a3c-863c-5042149c0e95",
-    "created": 1609853302315,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "offset",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Points"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Deform a mesh along a spline",
-    "docs": {
-        "ports": []
-    },
     "changelog": [
         {
-            "message": "code cleanup - ports",
             "author": "andro",
-            "date": 1559038681553
+            "date": 1559038681553,
+            "message": "code cleanup - ports"
         },
         {
-            "message": "cloned op from Ops.Exp.Gl.SplineDeform",
             "author": "pandur",
-            "date": 1609853302315
+            "date": 1609853302315,
+            "message": "cloned op from Ops.Exp.Gl.SplineDeform"
         },
         {
-            "message": "Ops.User.pandur.SplineDeform_v2 renamed to Ops.Exp.Gl.SplineDeform_v2",
             "author": "pandur",
-            "date": 1609855041114
+            "date": 1609855041114,
+            "message": "Ops.User.pandur.SplineDeform_v2 renamed to Ops.Exp.Gl.SplineDeform_v2"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "cables",
-            "date": 1610110638361
+            "date": 1610110638361,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "Ops.Exp.Gl.SplineDeform_v2 renamed to Ops.Gl.ShaderEffects.SplineDeform_v2",
             "author": "pandur",
-            "date": 1610524155828
+            "date": 1610524155828,
+            "message": "Ops.Exp.Gl.SplineDeform_v2 renamed to Ops.Gl.ShaderEffects.SplineDeform_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1795526428854,
+            "message": "shows an error when there are more points than the GPU supports",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
+    "created": 1609853302315,
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "F-UNZ4",
+    "id": "d0cac165-2146-4a3c-863c-5042149c0e95",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Points",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Deform a mesh along a spline",
+    "tags": [
+        "curve",
+        "bend along",
+        "follow path",
+        "tube",
+        "warp",
+        "path deform"
+    ]
 }

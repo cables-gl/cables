@@ -1,73 +1,92 @@
 {
-    "id": "f5ad3d92-54fb-457b-ae30-15ee144706a1",
-    "created": 1786954126269,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786441277694,
             "message": "Extension.MiniGpu.Sg.Main renamed to Ops.Extension.MiniGpu.Sg.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786441277694
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539331292,
             "message": "Extension.MiniGpu.Sg.Random renamed to Ops.Extension.ShaderGraph.Wgsl.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539331292
+            "type": "rename"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786954126269
+            "date": 1786954126269,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786954126269,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "f5ad3d92-54fb-457b-ae30-15ee144706a1",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "vertex index",
-                "objType": "sg_u32"
+                "objType": "sg_u32",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "size",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "mulmat",
-                "objType": "sg_bool"
+                "objType": "sg_bool",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vertexOutput"
+                "objType": "sg_vertexOutput",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Draw a rectangle from vertex index",
+    "tags": [
+        "wgsl",
+        "webgpu",
+        "shader graph",
+        "node",
+        "rectangle",
+        "quad",
+        "fullscreen",
+        "vertex shader",
+        "draw",
+        "no buffer"
     ]
 }

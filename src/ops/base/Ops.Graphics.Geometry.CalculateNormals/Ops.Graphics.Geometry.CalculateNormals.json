@@ -1,52 +1,61 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "c90c70e5-59eb-4b19-9c15-962e3e2f236b",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559038877766,
+            "message": "code cleanup - ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1671005519581,
+            "message": "Ops.Gl.CalculateNormals renamed to Ops.Geometry.CalculateNormals"
+        },
+        {
+            "author": "pandur",
+            "date": 1685951328961,
+            "message": "Ops.Geometry.CalculateNormals renamed to Ops.Graphics.Geometry.CalculateNormals",
+            "type": "rename"
+        }
+    ],
     "created": 1512154593972,
+    "id": "c90c70e5-59eb-4b19-9c15-962e3e2f236b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Smooth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Force Z Up",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry Out",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "summary": "calculate normals of a geometry",
-    "changelog": [
-        {
-            "message": "code cleanup - ports",
-            "author": "andro",
-            "date": 1559038877766
-        },
-        {
-            "message": "Ops.Gl.CalculateNormals renamed to Ops.Geometry.CalculateNormals",
-            "author": "pandur",
-            "date": 1671005519581
-        },
-        {
-            "message": "Ops.Geometry.CalculateNormals renamed to Ops.Graphics.Geometry.CalculateNormals",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951328961
-        }
-    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "calculate normals of a geometry",
+    "tags": [
+        "shading",
+        "smooth",
+        "flat",
+        "recompute",
+        "normal vectors",
+        "faces",
+        "lighting"
+    ]
 }

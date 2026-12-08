@@ -1,0 +1,124 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708944031157,
+            "message": "created op",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1752155950868,
+            "message": "new version v4: source/destination coordinates and size",
+            "type": "feature"
+        }
+    ],
+    "created": 1792662298220,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "F2emyQ",
+    "id": "480de677-9fd2-44f7-bffe-6e91040bb86e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Canvas",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Full Source",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Source X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Source Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Source W",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Source H",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Full Destination",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Fit index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Stretch",
+                    "Contain",
+                    "Cover"
+                ]
+            },
+            {
+                "name": "Dest X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dest Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dest W",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dest H",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Show Destination",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws an image, video or canvas element onto a canvas2d, optionally cropped and scaled to a destination rectangle",
+    "tags": [
+        "image",
+        "picture",
+        "sprite",
+        "blit",
+        "video",
+        "drawimage",
+        "texture"
+    ]
+}

@@ -1,129 +1,21 @@
 {
-    "id": "60a557be-109a-494d-aba7-fcc61bbad033",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1612782883500
+            "date": 1612782883500,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.Delay renamed to Ops.WebAudio.Delay",
             "author": "simod",
-            "date": 1612887820969
+            "date": 1612887820969,
+            "message": "Ops.User.simod.Delay renamed to Ops.WebAudio.Delay"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1612782886892,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio In",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Dry/Wet",
-                "group": "Main Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Feedback",
-                "group": "Main Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Delay Time (MS)",
-                "group": "Main Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Delay Shift (MS)",
-                "group": "Main Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "BPM based delay time",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "BPM",
-                "group": "Synced Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Delay Time (note value)  index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Use Filter & Modulation",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Highpass Frequency",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Highpass Q",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Lowpass Frequency",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Lowpass Q",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "LFO Speed (Hz) ",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "LFO Intensity",
-                "group": "Filters & Modulation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "LFO Waveform index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Mix Out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Wet Out",
-                "objType": "audioNode"
-            }
-        ]
-    },
-    "summary": "add a delay effect to an audio stream",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -201,9 +93,125 @@
         ]
     },
     "exampleProjectId": "IUjXgu",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "60a557be-109a-494d-aba7-fcc61bbad033",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Main Controls",
+                "name": "Dry/Wet",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Main Controls",
+                "name": "Feedback",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Main Controls",
+                "name": "Delay Time (MS)",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Main Controls",
+                "name": "Delay Shift (MS)",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "BPM based delay time",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Synced Controls",
+                "name": "BPM",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Delay Time (note value)  index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Use Filter & Modulation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "Highpass Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "Highpass Q",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "Lowpass Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "Lowpass Q",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "LFO Speed (Hz) ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filters & Modulation",
+                "name": "LFO Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "LFO Waveform index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Mix Out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Wet Out",
+                "objType": "audioNode",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add a delay effect to an audio stream",
+    "tags": [
+        "echo",
+        "repeat",
+        "feedback",
+        "time",
+        "reverb",
+        "tape"
+    ],
+    "youtubeids": []
 }

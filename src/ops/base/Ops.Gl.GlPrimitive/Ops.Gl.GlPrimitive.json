@@ -1,27 +1,9 @@
 {
     "authorName": "pandur",
-    "id": "ef0bae7e-32c9-4815-9ac3-9439fc1194ee",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1528207289545,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 0,
-                "name": "Primitive index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "force rendering of meshes using points,lines or triangles",
     "docs": {
         "ports": [
             {
@@ -34,10 +16,37 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "a5Mz8i",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "ef0bae7e-32c9-4815-9ac3-9439fc1194ee",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Primitive index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "force rendering of meshes using points,lines or triangles",
+    "tags": [
+        "points",
+        "lines",
+        "triangles",
+        "draw mode",
+        "wireframe",
+        "render mode",
+        "topology"
+    ]
 }

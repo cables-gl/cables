@@ -1,113 +1,38 @@
 {
-    "id": "1ec869b2-9a89-45ec-8fe5-ae2e039379cc",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
             "date": 1584534300415,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "print error message, remove connection on op delete, return error string",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1727880750822
+            "date": 1727880750822,
+            "message": "print error message, remove connection on op delete, return error string",
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1738583612737,
             "message": "Added auto reconnect",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1738583612737
+            "type": "improvement"
         },
         {
-            "message": "Display status as extended title",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1738583628054
+            "date": 1738583628054,
+            "message": "Display status as extended title",
+            "type": "improvement"
         }
     ],
-    "authorName": "stephan",
     "created": 1620731073037,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Channel"
-            },
-            {
-                "type": 5,
-                "name": "Server hostname",
-                "group": "Server"
-            },
-            {
-                "type": 0,
-                "name": "Server port",
-                "group": "Server",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Use SSL",
-                "group": "Server",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Server path",
-                "group": "Server"
-            },
-            {
-                "type": 0,
-                "name": "Allow send",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Allow multiple senders",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Delay send (ms)",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Additional serverdata"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Ready",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": 5,
-                "name": "Own client id"
-            },
-            {
-                "type": 0,
-                "name": "Can send",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Error"
-            }
-        ]
-    },
-    "summary": "connect to a socketcluster server and manage the connection",
+    "dependencies": [
+        {
+            "src": "./lib_socketcluster-client.js",
+            "type": "commonjs"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -173,12 +98,97 @@
         ]
     },
     "exampleProjectId": "EJvr0a",
+    "id": "1ec869b2-9a89-45ec-8fe5-ae2e039379cc",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Channel",
+                "type": 5
+            },
+            {
+                "group": "Server",
+                "name": "Server hostname",
+                "type": 5
+            },
+            {
+                "group": "Server",
+                "name": "Server port",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Server",
+                "name": "Use SSL",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Server",
+                "name": "Server path",
+                "type": 5
+            },
+            {
+                "name": "Allow send",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Allow multiple senders",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Delay send (ms)",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Additional serverdata",
+                "type": 2
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Ready",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Socket",
+                "objType": "socketcluster",
+                "type": 2
+            },
+            {
+                "name": "Own client id",
+                "type": 5
+            },
+            {
+                "name": "Can send",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Error",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "dependencies": [
-        {
-            "src": "./lib_socketcluster-client.js",
-            "type": "commonjs"
-        }
-    ],
-    "isReleased": true
+    "summary": "connect to a socketcluster server and manage the connection",
+    "tags": [
+        "websocket",
+        "realtime",
+        "network",
+        "connect",
+        "client",
+        "messaging",
+        "multiplayer",
+        "pubsub"
+    ]
 }

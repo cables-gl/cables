@@ -1,53 +1,61 @@
 {
-    "id": "b47d48bc-5b10-43af-be44-fd7de3a93cc1",
+    "authorName": "stephan",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1727176572264,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1770827066749,
+            "message": "treat relative paths as relative to patch dir",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
     "created": 1727174106619,
-    "license": "MIT",
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "pekPAs",
+    "id": "b47d48bc-5b10-43af-be44-fd7de3a93cc1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Format index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "System",
                     "Windows",
                     "Posix"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "FileUrl"
+                "name": "FileUrl",
+                "type": 5
             }
         ]
     },
-    "authorName": "stephan",
+    "license": "MIT",
     "summary": "convert local path to file-url",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "standalone_electron"
-    ],
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "stephan",
-            "date": 1727176572264
-        },
-        {
-            "message": "treat relative paths as relative to patch dir",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1770827066749
-        }
-    ],
-    "exampleProjectId": "pekPAs",
-    "isReleased": true
+    "tags": [
+        "convert",
+        "file://",
+        "path",
+        "url",
+        "filesystem",
+        "local"
+    ]
 }

@@ -1,0 +1,107 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708357534149,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1708950076481,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dZACAy",
+    "id": "d00d7755-516c-4a76-a405-cfce982e459f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Start Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "End Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Counterclockwise",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Align X index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Left",
+                    "Center",
+                    "Right"
+                ]
+            },
+            {
+                "name": "Align Y index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Top",
+                    "Middle",
+                    "Bottom"
+                ]
+            },
+            {
+                "name": "Method index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Fill",
+                    "Stroke",
+                    "Clip"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws a circle or arc on a canvas2d, filled, stroked or as clip path",
+    "tags": [
+        "arc",
+        "disc",
+        "disk",
+        "round",
+        "ellipse",
+        "dot",
+        "pie",
+        "draw"
+    ]
+}

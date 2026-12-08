@@ -1,37 +1,19 @@
 {
     "authorName": "pandur",
-    "id": "3585e0c5-f738-43e9-aa96-8582d1ea97dd",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671004276574,
+            "message": "Ops.String.Split_v2 renamed to Ops.Deprecated.String.Split_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1671035516126,
+            "message": "use Ops.Array.ParseArray_v2",
+            "type": "deprecation"
+        }
+    ],
     "created": 1541835826800,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Input String"
-            },
-            {
-                "type": 5,
-                "name": "Separator"
-            },
-            {
-                "type": 0,
-                "name": "Split Lines",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Numbers",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Splits a string with separator into an array of strings",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -48,21 +30,39 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "CgNLHj",
-    "changelog": [
-        {
-            "message": "Ops.String.Split_v2 renamed to Ops.Deprecated.String.Split_v2",
-            "author": "pandur",
-            "date": 1671004276574
-        },
-        {
-            "message": "use Ops.Array.ParseArray_v2",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1671035516126
-        }
-    ],
+    "id": "3585e0c5-f738-43e9-aa96-8582d1ea97dd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input String",
+                "type": 5
+            },
+            {
+                "name": "Separator",
+                "type": 5
+            },
+            {
+                "name": "Split Lines",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Numbers",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Splits a string with separator into an array of strings",
+    "youtubeids": []
 }

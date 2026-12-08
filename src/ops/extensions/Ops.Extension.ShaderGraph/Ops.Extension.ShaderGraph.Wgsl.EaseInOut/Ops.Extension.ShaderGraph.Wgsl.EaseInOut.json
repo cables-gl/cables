@@ -1,69 +1,88 @@
 {
-    "id": "65bc41d4-5c52-4470-99b8-128eb807ed6a",
-    "created": 1787089811522,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786441277694,
             "message": "Extension.MiniGpu.Sg.Main renamed to Ops.Extension.MiniGpu.Sg.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786441277694
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539331292,
             "message": "Extension.MiniGpu.Sg.Random renamed to Ops.Extension.ShaderGraph.Wgsl.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539331292
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1787089811522,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1787089811522
+            "type": "new op"
         },
         {
-            "message": "Extension.ShaderGraph.Wgsl.Bump renamed to Ops.Extension.ShaderGraph.Wgsl.EaseInOut",
-            "type": "rename",
             "author": "pandur",
-            "date": 1787125324614
+            "date": 1787125324614,
+            "message": "Extension.ShaderGraph.Wgsl.Bump renamed to Ops.Extension.ShaderGraph.Wgsl.EaseInOut",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787089811522,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "65bc41d4-5c52-4470-99b8-128eb807ed6a",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "seed",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Ease in and out curve from a seed",
+    "tags": [
+        "wgsl",
+        "webgpu",
+        "shader graph",
+        "node",
+        "easing",
+        "curve",
+        "smooth",
+        "animation",
+        "transition",
+        "s-curve"
     ]
 }

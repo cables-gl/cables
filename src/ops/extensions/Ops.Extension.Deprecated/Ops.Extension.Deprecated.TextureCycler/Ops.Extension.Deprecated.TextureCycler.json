@@ -1,42 +1,42 @@
 {
-    "updated": 1519808723757,
     "authorName": "pandur",
-    "id": "a377c575-2033-42dc-aea4-8d78b79114c4",
-    "created": 1519808723212,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "exe"
-            },
-            {
-                "type": "2",
-                "name": "texture0"
-            },
-            {
-                "type": "2",
-                "name": "texture1"
-            },
-            {
-                "type": "2",
-                "name": "texture2"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "texture"
-            }
-        ]
-    },
-    "summary": "cycle between multiple textures",
-    "docs": {
-        "ports": []
-    },
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519808723212,
+    "docs": {
+        "ports": []
+    },
+    "id": "a377c575-2033-42dc-aea4-8d78b79114c4",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": "1"
+            },
+            {
+                "name": "texture0",
+                "type": "2"
+            },
+            {
+                "name": "texture1",
+                "type": "2"
+            },
+            {
+                "name": "texture2",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "texture",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "cycle between multiple textures",
+    "updated": 1519808723757
 }

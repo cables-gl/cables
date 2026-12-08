@@ -1,43 +1,49 @@
 {
-    "id": "2ebd0d87-f67a-4101-bdf0-283c610b095a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1617814252687
+            "date": 1617814252687,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.InvertMatrix renamed to Ops.Gl.Matrix.InvertMatrix",
             "author": "pandur",
-            "date": 1617876247252
+            "date": 1617876247252,
+            "message": "Ops.User.pandur.InvertMatrix renamed to Ops.Gl.Matrix.InvertMatrix"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1617814574893,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Matrix"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "outputs an inverted matrix",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "G51FhI",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "2ebd0d87-f67a-4101-bdf0-283c610b095a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Matrix",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "outputs an inverted matrix",
+    "tags": [
+        "inverse",
+        "reverse",
+        "mat4",
+        "opposite"
+    ],
+    "youtubeids": []
 }

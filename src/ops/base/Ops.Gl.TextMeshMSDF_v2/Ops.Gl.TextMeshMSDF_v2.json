@@ -1,234 +1,244 @@
 {
     "authorName": "pandur",
-    "id": "b5c99363-a749-4040-884b-66f91294bcad",
-    "created": 1587309001718,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Letter Spacing",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Line Height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Align index",
-                "values": [
-                    "Left",
-                    "Center",
-                    "Right"
-                ],
-                "group": "Alignment",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Vertical Align index",
-                "values": [
-                    "Zero",
-                    "Top",
-                    "Middle",
-                    "Bottom"
-                ],
-                "group": "Alignment",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "SDF",
-                "group": "Color",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Smoothing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Border",
-                "group": "Border",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Border Width",
-                "group": "Border",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Smoothness",
-                "group": "Border",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Border r",
-                "group": "Border",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Border g",
-                "group": "Border",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Border b",
-                "group": "Border",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Shadow",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Texture Color",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Texture Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 3,
-                "name": "Positions",
-                "group": "Character Transformations"
-            },
-            {
-                "type": 3,
-                "name": "Scalings",
-                "group": "Character Transformations"
-            },
-            {
-                "type": 3,
-                "name": "Rotations",
-                "group": "Character Transformations"
-            },
-            {
-                "type": 3,
-                "name": "Colors"
-            },
-            {
-                "type": 0,
-                "name": "Premultiply",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 3,
-                "name": "Positions Original"
-            },
-            {
-                "type": 3,
-                "name": "Scales"
-            },
-            {
-                "type": 0,
-                "name": "Num Lines",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Start Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num Chars",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "draw text  using the FontMSDF operator",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "9COr26",
     "caniusequery": "",
-    "license": "MIT",
     "changelog": [
         {
-            "message": "fix: correctly discard Pixels when fully transparent",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1724449386107
+            "date": 1724449386107,
+            "message": "fix: correctly discard Pixels when fully transparent",
+            "type": "bugfix"
         },
         {
-            "message": "Add option to set premultiplied blendig to reduce border around text",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1757589561691
+            "date": 1757589561691,
+            "message": "Add option to set premultiplied blendig to reduce border around text",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": true
+    "created": 1587309001718,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9COr26",
+    "id": "b5c99363-a749-4040-884b-66f91294bcad",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "group": "Size",
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Letter Spacing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Line Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Alignment",
+                "name": "Align index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Left",
+                    "Center",
+                    "Right"
+                ]
+            },
+            {
+                "group": "Alignment",
+                "name": "Vertical Align index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Zero",
+                    "Top",
+                    "Middle",
+                    "Bottom"
+                ]
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "SDF",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Smoothing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Border",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Border Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Smoothness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Border r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Border g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Border",
+                "name": "Border b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Texture Color",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Texture Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Character Transformations",
+                "name": "Positions",
+                "type": 3
+            },
+            {
+                "group": "Character Transformations",
+                "name": "Scalings",
+                "type": 3
+            },
+            {
+                "group": "Character Transformations",
+                "name": "Rotations",
+                "type": 3
+            },
+            {
+                "name": "Colors",
+                "type": 3
+            },
+            {
+                "name": "Premultiply",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Positions Original",
+                "type": 3
+            },
+            {
+                "name": "Scales",
+                "type": 3
+            },
+            {
+                "name": "Num Lines",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Start Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num Chars",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draw text  using the FontMSDF operator",
+    "tags": [
+        "text",
+        "font",
+        "msdf",
+        "sdf",
+        "typography",
+        "letters",
+        "3d text",
+        "string"
+    ],
+    "youtubeids": []
 }

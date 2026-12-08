@@ -1,31 +1,7 @@
 {
     "authorName": "andro",
-    "id": "65e8b8a2-ba13-485f-883a-2bcf377989da",
+    "caniusequery": "",
     "created": 1564999639713,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Execute"
-            },
-            {
-                "type": "0",
-                "name": "Pass Through",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger out"
-            }
-        ]
-    },
-    "summary": "Allows a trigger to pass only if the gate is open",
-    "issues": "",
-    "youtubeids": [
-        "gT1jXP5As9A"
-    ],
     "docs": {
         "ports": [
             {
@@ -43,7 +19,41 @@
         ]
     },
     "exampleProjectId": "xotJAH",
-    "caniusequery": "",
+    "id": "65e8b8a2-ba13-485f-883a-2bcf377989da",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": "1"
+            },
+            {
+                "name": "Pass Through",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Allows a trigger to pass only if the gate is open",
+    "tags": [
+        "pass",
+        "block",
+        "switch",
+        "allow",
+        "if",
+        "conditional",
+        "mute",
+        "open close"
+    ],
+    "youtubeids": [
+        "gT1jXP5As9A"
+    ]
 }

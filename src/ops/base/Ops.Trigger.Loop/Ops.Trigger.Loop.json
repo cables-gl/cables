@@ -1,0 +1,49 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793110704039,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1793110704030,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Reuglz",
+    "id": "867f45b3-c26f-4f37-a1cd-d00b326134bb",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Count",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "areaScopeBegin",
+                "objType": "areaScope",
+                "type": 2
+            },
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Loop, repeat trigger multiple times, stacking"
+}

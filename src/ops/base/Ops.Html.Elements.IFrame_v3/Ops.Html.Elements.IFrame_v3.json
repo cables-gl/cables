@@ -1,47 +1,17 @@
 {
-    "id": "9e74b275-a1ed-4d10-aba4-4b3311363a99",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1590486860242,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1590486864887,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "URL",
-                "group": "Attributes"
-            },
-            {
-                "type": 5,
-                "name": "ID",
-                "group": "Attributes"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Style"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element"
-            }
-        ]
-    },
-    "summary": "Show another website in an iframe element",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -67,9 +37,48 @@
         ]
     },
     "exampleProjectId": "SLesr2",
+    "id": "9e74b275-a1ed-4d10-aba4-4b3311363a99",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Attributes",
+                "name": "URL",
+                "type": 5
+            },
+            {
+                "group": "Attributes",
+                "name": "ID",
+                "type": 5
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Style",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Show another website in an iframe element",
+    "tags": [
+        "embed",
+        "website",
+        "webpage",
+        "url",
+        "frame",
+        "external site",
+        "inline frame"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

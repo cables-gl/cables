@@ -1,41 +1,9 @@
 {
     "authorName": "mick",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1524902340627,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Use JPEG",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Output dataUrl",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Base64 string"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Converts a texture into a base-64 image string",
     "docs": {
         "ports": [
             {
@@ -64,13 +32,55 @@
             }
         ]
     },
-    "id": "dcc29c06-c3df-434f-9782-736548220bda",
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "dNuMWr",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dcc29c06-c3df-434f-9782-736548220bda",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Use JPEG",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Output dataUrl",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Base64 string",
+                "type": 5
+            },
+            {
+                "name": "Loading",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a texture into a base-64 image string",
+    "tags": [
+        "encode",
+        "export",
+        "data url",
+        "image string",
+        "save",
+        "png",
+        "convert",
+        "base64"
+    ],
+    "youtubeids": []
 }

@@ -1,96 +1,44 @@
 {
-    "id": "47796760-f211-47f5-9d6b-cc9cd6944897",
+    "authorName": "simod",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1610369383724
+            "date": 1610369383724,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.SamplePlayer renamed to Ops.Admin.SamplePlayer",
             "author": "simod",
-            "date": 1610369551899
+            "date": 1610369551899,
+            "message": "Ops.User.cables.SamplePlayer renamed to Ops.Admin.SamplePlayer"
         },
         {
-            "message": "Ops.Admin.SamplePlayer renamed to Ops.WebAudio.SamplePlayer",
             "author": "cables",
-            "date": 1610468651089
+            "date": 1610468651089,
+            "message": "Ops.Admin.SamplePlayer renamed to Ops.WebAudio.SamplePlayer"
         },
         {
-            "message": "removed non-working start-time port",
             "author": "stephan",
-            "date": 1652707481829
+            "date": 1652707481829,
+            "message": "removed non-working start-time port"
         },
         {
+            "author": "pandur",
+            "date": 1685949377297,
             "message": "Ops.WebAudio.SamplePlayer renamed to Ops.Deprecated.WebAudio.SamplePlayer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685949377297
+            "type": "rename"
         },
         {
-            "message": "op Ops.Deprecated.WebAudio.SamplePlayer was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1724836853212
+            "date": 1724836853212,
+            "message": "op Ops.Deprecated.WebAudio.SamplePlayer was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1610369399319,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio Buffer",
-                "objType": "audioBuffer"
-            },
-            {
-                "type": 1,
-                "name": "Play Sample"
-            },
-            {
-                "type": 1,
-                "name": "Stop Playback"
-            },
-            {
-                "type": 0,
-                "name": "Offset",
-                "group": "Time Controls",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Buffer Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Playback Rate",
-                "group": "Miscellaneous",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Detune",
-                "group": "Miscellaneous",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Audio Out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Is Playing",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Plays back one shot samples on trigger (useful for interaction sound)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -124,10 +72,62 @@
         ]
     },
     "exampleProjectId": "iWzlls",
-    "caniusequery": "",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "47796760-f211-47f5-9d6b-cc9cd6944897",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio Buffer",
+                "objType": "audioBuffer",
+                "type": 2
+            },
+            {
+                "name": "Play Sample",
+                "type": 1
+            },
+            {
+                "name": "Stop Playback",
+                "type": 1
+            },
+            {
+                "group": "Time Controls",
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Buffer Size",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Miscellaneous",
+                "name": "Playback Rate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Miscellaneous",
+                "name": "Detune",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Is Playing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Plays back one shot samples on trigger (useful for interaction sound)",
+    "youtubeids": []
 }

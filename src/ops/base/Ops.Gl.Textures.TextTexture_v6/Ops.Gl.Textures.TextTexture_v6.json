@@ -1,298 +1,47 @@
 {
     "authorName": "pandur",
-    "id": "2c042efa-3604-4717-b8f4-5ad08d6740e5",
-    "created": 1705328506169,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 5,
-                "name": "text"
-            },
-            {
-                "type": 0,
-                "name": "Draw Mesh",
-                "group": "Rendering",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Scale Mesh",
-                "group": "Rendering",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "values": [
-                    "Auto",
-                    "Manual"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Auto Height",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Auto Line Breaks",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "font",
-                "group": "Font"
-            },
-            {
-                "type": 5,
-                "name": "weight",
-                "group": "Font"
-            },
-            {
-                "type": 0,
-                "name": "fontSize",
-                "group": "Font",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "align index",
-                "values": [
-                    "left",
-                    "center",
-                    "right"
-                ],
-                "group": "Font",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Vertical align index",
-                "values": [
-                    "Top",
-                    "Middle",
-                    "Bottom"
-                ],
-                "group": "Font",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Letter Spacing",
-                "group": "Font",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Line Height Add",
-                "group": "Font",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Padding Y Top",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Padding Y Bottom",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Padding X",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "values": [
-                    "nearest",
-                    "linear",
-                    "mipmap"
-                ],
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Anisotropic index",
-                "values": [
-                    "0",
-                    "1",
-                    "2",
-                    "4",
-                    "8",
-                    "16"
-                ],
-                "group": "Texture",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Reuse Texture",
-                "group": "Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Show Debug",
-                "group": "Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Redraw On Font Load",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Text Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Text Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Text Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Opacity",
-                "group": "Text Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "background R",
-                "group": "Background",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "background G",
-                "group": "Background",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "background B",
-                "group": "Background",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "background A",
-                "group": "Background",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Force Redraw"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Ratio",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Canvas",
-                "objType": "element"
-            },
-            {
-                "type": 0,
-                "name": "Aspect",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num Lines",
-                "subType": "number"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.Textures.TextTexture_v4",
             "author": "pandur",
-            "date": 1684343997375
+            "date": 1684343997375,
+            "message": "cloned op from Ops.Gl.Textures.TextTexture_v4"
         },
         {
+            "author": "pandur",
+            "date": 1704977882055,
             "message": "force redraw when a font was loaded, to make sure we are using the correct font",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1704977882055
+            "type": "feature"
         },
         {
-            "message": "cloned op from Ops.Gl.Textures.TextTexture_v5",
             "author": "pandur",
-            "date": 1705328506169
+            "date": 1705328506169,
+            "message": "cloned op from Ops.Gl.Textures.TextTexture_v5"
         },
         {
+            "author": "pandur",
+            "date": 1705340479790,
             "message": "many small fixed with alignment, padding and text size",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1705340479790
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1705942586995,
             "message": "added fixes for positioning with different paddings, alignments, negative lineheight add etc.",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1705942586995
+            "type": "feature"
         },
         {
-            "message": "Fix bug with text not rendered on first frame",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1716461652732
+            "date": 1716461652732,
+            "message": "Fix bug with text not rendered on first frame",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [
         "cgl_wireframes",
         "cgl"
     ],
-    "summary": "Generates a texture of Text using one of the font ops",
-    "issues": "",
+    "created": 1705328506169,
     "docs": {
         "ports": [
             {
@@ -365,8 +114,269 @@
             }
         ]
     },
-    "caniusequery": "",
     "exampleProjectId": "RZsPWU",
+    "id": "2c042efa-3604-4717-b8f4-5ad08d6740e5",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "text",
+                "type": 5
+            },
+            {
+                "group": "Rendering",
+                "name": "Draw Mesh",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Rendering",
+                "name": "Scale Mesh",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Auto",
+                    "Manual"
+                ]
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Auto Height",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Auto Line Breaks",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Font",
+                "name": "font",
+                "type": 5
+            },
+            {
+                "group": "Font",
+                "name": "weight",
+                "type": 5
+            },
+            {
+                "group": "Font",
+                "name": "fontSize",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Font",
+                "name": "align index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "left",
+                    "center",
+                    "right"
+                ]
+            },
+            {
+                "group": "Font",
+                "name": "Vertical align index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Top",
+                    "Middle",
+                    "Bottom"
+                ]
+            },
+            {
+                "group": "Font",
+                "name": "Letter Spacing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Font",
+                "name": "Line Height Add",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Padding Y Top",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Padding Y Bottom",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Padding X",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture",
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear",
+                    "mipmap"
+                ]
+            },
+            {
+                "group": "Texture",
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Texture",
+                "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "0",
+                    "1",
+                    "2",
+                    "4",
+                    "8",
+                    "16"
+                ]
+            },
+            {
+                "group": "Texture",
+                "name": "Reuse Texture",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture",
+                "name": "Show Debug",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Redraw On Font Load",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Text Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Text Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Text Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Text Color",
+                "name": "Opacity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Background",
+                "name": "background R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Background",
+                "name": "background G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Background",
+                "name": "background B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Background",
+                "name": "background A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Force Redraw",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Canvas",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num Lines",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Generates a texture of Text using one of the font ops",
+    "tags": [
+        "text",
+        "font",
+        "type",
+        "typography",
+        "label",
+        "letters",
+        "string",
+        "write"
+    ]
 }

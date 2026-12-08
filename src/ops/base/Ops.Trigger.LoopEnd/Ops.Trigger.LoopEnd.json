@@ -1,0 +1,18 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793110704580,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1793110704571,
+    "docs": {
+        "ports": []
+    },
+    "id": "7c53b07a-a08c-49ee-8e03-0dcf4e6451d0",
+    "isReleased": true,
+    "license": "MIT"
+}

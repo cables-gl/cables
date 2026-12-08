@@ -1,41 +1,23 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "dc000b9e-74c4-4284-851d-55cc79d7f76b",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1686309644984,
+            "message": "cloned op from Ops.Array.ArrayIteratorObjects"
+        },
+        {
+            "author": "pandur",
+            "date": 1686309822148,
+            "message": "Ops.Patch.P9HJUvy.ArrayIteratorTexture renamed to Ops.Array.ArrayIteratorTextures",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1686309644983,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 1,
-                "name": "finished"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "value",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "Iterate over an array of objects",
     "docs": {
         "ports": [
             {
@@ -60,24 +42,49 @@
             }
         ]
     },
-    "issues": "",
     "exampleProjectId": "vS5fjz",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Array.ArrayIteratorObjects",
-            "author": "pandur",
-            "date": 1686309644984
-        },
-        {
-            "message": "Ops.Patch.P9HJUvy.ArrayIteratorTexture renamed to Ops.Array.ArrayIteratorTextures",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686309822148
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dc000b9e-74c4-4284-851d-55cc79d7f76b",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "finished",
+                "type": 1
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "value",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Trigger once for each texture in an array",
+    "tags": [
+        "loop",
+        "foreach",
+        "for each",
+        "images",
+        "repeat",
+        "iterate"
+    ]
 }

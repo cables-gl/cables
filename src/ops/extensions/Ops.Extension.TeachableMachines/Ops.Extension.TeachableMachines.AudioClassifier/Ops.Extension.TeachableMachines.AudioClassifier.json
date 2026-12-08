@@ -1,54 +1,39 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger In"
-            },
-            {
-                "type": "1",
-                "name": "Initialize"
-            },
-            {
-                "type": "5",
-                "name": "Model URL"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            },
-            {
-                "type": "1",
-                "name": "Initialized"
-            },
-            {
-                "type": "3",
-                "name": "classifier"
-            }
-        ]
-    },
-    "summary": "Use the Teachable Machines audio classifier for your microphone. Insert the uploaded model URL.",
     "author": "mick",
     "authorName": "mick",
-    "id": "9710eaec-8b4e-43a6-814c-49c87440e0ac",
-    "created": 1605703785006,
     "changelog": [
         {
-            "message": " added lib: teachablemachine_tf_speech_image_pose.js",
             "author": "mick",
-            "date": 1605702012489
+            "date": 1605702012489,
+            "message": " added lib: teachablemachine_tf_speech_image_pose.js"
         },
         {
-            "message": "Ops.Api.TeachableMachines.AudioClassifier renamed to Ops.Libs.TeachableMachines.AudioClassifier",
             "author": "pandur",
-            "date": 1655965811901
+            "date": 1655965811901,
+            "message": "Ops.Api.TeachableMachines.AudioClassifier renamed to Ops.Libs.TeachableMachines.AudioClassifier"
         },
         {
-            "message": "Ops.Libs.TeachableMachines.AudioClassifier renamed to Ops.Extension.TeachableMachines.AudioClassifier",
             "author": "stephan",
-            "date": 1671009200476
+            "date": 1671009200476,
+            "message": "Ops.Libs.TeachableMachines.AudioClassifier renamed to Ops.Extension.TeachableMachines.AudioClassifier"
+        }
+    ],
+    "created": 1605703785006,
+    "credits": [
+        {
+            "author": "Google",
+            "date": 1790248164061,
+            "licence": "Apache-2.0",
+            "title": "teachablemachine",
+            "url": "https://github.com/googlecreativelab/teachablemachine-libraries",
+            "username": "stephan",
+            "version": "0.8.4"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "fd99dba1-81f5-4107-830e-279a83260a50",
+            "type": "op"
         }
     ],
     "docs": {
@@ -80,23 +65,48 @@
         ]
     },
     "exampleProjectId": "-kzrrn",
+    "id": "9710eaec-8b4e-43a6-814c-49c87440e0ac",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "fd99dba1-81f5-4107-830e-279a83260a50",
-            "type": "op"
-        }
-    ],
-    "credits": [
-        {
-            "title": "teachablemachine",
-            "author": "Google",
-            "url": "https://github.com/googlecreativelab/teachablemachine-libraries",
-            "licence": "Apache-2.0",
-            "version": "0.8.4",
-            "username": "stephan",
-            "date": 1790248164061
-        }
-    ],
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": "1"
+            },
+            {
+                "name": "Initialize",
+                "type": "1"
+            },
+            {
+                "name": "Model URL",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            },
+            {
+                "name": "Initialized",
+                "type": "1"
+            },
+            {
+                "name": "classifier",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Use the Teachable Machines audio classifier for your microphone. Insert the uploaded model URL.",
+    "tags": [
+        "machine learning",
+        "ai",
+        "sound recognition",
+        "classify",
+        "teachable machine",
+        "train",
+        "google",
+        "ml"
+    ]
 }

@@ -1,20 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
-    "summary": "trigger if a value decreases / gets smaller",
+    "authorName": "andro",
+    "created": 1536260087428,
     "docs": {
         "ports": [
             {
@@ -27,12 +13,35 @@
             }
         ]
     },
-    "authorName": "andro",
-    "id": "16ec4069-3682-461e-95ff-1d86e3f44512",
-    "created": 1536260087428,
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "AFiCfe",
+    "id": "16ec4069-3682-461e-95ff-1d86e3f44512",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger if a value decreases / gets smaller",
+    "tags": [
+        "falling",
+        "drop",
+        "lower",
+        "smaller",
+        "change",
+        "detect",
+        "decrease"
+    ],
+    "youtubeids": []
 }

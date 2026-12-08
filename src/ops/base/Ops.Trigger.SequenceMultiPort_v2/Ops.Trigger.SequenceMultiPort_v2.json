@@ -1,62 +1,72 @@
 {
-    "id": "9c3ccf47-5745-4acb-9b6d-2a8e83ca2a4a",
-    "created": 1765450436342,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716814979204
+            "date": 1716814979204,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Input_0",
-                "longPort": 4,
-                "group": "Input"
-            },
-            {
-                "type": 1,
-                "name": "Input_1",
-                "group": "Input"
-            },
-            {
-                "type": 1,
-                "name": "Input_2",
-                "group": "Input"
-            },
-            {
-                "type": 1,
-                "name": "Input_3",
-                "uititle": "add port",
-                "group": "Input"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Output_0",
-                "longPort": 3
-            },
-            {
-                "type": 1,
-                "name": "Output_1"
-            },
-            {
-                "type": 1,
-                "name": "Output_2",
-                "uititle": "add port"
-            }
-        ]
-    },
-    "summary": "sequence trigger",
-    "license": "MIT",
+    "created": 1765450436342,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "F5L0sh",
-    "isReleased": true
+    "id": "9c3ccf47-5745-4acb-9b6d-2a8e83ca2a4a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Input",
+                "longPort": 4,
+                "name": "Input_0",
+                "type": 1
+            },
+            {
+                "group": "Input",
+                "name": "Input_1",
+                "type": 1
+            },
+            {
+                "group": "Input",
+                "name": "Input_2",
+                "type": 1
+            },
+            {
+                "group": "Input",
+                "name": "Input_3",
+                "type": 1,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "longPort": 3,
+                "name": "Output_0",
+                "type": 1
+            },
+            {
+                "name": "Output_1",
+                "type": 1
+            },
+            {
+                "name": "Output_2",
+                "type": 1,
+                "uititle": "add port"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "sequence trigger",
+    "tags": [
+        "order",
+        "flow",
+        "sequence",
+        "chain",
+        "priority",
+        "execution order",
+        "fan out",
+        "many outputs"
+    ]
 }

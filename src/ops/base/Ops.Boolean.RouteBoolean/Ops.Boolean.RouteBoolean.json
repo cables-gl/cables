@@ -1,88 +1,13 @@
 {
-    "id": "88b3f5ec-0e45-4651-89ca-33173d001ab6",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1587993780448
+            "date": 1587993780448,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1587993796311,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Boolean in",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Default boolean",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Index 0 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 1 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 2 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 3 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 4 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 5 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 6 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 7 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 8 boolean",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Index 9 boolean",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Route a boolean to an output port",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -100,6 +25,89 @@
         ]
     },
     "exampleProjectId": "mS8CX8",
+    "id": "88b3f5ec-0e45-4651-89ca-33173d001ab6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Boolean in",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Default boolean",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Index 0 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 1 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 2 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 3 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 4 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 5 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 6 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 7 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 8 boolean",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Index 9 boolean",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Route a boolean to an output port",
+    "tags": [
+        "switch",
+        "select output",
+        "demux",
+        "split",
+        "send to",
+        "branch"
+    ],
+    "youtubeids": []
 }

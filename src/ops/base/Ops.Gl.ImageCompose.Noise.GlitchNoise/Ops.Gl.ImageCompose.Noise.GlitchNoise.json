@@ -1,96 +1,104 @@
 {
     "authorName": "andro",
-    "id": "a55eea17-efb8-4418-bcf9-7fefeecf40e5",
-    "created": 1541692839518,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "frequency",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Block size small x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Block size small y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Block size large x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Block size large y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll Y",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Creates a black and white glitched texture to use for displacement",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "cknm0r",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.Noise.GlitchNoise renamed to Ops.Gl.ImageCompose.Noise.GlitchNoise",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855305403
+            "date": 1701855305403,
+            "message": "Ops.Gl.TextureEffects.Noise.GlitchNoise renamed to Ops.Gl.ImageCompose.Noise.GlitchNoise",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1541692839518,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cknm0r",
+    "id": "a55eea17-efb8-4418-bcf9-7fefeecf40e5",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "frequency",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Block size small x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Block size small y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Block size large x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Block size large y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll Y",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a black and white glitched texture to use for displacement",
+    "tags": [
+        "glitch",
+        "digital",
+        "datamosh",
+        "displacement",
+        "distortion",
+        "corrupt"
+    ],
+    "youtubeids": []
 }

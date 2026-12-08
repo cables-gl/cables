@@ -1,75 +1,84 @@
 {
-    "id": "c7eafb19-36e8-4574-a5e6-ed83bd8dcb44",
-    "created": 1771848735758,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1771848735758
+            "date": 1771848735758,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Boolean.OrMultiPort renamed to Ops.Boolean.Or_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1772448237001
+            "date": 1772448237001,
+            "message": "Boolean.OrMultiPort renamed to Ops.Boolean.Or_v2",
+            "type": "rename"
         }
     ],
+    "created": 1771848735758,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1dAfW2",
+    "id": "c7eafb19-36e8-4574-a5e6-ed83bd8dcb44",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
-                "name": "Booleans_0",
+                "group": "Booleans",
                 "longPort": 6,
-                "group": "Booleans",
-                "subType": "boolean"
+                "name": "Booleans_0",
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Booleans",
                 "name": "Booleans_1",
-                "group": "Booleans",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Booleans",
                 "name": "Booleans_2",
-                "group": "Booleans",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Booleans",
                 "name": "Booleans_3",
-                "group": "Booleans",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Booleans",
                 "name": "Booleans_4",
-                "group": "Booleans",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Booleans_5",
-                "uititle": "add port",
                 "group": "Booleans",
-                "subType": "boolean"
+                "name": "Booleans_5",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Outputs true if one of the input values is true (boolean)",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "exampleProjectId": "1dAfW2"
+    "tags": [
+        "||",
+        "either",
+        "any",
+        "logic",
+        "logical or",
+        "disjunction",
+        "gate"
+    ]
 }

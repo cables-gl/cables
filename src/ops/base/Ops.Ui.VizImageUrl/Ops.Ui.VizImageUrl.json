@@ -1,0 +1,40 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1740567058410,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1790155995151,
+            "message": "Just show the image without any border",
+            "type": "feature"
+        }
+    ],
+    "created": 1740567058410,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gsP8hO",
+    "id": "327d79c6-e41f-4744-879d-01ad4872e9b9",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "preview an image URL or a data/base64 URL",
+    "tags": [
+        "preview",
+        "debug",
+        "visualize",
+        "image",
+        "url",
+        "data url",
+        "base64",
+        "picture"
+    ]
+}

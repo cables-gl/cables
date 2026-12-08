@@ -1,40 +1,48 @@
 {
+    "authorName": "tim",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572346333148,
+            "message": "add reset trigger"
+        }
+    ],
+    "created": 1517650300323,
+    "id": "0f203337-e13c-47ec-a09f-b309212540b0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Change Always",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Delta",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "difference to the last value (previous, store)",
-    "authorName": "tim",
-    "id": "0f203337-e13c-47ec-a09f-b309212540b0",
-    "created": 1517650300323,
-    "changelog": [
-        {
-            "message": "add reset trigger",
-            "author": "pandur",
-            "date": 1572346333148
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "difference",
+        "change",
+        "previous value",
+        "derivative",
+        "velocity",
+        "store"
+    ]
 }

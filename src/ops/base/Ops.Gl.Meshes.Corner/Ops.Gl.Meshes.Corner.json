@@ -1,68 +1,75 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "7624c3bb-d22f-47f3-8581-2ecca73bb12f",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512549598302,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Thickness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "pivot x index",
-                "group": "Align",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "pivot y index",
-                "group": "Align",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "Geometry"
-            }
-        ]
-    },
-    "summary": "render a rectangular corner",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "KWolQ6",
+    "id": "7624c3bb-d22f-47f3-8581-2ecca73bb12f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Thickness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Align",
+                "name": "pivot x index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Align",
+                "name": "pivot y index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Draw an L-shaped corner element",
+    "tags": [
+        "l-shape",
+        "angle",
+        "bracket",
+        "edge",
+        "elbow"
+    ]
 }

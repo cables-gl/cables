@@ -1,108 +1,16 @@
 {
-    "summary": "Draw all vertices as points / circles",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "PointSize",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Random Size",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Round",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Scale by Distance",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "a",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "preMultiplied alpha",
-                "group": "Color",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Vertex Colors",
-                "group": "Color",
-                "subType": "boolean"
-            },
-            {
-                "type": "2",
-                "name": "texture",
-                "group": "Texture"
-            },
-            {
-                "type": "2",
-                "name": "Texture Mask",
-                "group": "Texture"
-            },
-            {
-                "type": "0",
-                "name": "colorizeTexture",
-                "group": "Texture",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "texture Lookup",
-                "group": "Texture",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "2",
-                "name": "shader"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f86a4a07-00ee-4f68-8839-e02d51d1cd2f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561041326814,
+            "message": "added support for vertex colors"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1505469976045,
     "docs": {
         "ports": [
@@ -168,21 +76,122 @@
             }
         ]
     },
+    "exampleProjectId": "O9yRO6",
+    "id": "f86a4a07-00ee-4f68-8839-e02d51d1cd2f",
+    "isReleased": true,
     "issues": "",
-    "changelog": [
-        {
-            "message": "added support for vertex colors",
-            "author": "pandur",
-            "date": 1561041326814
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Size",
+                "name": "PointSize",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Random Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Round",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Scale by Distance",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "preMultiplied alpha",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "Vertex Colors",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "texture",
+                "type": "2"
+            },
+            {
+                "group": "Texture",
+                "name": "Texture Mask",
+                "type": "2"
+            },
+            {
+                "group": "Texture",
+                "name": "colorizeTexture",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Texture",
+                "name": "texture Lookup",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "shader",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw all vertices as points / circles",
+    "tags": [
+        "points",
+        "point cloud",
+        "particles",
+        "dots",
+        "sprites",
+        "circles",
+        "point size"
     ],
     "youtubeids": [
         "tFM2Ixf-ixs"
-    ],
-    "exampleProjectId": "O9yRO6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

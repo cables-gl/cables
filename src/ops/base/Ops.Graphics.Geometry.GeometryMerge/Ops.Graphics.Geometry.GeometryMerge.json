@@ -1,48 +1,57 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f915eaab-92df-495e-84ed-500ec301b6f7",
-    "created": 1514901298206,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Geometry"
-            },
-            {
-                "type": 2,
-                "name": "Geometry 2"
-            },
-            {
-                "type": 1,
-                "name": "Merge"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Geometry Result",
-                "objType": "geometry"
-            }
-        ]
-    },
-    "summary": "merge two geometries to one",
-    "exampleProjectId": "3rCDz6",
     "changelog": [
         {
-            "message": "Ops.Gl.Geometry.GeometryMerge renamed to Ops.Graphics.Geometry.GeometryMerge",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685950827377
+            "date": 1685950827377,
+            "message": "Ops.Gl.Geometry.GeometryMerge renamed to Ops.Graphics.Geometry.GeometryMerge",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1514901298206,
+    "exampleProjectId": "3rCDz6",
+    "id": "f915eaab-92df-495e-84ed-500ec301b6f7",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Geometry",
+                "type": 2
+            },
+            {
+                "name": "Geometry 2",
+                "type": 2
+            },
+            {
+                "name": "Merge",
+                "type": 1
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Geometry Result",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "merge two geometries to one",
+    "tags": [
+        "combine",
+        "join",
+        "add",
+        "union",
+        "concatenate",
+        "two meshes",
+        "attach"
+    ]
 }

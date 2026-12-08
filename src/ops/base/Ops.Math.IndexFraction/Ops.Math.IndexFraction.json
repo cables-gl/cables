@@ -1,42 +1,50 @@
 {
-    "id": "924f3516-7d1c-4829-a24d-515bf3e7f43f",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1566911472085
+            "date": 1566911472085,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1566911482757,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Number",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "return fraction of value by index",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "SV3NPO",
+    "id": "924f3516-7d1c-4829-a24d-515bf3e7f43f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "return fraction of value by index",
+    "tags": [
+        "normalize index",
+        "0-1",
+        "progress",
+        "position",
+        "ratio",
+        "percentage"
+    ],
+    "youtubeids": []
 }

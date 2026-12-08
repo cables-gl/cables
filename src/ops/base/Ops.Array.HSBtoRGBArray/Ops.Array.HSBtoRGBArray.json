@@ -1,66 +1,18 @@
 {
-    "id": "0f552671-7431-4031-97e3-211f2cf9f111",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1573749802227
+            "date": 1573749802227,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.HSBtoRGBArray renamed to Ops.Array.HSBtoRGBArray",
             "author": "simod",
-            "date": 1573749822395
+            "date": 1573749822395,
+            "message": "Ops.User.cables.HSBtoRGBArray renamed to Ops.Array.HSBtoRGBArray"
         }
     ],
-    "authorName": "simod",
     "created": 1573749804856,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger Input"
-            },
-            {
-                "type": 3,
-                "name": "In Hue Array"
-            },
-            {
-                "type": 3,
-                "name": "In Saturation Array"
-            },
-            {
-                "type": 3,
-                "name": "In Brightness Array"
-            },
-            {
-                "type": 3,
-                "name": "In Alpha Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Output"
-            },
-            {
-                "type": 3,
-                "name": "Result Array"
-            },
-            {
-                "type": 0,
-                "name": "Array Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "RGBA Tuple Length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generate an RGBA array from up to 4 arrays (HSBA)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -102,6 +54,64 @@
         ]
     },
     "exampleProjectId": "jFyRM-",
+    "id": "0f552671-7431-4031-97e3-211f2cf9f111",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger Input",
+                "type": 1
+            },
+            {
+                "name": "In Hue Array",
+                "type": 3
+            },
+            {
+                "name": "In Saturation Array",
+                "type": 3
+            },
+            {
+                "name": "In Brightness Array",
+                "type": 3
+            },
+            {
+                "name": "In Alpha Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Output",
+                "type": 1
+            },
+            {
+                "name": "Result Array",
+                "type": 3
+            },
+            {
+                "name": "Array Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "RGBA Tuple Length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate an RGBA array from up to 4 arrays (HSBA)",
+    "tags": [
+        "color",
+        "hsv",
+        "hsb",
+        "hsl",
+        "convert",
+        "rgba",
+        "hue",
+        "colorspace"
+    ],
+    "youtubeids": []
 }

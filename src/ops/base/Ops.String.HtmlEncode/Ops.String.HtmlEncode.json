@@ -1,34 +1,42 @@
 {
-    "id": "04a518d4-3b30-4e47-9089-f0f18f059c3e",
-    "created": 1740999566483,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1740999566516
+            "date": 1740999566516,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "result"
-            }
-        ]
-    },
-    "summary": "encode a string to html",
+    "created": 1740999566483,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "jVwciO",
-    "isReleased": true
+    "id": "04a518d4-3b30-4e47-9089-f0f18f059c3e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "encode a string to html",
+    "tags": [
+        "escape",
+        "entities",
+        "&amp;",
+        "sanitize",
+        "convert",
+        "html entities"
+    ]
 }

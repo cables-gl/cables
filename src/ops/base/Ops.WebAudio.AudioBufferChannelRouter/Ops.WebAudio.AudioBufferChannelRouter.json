@@ -1,59 +1,17 @@
 {
-    "id": "646f2c46-a802-47c6-8b41-8feea8749ccc",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "make routing to more channels than the output device has possible",
             "author": "stephan",
             "date": 1702653390496,
+            "message": "make routing to more channels than the output device has possible",
             "type": "improvement"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio Buffer",
-                "objType": "audioBuffer"
-            },
-            {
-                "type": 0,
-                "name": "Channel In",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Channel Out",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Clear Others",
-                "group": "Mode",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Channel Offset",
-                "group": "Mode",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Audio Buffer Out",
-                "objType": "audioBuffer"
-            },
-            {
-                "type": 0,
-                "name": "Output Channels",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "stephan",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1702653521834,
-    "summary": "Route audio from one input channel to any output channel",
     "docs": {
         "ports": [
             {
@@ -79,9 +37,60 @@
         ]
     },
     "exampleProjectId": "KlCyYN",
+    "id": "646f2c46-a802-47c6-8b41-8feea8749ccc",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio Buffer",
+                "objType": "audioBuffer",
+                "type": 2
+            },
+            {
+                "name": "Channel In",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Channel Out",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Mode",
+                "name": "Clear Others",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Mode",
+                "name": "Channel Offset",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Buffer Out",
+                "objType": "audioBuffer",
+                "type": 2
+            },
+            {
+                "name": "Output Channels",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "webaudio"
-    ],
-    "isReleased": true
+    "summary": "Route audio from one input channel to any output channel",
+    "tags": [
+        "stereo",
+        "mono",
+        "channels",
+        "left right",
+        "mapping",
+        "mixdown",
+        "route"
+    ]
 }

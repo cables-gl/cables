@@ -1,45 +1,57 @@
 {
     "authorName": "pandur",
-    "id": "84d9a6f0-ed7a-466d-b386-225ed9e89c60",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671035063910,
+            "message": "fix non-connected ports to PatchOutput when creating subpatches",
+            "type": "bugfix"
+        }
+    ],
     "created": 1519817031982,
+    "docs": {
+        "ports": []
+    },
+    "id": "84d9a6f0-ed7a-466d-b386-225ed9e89c60",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 4,
-                "name": "create port"
+                "name": "create port",
+                "type": 4
             },
             {
-                "type": 0,
                 "name": "dataStr",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "patchId",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 4,
-                "name": "create port out"
+                "name": "create port out",
+                "type": 4
             }
         ]
     },
+    "license": "MIT",
     "summary": "subpatch op",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "fix non-connected ports to PatchOutput when creating subpatches",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671035063910
-        }
+    "tags": [
+        "group",
+        "container",
+        "module",
+        "nest",
+        "encapsulate",
+        "subgraph",
+        "macro",
+        "function",
+        "reuse",
+        "organize"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

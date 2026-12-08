@@ -1,145 +1,152 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "smoothness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Harmonics index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "time",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Offset",
-                "group": "Offset Map",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Offset Multiply",
-                "group": "Offset Map",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Offset X index",
-                "group": "Offset Map",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Offset Y index",
-                "group": "Offset Map",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Offset Z index",
-                "group": "Offset Map",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "credits": [
-        {
-            "title": "GPU-Noise-Lib",
-            "author": "Brian Sharpe",
-            "url": "https://github.com/BrianSharpe/GPU-Noise-Lib",
-            "licence": "Public Domain"
-        }
-    ],
-    "summary": "simplex noise generator",
-    "docs": {
-        "ports": []
-    },
     "authorName": "pandur",
-    "id": "0f4a8d04-89b0-437a-9da8-b4098772d250",
-    "created": 1651041199899,
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "c3vmUf",
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.Noise.SimplexNoise",
             "author": "pandur",
-            "date": 1651041199899
+            "date": 1651041199899,
+            "message": "cloned op from Ops.Gl.TextureEffects.Noise.SimplexNoise"
         },
         {
-            "message": "Ops.User.pandur.SimplexNoiseV2 renamed to Ops.Dev.SimplexNoiseV2",
             "author": "pandur",
-            "date": 1651041403810
+            "date": 1651041403810,
+            "message": "Ops.User.pandur.SimplexNoiseV2 renamed to Ops.Dev.SimplexNoiseV2"
         },
         {
-            "message": "Ops.Dev.SimplexNoiseV2 renamed to Ops.Gl.TextureEffects.Noise.SimplexNoise_v2",
             "author": "pandur",
-            "date": 1653286878143
+            "date": 1653286878143,
+            "message": "Ops.Dev.SimplexNoiseV2 renamed to Ops.Gl.TextureEffects.Noise.SimplexNoise_v2"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Noise.SimplexNoise_v2 renamed to Ops.Gl.ImageCompose.Noise.SimplexNoise_v2",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855230784
+            "date": 1701855230784,
+            "message": "Ops.Gl.TextureEffects.Noise.SimplexNoise_v2 renamed to Ops.Gl.ImageCompose.Noise.SimplexNoise_v2",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1651041199899,
+    "credits": [
+        {
+            "author": "Brian Sharpe",
+            "licence": "Public Domain",
+            "title": "GPU-Noise-Lib",
+            "url": "https://github.com/BrianSharpe/GPU-Noise-Lib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "c3vmUf",
+    "id": "0f4a8d04-89b0-437a-9da8-b4098772d250",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "smoothness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Harmonics index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Offset Map",
+                "name": "Offset",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Offset Map",
+                "name": "Offset Multiply",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Offset Map",
+                "name": "Offset X index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Offset Map",
+                "name": "Offset Y index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Offset Map",
+                "name": "Offset Z index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simplex noise generator",
+    "tags": [
+        "smooth noise",
+        "procedural",
+        "clouds",
+        "gradient noise",
+        "organic"
+    ],
+    "youtubeids": []
 }

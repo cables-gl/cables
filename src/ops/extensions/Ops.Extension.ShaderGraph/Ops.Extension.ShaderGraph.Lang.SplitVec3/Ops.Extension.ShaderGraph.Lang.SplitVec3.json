@@ -1,49 +1,69 @@
 {
-    "id": "4c291dba-c297-4d08-9ddd-879bd55a729b",
-    "created": 1787051759201,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786695075691
+            "date": 1786695075691,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787051759201
+            "date": 1787051759201,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787051759201,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "4c291dba-c297-4d08-9ddd-879bd55a729b",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "vec",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "x",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "y",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "z",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Split a vec3 into X, Y and Z",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "vector",
+        "xyz",
+        "rgb",
+        "separate",
+        "components",
+        "unpack",
+        "extract"
     ]
 }

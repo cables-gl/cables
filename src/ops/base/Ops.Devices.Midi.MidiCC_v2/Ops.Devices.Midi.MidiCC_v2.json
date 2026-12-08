@@ -1,91 +1,14 @@
 {
     "authorName": "pandur",
-    "id": "9b254c2a-108b-40ba-bd63-2f43f34ffd6b",
-    "created": 1762764425501,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event In",
-                "group": "MIDI"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel index",
-                "group": "MIDI",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "CC Index",
-                "group": "CC",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Normalize index",
-                "values": [
-                    "none",
-                    "0 to 1",
-                    "-1 to 1"
-                ],
-                "group": "CC",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Trigger On index",
-                "values": [
-                    "Both",
-                    "Down",
-                    "Up"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "learn"
-            },
-            {
-                "type": 1,
-                "name": "clear"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Event"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "CC Index Out",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "CC Value Out",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Value Array"
-            }
-        ]
-    },
-    "summary": "read CC value from Midi controller",
-    "issues": "",
-    "youtubeids": [
-        "eDlaFD_d5lc"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671034729692,
+            "message": "learned input parameter are transfered to remote viewer",
+            "type": "bugfix"
+        }
     ],
+    "created": 1762764425501,
     "docs": {
         "ports": [
             {
@@ -131,14 +54,100 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
-    "changelog": [
-        {
-            "message": "learned input parameter are transfered to remote viewer",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034729692
-        }
-    ],
+    "id": "9b254c2a-108b-40ba-bd63-2f43f34ffd6b",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "MIDI Event In",
+                "type": 2
+            },
+            {
+                "group": "MIDI",
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "CC",
+                "name": "CC Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "CC",
+                "name": "Normalize index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "none",
+                    "0 to 1",
+                    "-1 to 1"
+                ]
+            },
+            {
+                "name": "Trigger On index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Both",
+                    "Down",
+                    "Up"
+                ]
+            },
+            {
+                "name": "learn",
+                "type": 1
+            },
+            {
+                "name": "clear",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Event",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "CC Index Out",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "CC Value Out",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value Array",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "read CC value from Midi controller",
+    "tags": [
+        "knob",
+        "fader",
+        "slider",
+        "controller change",
+        "midi controller",
+        "cc value",
+        "potentiometer"
+    ],
+    "youtubeids": [
+        "eDlaFD_d5lc"
+    ]
 }

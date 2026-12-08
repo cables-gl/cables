@@ -1,84 +1,42 @@
 {
-    "id": "0240e26e-b86d-43b2-8c72-6795bb86dc76",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1565702490013
+            "date": 1565702490013,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.TextureEffects.EdgeDetection3 renamed to Ops.Gl.TextureEffects.EdgeDetection_v3",
             "author": "pandur",
-            "date": 1587375806036
+            "date": 1587375806036,
+            "message": "Ops.Gl.TextureEffects.EdgeDetection3 renamed to Ops.Gl.TextureEffects.EdgeDetection_v3"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.EdgeDetection_v3",
             "author": "pandur",
-            "date": 1650964495680
+            "date": 1650964495680,
+            "message": "cloned op from Ops.Gl.TextureEffects.EdgeDetection_v3"
         },
         {
-            "message": "Ops.User.pandur.EdgeDetectionV4 renamed to Ops.Dev.EdgeDetectionV4",
             "author": "pandur",
-            "date": 1650964897354
+            "date": 1650964897354,
+            "message": "Ops.User.pandur.EdgeDetectionV4 renamed to Ops.Dev.EdgeDetectionV4"
         },
         {
-            "message": "Ops.Dev.EdgeDetectionV4 renamed to Ops.Gl.TextureEffects.EdgeDetection_v4",
             "author": "pandur",
-            "date": 1653286618008
+            "date": 1653286618008,
+            "message": "Ops.Dev.EdgeDetectionV4 renamed to Ops.Gl.TextureEffects.EdgeDetection_v4"
         },
         {
+            "author": "pandur",
+            "date": 1701855674194,
             "message": "Ops.Gl.TextureEffects.EdgeDetection_v4 renamed to Ops.Gl.ImageCompose.EdgeDetection_v4",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855674194
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650964495680,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mul Color",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
-    "summary": "Draw only the edges of an image",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -111,9 +69,59 @@
         ]
     },
     "exampleProjectId": "dK8td8",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "0240e26e-b86d-43b2-8c72-6795bb86dc76",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mul Color",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw only the edges of an image",
+    "tags": [
+        "outline",
+        "sobel",
+        "edges",
+        "contour",
+        "line art",
+        "toon"
+    ],
+    "youtubeids": []
 }

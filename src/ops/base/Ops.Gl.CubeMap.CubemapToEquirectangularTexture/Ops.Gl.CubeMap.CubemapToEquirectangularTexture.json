@@ -1,68 +1,26 @@
 {
-    "id": "436a05c1-99af-4b46-9177-904274c121bd",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1591784129764
+            "date": 1591784129764,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.CubeMapProjection renamed to Ops.Gl.CubeMap.CubeMapProjection",
             "author": "cables",
-            "date": 1591796266258
+            "date": 1591796266258,
+            "message": "Ops.User.cables.CubeMapProjection renamed to Ops.Gl.CubeMap.CubeMapProjection"
         },
         {
-            "message": "Ops.Gl.CubeMap.CubeMapProjection renamed to Ops.Gl.CubeMap.CubemapToEquirectangularTexture",
             "author": "pandur",
-            "date": 1594815899510
+            "date": 1594815899510,
+            "message": "Ops.Gl.CubeMap.CubeMapProjection renamed to Ops.Gl.CubeMap.CubemapToEquirectangularTexture"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1591784137818,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "In Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Cubemap"
-            },
-            {
-                "type": 0,
-                "name": "Equirectangular",
-                "group": "Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "group": "Options",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "group": "Options",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Out Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Cubemap Projection",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "visualize cubemap as folded texture or equirectangular texture",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -96,9 +54,60 @@
         ]
     },
     "exampleProjectId": "pNZHYa",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "436a05c1-99af-4b46-9177-904274c121bd",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In Trigger",
+                "type": 1
+            },
+            {
+                "name": "Cubemap",
+                "type": 2
+            },
+            {
+                "group": "Options",
+                "name": "Equirectangular",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Options",
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Options",
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Out Trigger",
+                "type": 1
+            },
+            {
+                "name": "Cubemap Projection",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "visualize cubemap as folded texture or equirectangular texture",
+    "tags": [
+        "panorama",
+        "360",
+        "convert",
+        "unwrap",
+        "sphere map",
+        "hdr",
+        "flatten"
+    ],
+    "youtubeids": []
 }

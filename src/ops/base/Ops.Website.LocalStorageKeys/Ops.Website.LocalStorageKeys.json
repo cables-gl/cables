@@ -1,58 +1,21 @@
 {
-    "id": "9e737c19-4bb0-4e8b-94e2-bc6367afbb79",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1771508075337
+            "date": 1771508075337,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Add support for sessionStorage",
-            "type": "feature",
             "author": "stephan",
-            "date": 1779895164823
+            "date": 1779895164823,
+            "message": "Add support for sessionStorage",
+            "type": "feature"
         }
     ],
-    "authorName": "stephan",
+    "cloneOf": "f908fc2e-70b6-4ca4-8afd-4302b35ff570",
     "created": 1771508075337,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Storage index",
-                "values": [
-                    "Local",
-                    "Session"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Receive"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Keys"
-            },
-            {
-                "type": 2,
-                "name": "All"
-            },
-            {
-                "type": 5,
-                "name": "Storage type"
-            },
-            {
-                "type": 0,
-                "name": "Storage Support",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Retrieve all keys (and values) stored in browser storage",
     "docs": {
         "ports": [
             {
@@ -77,8 +40,54 @@
             }
         ]
     },
-    "license": "MIT",
-    "cloneOf": "f908fc2e-70b6-4ca4-8afd-4302b35ff570",
+    "exampleProjectId": "uZTWxn",
+    "id": "9e737c19-4bb0-4e8b-94e2-bc6367afbb79",
     "isReleased": true,
-    "exampleProjectId": "uZTWxn"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Storage index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Local",
+                    "Session"
+                ]
+            },
+            {
+                "name": "Receive",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Keys",
+                "type": 3
+            },
+            {
+                "name": "All",
+                "type": 2
+            },
+            {
+                "name": "Storage type",
+                "type": 5
+            },
+            {
+                "name": "Storage Support",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Retrieve all keys (and values) stored in browser storage",
+    "tags": [
+        "browser storage",
+        "persist",
+        "list",
+        "saved data",
+        "keys",
+        "inspect",
+        "localstorage"
+    ]
 }

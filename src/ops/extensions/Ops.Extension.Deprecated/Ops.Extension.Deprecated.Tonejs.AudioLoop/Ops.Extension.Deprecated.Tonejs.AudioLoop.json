@@ -1,90 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Update State Ports"
-            },
-            {
-                "type": "0",
-                "name": "Interval"
-            },
-            {
-                "type": "0",
-                "name": "Iterations"
-            },
-            {
-                "type": "0",
-                "name": "Playback Rate"
-            },
-            {
-                "type": "0",
-                "name": "Humanize"
-            },
-            {
-                "type": "0",
-                "name": "Humanize Time"
-            },
-            {
-                "type": "0",
-                "name": "Probability"
-            },
-            {
-                "type": "0",
-                "name": "Start Time"
-            },
-            {
-                "type": "1",
-                "name": "Start"
-            },
-            {
-                "type": "0",
-                "name": "Auto Start"
-            },
-            {
-                "type": "0",
-                "name": "Stop Time"
-            },
-            {
-                "type": "1",
-                "name": "Stop"
-            },
-            {
-                "type": "0",
-                "name": "Cancel Time"
-            },
-            {
-                "type": "1",
-                "name": "Cancel"
-            },
-            {
-                "type": "0",
-                "name": "Mute"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            },
-            {
-                "type": "0",
-                "name": "Time"
-            },
-            {
-                "type": "0",
-                "name": "Started"
-            },
-            {
-                "type": "0",
-                "name": "Progress"
-            }
-        ]
-    },
-    "summary": "Repeating trigger for audio",
     "docs": {
         "ports": [
             {
@@ -158,11 +77,92 @@
         ]
     },
     "id": "b0dc0d12-702b-474d-a2e7-add74fa37e50",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update State Ports",
+                "type": "1"
+            },
+            {
+                "name": "Interval",
+                "type": "0"
+            },
+            {
+                "name": "Iterations",
+                "type": "0"
+            },
+            {
+                "name": "Playback Rate",
+                "type": "0"
+            },
+            {
+                "name": "Humanize",
+                "type": "0"
+            },
+            {
+                "name": "Humanize Time",
+                "type": "0"
+            },
+            {
+                "name": "Probability",
+                "type": "0"
+            },
+            {
+                "name": "Start Time",
+                "type": "0"
+            },
+            {
+                "name": "Start",
+                "type": "1"
+            },
+            {
+                "name": "Auto Start",
+                "type": "0"
+            },
+            {
+                "name": "Stop Time",
+                "type": "0"
+            },
+            {
+                "name": "Stop",
+                "type": "1"
+            },
+            {
+                "name": "Cancel Time",
+                "type": "0"
+            },
+            {
+                "name": "Cancel",
+                "type": "1"
+            },
+            {
+                "name": "Mute",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            },
+            {
+                "name": "Time",
+                "type": "0"
+            },
+            {
+                "name": "Started",
+                "type": "0"
+            },
+            {
+                "name": "Progress",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Repeating trigger for audio"
 }

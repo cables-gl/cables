@@ -1,183 +1,197 @@
 {
-    "id": "b1074fea-1509-4e68-b806-68b8238a4143",
-    "created": 1772189272421,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1720942542489
+            "date": 1720942542489,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Use current modelmatrix information like translation and scale",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1772191797235
+            "date": 1772191797235,
+            "message": "Use current modelmatrix information like translation and scale",
+            "type": "improvement"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1772189272421,
+    "docs": {
+        "ports": []
+    },
+    "id": "b1074fea-1509-4e68-b806-68b8238a4143",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Body Shape index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Mass",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Friction",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Density",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Restitution",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Linear Damping",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Angular Damping",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Sensor",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Transform",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Positions"
+                "name": "Positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Scalings"
+                "name": "Scalings",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Rotations"
+                "name": "Rotations",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Events",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Sleeping",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Result Positions"
+                "name": "Result Positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Result Size"
+                "name": "Result Size",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Result Rotations"
+                "name": "Result Rotations",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Collider"
+                "name": "Collider",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Bodies"
+                "name": "Bodies",
+                "type": 3
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
+    "license": "MIT",
     "summary": "Create body/bodies in a physics world",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "rapier",
+        "physics",
+        "simulation",
+        "rigid body",
+        "collider",
+        "mass",
+        "shape",
+        "gravity",
+        "dynamic",
+        "static",
+        "box",
+        "sphere"
+    ]
 }

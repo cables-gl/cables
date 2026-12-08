@@ -114,7 +114,19 @@ export class Patch extends Events
     _animReq = null;
     _opIdCache = {};
     _triggerStack = [];
-    _volumeListeners = [];
+
+    /** @type {number[]} */
+    #loopStack = [];
+    #loopKey = "0";
+    #loopKeyIsHead = true;
+
+    /** @type {number[][]} */
+    #savedLoopStacks = [];
+
+    /** @type {Op[][]} */
+    #volumeListeners = [];
+    #patchVolume = 1.0;
+    #muted = false;
     namedTriggers = {};
     tempData = {};
     frameStore = {};
@@ -165,6 +177,7 @@ export class Patch extends Events
         if (!this.config.prefixAssetPath) this.config.prefixAssetPath = "";
         if (!this.config.prefixJsPath) this.config.prefixJsPath = "";
         if (!this.config.masterVolume) this.config.masterVolume = 1.0;
+        this.#patchVolume = this.config.masterVolume;
 
         /* minimalcore:end */
 
@@ -313,8 +326,30 @@ export class Patch extends Events
      */
     setVolume(v)
     {
+        this.#patchVolume = v;
+        this.#updateVolume();
+    }
+
+    /**
+     * mute all audio
+     * @param {Boolean} b muted
+     */
+    setMuted(b)
+    {
+        this.#muted = b;
+        this.#updateVolume();
+    }
+
+    isMuted()
+    {
+        return this.#muted;
+    }
+
+    #updateVolume()
+    {
+        const v = this.#muted ? 0 : this.#patchVolume;
         this.config.masterVolume = v;
-        for (let i = 0; i < this._volumeListeners.length; i++) this._volumeListeners[i].onMasterVolumeChanged(v);
+        for (let i = 0; i < this.#volumeListeners.length; i++) this.#volumeListeners[i].onMasterVolumeChanged(v);
     }
 
     /**
@@ -372,6 +407,7 @@ export class Patch extends Events
         filename = String(filename);
         if (filename.indexOf("https:") === 0 || filename.indexOf("http:") === 0) return filename;
         if (filename.indexOf("data:") === 0) return filename;
+        if (filename.indexOf("blob:") === 0) return filename;
         if (filename.indexOf("file:") === 0) return filename;
         filename = filename.replace("//", "/");
         if (filename.startsWith(this.config.prefixAssetPath)) filename = filename.replace(this.config.prefixAssetPath, "");
@@ -549,14 +585,17 @@ export class Patch extends Events
         if (op)
         {
             op.attribs = opAttribs;
+            if (op.attribs.stacked) op.setStacked(true, false);
             uiAttribs = uiAttribs || {};
+            // patches saved before the area id moved to attribs
+            if (uiAttribs.area && uiAttribs.area.id && !op.attribs.areaId) op.attribs.areaId = uiAttribs.area.id;
             uiAttribs.subPatch = uiAttribs.subPatch || Patch.DEFAULT_SUBPATCHID;
             op.setUiAttribs(uiAttribs);
             if (op.onCreate) op.onCreate();
 
             if (op.hasOwnProperty("onAnimFrame") && op.onAnimFrame) this.addOnAnimFrame(op);
             if (op.hasOwnProperty("onAnimFramePre") && op.onAnimFramePre) this.addOnAnimFrame(op);
-            if (op.hasOwnProperty("onMasterVolumeChanged")) this._volumeListeners.push(op);
+            if (op.hasOwnProperty("onMasterVolumeChanged")) this.#volumeListeners.push(op);
 
             if (this._opIdCache[op.id])
             {
@@ -584,6 +623,133 @@ export class Patch extends Events
     }
 
     /**
+     * hidden copy of a stacked op, not in patch.ops and not serialized
+     * @param {Op} head
+     * @returns {Op}
+     */
+    createStackCopy(head)
+    {
+        const copy = this.createOp(head.opId || head.objName, null, head.objName);
+        if (!copy) return null;
+
+        copy.attribs = {};
+        copy.isStackCopy = true;
+        copy.setUiAttribs({ "subPatch": head.getSubPatch() });
+        if (copy.onCreate) copy.onCreate();
+
+        if (copy.hasOwnProperty("onAnimFrame") && copy.onAnimFrame) this.addOnAnimFrame(copy);
+        if (copy.hasOwnProperty("onAnimFramePre") && copy.onAnimFramePre) this.addOnAnimFrame(copy);
+
+        if (copy.init) copy.init();
+        return copy;
+    }
+
+    /**
+     * @param {number} i
+     */
+    pushLoopIndex(i)
+    {
+        this.#loopStack.push(i);
+        this.#updateLoopKey();
+    }
+
+    popLoopIndex()
+    {
+        this.#loopStack.pop();
+        this.#updateLoopKey();
+    }
+
+    #updateLoopKey()
+    {
+        this.#loopKeyIsHead = true;
+        for (let i = 0; i < this.#loopStack.length; i++) if (this.#loopStack[i] != 0) this.#loopKeyIsHead = false;
+
+        if (this.#loopStack.length == 0) this.#loopKey = "0";
+        else this.#loopKey = this.#loopStack.join("/");
+    }
+
+    /**
+     * @returns {boolean} true outside loops and at index 0, where stacked ops run their head
+     */
+    isHeadLoopKey()
+    {
+        return this.#loopKeyIsHead;
+    }
+
+    /**
+     * @param {string} areaId
+     * @returns {Op}
+     */
+    getStackingAreaOp(areaId)
+    {
+        if (!areaId) return null;
+        for (let i = 0; i < this.ops.length; i++)
+        {
+            const ua = this.ops[i].uiAttribs;
+            if (ua.allowStacking && this.ops[i].attribs.areaId == areaId) return this.ops[i];
+        }
+        return null;
+    }
+
+    /**
+     * all loop keys of a stacked op, outer loops first, e.g. ["0/0","0/1","1/0","1/1"]
+     * @param {Op} op
+     * @returns {string[]} null if the op is not in a stacking area
+     */
+    getStackKeys(op)
+    {
+        const counts = [];
+        let areaOp = this.getStackingAreaOp(op.attribs.area);
+
+        while (areaOp && counts.length <= Op.MAX_STACK_DEPTH)
+        {
+            counts.unshift(Math.max(0, Math.floor(areaOp.stackCount)));
+            const outer = this.getStackingAreaOp(areaOp.attribs.area);
+            if (outer == areaOp) break;
+            areaOp = outer;
+        }
+        if (counts.length == 0) return null;
+
+        let keys = [""];
+        for (let i = 0; i < counts.length; i++)
+        {
+            const next = [];
+            for (let j = 0; j < keys.length; j++)
+                for (let k = 0; k < counts[i]; k++)
+                    next.push(keys[j] ? keys[j] + "/" + k : String(k));
+            keys = next;
+        }
+        return keys;
+    }
+
+    /**
+     * current loop key of a stack copy, until popLoopKey
+     * @param {number[]} indices
+     */
+    pushLoopKey(indices)
+    {
+        this.#savedLoopStacks.push(this.#loopStack);
+        this.#loopStack = indices.slice();
+        this.#updateLoopKey();
+    }
+
+    popLoopKey()
+    {
+        this.#loopStack = this.#savedLoopStacks.pop() || [];
+        this.#updateLoopKey();
+    }
+
+    isInLoop()
+    {
+        return this.#loopStack.length > 0;
+    }
+
+    getLoopKey()
+    {
+        return this.#loopKey;
+    }
+
+    /**
      * @param {Op} op
      */
     addOnAnimFrame(op)
@@ -598,14 +764,8 @@ export class Patch extends Events
     //  */
     removeOnAnimFrame(op)
     {
-        for (let i = 0; i < this.animFrameOps.length; i++)
-        {
-            if (this.animFrameOps[i] == op)
-            {
-                this.animFrameOps.splice(i, 1);
-                return;
-            }
-        }
+        for (let i = this.animFrameOps.length - 1; i >= 0; i--)
+            if (this.animFrameOps[i] == op) this.animFrameOps.splice(i, 1);
     }
 
     // /**
@@ -721,6 +881,10 @@ export class Patch extends Events
 
                     if (opToDelete.onDelete) opToDelete.onDelete(reloadingOp);
                     opToDelete.cleanUp();
+
+                    this.removeOnAnimFrame(opToDelete);
+                    for (let j = this.#volumeListeners.length - 1; j >= 0; j--)
+                        if (this.#volumeListeners[j] == opToDelete) this.#volumeListeners.splice(j, 1);
 
                     /* minimalcore:start */
                     if (!reloadingOp && reLinkP1 && reLinkP2 && reLinkP1.op && reLinkP2.op)
@@ -1302,16 +1466,22 @@ export class Patch extends Events
 
         this.logStartup("initializing var ports");
 
-        // for (const i in this.ops)
-        for (let i = 0; i < this.ops.length; i++)
+        for (let i = 0; i < this.ops.length; i++) this.ops[i].initVarPorts();
+
+        // only ops of this call, nested calls (subpatch contents) would remove the flag of ops pasted in the outer call
+        const pastedOps = new Set();
+        for (let i = 0; i < addedOps.length; i++)
         {
-            this.ops[i].initVarPorts();
-            delete this.ops[i].uiAttribs.pasted;
+            if (addedOps[i].uiAttribs.pasted) pastedOps.add(addedOps[i]);
+            delete addedOps[i].uiAttribs.pasted;
         }
 
         setTimeout(() => { this.loading.finished(loadingId); }, 100);
 
         this.updateAnimMaxTime();
+
+        // only ops of this call: nested calls (subpatch contents) run before the rest of the patch is loaded. pasted ops get their stacking area from the ui after pasting
+        for (let i = 0; i < addedOps.length; i++) if (addedOps[i].isStacked && !pastedOps.has(addedOps[i])) addedOps[i].updateStackCopies();
         if (this.config.onPatchLoaded) this.config.onPatchLoaded(this);
 
         this.emitEvent(Patch.EVENT_PATCHLOADEND, newOps, obj, options.genIds);

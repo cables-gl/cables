@@ -1,43 +1,53 @@
 {
-    "id": "e32cf7ce-b802-466c-a52a-a822090e8046",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1740590228955
+            "date": 1740590228955,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1740590228955,
+    "docs": {
+        "ports": []
+    },
+    "id": "e32cf7ce-b802-466c-a52a-a822090e8046",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1740590228955,
-    "summary": "set a number to an array at index",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "set a number to an array at index",
+    "tags": [
+        "write",
+        "replace",
+        "set",
+        "index",
+        "modify",
+        "assign",
+        "array",
+        "compose"
+    ]
 }

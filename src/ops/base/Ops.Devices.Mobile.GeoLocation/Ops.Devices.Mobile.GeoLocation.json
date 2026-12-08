@@ -1,41 +1,51 @@
 {
-    "summary": "tries to get the geo coordinates from the mobile device/browser",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1719850372788,
+            "message": "Does no longer output coordinates, when the location update did not contain coordinates",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1542699582684,
+    "exampleProjectId": "kIZ3Ms",
+    "id": "7d9ae643-d011-417e-afe3-b3acb78a6d63",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Browser Support",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Latitude",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Longitude",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Data"
+                "name": "Data",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "7d9ae643-d011-417e-afe3-b3acb78a6d63",
-    "created": 1542699582684,
-    "exampleProjectId": "kIZ3Ms",
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "Does no longer output coordinates, when the location update did not contain coordinates",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1719850372788
-        }
-    ],
-    "isReleased": true
+    "summary": "tries to get the geo coordinates from the mobile device/browser",
+    "tags": [
+        "gps",
+        "latitude",
+        "longitude",
+        "position",
+        "location",
+        "coordinates",
+        "where am i",
+        "map"
+    ]
 }

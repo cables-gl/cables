@@ -1,60 +1,22 @@
 {
-    "id": "dedf04b8-7f01-4802-b380-cce9ce808c32",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1582124956971
+            "date": 1582124956971,
+            "message": "created op"
         },
         {
-            "message": "Html.IFrame_v2 renamed to Ops.Html.Elements.IFrame_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734352973884
+            "date": 1734352973884,
+            "message": "Html.IFrame_v2 renamed to Ops.Html.Elements.IFrame_v2",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1582124970368,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "5",
-                "name": "URL",
-                "group": "Attributes"
-            },
-            {
-                "type": "5",
-                "name": "ID",
-                "group": "Attributes"
-            },
-            {
-                "type": "0",
-                "name": "Show Border",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Element"
-            }
-        ]
-    },
-    "summary": "Show another website in an iframe element",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -72,9 +34,56 @@
         ]
     },
     "exampleProjectId": "SLesr2",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "dedf04b8-7f01-4802-b380-cce9ce808c32",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Size",
+                "name": "width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "height",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Attributes",
+                "name": "URL",
+                "type": "5"
+            },
+            {
+                "group": "Attributes",
+                "name": "ID",
+                "type": "5"
+            },
+            {
+                "name": "Show Border",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Show another website in an iframe element",
+    "tags": [
+        "embed",
+        "website",
+        "webpage",
+        "url",
+        "frame",
+        "external site",
+        "inline frame"
+    ],
+    "youtubeids": []
 }

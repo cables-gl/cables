@@ -1,112 +1,120 @@
 {
-    "summary": "Voronoi Noise function",
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1558958462098,
+            "message": "code cleanup ports",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1658399661808,
+            "message": "sync default values between port and shader",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1651050941195,
+    "credits": [
+        {
+            "author": "Patricio Gonzalez Vivo & Jen Lowe",
+            "licence": "Copyright 2015 Patricio Gonzalez Vivo",
+            "title": "Voronoise Shader",
+            "url": "https://thebookofshaders.com/12/"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "3zb6Us",
+    "id": "0e68dbf4-dc3e-448d-b1e1-256dde99802a",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Movement",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fill index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw Isolines",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw Distance",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw Center",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             }
         ]
     },
-    "credits": [
-        {
-            "title": "Voronoise Shader",
-            "author": "Patricio Gonzalez Vivo & Jen Lowe",
-            "url": "https://thebookofshaders.com/12/",
-            "licence": "Copyright 2015 Patricio Gonzalez Vivo"
-        }
+    "license": "MIT",
+    "summary": "Voronoi Noise function",
+    "tags": [
+        "voronoi",
+        "cells",
+        "cellular",
+        "mosaic",
+        "procedural",
+        "pattern"
     ],
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "0e68dbf4-dc3e-448d-b1e1-256dde99802a",
-    "created": 1651050941195,
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup ports",
-            "author": "andro",
-            "date": 1558958462098,
-            "type": "new op"
-        },
-        {
-            "message": "sync default values between port and shader",
-            "author": "stephan",
-            "date": 1658399661808,
-            "type": "bugfix"
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "3zb6Us",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

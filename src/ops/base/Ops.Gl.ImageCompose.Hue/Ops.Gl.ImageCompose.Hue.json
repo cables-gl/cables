@@ -1,37 +1,17 @@
 {
-    "summary": "Adjust Hue of current ImageCompose",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "hue",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": "2",
-                "name": "Offset",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "94ef0da0-c920-415c-81b0-fecbd437991d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854704164,
+            "message": "Ops.Gl.TextureEffects.Hue renamed to Ops.Gl.ImageCompose.Hue",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1510738260027,
     "docs": {
         "ports": [
@@ -45,31 +25,59 @@
             }
         ]
     },
+    "exampleProjectId": "kubmT6",
+    "id": "94ef0da0-c920-415c-81b0-fecbd437991d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "hue",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": "2"
+            },
+            {
+                "name": "Offset",
+                "objType": "texture",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Adjust Hue of current ImageCompose",
+    "tags": [
+        "color shift",
+        "rotate hue",
+        "tint",
+        "color wheel",
+        "colorize",
+        "hsv"
+    ],
     "todos": [
         {
-            "message": "Add Amount Slider and Mask Texture Input",
             "author": "bagoof",
-            "id": "182b59f6-02e6-4b3e-8301-843faa57c6d0",
             "date": 1560196212801,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1665135629951
+            "deletedDate": 1665135629951,
+            "id": "182b59f6-02e6-4b3e-8301-843faa57c6d0",
+            "message": "Add Amount Slider and Mask Texture Input"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "kubmT6",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Hue renamed to Ops.Gl.ImageCompose.Hue",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854704164
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

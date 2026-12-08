@@ -1,101 +1,110 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Scroll Z",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Deform X",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Deform Y",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Deform Z",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "WorldSpace",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "perlin noise vertex wobble deformer",
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "8118b7a9-2ba7-4607-8fd1-8525d6fcf0d6",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1505491754109,
-    "youtubeid": "",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "8RexP8",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "8118b7a9-2ba7-4607-8fd1-8525d6fcf0d6",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Scroll Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Deform X",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Deform Y",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Deform Z",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "perlin noise vertex wobble deformer",
+    "tags": [
+        "noise",
+        "displace",
+        "organic",
+        "wobble",
+        "wave",
+        "vertex",
+        "volume"
+    ],
+    "youtubeid": ""
 }

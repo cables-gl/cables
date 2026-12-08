@@ -1,46 +1,13 @@
 {
-    "id": "fcf0f2a3-42db-485c-8c0b-15c5eb1f18c7",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1580144475278
+            "date": 1580144475278,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1580144520884,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Num Lines",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Reverse",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Force Num Lines",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Limit number of lines in a string",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -62,6 +29,48 @@
         ]
     },
     "exampleProjectId": "ZCUND-",
+    "id": "fcf0f2a3-42db-485c-8c0b-15c5eb1f18c7",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Num Lines",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Reverse",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Force Num Lines",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Limit number of lines in a string",
+    "tags": [
+        "lines",
+        "truncate",
+        "cut",
+        "max lines",
+        "newline",
+        "shorten",
+        "trim"
+    ],
+    "youtubeids": []
 }

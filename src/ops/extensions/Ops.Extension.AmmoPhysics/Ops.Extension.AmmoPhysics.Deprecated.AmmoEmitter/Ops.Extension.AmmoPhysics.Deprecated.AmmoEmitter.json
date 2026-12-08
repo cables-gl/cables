@@ -1,139 +1,34 @@
 {
-    "id": "0c568898-f2e0-47b3-b44f-5d0e7c2cda57",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1652868079457
+            "date": 1652868079457,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.AmmoEmitter renamed to Ops.Physics.Ammo.AmmoEmitter",
             "author": "pandur",
-            "date": 1652879061806
+            "date": 1652879061806,
+            "message": "Ops.User.pandur.AmmoEmitter renamed to Ops.Physics.Ammo.AmmoEmitter"
         },
         {
+            "author": "pandur",
+            "date": 1694677135395,
             "message": "Ops.Physics.Ammo.AmmoEmitter renamed to Ops.Extension.AmmoPhysics.AmmoEmitter",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694677135395
+            "type": "rename"
         },
         {
-            "message": "op Extension.AmmoPhysics.AmmoEmitter was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1782811948258
+            "date": 1782811948258,
+            "message": "op Extension.AmmoPhysics.AmmoEmitter was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1652868128714,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            },
-            {
-                "type": 0,
-                "name": "Limit Bodies",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mass",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Add index to name",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            },
-            {
-                "type": 0,
-                "name": "Friction",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rolling Friction",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Restitution",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Spawn One"
-            },
-            {
-                "type": 1,
-                "name": "Remove All"
-            },
-            {
-                "type": 1,
-                "name": "Activate All"
-            },
-            {
-                "type": 0,
-                "name": "Remove Y<-100",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Total Bodies",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Positions"
-            },
-            {
-                "type": 3,
-                "name": "Rotations Quats"
-            }
-        ]
-    },
-    "summary": "Emit Ammo physics bodies by triggering",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "5hQROe",
     "docs": {
         "ports": [
             {
@@ -210,9 +105,114 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
+    "exampleProjectId": "5hQROe",
+    "id": "0c568898-f2e0-47b3-b44f-5d0e7c2cda57",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Limit Bodies",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mass",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Add index to name",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Friction",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rolling Friction",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Restitution",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Spawn One",
+                "type": 1
+            },
+            {
+                "name": "Remove All",
+                "type": 1
+            },
+            {
+                "name": "Activate All",
+                "type": 1
+            },
+            {
+                "name": "Remove Y<-100",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Total Bodies",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Positions",
+                "type": 3
+            },
+            {
+                "name": "Rotations Quats",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Emit Ammo physics bodies by triggering",
+    "youtubeids": []
 }

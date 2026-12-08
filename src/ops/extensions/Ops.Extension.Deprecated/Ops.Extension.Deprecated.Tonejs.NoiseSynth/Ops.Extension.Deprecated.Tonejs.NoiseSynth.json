@@ -1,36 +1,36 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Composed of a noise generators, a Filter and two Envelopes",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Noise Type"
-            },
-            {
-                "type": "2",
-                "name": "Envelope"
-            },
-            {
-                "type": "4",
-                "name": "Volume"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "aae4e3c3-1d2f-4ad2-9133-9a272105daa1",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "aae4e3c3-1d2f-4ad2-9133-9a272105daa1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Noise Type",
+                "type": "0"
+            },
+            {
+                "name": "Envelope",
+                "type": "2"
+            },
+            {
+                "name": "Volume",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Composed of a noise generators, a Filter and two Envelopes"
 }

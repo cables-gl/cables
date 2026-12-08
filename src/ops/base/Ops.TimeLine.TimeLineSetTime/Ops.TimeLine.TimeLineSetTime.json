@@ -1,40 +1,49 @@
 {
-    "id": "c65f3975-0901-4252-b040-f21f9b144d70",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1576832760392
+            "date": 1576832760392,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1576832794203,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "set current time of timeline",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "3F6DOe",
+    "id": "c65f3975-0901-4252-b040-f21f9b144d70",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set current time of timeline",
+    "tags": [
+        "seek",
+        "jump",
+        "scrub",
+        "position",
+        "go to time",
+        "cue",
+        "set position"
+    ],
+    "youtubeids": []
 }

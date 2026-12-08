@@ -1,70 +1,18 @@
 {
-    "id": "23957c3c-963e-48bb-924e-6957be3da858",
+    "authorName": "tim",
     "changelog": [
         {
-            "message": "created op",
             "author": "tim",
-            "date": 1599660449801
+            "date": 1599660449801,
+            "message": "created op"
         },
         {
-            "message": "Ops.WebAudio.AudioPlayer_v2 renamed to Ops.Deprecated.WebAudio.AudioPlayer_v2",
             "author": "pandur",
-            "date": 1610524381081
+            "date": 1610524381081,
+            "message": "Ops.WebAudio.AudioPlayer_v2 renamed to Ops.Deprecated.WebAudio.AudioPlayer_v2"
         }
     ],
-    "authorName": "tim",
     "created": 1599660471595,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "File"
-            },
-            {
-                "type": "0",
-                "name": "Play",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Autoplay",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Volume",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Synchronized Player",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Loop",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio out"
-            },
-            {
-                "type": "0",
-                "name": "Playing",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Ended"
-            }
-        ]
-    },
-    "summary": "Plays an audio file, linked to the timeline",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -105,6 +53,58 @@
             }
         ]
     },
+    "id": "23957c3c-963e-48bb-924e-6957be3da858",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "File",
+                "type": "5"
+            },
+            {
+                "name": "Play",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Autoplay",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Synchronized Player",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Loop",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio out",
+                "type": "2"
+            },
+            {
+                "name": "Playing",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Ended",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Plays an audio file, linked to the timeline",
+    "youtubeids": []
 }

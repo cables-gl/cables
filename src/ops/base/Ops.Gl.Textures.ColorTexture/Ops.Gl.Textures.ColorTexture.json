@@ -1,46 +1,54 @@
 {
-    "summary": "Simple texture filled with one color",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1520152882433,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QuT1X2",
+    "id": "59b94270-0364-4c0f-a9fc-ba2561696a23",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture_out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "59b94270-0364-4c0f-a9fc-ba2561696a23",
-    "created": 1520152882433,
-    "exampleProjectId": "QuT1X2",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Simple texture filled with one color",
+    "tags": [
+        "solid color",
+        "fill",
+        "flat",
+        "single color",
+        "swatch",
+        "plain"
+    ]
 }

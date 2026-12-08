@@ -1,33 +1,42 @@
 {
-    "id": "3d5bba7c-33cd-4948-af49-646bc71d438b",
-    "created": 1717508625222,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1717508625223
+            "date": 1717508625223,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Output the current patch coordinates",
-    "license": "MIT",
+    "created": 1717508625222,
     "docs": {
         "ports": []
     },
-    "isReleased": true
+    "id": "3d5bba7c-33cd-4948-af49-646bc71d438b",
+    "isReleased": true,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Output the current patch coordinates",
+    "tags": [
+        "coordinates",
+        "position",
+        "patchfield",
+        "editor",
+        "xy",
+        "mouse position",
+        "debug"
+    ]
 }

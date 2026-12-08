@@ -1,0 +1,66 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708358266766,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "created": 1708358266712,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nc4BAy",
+    "id": "3c8bf51e-c676-4d8e-910a-c5bf77953540",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sets the fill color for the canvas2d ops below it",
+    "tags": [
+        "color",
+        "fill",
+        "paint",
+        "brush",
+        "fillstyle",
+        "gradient"
+    ]
+}

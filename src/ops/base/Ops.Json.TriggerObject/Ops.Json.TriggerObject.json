@@ -1,41 +1,50 @@
 {
     "authorName": "pandur",
-    "id": "e437c074-190f-4adb-8265-3fddea27fe33",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1750153888819,
+            "message": "Json.ObjectTrigger renamed to Ops.Json.TriggerObject",
+            "type": "rename"
+        }
+    ],
     "created": 1520334722051,
+    "docs": {
+        "ports": []
+    },
+    "id": "e437c074-190f-4adb-8265-3fddea27fe33",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "set output object when triggered",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Json.ObjectTrigger renamed to Ops.Json.TriggerObject",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750153888819
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "send",
+        "output",
+        "emit",
+        "on trigger",
+        "object",
+        "latch",
+        "hold"
+    ]
 }

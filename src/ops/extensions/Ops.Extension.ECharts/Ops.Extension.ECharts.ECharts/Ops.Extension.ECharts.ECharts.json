@@ -1,125 +1,31 @@
 {
-    "id": "576db162-78fc-422d-86df-0d4a4e66a44e",
+    "authorName": "kikohs",
     "changelog": [
         {
-            "message": "created op",
             "author": "kikohs",
-            "date": 1614945454218
+            "date": 1614945454218,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.stephan.ECharts renamed to Ops.Libs.ECharts",
             "author": "stephan",
-            "date": 1614949304600
+            "date": 1614949304600,
+            "message": "Ops.User.stephan.ECharts renamed to Ops.Libs.ECharts"
         },
         {
-            "message": "Ops.Libs.ECharts renamed to Ops.Libs.ECharts.ECharts",
             "author": "stephan",
-            "date": 1614949392117
+            "date": 1614949392117,
+            "message": "Ops.Libs.ECharts renamed to Ops.Libs.ECharts.ECharts"
         },
         {
-            "message": "Ops.Libs.ECharts.ECharts renamed to Ops.Extension.ECharts.ECharts",
             "author": "stephan",
-            "date": 1671008802472
+            "date": 1671008802472,
+            "message": "Ops.Libs.ECharts.ECharts renamed to Ops.Extension.ECharts.ECharts"
         }
     ],
-    "authorName": "kikohs",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1614945508201,
-    "libs": [
-        "echarts.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Create"
-            },
-            {
-                "type": 2,
-                "name": "Parent DOM element"
-            },
-            {
-                "type": 5,
-                "name": "Id"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Chart Object"
-            },
-            {
-                "type": 2,
-                "name": "Merge options"
-            },
-            {
-                "type": 0,
-                "name": "Renderer index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Renderer"
-            },
-            {
-                "type": 0,
-                "name": "Theme index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Theme"
-            },
-            {
-                "type": 2,
-                "name": "Custom theme obj"
-            },
-            {
-                "type": 2,
-                "name": "Init extra Options"
-            },
-            {
-                "type": 0,
-                "name": "Style",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "DOM Element"
-            },
-            {
-                "type": 2,
-                "name": "ECharts instance"
-            },
-            {
-                "type": 1,
-                "name": "Chart updated"
-            },
-            {
-                "type": 1,
-                "name": "Theme changed"
-            }
-        ]
-    },
-    "summary": "wrapper for echarts-library",
-    "issues": "The ECharts WebGL extension library is not supported (yet).",
-    "youtubeids": [
-        "moeK10BhmAw"
-    ],
     "docs": {
         "ports": [
             {
@@ -201,9 +107,115 @@
         ]
     },
     "exampleProjectId": "iY6lbI",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "576db162-78fc-422d-86df-0d4a4e66a44e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "The ECharts WebGL extension library is not supported (yet).",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Create",
+                "type": 1
+            },
+            {
+                "name": "Parent DOM element",
+                "type": 2
+            },
+            {
+                "name": "Id",
+                "type": 5
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Chart Object",
+                "type": 2
+            },
+            {
+                "name": "Merge options",
+                "type": 2
+            },
+            {
+                "name": "Renderer index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Renderer",
+                "type": 5
+            },
+            {
+                "name": "Theme index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Theme",
+                "type": 5
+            },
+            {
+                "name": "Custom theme obj",
+                "type": 2
+            },
+            {
+                "name": "Init extra Options",
+                "type": 2
+            },
+            {
+                "name": "Style",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "DOM Element",
+                "type": 2
+            },
+            {
+                "name": "ECharts instance",
+                "type": 2
+            },
+            {
+                "name": "Chart updated",
+                "type": 1
+            },
+            {
+                "name": "Theme changed",
+                "type": 1
+            }
+        ]
+    },
+    "libs": [
+        "echarts.js"
+    ],
+    "license": "MIT",
+    "summary": "wrapper for echarts-library",
+    "tags": [
+        "chart",
+        "graph",
+        "plot",
+        "data visualization",
+        "diagram",
+        "bars",
+        "pie",
+        "line chart",
+        "statistics",
+        "apache echarts"
+    ],
+    "youtubeids": [
+        "moeK10BhmAw"
+    ]
 }

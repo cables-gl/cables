@@ -1,58 +1,67 @@
 {
-    "id": "6c6a4c81-eb9d-49bd-af10-6f7ae3044443",
-    "created": 1771607803339,
-    "license": "MIT",
     "authorName": "60hz",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "60hz",
-            "date": 1771607803340
+            "date": 1771607803340,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "webaudio"
+    ],
+    "created": 1771607803339,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MuwFKb",
+    "id": "6c6a4c81-eb9d-49bd-af10-6f7ae3044443",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Audio In",
-                "objType": "audioNode"
+                "objType": "audioNode",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Resolution index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Color"
+                "name": "Color",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Gain",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Audio Out",
-                "objType": "audioNode"
+                "objType": "audioNode",
+                "type": 2
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Visualize an audionode object as a waveform",
-    "coreLibs": [
-        "webaudio"
-    ],
-    "isReleased": true,
-    "exampleProjectId": "MuwFKb"
+    "tags": [
+        "oscilloscope",
+        "debug",
+        "visualize",
+        "scope",
+        "wave",
+        "audio meter",
+        "signal"
+    ]
 }

@@ -1,114 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "AudioBuffer 0"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 1"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 2"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 3"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 4"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 5"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 6"
-            },
-            {
-                "type": "2",
-                "name": "AudioBuffer 7"
-            },
-            {
-                "type": "1",
-                "name": "Start Buffer"
-            },
-            {
-                "type": "0",
-                "name": "Buffer Index"
-            },
-            {
-                "type": "0",
-                "name": "Time"
-            },
-            {
-                "type": "0",
-                "name": "Fade In Time"
-            },
-            {
-                "type": "0",
-                "name": "Offset"
-            },
-            {
-                "type": "0",
-                "name": "Duration"
-            },
-            {
-                "type": "0",
-                "name": "Pitch"
-            },
-            {
-                "type": "0",
-                "name": "Gain"
-            },
-            {
-                "type": "1",
-                "name": "Start Buffer (Loop)"
-            },
-            {
-                "type": "0",
-                "name": "Loop Start Time"
-            },
-            {
-                "type": "0",
-                "name": "Loop End Time"
-            },
-            {
-                "type": "1",
-                "name": "Stop Buffer"
-            },
-            {
-                "type": "1",
-                "name": "Stop All Buffers"
-            },
-            {
-                "type": "0",
-                "name": "Fade Out Time"
-            },
-            {
-                "type": "0",
-                "name": "Volume"
-            },
-            {
-                "type": "0",
-                "name": "Mute"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "summary": "Plays back multiple one-shot samples",
     "docs": {
         "ports": [
             {
@@ -214,11 +109,116 @@
         ]
     },
     "id": "d9bb4c99-2f8b-48a1-9d8c-dcadb3124b3c",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "AudioBuffer 0",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 1",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 2",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 3",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 4",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 5",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 6",
+                "type": "2"
+            },
+            {
+                "name": "AudioBuffer 7",
+                "type": "2"
+            },
+            {
+                "name": "Start Buffer",
+                "type": "1"
+            },
+            {
+                "name": "Buffer Index",
+                "type": "0"
+            },
+            {
+                "name": "Time",
+                "type": "0"
+            },
+            {
+                "name": "Fade In Time",
+                "type": "0"
+            },
+            {
+                "name": "Offset",
+                "type": "0"
+            },
+            {
+                "name": "Duration",
+                "type": "0"
+            },
+            {
+                "name": "Pitch",
+                "type": "0"
+            },
+            {
+                "name": "Gain",
+                "type": "0"
+            },
+            {
+                "name": "Start Buffer (Loop)",
+                "type": "1"
+            },
+            {
+                "name": "Loop Start Time",
+                "type": "0"
+            },
+            {
+                "name": "Loop End Time",
+                "type": "0"
+            },
+            {
+                "name": "Stop Buffer",
+                "type": "1"
+            },
+            {
+                "name": "Stop All Buffers",
+                "type": "1"
+            },
+            {
+                "name": "Fade Out Time",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "type": "0"
+            },
+            {
+                "name": "Mute",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Plays back multiple one-shot samples"
 }

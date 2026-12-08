@@ -1,62 +1,52 @@
 {
-    "id": "8cebb27b-2a6e-4580-a543-b36a91f14879",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1665654164307,
             "message": "created op",
-            "author": "pandur",
-            "date": 1665654164307
-        },
-        {
-            "message": "Ops.User.pandur.ParseJson renamed to Ops.User.pandur.ParseObj",
-            "author": "pandur",
-            "date": 1665654314488
-        },
-        {
-            "message": "Ops.User.pandur.ParseObj renamed to Ops.Dev.ParseObj",
-            "author": "pandur",
-            "date": 1665667450068
-        },
-        {
-            "message": "Ops.Dev.ParseObj renamed to Ops.Dev.ObjGeometry",
-            "author": "pandur",
-            "date": 1665667473768
-        },
-        {
-            "message": "Ops.Dev.ObjGeometry renamed to Ops.Graphics.Geometry.ObjGeometry",
-            "author": "pandur",
-            "date": 1670921247823
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1665654212950,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "JeA8ck",
+    "id": "8cebb27b-2a6e-4580-a543-b36a91f14879",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Obj"
+                "name": "Obj",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Status"
+                "name": "Status",
+                "type": 5
             }
         ]
     },
+    "license": "MIT",
     "summary": "parse an obj string to a geometry object",
-    "docs": {
-        "ports": []
-    },
-    "caniusequery": "",
-    "exampleProjectId": "JeA8ck",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "obj file",
+        "wavefront",
+        "import",
+        "load",
+        "parse",
+        "model",
+        "3d file"
+    ]
 }

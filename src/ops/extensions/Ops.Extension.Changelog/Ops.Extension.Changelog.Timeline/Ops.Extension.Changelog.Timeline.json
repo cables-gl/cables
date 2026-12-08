@@ -1,73 +1,92 @@
 {
-    "id": "dd8baacf-36cd-498d-bbe9-76bdd89ee2f2",
-    "created": 1775890740707,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1775891000979,
             "message": "Anim title line: Added value display and functionality to manipulate values by dragging",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1775891000979
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1775891025314,
             "message": "Anim title line: Added buttons to jump next/previous keyframe and to add new ones",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1775891025314
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1776684669136,
             "message": "When clicking an op, the timeline scrolls, so the line is visible ",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1776684669136
+            "type": "bugfix"
         },
         {
+            "author": "pandur",
+            "date": 1790862658733,
             "message": " Timeline icon state of play/pause is now correctly updated when using other ways to toggle it ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1790862658733
+            "type": "improvement"
         },
         {
-            "message": "Added commands to set timeline time/frame",
-            "type": "feature",
             "author": "stephan",
-            "date": 1791206133566
+            "date": 1791206133566,
+            "message": "Added commands to set timeline time/frame",
+            "type": "feature"
         },
         {
-            "message": "Fix rounding error and positioning of timehead cursor",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1791443857047
+            "date": 1791443857047,
+            "message": "Fix rounding error and positioning of timehead cursor",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1791552504059,
+            "message": "Performance of timeline optimized",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1791552801690,
+            "message": "After loading the patch timeline will scroll and zoom to last saved state",
+            "type": "feature"
         }
     ],
-    "isReleased": true,
+    "created": 1775890740707,
     "docs": {
         "ports": []
     },
+    "id": "dd8baacf-36cd-498d-bbe9-76bdd89ee2f2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Changelog"
+    "license": "MIT",
+    "summary": "Changelog",
+    "tags": [
+        "release notes",
+        "updates",
+        "news",
+        "version history",
+        "whats new"
+    ]
 }

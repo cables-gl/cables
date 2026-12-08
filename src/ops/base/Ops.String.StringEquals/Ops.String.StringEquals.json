@@ -1,38 +1,47 @@
 {
-    "id": "ef15195a-760b-4ac5-9630-322b0ba7b722",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1559919671089
+            "date": 1559919671089,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1559919723187,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Nx2zci",
+    "id": "ef15195a-760b-4ac5-9630-322b0ba7b722",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String 1"
+                "name": "String 1",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "String 2"
+                "name": "String 2",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "check if content of two strings is the same",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "Nx2zci",
-    "isReleased": true
+    "summary": "check if content of two strings is the same",
+    "tags": [
+        "compare",
+        "same",
+        "identical",
+        "==",
+        "test",
+        "match",
+        "bool"
+    ]
 }

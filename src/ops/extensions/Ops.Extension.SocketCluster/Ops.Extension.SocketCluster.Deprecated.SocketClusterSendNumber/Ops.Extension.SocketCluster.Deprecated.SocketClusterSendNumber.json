@@ -1,41 +1,18 @@
 {
-    "id": "c573796c-26b7-425b-b3b1-d5545e855984",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "stephan",
-            "date": 1584535172895
+            "date": 1584535172895,
+            "message": "created op"
         },
         {
-            "message": "Ops.Net.SocketCluster.SocketClusterSendNumber renamed to Ops.Extension.SocketCluster.SocketClusterSendNumber",
             "author": "stephan",
-            "date": 1671003457608
+            "date": 1671003457608,
+            "message": "Ops.Net.SocketCluster.SocketClusterSendNumber renamed to Ops.Extension.SocketCluster.SocketClusterSendNumber"
         }
     ],
-    "authorName": "stephan",
     "created": 1584535177009,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "send"
-            },
-            {
-                "type": "2",
-                "name": "socket"
-            },
-            {
-                "type": "5",
-                "name": "topic"
-            },
-            {
-                "type": "0",
-                "name": "data",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "sends a number via socketcluster/websocket",
     "docs": {
         "ports": [
             {
@@ -56,6 +33,29 @@
             }
         ]
     },
+    "id": "c573796c-26b7-425b-b3b1-d5545e855984",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "send",
+                "type": "1"
+            },
+            {
+                "name": "socket",
+                "type": "2"
+            },
+            {
+                "name": "topic",
+                "type": "5"
+            },
+            {
+                "name": "data",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "sends a number via socketcluster/websocket"
 }

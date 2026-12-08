@@ -1,22 +1,13 @@
 {
     "authorName": "pandur",
-    "id": "c451ee12-67f4-4dc9-8fb8-7a6cc4295a4c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560412192982,
+            "message": "Ops.Array.Array3xTo2x renamed to Ops.Array.Array3To2"
+        }
+    ],
     "created": 1519807674289,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array3x"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array2x"
-            }
-        ]
-    },
-    "summary": "Remove every 3rd item of an array - changes array length",
     "docs": {
         "ports": [
             {
@@ -29,14 +20,30 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.Array3xTo2x renamed to Ops.Array.Array3To2",
-            "author": "pandur",
-            "date": 1560412192982
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "lmn5Og",
-    "isReleased": true
+    "id": "c451ee12-67f4-4dc9-8fb8-7a6cc4295a4c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array3x",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array2x",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Remove every 3rd item of an array - changes array length",
+    "tags": [
+        "convert",
+        "xyz to xy",
+        "drop z",
+        "reduce",
+        "stride"
+    ]
 }

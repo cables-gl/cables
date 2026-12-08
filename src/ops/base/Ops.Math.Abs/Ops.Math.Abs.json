@@ -1,21 +1,6 @@
 {
-    "summary": "Returns the absolute, positive value",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "created": 1540919817048,
     "docs": {
         "ports": [
             {
@@ -28,10 +13,32 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "6b5af21d-065f-44d2-9442-8b7a254753f6",
-    "created": 1540919817048,
-    "license": "MIT",
     "exampleProjectId": "vtPZ7i",
-    "isReleased": true
+    "id": "6b5af21d-065f-44d2-9442-8b7a254753f6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Returns the absolute, positive value",
+    "tags": [
+        "absolute",
+        "positive",
+        "magnitude",
+        "modulus",
+        "remove sign"
+    ]
 }

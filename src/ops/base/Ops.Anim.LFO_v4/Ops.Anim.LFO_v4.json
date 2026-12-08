@@ -1,0 +1,133 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1711374926839,
+            "message": "added range min/max inputs ",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1724338994688,
+            "message": "Adjusted amplitudes",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1792050977385,
+            "message": "Rework op, added built-in timer, timeline, various improvements and fixes",
+            "type": "feature"
+        }
+    ],
+    "created": 1792050731702,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9EOrS8",
+    "id": "b0619d22-99fc-47be-b077-5643ab0ce880",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Waveform",
+                "name": "Waveform index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Waveform",
+                "name": "Pulse Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Waveform",
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Waveform",
+                "name": "Phase",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timer",
+                "name": "Timer index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Auto",
+                    "Time Input",
+                    "Timeline"
+                ]
+            },
+            {
+                "group": "Timer",
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timer",
+                "name": "Play",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timer",
+                "name": "Reset",
+                "type": 1
+            },
+            {
+                "group": "Range",
+                "name": "Range Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Range",
+                "name": "Range Max",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cycle Position",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cycle",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Low frequency oscillator ",
+    "tags": [
+        "oscillator",
+        "sine",
+        "wave",
+        "square",
+        "sawtooth",
+        "triangle",
+        "random",
+        "modulation",
+        "periodic",
+        "tremolo"
+    ]
+}

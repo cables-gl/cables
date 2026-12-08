@@ -1,44 +1,44 @@
 {
     "authorName": "pandur",
-    "id": "b15f57c2-4b0c-45de-962b-dd249779addf",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1660469559287,
+            "message": "new op",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1791389725575,
+            "message": "op Dev.Gl.Geometry.CopyGeometry was deprecated",
+            "type": "deprecation"
+        }
+    ],
     "created": 1660469559286,
+    "docs": {
+        "ports": []
+    },
+    "id": "b15f57c2-4b0c-45de-962b-dd249779addf",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
-    "summary": "create a copy of a geometry",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "new op",
-            "author": "pandur",
-            "date": 1660469559287,
-            "type": "new"
-        },
-        {
-            "message": "op Dev.Gl.Geometry.CopyGeometry was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1791389725575
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "create a copy of a geometry"
 }

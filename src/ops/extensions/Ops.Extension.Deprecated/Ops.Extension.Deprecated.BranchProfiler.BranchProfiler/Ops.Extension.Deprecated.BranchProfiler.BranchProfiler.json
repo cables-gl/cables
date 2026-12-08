@@ -1,0 +1,60 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1659703293599,
+            "message": "created op"
+        },
+        {
+            "author": "pandur",
+            "date": 1660556846555,
+            "message": "Ops.User.pandur.BranchProfiler renamed to Ops.Dev.BranchProfiler"
+        },
+        {
+            "author": "pandur",
+            "date": 1794906354498,
+            "message": "op Dev.BranchProfiler was deprecated",
+            "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1796648014068,
+            "message": "op Deprecated.BranchProfiler.BranchProfiler was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "branchprofiler"
+    ],
+    "created": 1659703310416,
+    "id": "5bc375f6-59f6-40f6-bc26-7b23e28d8bf2",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            },
+            {
+                "name": "Profiler Data",
+                "type": 2
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT"
+}

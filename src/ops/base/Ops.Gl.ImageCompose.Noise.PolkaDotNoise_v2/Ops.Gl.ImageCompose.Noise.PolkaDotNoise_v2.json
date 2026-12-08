@@ -1,112 +1,120 @@
 {
     "authorName": "pandur",
-    "id": "2f128bcc-0846-4565-89ad-eda22e41ca4f",
-    "created": 1651043838975,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Square Look",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Threshold",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius Low",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius High",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "noise circles",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "pKNTub",
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.Noise.PolkaDotNoise",
             "author": "pandur",
-            "date": 1651043838975
+            "date": 1651043838975,
+            "message": "cloned op from Ops.Gl.TextureEffects.Noise.PolkaDotNoise"
         },
         {
-            "message": "Ops.User.pandur.PolkaDotNoiseV2 renamed to Ops.Dev.PolkaDotNoiseV2",
             "author": "pandur",
-            "date": 1651043853065
+            "date": 1651043853065,
+            "message": "Ops.User.pandur.PolkaDotNoiseV2 renamed to Ops.Dev.PolkaDotNoiseV2"
         },
         {
-            "message": "Ops.Dev.PolkaDotNoiseV2 renamed to Ops.Gl.TextureEffects.Noise.PolkaDotNoise_v2",
             "author": "pandur",
-            "date": 1653286814301
+            "date": 1653286814301,
+            "message": "Ops.Dev.PolkaDotNoiseV2 renamed to Ops.Gl.TextureEffects.Noise.PolkaDotNoise_v2"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Noise.PolkaDotNoise_v2 renamed to Ops.Gl.ImageCompose.Noise.PolkaDotNoise_v2",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701855099858
+            "date": 1701855099858,
+            "message": "Ops.Gl.TextureEffects.Noise.PolkaDotNoise_v2 renamed to Ops.Gl.ImageCompose.Noise.PolkaDotNoise_v2",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1651043838975,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "pKNTub",
+    "id": "2f128bcc-0846-4565-89ad-eda22e41ca4f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Square Look",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius Low",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius High",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "noise circles",
+    "tags": [
+        "dots",
+        "circles",
+        "spots",
+        "bubbles",
+        "pattern",
+        "procedural"
+    ],
+    "youtubeids": []
 }

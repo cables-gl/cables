@@ -1,81 +1,17 @@
 {
     "authorName": "simod",
-    "id": "86c99074-4929-44d0-a826-49e7f8bdf5c4",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1751465913755,
+            "message": "Fix wrong vertex order in one triangle",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1559826863977,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Segments",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "border radius",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Top Left",
-                "group": "Round Corner",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Top Right",
-                "group": "Round Corner",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Bottom Left",
-                "group": "Round Corner",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Bottom Right",
-                "group": "Round Corner",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            }
-        ]
-    },
-    "summary": "Draws a rectangle with rounded corners",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -117,17 +53,91 @@
         ]
     },
     "exampleProjectId": "1la6mJ",
-    "changelog": [
-        {
-            "message": "Fix wrong vertex order in one triangle",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1751465913755
-        }
-    ],
+    "id": "86c99074-4929-44d0-a826-49e7f8bdf5c4",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "Segments",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "border radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Top Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Top Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Bottom Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Bottom Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Draws a rectangle with rounded corners",
+    "tags": [
+        "rounded corners",
+        "round rect",
+        "rounded rectangle",
+        "button",
+        "card",
+        "pill",
+        "panel",
+        "ui"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

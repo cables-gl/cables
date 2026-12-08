@@ -1,38 +1,38 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "60d26d19-d473-411a-97cc-1d981f57d342",
-    "created": 1511166739464,
-    "libs": [
-        "qrcode.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Text",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "texture"
-            }
-        ]
-    },
-    "summary": "generate a qr code as a texture",
-    "exampleProjectId": "QjlEo-",
     "changelog": [
         {
-            "message": "Ops.Gl.QrCode renamed to Ops.Deprecated.Gl.QrCode",
             "author": "pandur",
-            "date": 1654583855064
+            "date": 1654583855064,
+            "message": "Ops.Gl.QrCode renamed to Ops.Deprecated.Gl.QrCode"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1511166739464,
+    "exampleProjectId": "QjlEo-",
+    "id": "60d26d19-d473-411a-97cc-1d981f57d342",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Text",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "texture",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "qrcode.js"
+    ],
+    "license": "MIT",
+    "summary": "generate a qr code as a texture"
 }

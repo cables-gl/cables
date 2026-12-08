@@ -1,37 +1,46 @@
 {
-    "id": "b10c1bcb-c6aa-4238-bcba-bb9f33a2febf",
     "authorName": "pandur",
     "created": 1543065617794,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Value"
-            },
-            {
-                "type": 5,
-                "name": "Char"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ]
-    },
-    "summary": "create a string with a fixed length filling the space with a character",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "8LJxz7",
+    "id": "b10c1bcb-c6aa-4238-bcba-bb9f33a2febf",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "type": 5
+            },
+            {
+                "name": "Char",
+                "type": 5
+            },
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "create a string with a fixed length filling the space with a character",
+    "tags": [
+        "padding",
+        "fixed length",
+        "fill",
+        "spaces",
+        "format",
+        "align",
+        "trailing"
+    ],
+    "youtubeid": ""
 }

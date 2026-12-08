@@ -1,115 +1,126 @@
 {
-    "id": "51980908-29d2-4b4c-aebe-6d1c80aaeab8",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Source Video"
-            },
-            {
-                "type": 5,
-                "name": "Destination File"
-            },
-            {
-                "type": 0,
-                "name": "Audio index",
-                "values": [
-                    "No Change",
-                    "Remove"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Set Bitrate",
-                "group": "Video Bitrate",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Bitrate",
-                "group": "Video Bitrate"
-            },
-            {
-                "type": 0,
-                "name": "Constant",
-                "group": "Video Bitrate",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Set Codec",
-                "group": "Video Codec",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Codec",
-                "group": "Video Codec"
-            },
-            {
-                "type": 0,
-                "name": "Set Size",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Size",
-                "group": "Size"
-            },
-            {
-                "type": 0,
-                "name": "Crop Time",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Start time",
-                "group": "Timing"
-            },
-            {
-                "type": 5,
-                "name": "Duration",
-                "group": "Timing"
-            },
-            {
-                "type": 1,
-                "name": "Process"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Processing",
-                "subType": "boolean"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "license": "MIT",
-    "created": 1724414611848,
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724414611849
-        }
-    ],
-    "dependencies": [
-        {
-            "type": "npm",
-            "src": "fluent-ffmpeg"
+            "date": 1724414611849,
+            "message": "op created",
+            "type": "new op"
         }
     ],
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "FFmpeg video converter toolbox op",
+    "created": 1724414611848,
+    "dependencies": [
+        {
+            "src": "fluent-ffmpeg",
+            "type": "npm"
+        }
+    ],
     "docs": {
         "ports": []
     },
-    "isReleased": true
+    "id": "51980908-29d2-4b4c-aebe-6d1c80aaeab8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Source Video",
+                "type": 5
+            },
+            {
+                "name": "Destination File",
+                "type": 5
+            },
+            {
+                "name": "Audio index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "No Change",
+                    "Remove"
+                ]
+            },
+            {
+                "group": "Video Bitrate",
+                "name": "Set Bitrate",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Video Bitrate",
+                "name": "Bitrate",
+                "type": 5
+            },
+            {
+                "group": "Video Bitrate",
+                "name": "Constant",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Video Codec",
+                "name": "Set Codec",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Video Codec",
+                "name": "Codec",
+                "type": 5
+            },
+            {
+                "group": "Size",
+                "name": "Set Size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size",
+                "type": 5
+            },
+            {
+                "group": "Timing",
+                "name": "Crop Time",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Start time",
+                "type": 5
+            },
+            {
+                "group": "Timing",
+                "name": "Duration",
+                "type": 5
+            },
+            {
+                "name": "Process",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Processing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "FFmpeg video converter toolbox op",
+    "tags": [
+        "video",
+        "convert",
+        "transcode",
+        "encode",
+        "render",
+        "movie",
+        "mp4",
+        "compress",
+        "command line"
+    ]
 }

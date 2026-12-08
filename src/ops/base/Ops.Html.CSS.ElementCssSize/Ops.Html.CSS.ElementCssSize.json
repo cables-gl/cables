@@ -1,74 +1,82 @@
 {
-    "id": "c53a770c-cf02-41be-a7a6-ff7be8016055",
-    "created": 1733843476895,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1733843476895
+            "date": 1733843476895,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Html.ElementCssSize renamed to Ops.Html.CSS.ElementCssSize",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734352840376
+            "date": 1734352840376,
+            "message": "Html.ElementCssSize renamed to Ops.Html.CSS.ElementCssSize",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 0,
-                "name": "Method index",
-                "values": [
-                    "Absolute",
-                    "Aspect Ratio"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Aspect",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Unit index",
-                "values": [
-                    "px",
-                    "%"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "HTML Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Set the size of an element",
+    "created": 1733843476895,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "wekU8x",
-    "isReleased": true
+    "id": "c53a770c-cf02-41be-a7a6-ff7be8016055",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Method index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Absolute",
+                    "Aspect Ratio"
+                ]
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Unit index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "px",
+                    "%"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set the width and height of an HTML element",
+    "tags": [
+        "width",
+        "height",
+        "dimensions",
+        "css",
+        "resize",
+        "box"
+    ]
 }

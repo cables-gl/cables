@@ -1,82 +1,14 @@
 {
     "authorName": "simod",
-    "id": "517ed1fc-6110-4611-9cc7-8dd459191c65",
-    "created": 1551785410213,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event In",
-                "group": "MIDI"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel index",
-                "group": "MIDI",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Note index",
-                "group": "Note",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Normalize Velocity index",
-                "group": "Note",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Toggle Gate",
-                "group": "Note",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "learn"
-            },
-            {
-                "type": 1,
-                "name": "clear"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "MIDI Event Out"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "Current Note",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Velocity",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gate",
-                "subType": "boolean"
-            },
-            {
-                "type": 3,
-                "name": "Velocity Array"
-            }
-        ]
-    },
-    "summary": "Read a single midi note",
-    "issues": "",
-    "youtubeids": [
-        "eDlaFD_d5lc"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671034717358,
+            "message": "learned input parameter are transfered to remote viewer",
+            "type": "bugfix"
+        }
     ],
+    "created": 1551785410213,
     "docs": {
         "ports": [
             {
@@ -130,14 +62,93 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
-    "changelog": [
-        {
-            "message": "learned input parameter are transfered to remote viewer",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671034717358
-        }
-    ],
+    "id": "517ed1fc-6110-4611-9cc7-8dd459191c65",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "MIDI Event In",
+                "type": 2
+            },
+            {
+                "group": "MIDI",
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Note",
+                "name": "Note index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Note",
+                "name": "Normalize Velocity index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Note",
+                "name": "Toggle Gate",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "learn",
+                "type": 1
+            },
+            {
+                "name": "clear",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Current Note",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Velocity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gate",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Velocity Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Read a single midi note",
+    "tags": [
+        "key",
+        "piano",
+        "keyboard",
+        "pitch",
+        "velocity",
+        "note on",
+        "note off",
+        "pad",
+        "music"
+    ],
+    "youtubeids": [
+        "eDlaFD_d5lc"
+    ]
 }

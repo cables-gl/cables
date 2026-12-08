@@ -1,52 +1,61 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "amount",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Mask"
-            },
-            {
-                "type": "0",
-                "name": "Invert Mask",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "340efbd5-be53-4bd5-92ad-8f38d8eeecf1",
-    "created": 1508766377767,
-    "summary": "Remove colors from image / greyscale",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "g1kmT6",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.Desaturate renamed to Ops.Gl.ImageCompose.Desaturate",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701855393234
+            "date": 1701855393234,
+            "message": "Ops.Gl.TextureEffects.Desaturate renamed to Ops.Gl.ImageCompose.Desaturate",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1508766377767,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "g1kmT6",
+    "id": "340efbd5-be53-4bd5-92ad-8f38d8eeecf1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Mask",
+                "type": "2"
+            },
+            {
+                "name": "Invert Mask",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Remove colors from image / greyscale",
+    "tags": [
+        "greyscale",
+        "grayscale",
+        "black and white",
+        "bw",
+        "monochrome",
+        "saturation",
+        "gray"
+    ]
 }

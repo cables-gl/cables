@@ -1,50 +1,59 @@
 {
-    "id": "f57b2d6b-f081-4c2a-a140-3248bd517a5b",
-    "created": 1745918304314,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1745918304314
+            "date": 1745918304314,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "output keys of anim as array",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1772020557042
+            "date": 1772020557042,
+            "message": "output keys of anim as array",
+            "type": "improvement"
         }
     ],
+    "created": 1745918304314,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MbS0yn",
+    "id": "f57b2d6b-f081-4c2a-a140-3248bd517a5b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Anim"
+                "name": "Anim",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Total Keys",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length Seconds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Keys"
+                "name": "Keys",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Get information about an anim object",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "exampleProjectId": "MbS0yn"
+    "tags": [
+        "keyframes",
+        "debug",
+        "inspect",
+        "length",
+        "range",
+        "statistics",
+        "curve info"
+    ]
 }

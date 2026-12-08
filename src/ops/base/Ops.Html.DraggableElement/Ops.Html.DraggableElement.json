@@ -1,48 +1,58 @@
 {
-    "id": "c36594f2-8fa1-4b5b-816e-32dbb097c522",
-    "created": 1749562386831,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1749562386832
+            "date": 1749562386832,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element out"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Make a HTML element draggable to move it around with the mouse",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1749562386831,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "WSi9iO",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "c36594f2-8fa1-4b5b-816e-32dbb097c522",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element out",
+                "type": 2
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Make a HTML element draggable to move it around with the mouse",
+    "tags": [
+        "drag",
+        "drag and drop",
+        "move",
+        "mouse",
+        "touch",
+        "pointer",
+        "reposition",
+        "grab"
+    ]
 }

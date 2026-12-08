@@ -1,27 +1,35 @@
 {
-    "id": "4f5d56b9-28a0-47fe-86f7-7b765268d694",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1586550085564
+            "date": 1586550085564,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1586550107160,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Close"
-            }
-        ]
-    },
-    "summary": "close current window",
     "docs": {
         "ports": []
     },
-    "license": "MIT",
     "exampleProjectId": "WGBCci",
-    "isReleased": true
+    "id": "4f5d56b9-28a0-47fe-86f7-7b765268d694",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Close",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Close the current browser window",
+    "tags": [
+        "quit",
+        "exit",
+        "close tab",
+        "window.close",
+        "end",
+        "shutdown"
+    ]
 }

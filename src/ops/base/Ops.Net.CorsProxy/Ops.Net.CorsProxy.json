@@ -1,27 +1,37 @@
 {
-    "updated": 1515403362400,
     "authorName": "stephan",
-    "id": "497ba8ff-7d93-44cb-94b2-39e9d5b47d71",
     "created": 1514575845109,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "497ba8ff-7d93-44cb-94b2-39e9d5b47d71",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "url"
+                "name": "url",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "create a cables.gl CORS proxy URL",
-    "exampleProjectId": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "cross origin",
+        "cors",
+        "proxy",
+        "fetch",
+        "load external",
+        "api",
+        "workaround",
+        "remote content"
+    ],
+    "updated": 1515403362400
 }

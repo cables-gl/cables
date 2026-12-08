@@ -1,52 +1,60 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1519576849237,
+    "exampleProjectId": "-QPf26",
+    "id": "7b090629-e7ce-4c5f-a1d3-41525b762b36",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "posx",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "negx",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posy",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "negy",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "posz",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "negz",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "cubemap"
+                "name": "cubemap",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "combine 6 textures to a cubemap",
-    "authorName": "pandur",
-    "id": "7b090629-e7ce-4c5f-a1d3-41525b762b36",
-    "created": 1519576849237,
-    "exampleProjectId": "-QPf26",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "skybox",
+        "environment",
+        "six faces",
+        "reflection",
+        "cube texture",
+        "assemble"
+    ]
 }

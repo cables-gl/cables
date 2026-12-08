@@ -1,21 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Variable",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "read a variable number",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560418347970,
+            "message": "Ops.Vars.Variable renamed to Ops.Vars.VarGetNumber"
+        }
+    ],
+    "created": 1548885174898,
     "docs": {
         "ports": [
             {
@@ -28,21 +20,38 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "1tfFT6",
     "id": "1b9c4504-d69a-43c2-b747-8ca795a8950f",
-    "created": 1548885174898,
+    "isReleased": true,
     "issues": "",
-    "changelog": [
-        {
-            "message": "Ops.Vars.Variable renamed to Ops.Vars.VarGetNumber",
-            "author": "pandur",
-            "date": 1560418347970
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Variable",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "read a variable number",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "wireless",
+        "global",
+        "receive",
+        "value"
     ],
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "exampleProjectId": "1tfFT6",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

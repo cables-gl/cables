@@ -1,36 +1,44 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1541052805439,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QuT1X2",
+    "id": "fc124913-0916-4f5c-83e0-702ddf66420c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "A very simple empty transparent texture with an opacity of 0",
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "fc124913-0916-4f5c-83e0-702ddf66420c",
-    "created": 1541052805439,
-    "exampleProjectId": "QuT1X2",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "blank",
+        "transparent",
+        "placeholder",
+        "nothing",
+        "default",
+        "null texture"
+    ]
 }

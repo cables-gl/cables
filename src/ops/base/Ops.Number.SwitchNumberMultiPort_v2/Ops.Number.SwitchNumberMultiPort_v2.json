@@ -1,54 +1,63 @@
 {
-    "id": "b7654e88-e6d3-4840-8fef-3d5ba0f462b6",
-    "created": 1765450403356,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716884900493
+            "date": 1716884900493,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1765450403356,
+    "docs": {
+        "ports": []
+    },
+    "id": "b7654e88-e6d3-4840-8fef-3d5ba0f462b6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Numbers_0",
+                "group": "Numbers",
                 "longPort": 2,
-                "group": "Numbers",
-                "subType": "number"
+                "name": "Numbers_0",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "Numbers_1",
-                "uititle": "add port",
                 "group": "Numbers",
-                "subType": "number"
+                "name": "Numbers_1",
+                "subType": "number",
+                "type": 0,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Switch between multiple number inputs",
     "license": "MIT",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "summary": "Switch between multiple number inputs",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "many inputs"
+    ]
 }

@@ -1,48 +1,6 @@
 {
-    "summary": "Animates a text/string, like it is being typed out by a person",
-    "updated": 1538418659151,
     "authorName": "pandur",
-    "id": "61b0db65-814c-403f-b4d1-2b58e6311454",
     "created": 1518872140148,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "text",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Restart"
-            },
-            {
-                "type": "0",
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Speed Variation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Changed"
-            },
-            {
-                "type": "1",
-                "name": "Finished"
-            }
-        ]
-    },
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -72,6 +30,57 @@
         ]
     },
     "exampleProjectId": "",
+    "id": "61b0db65-814c-403f-b4d1-2b58e6311454",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "text",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Restart",
+                "type": "1"
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Speed Variation",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Changed",
+                "type": "1"
+            },
+            {
+                "name": "Finished",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Animates a text/string, like it is being typed out by a person",
+    "tags": [
+        "typewriter",
+        "typing",
+        "text reveal",
+        "characters",
+        "write on",
+        "type out",
+        "letters"
+    ],
+    "updated": 1538418659151
 }

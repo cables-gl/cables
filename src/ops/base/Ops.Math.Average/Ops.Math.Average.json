@@ -1,32 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "12a93cd3-348b-460a-aa02-f66690062322",
     "created": 1519023942732,
+    "docs": {
+        "ports": []
+    },
+    "id": "12a93cd3-348b-460a-aa02-f66690062322",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Influence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "average of last two values",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "smooth",
+        "lowpass",
+        "ease",
+        "damping",
+        "inertia",
+        "lag",
+        "filter",
+        "mean"
+    ]
 }

@@ -1,67 +1,18 @@
 {
-    "id": "d2343a1e-64ea-45b2-99ed-46e167bbdcd3",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1595496213023
+            "date": 1595496213023,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.MathExpression renamed to Ops.Math.MathExpression",
             "author": "simod",
-            "date": 1595496245906
+            "date": 1595496245906,
+            "message": "Ops.User.simod.MathExpression renamed to Ops.Math.MathExpression"
         }
     ],
-    "authorName": "simod",
     "created": 1595496215377,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "A",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "B",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "C",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "D",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": "5",
-                "name": "Expression",
-                "group": "Expression"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Expression Valid",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "calculates a user defined mathematical expression",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -95,6 +46,63 @@
         ]
     },
     "exampleProjectId": "s5-tve",
+    "id": "d2343a1e-64ea-45b2-99ed-46e167bbdcd3",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Parameters",
+                "name": "A",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Parameters",
+                "name": "B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Parameters",
+                "name": "C",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Parameters",
+                "name": "D",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Expression",
+                "name": "Expression",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Expression Valid",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "calculates a user defined mathematical expression",
+    "tags": [
+        "formula",
+        "equation",
+        "expression",
+        "calculate",
+        "parser",
+        "function"
+    ],
+    "youtubeids": []
 }

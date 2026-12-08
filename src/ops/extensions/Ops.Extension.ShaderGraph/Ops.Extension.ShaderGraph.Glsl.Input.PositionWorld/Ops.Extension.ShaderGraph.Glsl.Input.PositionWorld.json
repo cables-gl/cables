@@ -1,0 +1,30 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796208894209,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796209101797,
+            "message": "Local.PositionWorld renamed to Ops.Extension.ShaderGraph.Glsl.Input.PositionWorld",
+            "type": "rename"
+        }
+    ],
+    "created": 1796208894199,
+    "id": "be4a9d30-f2c0-441f-9b8b-fc75db98f4e4",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec3",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT"
+}

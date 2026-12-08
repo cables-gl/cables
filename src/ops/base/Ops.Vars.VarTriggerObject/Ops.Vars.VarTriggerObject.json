@@ -1,41 +1,17 @@
 {
-    "id": "93939bed-e43c-48e1-aa45-0a73534bd5d6",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1593236765771,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
-    "created": 1614259627755,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "vargetset"
     ],
-    "summary": "Set an object variable by trigger",
-    "issues": "",
-    "youtubeids": [
-        "30v_GQc6ajA"
-    ],
+    "created": 1614259627755,
     "docs": {
         "ports": [
             {
@@ -44,6 +20,39 @@
             }
         ]
     },
+    "id": "93939bed-e43c-48e1-aa45-0a73534bd5d6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set an object variable by trigger",
+    "tags": [
+        "write",
+        "variable",
+        "store",
+        "on trigger",
+        "set",
+        "json",
+        "save"
+    ],
+    "youtubeids": [
+        "30v_GQc6ajA"
+    ]
 }

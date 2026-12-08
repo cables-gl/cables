@@ -1,26 +1,35 @@
 {
-    "summary": "set the mouse cursor",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "cursor index",
-                "subType": "integer"
-            },
-            {
-                "type": "1",
-                "name": "Set Cursor"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "409f94da-6264-435c-8e73-03e8d2275e04",
-    "created": 1537174036326,
-    "exampleProjectId": "_f5W8s",
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1537174036326,
+    "exampleProjectId": "_f5W8s",
+    "id": "409f94da-6264-435c-8e73-03e8d2275e04",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "cursor index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Set Cursor",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set the CSS mouse cursor style of an HTML element",
+    "tags": [
+        "mouse pointer",
+        "hand",
+        "pointer",
+        "cursor style",
+        "crosshair",
+        "css",
+        "hover"
+    ]
 }

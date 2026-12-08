@@ -1,47 +1,17 @@
 {
     "authorName": "pandur",
-    "id": "48d72532-afa6-40c9-a895-00a43635a94b",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1671034247170,
+            "message": "switch for normalized input values",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519852858295,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Input Type index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger out"
-            },
-            {
-                "type": 0,
-                "name": "Result X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Result Y",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "convert screen coordinates to a 3d position",
     "docs": {
         "ports": [
             {
@@ -66,31 +36,69 @@
             }
         ]
     },
+    "exampleProjectId": "mDiCq6",
+    "id": "48d72532-afa6-40c9-a895-00a43635a94b",
+    "isReleased": true,
     "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Input Type index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": 1
+            },
+            {
+                "name": "Result X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Result Y",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts screen coordinates to a 3D position",
+    "tags": [
+        "unproject",
+        "raycast",
+        "mouse to world",
+        "screen to world",
+        "pick",
+        "2d to 3d"
+    ],
     "todos": [
         {
-            "message": "Add trigger out",
             "author": "andro",
-            "id": "4fe81e4c-6c77-49e5-9d41-11af8d83272e",
             "date": 1558357882570,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1628170172386
+            "deletedDate": 1628170172386,
+            "id": "4fe81e4c-6c77-49e5-9d41-11af8d83272e",
+            "message": "Add trigger out"
         }
     ],
-    "youtubeids": [],
-    "exampleProjectId": "mDiCq6",
-    "changelog": [
-        {
-            "message": "switch for normalized input values",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1671034247170
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

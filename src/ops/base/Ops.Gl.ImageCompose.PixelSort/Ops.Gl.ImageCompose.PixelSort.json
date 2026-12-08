@@ -1,0 +1,79 @@
+{
+    "author": "pandur",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792046544252,
+            "message": "Dev.Gl.ImageCompose.SortPixels renamed to Ops.Gl.ImageCompose.PixelSort",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1704730340553,
+    "docs": {
+        "ports": []
+    },
+    "id": "0d210f0b-adb9-46a5-a331-dc5cf212757d",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Structure index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Rows",
+                    "Columns"
+                ]
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Sort index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Luminance",
+                    "R",
+                    "G",
+                    "B"
+                ]
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Group",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sort image pixels by structure, optionally masked",
+    "tags": [
+        "glitch",
+        "sort",
+        "luminance",
+        "brightness",
+        "smear",
+        "databend"
+    ]
+}

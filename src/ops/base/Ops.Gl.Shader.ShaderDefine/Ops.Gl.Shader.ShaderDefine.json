@@ -1,52 +1,61 @@
 {
-    "id": "1f870586-1ae4-4b7e-9dd7-24c300c989ba",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1557744529358
+            "date": 1557744529358,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1557744606556,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Shader"
-            },
-            {
-                "type": "5",
-                "name": "Name"
-            },
-            {
-                "type": "5",
-                "name": "Value"
-            },
-            {
-                "type": "0",
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Set shader defines",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": []
     },
+    "id": "1f870586-1ae4-4b7e-9dd7-24c300c989ba",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Shader",
+                "type": "2"
+            },
+            {
+                "name": "Name",
+                "type": "5"
+            },
+            {
+                "name": "Value",
+                "type": "5"
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set shader defines",
+    "tags": [
+        "glsl",
+        "preprocessor",
+        "#define",
+        "shader",
+        "macro",
+        "flag",
+        "custom shader"
+    ],
     "todos": [
         {
-            "message": "Needs docs and an example",
             "author": "andro",
-            "id": "7f787fa1-ac98-419b-95b4-863254b57853",
             "date": 1558362029913,
             "deleted": true,
             "deletedBy": "cables",
-            "deletedDate": 1605512024212
+            "deletedDate": 1605512024212,
+            "id": "7f787fa1-ac98-419b-95b4-863254b57853",
+            "message": "Needs docs and an example"
         }
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

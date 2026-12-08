@@ -1,147 +1,158 @@
 {
-    "summary": "Cellular automata system as feedback loop texture.",
-    "issues": "",
-    "youtubeids": [],
+    "authorName": "action",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1670509802843,
+            "message": "cloned op from Ops.Gl.TextureEffects.ReactionDiffusionSystem"
+        },
+        {
+            "author": "stephan",
+            "date": 1670509889355,
+            "message": "Ops.User.stephan.ReactionDiffusionSystem_v2 renamed to Ops.Extension.ReactionDiffusion.ReactionDiffusionSystem_v2"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1670509802843,
     "docs": {
         "ports": []
     },
-    "authorName": "action",
+    "exampleProjectId": "XLCybk",
     "id": "8344870d-a76c-4a67-87a5-6e8cddc5108f",
-    "created": 1670509802843,
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "reset"
+                "name": "reset",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Use Viewport Size",
-                "group": "Texture Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Width",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Texture Size",
                 "name": "Height",
-                "group": "Texture Size",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "Texture In",
                 "group": "Input Reaction",
-                "objType": "texture"
+                "name": "Texture In",
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Simulation",
                 "name": "speed",
-                "group": "Simulation",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Simulation",
                 "name": "Seed",
-                "group": "Simulation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Presets index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Feed",
                 "name": "feed",
-                "group": "Feed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Feed",
                 "name": "feed variation",
-                "group": "Feed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Kill",
                 "name": "kill",
-                "group": "Kill",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Kill",
                 "name": "kill variation",
-                "group": "Kill",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Diffusion Scale",
                 "name": "diffusion scale",
-                "group": "Diffusion Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Diffusion Scale",
                 "name": "diffusion scale variation",
-                "group": "Diffusion Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Environment",
                 "name": "anisotropy",
-                "group": "Environment",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Environment",
                 "name": "Noise Scale",
-                "group": "Environment",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "separate Fields",
                 "group": "Environment",
-                "subType": "boolean"
+                "name": "separate Fields",
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Texture Out",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.ReactionDiffusionSystem",
-            "author": "stephan",
-            "date": 1670509802843
-        },
-        {
-            "message": "Ops.User.stephan.ReactionDiffusionSystem_v2 renamed to Ops.Extension.ReactionDiffusion.ReactionDiffusionSystem_v2",
-            "author": "stephan",
-            "date": 1670509889355
-        }
+    "license": "MIT",
+    "summary": "Cellular automata system as feedback loop texture.",
+    "tags": [
+        "gray scott",
+        "turing patterns",
+        "cellular automata",
+        "organic",
+        "feedback",
+        "coral",
+        "procedural",
+        "simulation",
+        "texture"
     ],
-    "exampleProjectId": "XLCybk",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

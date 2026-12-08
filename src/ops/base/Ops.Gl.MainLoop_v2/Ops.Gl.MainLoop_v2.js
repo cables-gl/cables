@@ -20,7 +20,7 @@ let rframes = 0;
 let rframeStart = 0;
 let timeOutTest = null;
 let addedListener = false;
-if (!op.patch.cgl) op.uiAttr({ "error": "No webgl cgl context" });
+if (!op.patch.cgl) op.setUiAttribs({ "error": "No webgl cgl context" });
 
 const identTranslate = vec3.create();
 vec3.set(identTranslate, 0, 0, 0);
@@ -105,6 +105,7 @@ function setPixelDensity()
 
 function render(time, frame, delta)
 {
+
     if (frame === lastFrame)
     {
         if (duplicate < 10) console.warn("duplicate frame?!");
@@ -119,8 +120,6 @@ function render(time, frame, delta)
     op.patch.cg = cgl;
 
     setPixelDensity();
-
-    // if (hdpi.get())op.patch.cgl.pixelDensity = window.devicePixelRatio;
 
     const startTime = performance.now();
 
@@ -155,6 +154,7 @@ function render(time, frame, delta)
 
     cgl.gl.clear(cgl.gl.COLOR_BUFFER_BIT | cgl.gl.DEPTH_BUFFER_BIT);
 
+    op.patch.emitEvent("preRenderFrame");
     trigger.trigger();
 
     if (cgl.lastMesh) cgl.lastMesh.unBind();

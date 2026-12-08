@@ -1,43 +1,52 @@
 {
-    "id": "7176f9c7-1ee8-419e-b58b-178cca9265e7",
+    "authorName": "pandur",
+    "caniusequery": "performance.memory",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1660561563662,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1660561615581,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "_UyS0f",
+    "id": "7176f9c7-1ee8-419e-b58b-178cca9265e7",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Used Heap Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Total Heap Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "browser js memory consumption",
-    "issues": "",
-    "caniusequery": "performance.memory",
-    "youtubeids": [],
-    "exampleProjectId": "_UyS0f",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "ram",
+        "heap",
+        "memory usage",
+        "leak",
+        "performance",
+        "profiling",
+        "megabytes"
+    ],
+    "youtubeids": []
 }

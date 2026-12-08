@@ -1,54 +1,63 @@
 {
-    "id": "f3509eea-c42f-4091-961c-95c3d750778d",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1734602523532
+            "date": 1734602523532,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Add visible toggle input",
-            "type": "feature",
             "author": "pandur",
-            "date": 1740571150322
+            "date": 1740571150322,
+            "message": "Add visible toggle input",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1734602523531,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "CQrFox",
+    "id": "f3509eea-c42f-4091-961c-95c3d750778d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Child Element"
+                "name": "Child Element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Border",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "childs"
+                "name": "childs",
+                "type": 2
             }
         ]
     },
-    "summary": "Add custom HTML Elements into the sidebar",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "CQrFox",
-    "isReleased": true
+    "summary": "Add custom HTML Elements into the sidebar",
+    "tags": [
+        "custom html",
+        "html",
+        "embed",
+        "dom",
+        "custom ui",
+        "widget",
+        "gui"
+    ]
 }

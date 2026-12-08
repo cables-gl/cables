@@ -1,33 +1,42 @@
 {
-    "summary": "Sets a shader",
     "authorName": "pandur",
-    "id": "11d24181-1f1b-4131-bba0-3df410385a66",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519810855465,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BweOVl",
+    "id": "11d24181-1f1b-4131-bba0-3df410385a66",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "shader"
+                "name": "shader",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "BweOVl",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Sets a shader",
+    "tags": [
+        "apply",
+        "assign",
+        "use shader",
+        "material",
+        "glsl",
+        "custom",
+        "bind"
+    ]
 }

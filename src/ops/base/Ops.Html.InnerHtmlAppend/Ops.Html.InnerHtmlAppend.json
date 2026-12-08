@@ -1,44 +1,53 @@
 {
-    "id": "2c3dd5c8-5f93-4640-98a5-165165faeb11",
-    "created": 1754125033429,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1754125033454
+            "date": 1754125033454,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            },
-            {
-                "type": 5,
-                "name": "Html"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "cloneOf": "204bc6c0-e31d-427c-9ffd-ad69d8553a4e",
-    "summary": "Append string to the inner html or an element",
+    "created": 1754125033429,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "hmTiu1",
-    "isReleased": true
+    "id": "2c3dd5c8-5f93-4640-98a5-165165faeb11",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Html",
+                "type": 5
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Append string to the inner html or an element",
+    "tags": [
+        "add text",
+        "concat",
+        "append",
+        "content",
+        "html",
+        "write",
+        "log"
+    ]
 }

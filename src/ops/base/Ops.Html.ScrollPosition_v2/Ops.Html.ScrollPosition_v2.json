@@ -1,70 +1,78 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1674471286214,
+            "message": "cloned op from Ops.Html.ScrollPosition"
+        },
+        {
+            "author": "pandur",
+            "date": 1674559544003,
+            "message": "Ops.User.pandur.ScrollPositionElement renamed to Ops.Html.ScrollPosition_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1674471286214,
+    "docs": {
+        "ports": []
+    },
+    "id": "16e3f40e-62dd-4a49-b2c4-e20eda508d5e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Scroll to top"
+                "name": "Scroll to top",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "left",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "top",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Percentage X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Percentage Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "the current x y  top left scrolling position of html page or element",
-    "authorName": "pandur",
-    "id": "16e3f40e-62dd-4a49-b2c4-e20eda508d5e",
-    "created": 1674471286214,
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Html.ScrollPosition",
-            "author": "pandur",
-            "date": 1674471286214
-        },
-        {
-            "message": "Ops.User.pandur.ScrollPositionElement renamed to Ops.Html.ScrollPosition_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1674559544003
-        }
-    ],
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "the current x y  top left scrolling position of html page or element",
+    "tags": [
+        "scroll",
+        "offset",
+        "scrolltop",
+        "page position",
+        "read",
+        "pan"
+    ]
 }

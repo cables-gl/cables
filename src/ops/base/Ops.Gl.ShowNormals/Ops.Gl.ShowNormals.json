@@ -1,42 +1,51 @@
 {
-    "summary": "visualize normals of a geometry",
     "authorName": "pandur",
-    "id": "3e0e2c25-036e-4aeb-8803-9e07a9076da0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561131711835,
+            "message": "fix problem normal lines disappearing when using other materials than BasicMaterial"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518895052920,
+    "exampleProjectId": "4NeG02",
+    "id": "3e0e2c25-036e-4aeb-8803-9e07a9076da0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "geometry"
+                "name": "geometry",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "fix problem normal lines disappearing when using other materials than BasicMaterial",
-            "author": "pandur",
-            "date": 1561131711835
-        }
-    ],
-    "exampleProjectId": "4NeG02",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "visualize normals of a geometry",
+    "tags": [
+        "debug",
+        "tangents",
+        "bitangents",
+        "visualize",
+        "shading",
+        "normal vectors",
+        "lines"
+    ]
 }

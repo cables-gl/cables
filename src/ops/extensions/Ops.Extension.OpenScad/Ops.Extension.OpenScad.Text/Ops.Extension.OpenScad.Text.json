@@ -1,55 +1,66 @@
 {
-    "id": "26526644-ad67-4f29-b47f-2dc989e48cc9",
-    "created": 1771760083634,
-    "license": "MIT",
     "authorName": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771746832667,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "",
+            "date": 1771757144000,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "",
+            "date": 1771760083634,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1771760083634,
+    "id": "26526644-ad67-4f29-b47f-2dc989e48cc9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Fragments",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1771746832667
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "",
-            "date": 1771757144000
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "",
-            "date": 1771760083634
-        }
-    ],
-    "isReleased": true
+    "license": "MIT",
+    "summary": "3D text shape in OpenSCAD",
+    "tags": [
+        "openscad",
+        "cad",
+        "3d text",
+        "letters",
+        "font",
+        "extrude",
+        "csg",
+        "solid modeling"
+    ]
 }

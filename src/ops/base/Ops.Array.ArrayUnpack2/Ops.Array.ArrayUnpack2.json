@@ -1,38 +1,13 @@
 {
-    "id": "3f789664-9937-4478-ba28-63ccb67e5114",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1568370270528
+            "date": 1568370270528,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1568370362003,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array in xyz"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array 1 out"
-            },
-            {
-                "type": 3,
-                "name": "Array 2 out"
-            },
-            {
-                "type": 0,
-                "name": "Array lengths",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Unpack an xy array into separate arrays",
     "docs": {
         "ports": [
             {
@@ -53,7 +28,40 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "N00tci",
-    "isReleased": true
+    "id": "3f789664-9937-4478-ba28-63ccb67e5114",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array in xyz",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array 1 out",
+                "type": 3
+            },
+            {
+                "name": "Array 2 out",
+                "type": 3
+            },
+            {
+                "name": "Array lengths",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Unpack an xy array into separate arrays",
+    "tags": [
+        "split",
+        "xy",
+        "separate",
+        "deinterleave",
+        "channels",
+        "demux"
+    ]
 }

@@ -1,0 +1,51 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1794835495858,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1794835495849,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dZ8S8B",
+    "id": "25dbf51f-74d1-45dc-b582-17e576847b21",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Label",
+                "type": 5
+            },
+            {
+                "name": "Track",
+                "type": 5
+            },
+            {
+                "name": "Track Group",
+                "type": 5
+            },
+            {
+                "name": "Color index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Show time used by child ops in the browser dev tools performance profiler"
+}

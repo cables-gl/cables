@@ -1,0 +1,40 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796208540557,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1796208540546,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Up1IEC",
+    "id": "1d7f6197-bc75-4369-9964-82257edbf006",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "color",
+                "objType": "sg_vec4",
+                "type": 2
+            },
+            {
+                "name": "levels",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec4",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT"
+}

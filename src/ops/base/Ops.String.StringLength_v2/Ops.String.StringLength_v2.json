@@ -1,27 +1,34 @@
 {
     "authorName": "pandur",
-    "id": "aa47bb8b-d5d7-4175-b217-ab0157d3365d",
     "created": 1541806753392,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "v9GLji",
+    "id": "aa47bb8b-d5d7-4175-b217-ab0157d3365d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "number of characters in a string",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "v9GLji",
-    "isReleased": true
+    "summary": "number of characters in a string",
+    "tags": [
+        "count",
+        "characters",
+        "size",
+        "number of letters",
+        "len"
+    ]
 }

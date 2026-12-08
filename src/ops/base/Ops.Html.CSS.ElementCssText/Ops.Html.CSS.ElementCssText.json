@@ -1,114 +1,124 @@
 {
-    "id": "8413b842-6b92-487e-b74b-da3c0259bd08",
-    "created": 1723570981057,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1723570293627,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1723570293627
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1733487901375,
             "message": "Added justify option to align parameter",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1733487901375
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1738925035484,
             "message": "added option to disable user selection of text",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1738925035484
+            "type": "feature"
         },
         {
-            "message": "added text-decoration parameter",
-            "type": "feature",
             "author": "stephan",
-            "date": 1772548171529
+            "date": 1772548171529,
+            "message": "added text-decoration parameter",
+            "type": "feature"
         }
     ],
+    "created": 1723570981057,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KmnVEm",
+    "id": "8413b842-6b92-487e-b74b-da3c0259bd08",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Set Family",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Font Family"
+                "name": "Font Family",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Text Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Font Weight"
+                "name": "Font Weight",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Text Align index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Center",
                     "Right",
                     "Justify"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Text Decoration index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "Underline",
                     "Overline",
                     "Line-Through"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Overflow Ellipsis",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Letter Spacing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Line Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Disable Text Select",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "Set font and text properties of a html element",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "KmnVEm",
-    "isReleased": true
+    "tags": [
+        "font",
+        "typography",
+        "text style",
+        "font size",
+        "weight",
+        "css",
+        "letter spacing",
+        "align"
+    ]
 }

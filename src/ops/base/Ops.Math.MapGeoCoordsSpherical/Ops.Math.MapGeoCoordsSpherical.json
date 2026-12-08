@@ -1,45 +1,55 @@
 {
-    "id": "e4c6786b-abf6-4762-b8f9-ed89dd532e23",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1567762619351
+            "date": 1567762619351,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.MapGeoCoordsToSphere renamed to Ops.Math.MapGeoCoordsSpherical",
             "author": "pandur",
-            "date": 1571649175730
+            "date": 1571649175730,
+            "message": "Ops.User.pandur.MapGeoCoordsToSphere renamed to Ops.Math.MapGeoCoordsSpherical"
         }
     ],
-    "authorName": "pandur",
     "created": 1567762648383,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Coordinates"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "map geo locations (latitude - longitude) to spherical coordinates",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "BvXW5Q",
+    "id": "e4c6786b-abf6-4762-b8f9-ed89dd532e23",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Coordinates",
+                "type": 3
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "map geo locations (latitude - longitude) to spherical coordinates",
+    "tags": [
+        "latitude",
+        "longitude",
+        "globe",
+        "earth",
+        "gps",
+        "geo",
+        "sphere",
+        "world map"
+    ],
+    "youtubeids": []
 }

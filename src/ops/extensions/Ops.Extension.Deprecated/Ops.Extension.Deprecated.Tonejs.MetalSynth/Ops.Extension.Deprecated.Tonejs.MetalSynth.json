@@ -1,55 +1,55 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Good for making metalophone sounds",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "4",
-                "name": "Frequency"
-            },
-            {
-                "type": "2",
-                "name": "Envelope"
-            },
-            {
-                "type": "0",
-                "name": "Modulation Index"
-            },
-            {
-                "type": "0",
-                "name": "Harmonicity"
-            },
-            {
-                "type": "0",
-                "name": "Resonance"
-            },
-            {
-                "type": "0",
-                "name": "Octaves"
-            },
-            {
-                "type": "4",
-                "name": "Volume"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "docs": {
-        "ports": []
-    },
-    "id": "410e09b4-9d70-406b-89e4-6458349c02a9",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "docs": {
+        "ports": []
+    },
+    "id": "410e09b4-9d70-406b-89e4-6458349c02a9",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Frequency",
+                "type": "4"
+            },
+            {
+                "name": "Envelope",
+                "type": "2"
+            },
+            {
+                "name": "Modulation Index",
+                "type": "0"
+            },
+            {
+                "name": "Harmonicity",
+                "type": "0"
+            },
+            {
+                "name": "Resonance",
+                "type": "0"
+            },
+            {
+                "name": "Octaves",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Good for making metalophone sounds"
 }

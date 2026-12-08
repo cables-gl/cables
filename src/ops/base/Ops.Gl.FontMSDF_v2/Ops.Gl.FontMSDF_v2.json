@@ -1,73 +1,88 @@
 {
     "authorName": "pandur",
-    "id": "6cbd5d67-25d5-4936-a2ad-3ee8ed478570",
-    "created": 1589978081140,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Font Name"
-            },
-            {
-                "type": 5,
-                "name": "Font Data"
-            },
-            {
-                "type": 5,
-                "name": "Font Image"
-            },
-            {
-                "type": 5,
-                "name": "Font Image 1"
-            },
-            {
-                "type": 5,
-                "name": "Font Image 2"
-            },
-            {
-                "type": 5,
-                "name": "Font Image 3"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Loaded",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Total Chars",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Chars"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "set default values to library example files for quicker setup",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1711464069706
+            "date": 1711464069706,
+            "message": "set default values to library example files for quicker setup",
+            "type": "improvement"
         },
         {
-            "message": "only set library default values when in UI/Editor",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1725892920903
+            "date": 1725892920903,
+            "message": "only set library default values when in UI/Editor",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1793269917788,
+            "message": "show error and finish loading when font data can not be loaded or is invalid",
+            "type": "bugfix"
         }
     ],
-    "summary": "Load MSDF Font data and texture to use ",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1589978081140,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "9COr26",
+    "id": "6cbd5d67-25d5-4936-a2ad-3ee8ed478570",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Font Name",
+                "type": 5
+            },
+            {
+                "name": "Font Data",
+                "type": 5
+            },
+            {
+                "name": "Font Image",
+                "type": 5
+            },
+            {
+                "name": "Font Image 1",
+                "type": 5
+            },
+            {
+                "name": "Font Image 2",
+                "type": 5
+            },
+            {
+                "name": "Font Image 3",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Loaded",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Total Chars",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Chars",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Load MSDF Font data and texture to use ",
+    "tags": [
+        "msdf",
+        "sdf",
+        "font",
+        "text",
+        "signed distance field",
+        "typography",
+        "glyphs"
+    ]
 }

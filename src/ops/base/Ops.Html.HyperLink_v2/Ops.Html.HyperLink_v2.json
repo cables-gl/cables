@@ -1,44 +1,55 @@
 {
-    "id": "a669d4f7-1e35-463c-bf8b-08c9f1b68e04",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1556293017309
+            "date": 1556293017309,
+            "message": "created op"
         },
         {
-            "message": "Ops.Html.HyperLink2 renamed to Ops.Html.HyperLink_v2",
             "author": "pandur",
-            "date": 1560335627816
+            "date": 1560335627816,
+            "message": "Ops.Html.HyperLink2 renamed to Ops.Html.HyperLink_v2"
         }
     ],
-    "authorName": "pandur",
     "created": 1556293022756,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Open"
-            },
-            {
-                "type": 5,
-                "name": "URL"
-            },
-            {
-                "type": 5,
-                "name": "Target Name"
-            },
-            {
-                "type": 5,
-                "name": "Specs"
-            }
-        ]
-    },
-    "summary": "Open another website",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "ilts7O",
+    "id": "a669d4f7-1e35-463c-bf8b-08c9f1b68e04",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Open",
+                "type": 1
+            },
+            {
+                "name": "URL",
+                "type": 5
+            },
+            {
+                "name": "Target Name",
+                "type": 5
+            },
+            {
+                "name": "Specs",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Open a URL in a new browser tab or window",
+    "tags": [
+        "url",
+        "link",
+        "open",
+        "anchor",
+        "navigate",
+        "href",
+        "website",
+        "a tag",
+        "redirect"
+    ]
 }

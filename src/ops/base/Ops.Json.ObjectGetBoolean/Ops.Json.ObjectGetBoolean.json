@@ -1,0 +1,54 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "a7335e79-046e-40da-9e9c-db779b0a5e53",
+            "date": 1796642894178,
+            "message": "cloned op from Ops.Json.ObjectGetNumber_v2",
+            "type": "new op"
+        }
+    ],
+    "created": 1796642894178,
+    "docs": {
+        "ports": []
+    },
+    "id": "d28406fe-80fe-453f-af8c-fc59c6b0c2c1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Data",
+                "type": 2
+            },
+            {
+                "name": "Key",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get a number from an object",
+    "tags": [
+        "read",
+        "key",
+        "property",
+        "access",
+        "lookup",
+        "json",
+        "get",
+        "value"
+    ]
+}

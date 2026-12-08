@@ -1,49 +1,58 @@
 {
-    "id": "76775369-3b1c-46bc-9749-43648a103891",
-    "created": 1714126682361,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1714126682364
+            "date": 1714126682364,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Shader Source"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Minified Shader Source"
-            }
-        ]
-    },
-    "summary": "Minify GLSL shader source code",
-    "license": "MIT",
-    "docs": {},
-    "exampleProjectId": "t5H1Qc",
-    "isReleased": true,
+    "created": 1714126682361,
+    "credits": [
+        {
+            "author": "Chris Dickinson",
+            "date": 1790181210378,
+            "licence": "MIT",
+            "title": "glsltokenizer.js",
+            "url": "https://www.npmjs.com/package/glsl-tokenizer",
+            "username": "stephan",
+            "version": "2.1.5"
+        }
+    ],
     "dependencies": [
         {
             "src": "./glsltokenizer.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "glsltokenizer.js",
-            "author": "Chris Dickinson",
-            "url": "https://www.npmjs.com/package/glsl-tokenizer",
-            "licence": "MIT",
-            "version": "2.1.5",
-            "username": "stephan",
-            "date": 1790181210378
-        }
+    "docs": {},
+    "exampleProjectId": "t5H1Qc",
+    "id": "76775369-3b1c-46bc-9749-43648a103891",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Shader Source",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Minified Shader Source",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Minify GLSL shader source code",
+    "tags": [
+        "compress",
+        "optimize",
+        "shrink",
+        "glsl",
+        "code",
+        "size",
+        "shader source"
     ]
 }

@@ -1,33 +1,42 @@
 {
-    "updated": 1540977326066,
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "beb92b81-8fe8-4871-b790-efb71bfeefc4",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1513338032368,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Lm6p9r",
+    "id": "beb92b81-8fe8-4871-b790-efb71bfeefc4",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "visualize which faces are facing the camera",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "Lm6p9r",
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "debug",
+        "backface",
+        "face orientation",
+        "winding",
+        "culling",
+        "normals",
+        "visualize"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1540977326066,
+    "youtubeids": []
 }

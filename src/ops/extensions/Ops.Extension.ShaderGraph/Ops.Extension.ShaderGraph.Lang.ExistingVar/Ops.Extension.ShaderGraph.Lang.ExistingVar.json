@@ -1,36 +1,55 @@
 {
-    "id": "2aea601c-c3d3-4a9a-97cc-932a665b13af",
-    "created": 1786623538140,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786623538140
+            "date": 1786623538140,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786623538140,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "2aea601c-c3d3-4a9a-97cc-932a665b13af",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "var name"
+                "name": "var name",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "var type"
+                "name": "var type",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Use an existing shader variable by name",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "variable",
+        "read",
+        "reuse",
+        "named value",
+        "get",
+        "reference"
     ]
 }

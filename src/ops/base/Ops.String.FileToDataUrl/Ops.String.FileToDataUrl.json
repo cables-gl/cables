@@ -1,0 +1,68 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792152938128,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792152938113,
+    "docs": {
+        "ports": []
+    },
+    "id": "d045ddf9-aa35-466c-9ec2-df9821382be1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "File",
+                "type": 5
+            },
+            {
+                "name": "Reload",
+                "type": 1
+            },
+            {
+                "name": "Add Cachebuster",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Data Url",
+                "type": 5
+            },
+            {
+                "name": "Mime Type",
+                "type": 5
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Loaded",
+                "type": 1
+            },
+            {
+                "name": "Error",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Load any file (image, audio, text, binary) as a data url",
+    "tags": [
+        "load",
+        "file",
+        "base64",
+        "fetch",
+        "embed",
+        "inline",
+        "data uri"
+    ]
+}

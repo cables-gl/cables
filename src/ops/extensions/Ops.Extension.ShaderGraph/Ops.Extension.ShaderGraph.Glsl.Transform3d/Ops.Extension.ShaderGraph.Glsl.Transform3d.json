@@ -1,117 +1,137 @@
 {
-    "id": "d4afe18f-aff4-45ad-a952-8255978d80cb",
-    "created": 1789044303911,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786441277694,
             "message": "Extension.MiniGpu.Sg.Main renamed to Ops.Extension.MiniGpu.Sg.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786441277694
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539331292,
             "message": "Extension.MiniGpu.Sg.Random renamed to Ops.Extension.ShaderGraph.Wgsl.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539331292
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786733681137,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786733681137
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786734927681,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786734927681
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786736040894,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786736040894
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786736594412,
             "message": "Extension.ShaderGraph.Wgsl.Shape2dPlus renamed to Ops.Extension.ShaderGraph.Wgsl.Shape2dCross",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786736594412
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dCross",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "0c188b97-fc47-4182-b764-c50034807d69",
             "date": 1789040543349,
-            "cloneOf": "0c188b97-fc47-4182-b764-c50034807d69"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dCross",
+            "type": "new op"
         },
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Shape2dCross",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "396bbaf1-f86a-4d94-817a-964d7e0b5308",
             "date": 1789042258677,
-            "cloneOf": "396bbaf1-f86a-4d94-817a-964d7e0b5308"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Shape2dCross",
+            "type": "new op"
         },
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Transform2d",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "ca577141-4790-43cf-a4df-0cc8be8d9f1d",
             "date": 1789044303911,
-            "cloneOf": "ca577141-4790-43cf-a4df-0cc8be8d9f1d"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Transform2d",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789044303911,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "d4afe18f-aff4-45ad-a952-8255978d80cb",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "mat",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "translation",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "rotation",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "scale",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Move, rotate and scale 3D coordinates",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "move",
+        "rotate",
+        "scale",
+        "translate",
+        "coordinates",
+        "position",
+        "3d"
     ]
 }

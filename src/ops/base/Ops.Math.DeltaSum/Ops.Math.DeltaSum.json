@@ -1,66 +1,74 @@
 {
     "authorName": "pandur",
-    "id": "d9d4b3db-c24b-48da-b798-9e6230d861f7",
     "created": 1519312271232,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Delta Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Default Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            },
-            {
-                "type": 0,
-                "name": "Limit",
-                "group": "Limit",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Min",
-                "group": "Limit",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "group": "Limit",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rubberband",
-                "group": "Limit",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Absolute Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "add delta values to a clamped absolute value",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "hH8f_6",
+    "id": "d9d4b3db-c24b-48da-b798-9e6230d861f7",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Delta Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Default Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            },
+            {
+                "group": "Limit",
+                "name": "Limit",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Limit",
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Limit",
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Limit",
+                "name": "Rubberband",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Absolute Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add delta values to a clamped absolute value",
+    "tags": [
+        "accumulate",
+        "drag",
+        "relative",
+        "clamp",
+        "add delta",
+        "integrate"
+    ]
 }

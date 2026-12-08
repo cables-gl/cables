@@ -1,35 +1,43 @@
 {
-    "id": "097ad05b-5d91-4920-b4a2-a8294f2de245",
-    "created": 1745847791435,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1745847791436
+            "date": 1745847791436,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Toggle maximized"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Maximized",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "maximize renderer to window size",
+    "created": 1745847791435,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "BaFBnO",
-    "isReleased": true
+    "id": "097ad05b-5d91-4920-b4a2-a8294f2de245",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Toggle maximized",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Maximized",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "maximize renderer to window size",
+    "tags": [
+        "fullscreen",
+        "canvas size",
+        "fit window",
+        "full window",
+        "resize",
+        "presentation"
+    ]
 }

@@ -1,38 +1,14 @@
 {
-    "id": "678dec70-8c45-4f21-b9ed-019c99275c6e",
-    "created": 1738259607120,
-    "license": "MIT",
     "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1744018675098
+            "date": 1744018675098,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "HTML Element",
-                "objType": "element"
-            },
-            {
-                "type": 5,
-                "name": "Query"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "get the closest parent element matching the query selector",
-    "exampleProjectId": "ojHGjH",
+    "created": 1738259607120,
     "docs": {
         "ports": [
             {
@@ -49,5 +25,38 @@
             }
         ]
     },
-    "isReleased": true
+    "exampleProjectId": "ojHGjH",
+    "id": "678dec70-8c45-4f21-b9ed-019c99275c6e",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "HTML Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Query",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "get the closest parent element matching the query selector",
+    "tags": [
+        "parent",
+        "ancestor",
+        "query selector",
+        "find",
+        "dom",
+        "traverse",
+        "closest"
+    ]
 }

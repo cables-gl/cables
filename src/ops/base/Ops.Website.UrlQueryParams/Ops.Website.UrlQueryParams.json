@@ -1,29 +1,5 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "parameter",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Default",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "result",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "Get URL query parameters",
-    "updated": 1521728915231,
     "authorName": "pandur",
-    "id": "c6e90a0b-e3c8-40a1-9d90-fe00c3bdd341",
     "created": 1521566315841,
     "docs": {
         "ports": [
@@ -41,17 +17,50 @@
             }
         ]
     },
+    "id": "c6e90a0b-e3c8-40a1-9d90-fe00c3bdd341",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "parameter",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Default",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get URL query parameters",
+    "tags": [
+        "url parameters",
+        "get parameter",
+        "query string",
+        "?param",
+        "read",
+        "arguments",
+        "deep link"
+    ],
     "todos": [
         {
-            "message": "we need a new version using string input/outputs",
             "author": "pandur",
-            "id": "589a5771-c066-4957-995a-66b1672c546e",
             "date": 1558021849149,
             "deleted": true,
             "deletedBy": "pandur",
-            "deletedDate": 1559052020404
+            "deletedDate": 1559052020404,
+            "id": "589a5771-c066-4957-995a-66b1672c546e",
+            "message": "we need a new version using string input/outputs"
         }
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1521728915231
 }

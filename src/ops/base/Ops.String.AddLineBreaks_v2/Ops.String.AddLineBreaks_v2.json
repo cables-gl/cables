@@ -1,48 +1,56 @@
 {
-    "id": "a9a23551-fabb-4014-8d25-4278d729ea5a",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1585122285914,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "Fix problem with other falseish values",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1792043519225
+            "date": 1792043519225,
+            "message": "Fix problem with other falseish values",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1676113556748,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Max Characters per Line",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Insert a line break in a string of words",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "4f-D16",
-    "caniusequery": "",
+    "id": "a9a23551-fabb-4014-8d25-4278d729ea5a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Max Characters per Line",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Insert a line break in a string of words",
+    "tags": [
+        "newline",
+        "wrap",
+        "word wrap",
+        "break",
+        "split lines",
+        "\\n"
+    ],
+    "youtubeids": []
 }

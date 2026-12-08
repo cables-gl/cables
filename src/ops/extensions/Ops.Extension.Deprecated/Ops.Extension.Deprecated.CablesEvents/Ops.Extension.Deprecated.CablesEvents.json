@@ -1,38 +1,38 @@
 {
-    "id": "586050ef-18ff-45aa-8233-fc338562d1e4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1689660607316
+            "date": 1689660607316,
+            "message": "created op"
         },
         {
-            "message": "Ops.Dev.Debug.CablesEvents renamed to Ops.Deprecated.Dev.Debug.CablesEvents",
-            "type": "deprecation",
             "author": "stephan",
-            "date": 1707316031100
+            "date": 1707316031100,
+            "message": "Ops.Dev.Debug.CablesEvents renamed to Ops.Deprecated.Dev.Debug.CablesEvents",
+            "type": "deprecation"
         }
     ],
+    "created": 1689660639693,
+    "docs": {
+        "ports": []
+    },
+    "id": "586050ef-18ff-45aa-8233-fc338562d1e4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1689660639693,
-    "summary": "Get current cables events",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Get current cables events"
 }

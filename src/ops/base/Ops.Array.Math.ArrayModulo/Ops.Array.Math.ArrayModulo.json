@@ -1,34 +1,37 @@
 {
-    "summary": "Apply a modulo operation to all values in an array",
+    "authorName": "andro",
+    "created": 1540902055226,
     "docs": {
         "ports": []
     },
-    "authorName": "andro",
     "id": "30a5568b-31da-4504-9525-578ee404993c",
-    "created": 1540902055226,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array In"
+                "name": "Array In",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array Out"
+                "name": "Array Out",
+                "type": 3
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "uIYNcn",
-    "isReleased": true,
-    "changelog": [],
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Apply a modulo operation to all values in an array",
+    "tags": [
+        "mod",
+        "remainder",
+        "wrap",
+        "%",
+        "loop"
+    ]
 }

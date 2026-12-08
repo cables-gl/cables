@@ -1,5 +1,6 @@
 {
-    "summary": "Get an array from an array of arrays",
+    "authorName": "pandur",
+    "created": 1519807916880,
     "docs": {
         "ports": [
             {
@@ -8,29 +9,35 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "yU2Pet",
     "id": "b9d3f42b-3fbf-4522-9df2-a5c769a92d66",
-    "created": 1519807916880,
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array of Arrays"
+                "name": "Array of Arrays",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result Array"
+                "name": "Result Array",
+                "type": 3
             }
         ]
     },
     "license": "MIT",
-    "exampleProjectId": "yU2Pet",
-    "isReleased": true
+    "summary": "Get an array from an array of arrays",
+    "tags": [
+        "nested",
+        "sub array",
+        "2d array",
+        "matrix row",
+        "element"
+    ]
 }

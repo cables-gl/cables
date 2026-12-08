@@ -1,39 +1,57 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "76fdea4d-1653-46d6-80f3-af34018f043d",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512035138842,
+    "exampleProjectId": "uAkdL5",
+    "id": "76fdea4d-1653-46d6-80f3-af34018f043d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "x and y coordinates of a circle",
-    "exampleProjectId": "uAkdL5",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "circle",
+        "xy",
+        "sine cosine",
+        "polar",
+        "ring",
+        "points"
+    ]
 }

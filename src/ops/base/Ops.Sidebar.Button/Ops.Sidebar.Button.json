@@ -1,46 +1,55 @@
 {
     "authorName": "pandur",
-    "id": "118df748-16d1-46f4-b8fc-38d7cc5a0aab",
     "created": 1519021507418,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aDgYX5",
+    "id": "118df748-16d1-46f4-b8fc-38d7cc5a0aab",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "link"
+                "name": "link",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Text",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Grey Out",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Visible",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "childs"
+                "name": "childs",
+                "type": "2"
             },
             {
-                "type": "1",
-                "name": "Pressed Trigger"
+                "name": "Pressed Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "sidebar push button/trigger element",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "cpRVswVdvI0",
-    "exampleProjectId": "aDgYX5",
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "ui",
+        "push button",
+        "trigger",
+        "control panel",
+        "click",
+        "gui",
+        "interface"
+    ],
+    "youtubeid": "cpRVswVdvI0"
 }

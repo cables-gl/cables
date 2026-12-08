@@ -1,39 +1,47 @@
 {
     "authorName": "pandur",
-    "id": "31f65abe-9d6c-4ba6-a291-ef2de41d2087",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1694676612160,
+            "message": "Ops.Boolean.TriggerBoolean renamed to Ops.Boolean.BoolByTrigger",
+            "type": "rename"
+        }
+    ],
     "created": 1521804228732,
-    "summary": "Trigger true or false values",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "1UEVu1",
+    "id": "31f65abe-9d6c-4ba6-a291-ef2de41d2087",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "True"
+                "name": "True",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "false"
+                "name": "false",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Boolean.TriggerBoolean renamed to Ops.Boolean.BoolByTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694676612160
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "1UEVu1",
-    "isReleased": true
+    "summary": "Trigger true or false values",
+    "tags": [
+        "set",
+        "true false",
+        "on trigger",
+        "flag",
+        "switch",
+        "state"
+    ]
 }

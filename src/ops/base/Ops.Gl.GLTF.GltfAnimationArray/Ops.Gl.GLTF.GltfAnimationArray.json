@@ -1,69 +1,16 @@
 {
-    "id": "568ce7cd-a938-4498-9109-482564757a0e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1576234427664
+            "date": 1576234427664,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
-    "created": 1576234439987,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "5",
-                "name": "Node Name"
-            },
-            {
-                "type": "0",
-                "name": "Steps",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Full Animation",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Start",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Length",
-                "group": "Timing",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            },
-            {
-                "type": "0",
-                "name": "Found",
-                "subType": "boolean"
-            },
-            {
-                "type": "3",
-                "name": "Positions"
-            }
-        ]
-    },
-    "summary": "Convert an animation into an array of coordinates",
-    "issues": "Currently only supports positional data. \nRotation or scale data will be supported in the near future.",
-    "youtubeids": [
-        "QNLw21hSweg"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1576234439987,
     "docs": {
         "ports": [
             {
@@ -93,9 +40,71 @@
         ]
     },
     "exampleProjectId": "py-JK0",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "568ce7cd-a938-4498-9109-482564757a0e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "Currently only supports positional data. \nRotation or scale data will be supported in the near future.",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "Node Name",
+                "type": "5"
+            },
+            {
+                "name": "Steps",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Timing",
+                "name": "Full Animation",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Timing",
+                "name": "Start",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Timing",
+                "name": "Length",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Positions",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Convert an animation into an array of coordinates",
+    "tags": [
+        "animation",
+        "keyframes",
+        "path",
+        "coordinates",
+        "export",
+        "motion",
+        "points"
+    ],
+    "youtubeids": [
+        "QNLw21hSweg"
+    ]
 }

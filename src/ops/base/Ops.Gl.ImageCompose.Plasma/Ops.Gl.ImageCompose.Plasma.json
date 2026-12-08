@@ -1,86 +1,94 @@
 {
     "authorName": "pandur",
-    "id": "6c82c11d-1931-43b1-8e6c-5d20cb1a0d87",
-    "created": 1519248446688,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mul",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "offset X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "offset Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Greyscale",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Renders a plasma effect",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dD6aW6",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.Plasma renamed to Ops.Gl.ImageCompose.Plasma",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701856312587
+            "date": 1701856312587,
+            "message": "Ops.Gl.TextureEffects.Plasma renamed to Ops.Gl.ImageCompose.Plasma",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519248446688,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dD6aW6",
+    "id": "6c82c11d-1931-43b1-8e6c-5d20cb1a0d87",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mul",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Greyscale",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Renders a plasma effect",
+    "tags": [
+        "retro",
+        "demoscene",
+        "psychedelic",
+        "waves",
+        "procedural",
+        "colorful"
+    ],
+    "youtubeids": []
 }

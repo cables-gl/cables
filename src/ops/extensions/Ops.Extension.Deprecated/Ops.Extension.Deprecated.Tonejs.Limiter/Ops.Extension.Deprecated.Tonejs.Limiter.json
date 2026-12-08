@@ -1,26 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Limits the loudness of an incoming signal",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "4",
-                "name": "Threshold"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -38,11 +21,28 @@
         ]
     },
     "id": "4af06e03-dc6f-4c4b-8c47-136c1e69ef83",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Threshold",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Limits the loudness of an incoming signal"
 }

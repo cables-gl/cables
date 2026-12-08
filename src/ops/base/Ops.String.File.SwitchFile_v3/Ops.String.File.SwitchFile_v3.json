@@ -1,76 +1,85 @@
 {
-    "id": "c61d54d3-540c-4351-af9d-9b19f954797c",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1550643918720,
+            "message": "created op",
             "type": "new op"
         },
         {
-            "message": "New version v3: multiport input of files",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1776698998194
+            "date": 1776698998194,
+            "message": "New version v3: multiport input of files",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1776698481646,
-    "summary": "Switch between filenames",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "unutii",
+    "id": "c61d54d3-540c-4351-af9d-9b19f954797c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "File_0",
+                "group": "File",
                 "longPort": 5,
-                "group": "File"
+                "name": "File_0",
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "File",
                 "name": "File_1",
-                "group": "File"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "File",
                 "name": "File_2",
-                "group": "File"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "File",
                 "name": "File_3",
-                "group": "File"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "File",
                 "name": "File_4",
-                "uititle": "add port",
-                "group": "File"
+                "type": 5,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Num Values",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
+    "summary": "Switch between filenames",
+    "tags": [
+        "select",
+        "choose",
+        "files",
+        "filenames",
+        "switch",
+        "index",
+        "asset"
+    ],
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "license": "MIT",
-    "exampleProjectId": "unutii",
-    "isReleased": true
+    ]
 }

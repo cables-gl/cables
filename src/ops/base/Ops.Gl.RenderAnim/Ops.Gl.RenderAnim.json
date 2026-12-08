@@ -1,79 +1,18 @@
 {
     "authorName": "pandur",
-    "id": "33cd13de-989d-4258-91ab-3f693d6c6f67",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587361957468,
+            "message": "Ops.Exp.RenderAnim renamed to Ops.Gl.RenderAnim"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1520328576809,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Filename",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Fileformat index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Fileformat",
-                "subType": "string"
-            },
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "0",
-                "name": "Start Time",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "End Time",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "FPS",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Use Viewport Size",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "group": "Size",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Progress",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "render an animation and save as file webm video or png image sequence",
     "docs": {
+        "name": "Ops.Exp.RenderAnim",
         "ports": [
             {
                 "name": "Start Time",
@@ -94,25 +33,96 @@
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "id": "33cd13de-989d-4258-91ab-3f693d6c6f67",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Filename",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Fileformat index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Fileformat",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "group": "Timing",
+                "name": "Start Time",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Timing",
+                "name": "End Time",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Timing",
+                "name": "FPS",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Use Viewport Size",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "integer",
+                "type": "0"
             }
         ],
-        "name": "Ops.Exp.RenderAnim"
+        "portsOut": [
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Finished",
+                "type": "1"
+            }
+        ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "Ops.Exp.RenderAnim renamed to Ops.Gl.RenderAnim",
-            "author": "pandur",
-            "date": 1587361957468
-        }
+    "license": "MIT",
+    "summary": "render an animation and save as file webm video or png image sequence",
+    "tags": [
+        "record",
+        "export",
+        "video",
+        "webm",
+        "png sequence",
+        "frames",
+        "render",
+        "capture"
     ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

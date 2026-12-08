@@ -1,75 +1,95 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a9208e84-e957-43ac-9a79-9c719eff95eb",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792057311140,
+            "message": "Output all geometry attribute names",
+            "type": "improvement"
+        }
+    ],
     "created": 1511863096901,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "d9777D",
+    "id": "a9208e84-e957-43ac-9a79-9c719eff95eb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Indexed",
-                "subType": "number"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Faces",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Indices",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Vertices",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normals",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "TexCoords",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Tangents",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "BiTangents",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "VertexColors",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Other Attributes",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Attribute Names",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "information about a geometry",
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "statistics",
+        "vertex count",
+        "faces",
+        "debug",
+        "inspect",
+        "size",
+        "triangles"
+    ]
 }

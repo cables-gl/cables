@@ -1,79 +1,97 @@
 {
-    "id": "0c44192d-bb51-4b58-a6f3-5da3b76c8c02",
-    "created": 1787159537799,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786367312431
+            "date": 1786367312431,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786367915194,
             "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786433102805,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786433102805
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786441277694,
             "message": "Extension.MiniGpu.Sg.Main renamed to Ops.Extension.MiniGpu.Sg.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786441277694
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539331292,
             "message": "Extension.MiniGpu.Sg.Random renamed to Ops.Extension.ShaderGraph.Wgsl.Random",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539331292
+            "type": "rename"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786733681137
+            "date": 1786733681137,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787159537799
+            "date": 1787159537799,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1787159537799,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "0c44192d-bb51-4b58-a6f3-5da3b76c8c02",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "uv",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "siz",
-                "objType": "sg_vec2"
+                "objType": "sg_vec2",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "round",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "2D rounded rectangle shape",
+    "tags": [
+        "wgsl",
+        "webgpu",
+        "shader graph",
+        "node",
+        "rounded rectangle",
+        "rounded corners",
+        "pill",
+        "sdf",
+        "2d shape"
     ]
 }

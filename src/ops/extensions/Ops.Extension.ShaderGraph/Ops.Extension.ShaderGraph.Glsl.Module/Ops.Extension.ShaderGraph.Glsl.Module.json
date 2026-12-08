@@ -1,86 +1,100 @@
 {
-    "id": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94",
-    "created": 1787818947736,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787818649522
+            "date": 1787818649522,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787818947736
+            "date": 1787818947736,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1787823470208,
             "message": "Extension.ShaderGraph.Glsl.ShaderGraphShader renamed to Ops.Extension.ShaderGraph.Glsl.Module",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1787823470208
+            "type": "rename"
         }
     ],
+    "created": 1787818947736,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Code"
+                "name": "Code",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Code Prepend"
+                "name": "Code Prepend",
+                "type": 5
             },
             {
-                "type": 2,
+                "group": "Graph",
+                "longPort": 2,
                 "name": "Graph_0",
-                "longPort": 3,
-                "group": "Graph"
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Graph",
                 "name": "Graph_1",
-                "group": "Graph"
-            },
-            {
                 "type": 2,
-                "name": "Graph_2",
-                "uititle": "add port",
-                "group": "Graph"
+                "uititle": "add port"
             },
             {
-                "type": 0,
                 "name": "Debug comments",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Set Type Title",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Show id",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Module",
-                "objType": "shadermodule"
+                "objType": "shadermodule",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Final Code"
+                "name": "Final Code",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Count Compiles",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
-    }
+    },
+    "license": "MIT",
+    "summary": "GLSL code module for a shader graph",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "code",
+        "snippet",
+        "custom function",
+        "include",
+        "library",
+        "glsl code"
+    ]
 }

@@ -1,72 +1,81 @@
 {
     "authorName": "pandur",
-    "id": "26b6acbf-7c34-4552-8419-f1146ae3225f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1613548289481,
+            "message": "Ops.Exp.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformValue"
+        },
+        {
+            "author": "pandur",
+            "date": 1662554294106,
+            "message": "cloned op from Ops.Gl.Shader.SetUniformValue"
+        },
+        {
+            "author": "pandur",
+            "date": 1662567063395,
+            "message": "Ops.User.pandur.SetUniformTexture renamed to Ops.Gl.Shader.SetUniformTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1683904593935,
+            "message": "cloned op from Ops.Gl.Shader.SetUniformTexture"
+        },
+        {
+            "author": "pandur",
+            "date": 1683907451187,
+            "message": "Ops.Patch.PP_wigw.SetUniformTexture2 renamed to Ops.Gl.Shader.SetUniformTexture_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1683904593935,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5W7X2f",
+    "id": "26b6acbf-7c34-4552-8419-f1146ae3225f",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Uniform index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "set a uniform value of the current shader",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Exp.Gl.Shader.SetUniformValue renamed to Ops.Gl.Shader.SetUniformValue",
-            "author": "pandur",
-            "date": 1613548289481
-        },
-        {
-            "message": "cloned op from Ops.Gl.Shader.SetUniformValue",
-            "author": "pandur",
-            "date": 1662554294106
-        },
-        {
-            "message": "Ops.User.pandur.SetUniformTexture renamed to Ops.Gl.Shader.SetUniformTexture",
-            "author": "pandur",
-            "date": 1662567063395
-        },
-        {
-            "message": "cloned op from Ops.Gl.Shader.SetUniformTexture",
-            "author": "pandur",
-            "date": 1683904593935
-        },
-        {
-            "message": "Ops.Patch.PP_wigw.SetUniformTexture2 renamed to Ops.Gl.Shader.SetUniformTexture_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1683907451187
-        }
-    ],
-    "exampleProjectId": "5W7X2f",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "glsl",
+        "parameter",
+        "uniform",
+        "shader input",
+        "custom shader",
+        "image",
+        "sampler"
+    ]
 }

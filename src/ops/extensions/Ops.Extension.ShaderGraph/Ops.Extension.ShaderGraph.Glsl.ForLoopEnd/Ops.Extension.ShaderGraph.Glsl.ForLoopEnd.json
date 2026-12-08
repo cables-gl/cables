@@ -1,63 +1,81 @@
 {
-    "id": "a1037dd4-e207-4b1b-8a31-a51f3442fad9",
-    "created": 1789636188527,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787818649522
+            "date": 1787818649522,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1787818947736
+            "date": 1787818947736,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1787823470208,
             "message": "Extension.ShaderGraph.Glsl.ShaderGraphShader renamed to Ops.Extension.ShaderGraph.Glsl.Module",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1787823470208
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Module",
-            "type": "new op",
             "author": "pandur",
+            "cloneOf": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94",
             "date": 1789636188527,
-            "cloneOf": "59e357a3-da9d-4a4e-8c70-67ef2cea1c94"
+            "message": "cloned op from Ops.Extension.ShaderGraph.Glsl.Module",
+            "type": "new op"
         },
         {
-            "message": "Extension.ShaderGraph.Glsl.ForLoop renamed to Ops.Extension.ShaderGraph.Glsl.ForLoopEnd",
-            "type": "rename",
             "author": "pandur",
-            "date": 1789735057533
+            "date": 1789735057533,
+            "message": "Extension.ShaderGraph.Glsl.ForLoop renamed to Ops.Extension.ShaderGraph.Glsl.ForLoopEnd",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789636188527,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "a1037dd4-e207-4b1b-8a31-a51f3442fad9",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "areaScopeEnd",
-                "objType": "areaScope"
+                "objType": "areaScope",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "loop",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "End of a GLSL shader graph for loop",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "loop",
+        "repeat",
+        "iterate",
+        "end",
+        "close"
     ]
 }

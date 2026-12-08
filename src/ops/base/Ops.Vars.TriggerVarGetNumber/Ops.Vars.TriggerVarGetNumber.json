@@ -1,46 +1,55 @@
 {
     "authorName": "pandur",
-    "id": "e3a43bad-3a48-4f2a-af68-3c92420a76d6",
-    "created": 1682433539531,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get a number variable value at time of trigger",
-    "issues": "",
-    "youtubeids": [
-        "sUR6b0zvuSY"
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1682433539531,
+            "message": "cloned op from Ops.Vars.VarGetNumber_v2",
+            "type": "new"
+        }
     ],
     "coreLibs": [
         "vargetset"
     ],
+    "created": 1682433539531,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "yNCGmy",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Vars.VarGetNumber_v2",
-            "author": "pandur",
-            "date": 1682433539531,
-            "type": "new"
-        }
-    ],
+    "id": "e3a43bad-3a48-4f2a-af68-3c92420a76d6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get a number variable value at time of trigger",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "on trigger",
+        "value",
+        "number",
+        "lookup"
+    ],
+    "youtubeids": [
+        "sUR6b0zvuSY"
+    ]
 }

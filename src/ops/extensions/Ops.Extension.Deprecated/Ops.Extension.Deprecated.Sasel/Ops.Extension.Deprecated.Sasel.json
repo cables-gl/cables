@@ -1,25 +1,25 @@
 {
-    "id": "9a6c7cbe-272a-4da5-b49d-591f1e6711bb",
-    "created": 1710152124634,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
-            "type": "",
             "author": "pandur",
-            "date": 1710152124680
+            "date": 1710152124680,
+            "message": "created op",
+            "type": ""
         },
         {
-            "message": "op was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1719323850310
+            "date": 1719323850310,
+            "message": "op was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1710152124634,
+    "id": "9a6c7cbe-272a-4da5-b49d-591f1e6711bb",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
-    "isReleased": true,
     "license": "MIT"
 }

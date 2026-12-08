@@ -1,71 +1,79 @@
 {
-    "id": "30979dbb-f4e7-4b1e-8e10-80c2ca4a3f88",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579793461800
+            "date": 1579793461800,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1579793476885,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "random seed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Integer",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "simple way to get random numbers without using arrays",
-    "issues": "",
-    "youtubeids": [
-        "ASp7LEqZUIE"
-    ],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "W_z9bI",
+    "id": "30979dbb-f4e7-4b1e-8e10-80c2ca4a3f88",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "random seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simple way to get random numbers without using arrays",
+    "tags": [
+        "random",
+        "rand",
+        "dice",
+        "seed",
+        "chance",
+        "noise"
+    ],
+    "youtubeids": [
+        "ASp7LEqZUIE"
+    ]
 }

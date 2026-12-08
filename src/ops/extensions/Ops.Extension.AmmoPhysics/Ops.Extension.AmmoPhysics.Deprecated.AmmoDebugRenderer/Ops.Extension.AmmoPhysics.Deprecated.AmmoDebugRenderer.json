@@ -1,98 +1,45 @@
 {
-    "id": "e4b4f6c9-483b-486e-abbc-fbc4254a65d1",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1648716768370
+            "date": 1648716768370,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.AmmoDebugRenderer renamed to Ops.Dev.AmmoDebugRenderer",
             "author": "pandur",
-            "date": 1648724622788
+            "date": 1648724622788,
+            "message": "Ops.User.pandur.AmmoDebugRenderer renamed to Ops.Dev.AmmoDebugRenderer"
         },
         {
-            "message": " added core lib: ammodebugdrawer",
             "author": "pandur",
-            "date": 1648814836906
+            "date": 1648814836906,
+            "message": " added core lib: ammodebugdrawer"
         },
         {
-            "message": "Ops.Dev.AmmoDebugRenderer renamed to Ops.Physics.Ammo.AmmoDebugRenderer",
             "author": "pandur",
-            "date": 1652089894162
+            "date": 1652089894162,
+            "message": "Ops.Dev.AmmoDebugRenderer renamed to Ops.Physics.Ammo.AmmoDebugRenderer"
         },
         {
+            "author": "pandur",
+            "date": 1694677159107,
             "message": "Ops.Physics.Ammo.AmmoDebugRenderer renamed to Ops.Extension.AmmoPhysics.AmmoDebugRenderer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694677159107
+            "type": "rename"
         },
         {
-            "message": "op Extension.AmmoPhysics.AmmoDebugRenderer was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1782811953884
+            "date": 1782811953884,
+            "message": "op Extension.AmmoPhysics.AmmoDebugRenderer was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1648716798747,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Draw Wireframe",
-                "group": "Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Draw AABB",
-                "group": "Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Draw Contact Points",
-                "group": "Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Draw Constraints",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Depth",
-                "group": "Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "ammodebugdrawer",
         "cgl"
     ],
-    "summary": "Visualize the physical bodies as lines and points",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "psyNZ4",
+    "created": 1648716798747,
     "docs": {
         "ports": [
             {
@@ -113,6 +60,59 @@
             }
         ]
     },
+    "exampleProjectId": "psyNZ4",
+    "id": "e4b4f6c9-483b-486e-abbc-fbc4254a65d1",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Options",
+                "name": "Draw Wireframe",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Options",
+                "name": "Draw AABB",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Options",
+                "name": "Draw Contact Points",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Draw Constraints",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Options",
+                "name": "Depth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Visualize the physical bodies as lines and points",
+    "youtubeids": []
 }

@@ -1,53 +1,61 @@
 {
     "authorName": "pandur",
-    "id": "da5268be-ad80-44d6-8c9b-33b1315241b0",
-    "created": 1519816515988,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "image",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "method index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "set alphachannel of current imagecompose via a texture mask",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.AlphaMask renamed to Ops.Gl.ImageCompose.AlphaMask",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701856156532
+            "date": 1701856156532,
+            "message": "Ops.Gl.TextureEffects.AlphaMask renamed to Ops.Gl.ImageCompose.AlphaMask",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519816515988,
+    "docs": {
+        "ports": []
+    },
+    "id": "da5268be-ad80-44d6-8c9b-33b1315241b0",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "image",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "method index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set alphachannel of current imagecompose via a texture mask",
+    "tags": [
+        "mask",
+        "cutout",
+        "matte",
+        "stencil",
+        "transparency",
+        "alpha channel"
+    ],
+    "youtubeid": ""
 }

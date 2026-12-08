@@ -1,137 +1,156 @@
 {
-    "id": "5d2de367-c2b8-4702-abf0-b16bbeb22f37",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1667504160840,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "kikohs",
+            "date": 1712731232334,
             "message": "Added direction clockwise/anti-clockwise toggle",
-            "type": "feature",
-            "author": "kikohs",
-            "date": 1712731232334
+            "type": "feature"
         },
         {
+            "author": "kikohs",
+            "date": 1712731411764,
             "message": "Added axis/plane switch",
-            "type": "feature",
-            "author": "kikohs",
-            "date": 1712731411764
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1719469386805,
             "message": "Added Loop option to close the gap to the first point again",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1719469386805
+            "type": "feature"
         },
         {
-            "message": "Fixed rotations in other axis option than XY",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1769212318571
+            "date": 1769212318571,
+            "message": "Fixed rotations in other axis option than XY",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1794582185716,
+            "message": "Add genneral rotate ",
+            "type": "feature",
+            "url": "https://github.com/cables-gl/cables/issues/8380"
         }
     ],
-    "authorName": "pandur",
     "created": 1667504163826,
+    "docs": {},
+    "exampleProjectId": "V34dYh",
+    "id": "5d2de367-c2b8-4702-abf0-b16bbeb22f37",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Round Segments",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rounds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius Add Round",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius Add Point",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point Offset XY",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point Offset Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset rotation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
                 "name": "Plane index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "XY",
                     "XZ",
                     "YZ"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Loop",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Direction index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Clockwise",
                     "Anticlockwise"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Points"
+                "name": "Points",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Rotation"
+                "name": "Rotation",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array lengths",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "V34dYh",
-    "docs": {
-        "ports": []
-    },
-    "summary": "Create arrays for circular shapes, helix, circle, etc.",
     "license": "MIT",
-    "isReleased": true
+    "summary": "Generate 3D point arrays for circles, spirals, and helices",
+    "tags": [
+        "circle",
+        "ring",
+        "spiral",
+        "helix",
+        "coil",
+        "points",
+        "round"
+    ]
 }

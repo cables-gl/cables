@@ -1,63 +1,14 @@
 {
     "authorName": "tim",
-    "id": "7caa37c8-f2a7-49f2-a29c-96af362abca0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701851929705,
+            "message": "Ops.Value.ColorValue renamed to Ops.Color.ColorValue",
+            "type": "rename"
+        }
+    ],
     "created": 1517408692744,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "outr",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "outg",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "outb",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "outa",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Hex",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ]
-    },
-    "summary": "Use a color value on multiple places",
     "docs": {
         "ports": [
             {
@@ -102,15 +53,72 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.ColorValue renamed to Ops.Color.ColorValue",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701851929705
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "19KZet",
-    "isReleased": true
+    "id": "7caa37c8-f2a7-49f2-a29c-96af362abca0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "outr",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "outg",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "outb",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "outa",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Hex",
+                "type": 5
+            },
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Use a color value on multiple places",
+    "tags": [
+        "rgb",
+        "rgba",
+        "picker",
+        "constant",
+        "store",
+        "variable",
+        "colour"
+    ]
 }

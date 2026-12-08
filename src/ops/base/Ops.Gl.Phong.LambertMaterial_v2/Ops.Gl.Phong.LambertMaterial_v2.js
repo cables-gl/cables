@@ -1,10 +1,10 @@
 const LIGHT_TYPES = { "ambient": 0, "point": 1, "directional": 2, "spot": 3 };
 const
     execute = op.inTrigger("Execute"),
-    r = op.inValueSlider("Diffuse R", Math.random()),
-    g = op.inValueSlider("Diffuse G", Math.random()),
-    b = op.inValueSlider("Diffuse B", Math.random()),
-    a = op.inValueSlider("Diffuse A", 1.0);
+    r = op.inFloatSlider("Diffuse R", Math.random()),
+    g = op.inFloatSlider("Diffuse G", Math.random()),
+    b = op.inFloatSlider("Diffuse B", Math.random()),
+    a = op.inFloatSlider("Diffuse A", 1.0);
 
 r.setUiAttribs({ "colorPick": true });
 op.setPortGroup("Diffuse Color", [r, g, b, a]);
@@ -271,11 +271,12 @@ execute.onTriggered = function ()
         if (cgl.tempData.lightStack.length === 0) op.setUiError("deflight", "Default light is enabled. Please add lights to your patch to make this warning disappear.", 1);
         else op.setUiError("deflight", null);
     }
-    cgl.pushShader(shader);
     shader.popTextures();
+    // textures and light uniforms must be set before pushShader: with forced shader mods (e.g. RenderToTextures) pushShader binds a copy of the shader which copies the texture stack and uniform values
     updateLights();
     if (inDiffuseTexture.get()) shader.pushTexture(diffuseTextureUniform, inDiffuseTexture.get().tex);
 
+    cgl.pushShader(shader);
     next.trigger();
     cgl.popShader();
 };

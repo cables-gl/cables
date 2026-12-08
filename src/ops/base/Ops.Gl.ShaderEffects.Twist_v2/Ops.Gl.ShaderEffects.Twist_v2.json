@@ -1,53 +1,61 @@
 {
     "authorName": "pandur",
-    "id": "92aee475-63e8-45cc-902f-2a84154e0a93",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596029913466,
+            "message": "Ops.Gl.ShaderEffects.Twist_v2 renamed to Ops.Gl.ShaderEffects.Twist_v3"
+        },
+        {
+            "author": "pandur",
+            "date": 1596029956686,
+            "message": "Ops.Gl.ShaderEffects.Twist_v3 renamed to Ops.Gl.ShaderEffects.Twist_v2"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1515176075838,
+    "exampleProjectId": "VYPlJ5",
+    "id": "92aee475-63e8-45cc-902f-2a84154e0a93",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Degree",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Axis index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "twist a mesh around an axis",
-    "changelog": [
-        {
-            "message": "Ops.Gl.ShaderEffects.Twist_v2 renamed to Ops.Gl.ShaderEffects.Twist_v3",
-            "author": "pandur",
-            "date": 1596029913466
-        },
-        {
-            "message": "Ops.Gl.ShaderEffects.Twist_v3 renamed to Ops.Gl.ShaderEffects.Twist_v2",
-            "author": "pandur",
-            "date": 1596029956686
-        }
-    ],
-    "exampleProjectId": "VYPlJ5",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "spiral",
+        "wring",
+        "screw",
+        "rotate along axis",
+        "deform",
+        "swirl"
+    ]
 }

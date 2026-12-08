@@ -1,33 +1,33 @@
 {
-    "updated": 1536134307289,
     "authorName": "pandur",
-    "id": "4b5cf767-59ab-48ac-901f-c484cf2b6760",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1721043372075,
+            "message": "op was deprecated",
+            "type": "deprecation"
+        }
+    ],
     "created": 1522091151195,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Remove"
-            },
-            {
-                "type": "0",
-                "name": "Classname",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "remove CSS class [classname] from all html elements that have class [classname]",
     "docs": {
         "ports": []
     },
-    "changelog": [
-        {
-            "message": "op was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1721043372075
-        }
-    ],
+    "id": "4b5cf767-59ab-48ac-901f-c484cf2b6760",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Remove",
+                "type": "1"
+            },
+            {
+                "name": "Classname",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "remove CSS class [classname] from all html elements that have class [classname]",
+    "updated": 1536134307289
 }

@@ -1,57 +1,66 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Strings_0",
-                "longPort": 3,
-                "group": "Strings"
-            },
-            {
-                "type": 2,
-                "name": "Strings_1",
-                "group": "Strings"
-            },
-            {
-                "type": 2,
-                "name": "Strings_2",
-                "uititle": "add port",
-                "group": "Strings"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Geometry Result",
-                "objType": "geometry"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "862d2929-41db-42a5-869c-79ef09010150",
-    "created": 1772276061004,
-    "summary": "merge multiple geometries into one",
-    "exampleProjectId": "4gsNve",
-    "docs": {
-        "ports": []
-    },
     "changelog": [
         {
-            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694677414136
+            "date": 1694677414136,
+            "message": "Ops.Gl.Geometry.GeometryMergeSimple renamed to Ops.Graphics.GeometryMergeSimple",
+            "type": "rename"
         },
         {
-            "message": "new version v2: multiport op instead of only two meshes",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1772448362836
+            "date": 1772448362836,
+            "message": "new version v2: multiport op instead of only two meshes",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1772276061004,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "4gsNve",
+    "id": "862d2929-41db-42a5-869c-79ef09010150",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Strings",
+                "longPort": 3,
+                "name": "Strings_0",
+                "type": 2
+            },
+            {
+                "group": "Strings",
+                "name": "Strings_1",
+                "type": 2
+            },
+            {
+                "group": "Strings",
+                "name": "Strings_2",
+                "type": 2,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Geometry Result",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "merge multiple geometries into one",
+    "tags": [
+        "combine",
+        "join",
+        "add",
+        "union",
+        "concatenate",
+        "many meshes",
+        "attach"
+    ]
 }

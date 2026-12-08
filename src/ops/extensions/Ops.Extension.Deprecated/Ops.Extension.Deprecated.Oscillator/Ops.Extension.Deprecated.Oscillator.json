@@ -1,23 +1,9 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "type"
-            },
-            {
-                "type": "0",
-                "name": "frequency"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "audio out"
-            }
-        ]
-    },
-    "summary": "Basic oscillator",
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
+    ],
     "docs": {
         "ports": [
             {
@@ -35,11 +21,25 @@
         ]
     },
     "id": "cee72062-952f-46ef-9a67-acd7b0be4a72",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "type",
+                "type": "0"
+            },
+            {
+                "name": "frequency",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Basic oscillator"
 }

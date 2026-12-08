@@ -1,38 +1,23 @@
 {
-    "id": "04ff8596-d35a-4ad5-86d6-db6a8c2ce8f0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1659701381832
+            "date": 1659701381832,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.VizArrayChart renamed to Ops.Viz.VizArrayChart",
             "author": "pandur",
-            "date": 1659801854705
+            "date": 1659801854705,
+            "message": "Ops.User.pandur.VizArrayChart renamed to Ops.Viz.VizArrayChart"
         },
         {
-            "message": "Ops.Viz.VizArrayChart renamed to Ops.Ui.VizArrayChart",
             "author": "pandur",
-            "date": 1659801880920
+            "date": 1659801880920,
+            "message": "Ops.Viz.VizArrayChart renamed to Ops.Ui.VizArrayChart"
         }
     ],
-    "authorName": "pandur",
     "created": 1659701445601,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array Numbers"
-            },
-            {
-                "type": 3,
-                "name": "Titles"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "Displays information of the distribution of numerical values in an array",
     "docs": {
         "ports": [
             {
@@ -50,6 +35,31 @@
         ]
     },
     "exampleProjectId": "bPWV2f",
+    "id": "04ff8596-d35a-4ad5-86d6-db6a8c2ce8f0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array Numbers",
+                "type": 3
+            },
+            {
+                "name": "Titles",
+                "type": 3
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "Displays information of the distribution of numerical values in an array",
+    "tags": [
+        "histogram",
+        "distribution",
+        "statistics",
+        "debug",
+        "visualize",
+        "chart",
+        "plot",
+        "bars"
+    ]
 }

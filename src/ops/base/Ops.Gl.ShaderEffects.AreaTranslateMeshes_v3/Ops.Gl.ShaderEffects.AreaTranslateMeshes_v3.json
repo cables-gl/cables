@@ -1,85 +1,94 @@
 {
-    "id": "69f7a5b5-4824-441a-960c-e7b13b17790d",
     "authorName": "pandur",
-    "created": 1631620354495,
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.AreaTranslateMeshes",
             "author": "pandur",
-            "date": 1602169347292
+            "date": 1602169347292,
+            "message": "cloned op from Ops.Gl.ShaderEffects.AreaTranslateMeshes"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply x",
-                "group": "Axis Multiply",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply y",
-                "group": "Axis Multiply",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply z",
-                "group": "Axis Multiply",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "Change the position of all meshes inside of the area of influence",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1631620354495,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "yWVQC-",
+    "id": "69f7a5b5-4824-441a-960c-e7b13b17790d",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area Position",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area Position",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Area Position",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis Multiply",
+                "name": "Multiply x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis Multiply",
+                "name": "Multiply y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Axis Multiply",
+                "name": "Multiply z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Change the position of all meshes inside of the area of influence",
+    "tags": [
+        "move",
+        "offset",
+        "push",
+        "volume",
+        "influence",
+        "local translate",
+        "vertex"
+    ],
+    "youtubeids": []
 }

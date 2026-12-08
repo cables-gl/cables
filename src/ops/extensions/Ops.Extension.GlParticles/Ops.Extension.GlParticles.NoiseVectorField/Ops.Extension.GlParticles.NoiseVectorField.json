@@ -1,137 +1,148 @@
 {
-    "id": "9af50d15-f5ae-4958-bee0-b784ad203df9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "Extension.GlParticles.Dev.NoiseVectorField renamed to Ops.Extension.GlParticles.NoiseVectorField",
-            "type": "rename",
             "author": "pandur",
-            "date": 1791379932297
+            "date": 1791379932297,
+            "message": "Extension.GlParticles.Dev.NoiseVectorField renamed to Ops.Extension.GlParticles.NoiseVectorField",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1678369449893,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "L072Cr",
+    "id": "9af50d15-f5ae-4958-bee0-b784ad203df9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert Area",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Falloff",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "x",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "z",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size X",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size Y",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size Z",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Positions",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "exampleProjectId": "L072Cr",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Move particles with a noise field inside an area",
+    "tags": [
+        "particles",
+        "flow field",
+        "turbulence",
+        "curl noise",
+        "force",
+        "wind",
+        "gpu particles",
+        "swirl"
+    ]
 }

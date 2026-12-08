@@ -1,166 +1,179 @@
 {
     "authorName": "pandur",
-    "id": "daafedce-998a-4b34-8af3-6b62a66948ed",
-    "created": 1580986065507,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 5,
-                "name": "glb File"
-            },
-            {
-                "type": 0,
-                "name": "Draw",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Camera index",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Show Structure"
-            },
-            {
-                "type": 0,
-                "name": "Center index",
-                "group": "Transform",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Rescale",
-                "group": "Transform",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Rescale Size",
-                "group": "Transform",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Time",
-                "group": "Timing",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Sync to timeline",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Loop",
-                "group": "Timing",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Normals Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Vertices Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Calc Normals",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Materials"
-            },
-            {
-                "type": 3,
-                "name": "Hide Nodes"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Render Before"
-            },
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 5,
-                "name": "Generator"
-            },
-            {
-                "type": 0,
-                "name": "GLTF Version",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Anim Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Anim Time",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Json"
-            },
-            {
-                "type": 3,
-                "name": "BoundingPoints"
-            },
-            {
-                "type": 2,
-                "name": "Bounds"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            },
-            {
-                "type": 0,
-                "name": "Loaded",
-                "subType": "boolean"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.GltfScene3 renamed to Ops.Admin.GltfScene2",
             "author": "pandur",
-            "date": 1580991292936
+            "date": 1580991292936,
+            "message": "Ops.User.pandur.GltfScene3 renamed to Ops.Admin.GltfScene2"
         },
         {
-            "message": "Ops.Admin.GltfScene2 renamed to Ops.Gl.GLTF.GltfScene.GltfScene_v2",
             "author": "pandur",
-            "date": 1582026869490
+            "date": 1582026869490,
+            "message": "Ops.Admin.GltfScene2 renamed to Ops.Gl.GLTF.GltfScene.GltfScene_v2"
         }
     ],
-    "summary": "Load GLTF/GLB 3d files",
-    "issues": "",
-    "youtubeids": [
-        "QNLw21hSweg"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1580986065507,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "XmL8GY",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "daafedce-998a-4b34-8af3-6b62a66948ed",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "glb File",
+                "type": 5
+            },
+            {
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Camera index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Show Structure",
+                "type": 1
+            },
+            {
+                "group": "Transform",
+                "name": "Center index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Transform",
+                "name": "Rescale",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Transform",
+                "name": "Rescale Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Sync to timeline",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Timing",
+                "name": "Loop",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Normals Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Vertices Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Calc Normals",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Materials",
+                "type": 2
+            },
+            {
+                "name": "Hide Nodes",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Render Before",
+                "type": 1
+            },
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Generator",
+                "type": 5
+            },
+            {
+                "name": "GLTF Version",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Anim Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Anim Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Json",
+                "type": 2
+            },
+            {
+                "name": "BoundingPoints",
+                "type": 3
+            },
+            {
+                "name": "Bounds",
+                "type": 2
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            },
+            {
+                "name": "Loaded",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Load GLTF/GLB 3d files",
+    "tags": [
+        "model",
+        "3d model",
+        "glb",
+        "import",
+        "load",
+        "3d file",
+        "mesh",
+        "object",
+        "asset",
+        "blender",
+        "animation"
+    ],
+    "youtubeids": [
+        "QNLw21hSweg"
+    ]
 }

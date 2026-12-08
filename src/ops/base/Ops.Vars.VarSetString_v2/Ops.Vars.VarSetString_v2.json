@@ -1,39 +1,31 @@
 {
-    "id": "0b4d9229-8024-4a30-9cc0-f6653942c2e4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1556107914673
+            "date": 1556107914673,
+            "message": "created op"
         },
         {
-            "message": "Ops.Vars.SetVariableString2 renamed to Ops.Vars.SetVariableString_v2",
             "author": "pandur",
-            "date": 1560411325651
+            "date": 1560411325651,
+            "message": "Ops.Vars.SetVariableString2 renamed to Ops.Vars.SetVariableString_v2"
         },
         {
-            "message": "Ops.Vars.SetVariableString_v2 renamed to Ops.Vars.VarSetString_v2",
             "author": "pandur",
-            "date": 1560418708250
+            "date": 1560418708250,
+            "message": "Ops.Vars.SetVariableString_v2 renamed to Ops.Vars.VarSetString_v2"
         },
         {
-            "message": " added core lib: vargetset",
             "author": "pandur",
-            "date": 1592301983769
+            "date": 1592301983769,
+            "message": " added core lib: vargetset"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1556107937178,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "Value"
-            }
-        ]
-    },
-    "summary": "Set string variable",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -46,13 +38,31 @@
             }
         ]
     },
+    "exampleProjectId": "W14clJ",
+    "id": "0b4d9229-8024-4a30-9cc0-f6653942c2e4",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set string variable",
+    "tags": [
+        "write",
+        "variable",
+        "store",
+        "wireless",
+        "global",
+        "send",
+        "text",
+        "save"
+    ],
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "coreLibs": [
-        "vargetset"
-    ],
-    "exampleProjectId": "W14clJ",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

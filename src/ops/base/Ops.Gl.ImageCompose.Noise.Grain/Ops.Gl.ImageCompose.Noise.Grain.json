@@ -1,74 +1,25 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "values": [
-                    "Off",
-                    "On"
-                ],
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Animated",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Normalize",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Multiply",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Mean",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Variance",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Film Grain look noise",
     "authorName": "pandur",
-    "id": "92300f75-b96f-4872-9b1b-d2a49519ecad",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1774989278660,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1774989278659,
+    "credits": [
+        {
+            "author": "luluco250",
+            "licence": "MIT",
+            "title": "Procedural film grain",
+            "url": "https://www.shadertoy.com/view/4t2fRz"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -97,25 +48,83 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1774989278660
-        }
-    ],
-    "credits": [
-        {
-            "title": "Procedural film grain",
-            "author": "luluco250",
-            "url": "https://www.shadertoy.com/view/4t2fRz",
-            "licence": "MIT"
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "exampleProjectId": "O835Sy",
+    "id": "92300f75-b96f-4872-9b1b-d2a49519ecad",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Off",
+                    "On"
+                ]
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Animated",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Normalize",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Multiply",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Mean",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Variance",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Film Grain look noise",
+    "tags": [
+        "film grain",
+        "analog",
+        "noise",
+        "vintage",
+        "retro",
+        "texture"
+    ]
 }

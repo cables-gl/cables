@@ -1,36 +1,44 @@
 {
-    "id": "76a958cd-def3-40e5-ab2b-c08a3325d9cb",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1570109632146
+            "date": 1570109632146,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1570109660426,
-    "summary": "Count number of line breaks in a string",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "lkDCeT",
+    "id": "76a958cd-def3-40e5-ab2b-c08a3325d9cb",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Total Lines",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "lkDCeT",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Count number of line breaks in a string",
+    "tags": [
+        "count",
+        "newlines",
+        "lines",
+        "number of lines",
+        "\\n",
+        "rows"
+    ],
+    "youtubeids": []
 }

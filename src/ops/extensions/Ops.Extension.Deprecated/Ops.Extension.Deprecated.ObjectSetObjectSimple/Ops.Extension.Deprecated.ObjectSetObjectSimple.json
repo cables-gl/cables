@@ -1,64 +1,64 @@
 {
     "authorName": "pandur",
-    "id": "448f0905-dd4c-4909-9ddb-352c7f4467de",
-    "created": 1633094413450,
     "changelog": [
         {
-            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject",
             "author": "pandur",
-            "date": 1587020854846
+            "date": 1587020854846,
+            "message": "Ops.User.pandur.ObjectKeyObject renamed to Ops.User.pandur.ObjectSetObject"
         },
         {
-            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject",
             "author": "pandur",
-            "date": 1623846340859
+            "date": 1623846340859,
+            "message": "Ops.User.pandur.ObjectSetObject renamed to Ops.Json.ObjectSetObject"
         },
         {
-            "message": "cloned op from Ops.Json.ObjectSetObject",
             "author": "pandur",
-            "date": 1633094413451
+            "date": 1633094413451,
+            "message": "cloned op from Ops.Json.ObjectSetObject"
         },
         {
-            "message": "Ops.User.pandur.ObjectSetObjectSimple renamed to Ops.Json.ObjectSetObjectSimple",
             "author": "pandur",
-            "date": 1633094962089
+            "date": 1633094962089,
+            "message": "Ops.User.pandur.ObjectSetObjectSimple renamed to Ops.Json.ObjectSetObjectSimple"
         },
         {
+            "author": "pandur",
+            "date": 1694685381892,
             "message": "Ops.Json.ObjectSetObjectSimple renamed to Ops.Deprecated.Json.ObjectSetObjectSimple",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694685381892
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object"
-            },
-            {
-                "type": 5,
-                "name": "Key"
-            },
-            {
-                "type": 2,
-                "name": "Object Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result Object"
-            }
-        ]
-    },
-    "summary": "set object as value in an object",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1633094413450,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "",
+    "id": "448f0905-dd4c-4909-9ddb-352c7f4467de",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object",
+                "type": 2
+            },
+            {
+                "name": "Key",
+                "type": 5
+            },
+            {
+                "name": "Object Value",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Object",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "set object as value in an object",
+    "youtubeids": []
 }

@@ -160,7 +160,7 @@ export class MultiPort2 extends Port
                 const idx = i;
 
                 if (po.tempData.multiPortChangeListener)po.tempData.multiPortChangeListener = po.off(po.tempData.multiPortChangeListener);
-                po.tempData.multiPortChangeListener = po.on("change", updateArray.bind(this));
+                if (this.direction == Port.DIR_IN) po.tempData.multiPortChangeListener = po.on("change", updateArray.bind(this));
 
                 if (po.tempData.multiPortTriggerListener)po.tempData.multiPortTriggerListener = po.off(po.tempData.multiPortTriggerListener);
                 po.tempData.multiPortTriggerListener = po.on("trigger", () => { this._onTriggered(idx); });
@@ -188,7 +188,10 @@ export class MultiPort2 extends Port
             /** @type {import("./core_port.js").PortUiAttribs} */
             const attrs = {};
             attrs.type = Port.getTypeString(type).toLowerCase();
-            const po = this.op.newPort(this.op, name + "_" + this.ports.length, type, attrs);
+
+            let nname = name + "_";
+            if (name.endsWith(" "))nname = name;
+            const po = this.op.newPort(this.op, nname + this.ports.length, type, attrs);
 
             po.direction = dir;
 

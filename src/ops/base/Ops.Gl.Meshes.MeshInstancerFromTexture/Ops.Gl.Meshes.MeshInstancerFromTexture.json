@@ -1,111 +1,53 @@
 {
-    "id": "a9bc2d0d-e31b-49f3-bc85-e4cc5a473bec",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1573749960932
+            "date": 1573749960932,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v3",
             "author": "cables",
-            "date": 1573754593215
+            "date": 1573754593215,
+            "message": "Ops.User.cables.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v3"
         },
         {
-            "message": "Ops.Gl.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v4",
             "author": "pandur",
-            "date": 1595496283122
+            "date": 1595496283122,
+            "message": "Ops.Gl.MeshInstancer_v3 renamed to Ops.Gl.MeshInstancer_v4"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1595510032968
+            "date": 1595510032968,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "cloned op from Ops.Gl.MeshInstancer_v4",
             "author": "pandur",
-            "date": 1614580916143
+            "date": 1614580916143,
+            "message": "cloned op from Ops.Gl.MeshInstancer_v4"
         },
         {
-            "message": "Ops.User.pandur.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1614583095180
+            "date": 1614583095180,
+            "message": "Ops.User.pandur.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture"
         },
         {
-            "message": "Ops.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1628066474823
+            "date": 1628066474823,
+            "message": "Ops.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Dev.Gl.Meshes.MeshInstancerFromTexture"
         },
         {
-            "message": "Ops.Dev.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture",
             "author": "pandur",
-            "date": 1644230341657
+            "date": 1644230341657,
+            "message": "Ops.Dev.Gl.Meshes.MeshInstancerFromTexture renamed to Ops.Gl.Meshes.MeshInstancerFromTexture"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
     "created": 1614580916143,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Num Instances",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Position Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Rotation Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Scale Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Color Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Color Texture Blendmode index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 0,
-                "name": "Num",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Draw the same mesh multiple times on the GPU",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -126,12 +68,80 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl_shadermodifier",
-        "cgl"
-    ],
-    "caniusequery": "",
     "exampleProjectId": "H3cEpX",
+    "id": "a9bc2d0d-e31b-49f3-bc85-e4cc5a473bec",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Num Instances",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Position Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Rotation Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Scale Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Color Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Color Texture Blendmode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Num",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw the same mesh multiple times on the GPU",
+    "tags": [
+        "instancing",
+        "instances",
+        "copies",
+        "clone",
+        "particles",
+        "gpu",
+        "repeat",
+        "many"
+    ],
+    "youtubeids": []
 }

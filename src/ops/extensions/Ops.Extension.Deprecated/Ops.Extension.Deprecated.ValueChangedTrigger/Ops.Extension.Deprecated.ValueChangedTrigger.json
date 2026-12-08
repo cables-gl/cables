@@ -1,38 +1,38 @@
 {
     "authorName": "pandur",
-    "id": "9f353fcc-da0b-4af8-ae5c-4edd256fc9e3",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701853792924,
+            "message": "Ops.Value.ValueChangedTrigger renamed to Ops.Deprecated.ValueChangedTrigger",
+            "type": "rename"
+        }
+    ],
     "created": 1519814997602,
+    "docs": {
+        "ports": []
+    },
+    "id": "9f353fcc-da0b-4af8-ae5c-4edd256fc9e3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Execute"
+                "name": "Execute",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "summary": "trigger output when value has changed since last execution",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueChangedTrigger renamed to Ops.Deprecated.ValueChangedTrigger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853792924
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "trigger output when value has changed since last execution"
 }

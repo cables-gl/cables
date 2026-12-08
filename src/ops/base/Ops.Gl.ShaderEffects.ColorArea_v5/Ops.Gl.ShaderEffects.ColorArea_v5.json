@@ -1,161 +1,11 @@
 {
     "authorName": "pandur",
-    "id": "3ea4bb8a-d2a0-4600-9d98-83d5a091ea4f",
-    "created": 1670867796353,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Area index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Roundness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Falloff",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Falloff Curve index",
-                "values": [
-                    "Linear",
-                    "Smoothstep",
-                    "pow2",
-                    "pow3"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Blend  index",
-                "values": [
-                    "Normal",
-                    "Multiply",
-                    "Opacity",
-                    "Add",
-                    "Discard"
-                ],
-                "group": "Color",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Change Size",
-                "group": "Scale",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size X",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size Y",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size Z",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Space index",
-                "values": [
-                    "World",
-                    "Model",
-                    "UV",
-                    "Screen"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Priority",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "op created",
             "author": "pandur",
             "date": 1591626936196,
+            "message": "op created",
             "type": "new op"
         }
     ],
@@ -163,16 +13,175 @@
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "Colorize all meshes around current position",
-    "issues": "",
-    "youtubeids": [
-        "cUU0fNw3rEg"
-    ],
+    "created": 1670867796353,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0Ti2gT",
-    "caniusequery": "",
+    "id": "3ea4bb8a-d2a0-4600-9d98-83d5a091ea4f",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Area index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Roundness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Falloff Curve index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Linear",
+                    "Smoothstep",
+                    "pow2",
+                    "pow3"
+                ]
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "Blend  index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Multiply",
+                    "Opacity",
+                    "Add",
+                    "Discard"
+                ]
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Change Size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "Size Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Space index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "World",
+                    "Model",
+                    "UV",
+                    "Screen"
+                ]
+            },
+            {
+                "name": "Priority",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Colorize all meshes around current position",
+    "tags": [
+        "tint",
+        "paint",
+        "colorize",
+        "spotlight",
+        "volume",
+        "highlight",
+        "influence"
+    ],
+    "youtubeids": [
+        "cUU0fNw3rEg"
+    ]
 }

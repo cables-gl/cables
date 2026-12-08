@@ -1,6 +1,6 @@
 const
     inRender = op.inTrigger("Render"),
-    inSelect = op.inValueSelect("Uniform"),
+    inSelect = op.inDropDown("Uniform"),
     inValue = op.inTexture("Texture"),
     next = op.outTrigger("Next"),
     outFound = op.outBoolNum("Found");

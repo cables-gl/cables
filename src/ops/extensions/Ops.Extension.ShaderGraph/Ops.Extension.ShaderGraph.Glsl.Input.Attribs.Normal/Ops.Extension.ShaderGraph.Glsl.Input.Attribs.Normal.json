@@ -1,0 +1,48 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1794241682700,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1794241690355,
+            "message": "Local.Normal renamed to Ops.Extension.ShaderGraph.Glsl.Normal",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1796205232635,
+            "message": "Extension.ShaderGraph.Glsl.Normal renamed to Ops.Extension.ShaderGraph.Glsl.Input.Attribs.Normal",
+            "type": "rename"
+        }
+    ],
+    "created": 1794241682686,
+    "id": "0cc19c27-f6f8-4a20-b120-dec01ce3fbd3",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec3",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "normal",
+        "surface normal",
+        "vertex normal",
+        "direction",
+        "lighting",
+        "vec3"
+    ]
+}

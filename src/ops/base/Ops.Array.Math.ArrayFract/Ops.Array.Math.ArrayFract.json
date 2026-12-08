@@ -1,23 +1,7 @@
 {
     "authorName": "andro",
-    "id": "c23dcb59-a533-4c41-8d26-82ecbdd3c558",
+    "changelog": [],
     "created": 1557391398992,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "In"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Return the fractional remainder of all values in an array",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -30,9 +14,31 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "uVzImG",
+    "id": "c23dcb59-a533-4c41-8d26-82ecbdd3c558",
     "isReleased": true,
-    "changelog": [],
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Return the fractional remainder of all values in an array",
+    "tags": [
+        "fractional",
+        "decimal part",
+        "frac",
+        "remainder"
+    ],
+    "youtubeids": []
 }

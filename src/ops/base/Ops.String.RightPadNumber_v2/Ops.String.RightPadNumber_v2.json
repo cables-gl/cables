@@ -1,41 +1,50 @@
 {
     "authorName": "pandur",
-    "id": "dfbb4d58-1557-421b-8f2d-fdd0e74f8c43",
-    "created": 1562581795547,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Num",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "String"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.RightPadNumber_v2 renamed to Ops.String.RightPadNumber_v2",
             "author": "pandur",
-            "date": 1562581844422
+            "date": 1562581844422,
+            "message": "Ops.User.pandur.RightPadNumber_v2 renamed to Ops.String.RightPadNumber_v2"
         }
     ],
-    "summary": "Converts a number to a string with num decimal places, adds 0's",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1562581795547,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "ps8ZHq",
+    "id": "dfbb4d58-1557-421b-8f2d-fdd0e74f8c43",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a number to a string with num decimal places, adds 0's",
+    "tags": [
+        "decimals",
+        "fixed",
+        "digits",
+        "format number",
+        "toFixed",
+        "precision",
+        "trailing zeros"
+    ],
+    "youtubeids": []
 }

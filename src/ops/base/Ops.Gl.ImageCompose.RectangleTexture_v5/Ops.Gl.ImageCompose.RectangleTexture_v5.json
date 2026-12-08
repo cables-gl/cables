@@ -1,185 +1,35 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask index",
-                "values": [
-                    "Off",
-                    "On"
-                ],
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Coordinates index",
-                "values": [
-                    "0-1",
-                    "-1-1",
-                    "Pixel"
-                ],
-                "group": "Position",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Center",
-                "group": "Position",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Inner",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "group": "Size",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "roundness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Map Texture",
-                "group": "Mapping",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Start X",
-                "group": "Mapping",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Start Y",
-                "group": "Mapping",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Map Width",
-                "group": "Mapping",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Map Height",
-                "group": "Mapping",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "078d420b-a16c-4a0a-8add-89cb1b0af711",
-    "created": 1709909144595,
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1710251758889,
             "message": "Added switch to change coordinates system, e.g. pixel based",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710251758889
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1710251781445,
             "message": "Added texturemapping for the rectangle and masking",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710251781445
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1710329162662,
             "message": "Added \"inner\" parameter to create an transparent inner hole in the rectangle",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710329162662
+            "type": "feature"
         },
         {
-            "message": "Add mapping coordinates position and size to map parts of an image onto the rectangle",
-            "type": "feature",
             "author": "pandur",
-            "date": 1711097840782
+            "date": 1711097840782,
+            "message": "Add mapping coordinates position and size to map parts of an image onto the rectangle",
+            "type": "feature"
         }
     ],
-    "summary": "draws a 2d rectangle into a texture.",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1709909144595,
     "docs": {
         "ports": [
             {
@@ -236,10 +86,168 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "IPPT7i",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "078d420b-a16c-4a0a-8add-89cb1b0af711",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Off",
+                    "On"
+                ]
+            },
+            {
+                "group": "Position",
+                "name": "Coordinates index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "0-1",
+                    "-1-1",
+                    "Pixel"
+                ]
+            },
+            {
+                "group": "Position",
+                "name": "Center",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Inner",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "roundness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Map Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Mapping",
+                "name": "Start X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Start Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Map Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Map Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draws a 2d rectangle into a texture.",
+    "tags": [
+        "rect",
+        "square",
+        "box",
+        "quad",
+        "shape",
+        "2d"
+    ]
 }

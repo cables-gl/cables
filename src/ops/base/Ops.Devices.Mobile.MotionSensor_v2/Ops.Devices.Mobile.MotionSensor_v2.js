@@ -1,5 +1,5 @@
 const
-    mulAxis = op.inValue("Mul Orientation", 1),
+    mulAxis = op.inFloat("Mul Orientation", 1),
     req = op.inTriggerButton("Request Permissions"),
     axis1 = op.outNumber("Orientation Alpha"),
     axis2 = op.outNumber("Orientation Beta"),
@@ -82,7 +82,7 @@ req.onTriggered = function ()
             .catch((e) =>
             {
                 outPermissions.set("error: " + e.message);
-                console.error(e);
+                op.setUiError("permission", "no permission for motion sensors: " + e.message, 1);
             });
 
         window.DeviceOrientationEvent.requestPermission()
@@ -99,7 +99,7 @@ req.onTriggered = function ()
             .catch((e) =>
             {
                 outPermissions.set("error: " + e.message);
-                console.error(e);
+                op.setUiError("permission", "no permission for motion sensors: " + e.message, 1);
             });
     }
     else
@@ -111,7 +111,5 @@ req.onTriggered = function ()
 
 if (window.self !== window.top)
 {
-    // outPermissions.set("iframe");
     op.setUiError("iframe", "MotionSensor may not work in an iframe, open the patch without an iframe to get it to work", 0);
-    op.warn("MotionSensor may not work in an iframe, open the patch without an iframe to get it to work");
 }

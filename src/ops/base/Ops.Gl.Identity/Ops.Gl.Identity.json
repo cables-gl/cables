@@ -1,30 +1,37 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540979489513,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KUVJ8i",
+    "id": "59a5a21f-4498-4960-8527-86f75ab5ec11",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "exe"
+                "name": "exe",
+                "type": "1"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "summary": "reset all transforms (modelmatrix)",
-    "updated": 1540979538848,
-    "authorName": "pandur",
-    "id": "59a5a21f-4498-4960-8527-86f75ab5ec11",
-    "created": 1540979489513,
     "license": "MIT",
-    "exampleProjectId": "KUVJ8i",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "summary": "reset all transforms (modelmatrix)",
+    "tags": [
+        "reset matrix",
+        "reset transform",
+        "clear transform",
+        "origin",
+        "default"
     ],
-    "isReleased": true
+    "updated": 1540979538848
 }

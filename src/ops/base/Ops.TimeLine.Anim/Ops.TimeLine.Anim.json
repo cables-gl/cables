@@ -1,73 +1,83 @@
 {
-    "id": "5e29e1c8-2553-478b-b782-bd564de91e75",
-    "created": 1745917962265,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1745917962266
+            "date": 1745917962266,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "vargetset"
+    ],
+    "created": 1745917962265,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "sKguKJ",
+    "id": "5e29e1c8-2553-478b-b782-bd564de91e75",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "loop index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "Repeat",
                     "Mirror",
                     "Offset"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Clip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Clip Name"
+                "name": "Clip Name",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Anim",
-                "objType": "anim"
+                "objType": "anim",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Loop Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "timeline keyframable animation object",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "sKguKJ",
-    "coreLibs": [
-        "vargetset"
+    "tags": [
+        "keyframes",
+        "animation",
+        "curve",
+        "timeline",
+        "animate",
+        "envelope",
+        "tween",
+        "anim object"
     ],
     "youtubeids": [
         "zRorQ_ah2eg",
         "qMKcF54YjJA"
-    ],
-    "isReleased": true
+    ]
 }

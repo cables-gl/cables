@@ -1,33 +1,41 @@
 {
-    "id": "95399669-ea70-429b-9d08-2815cf1e29a4",
-    "created": 1770828707343,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1770828707366
+            "date": 1770828707366,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1770828707343,
+    "docs": {
+        "ports": []
+    },
+    "id": "95399669-ea70-429b-9d08-2815cf1e29a4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "Unstrip a line point array",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "line strip",
+        "segments",
+        "lines",
+        "convert",
+        "split",
+        "pairs"
+    ]
 }

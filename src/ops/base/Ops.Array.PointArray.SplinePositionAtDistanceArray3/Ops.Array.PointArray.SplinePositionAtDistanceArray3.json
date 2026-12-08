@@ -1,56 +1,19 @@
 {
     "authorName": "pandur",
-    "id": "02100bb5-fe07-4c1b-8792-67f9add7afff",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560415583904,
+            "message": "Ops.Array.Array3xSplinePositionAtDistance renamed to Ops.Array.SplinePositionAtDistanceArray3"
+        },
+        {
+            "author": "pandur",
+            "date": 1722850087919,
+            "message": "Ops.Array.SplinePositionAtDistanceArray3 renamed to Ops.Array.PointArray.SplinePositionAtDistanceArray3",
+            "type": "rename"
+        }
+    ],
     "created": 1519999019701,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Calculate"
-            },
-            {
-                "type": 3,
-                "name": "Array3x"
-            },
-            {
-                "type": 0,
-                "name": "Distance",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Normalized",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Spline Length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get position in array3/spline at distance from start",
     "docs": {
         "ports": [
             {
@@ -91,22 +54,67 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.Array3xSplinePositionAtDistance renamed to Ops.Array.SplinePositionAtDistanceArray3",
-            "author": "pandur",
-            "date": 1560415583904
-        },
-        {
-            "message": "Ops.Array.SplinePositionAtDistanceArray3 renamed to Ops.Array.PointArray.SplinePositionAtDistanceArray3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1722850087919
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "6XhHR7",
+    "id": "02100bb5-fe07-4c1b-8792-67f9add7afff",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Calculate",
+                "type": 1
+            },
+            {
+                "name": "Array3x",
+                "type": 3
+            },
+            {
+                "name": "Distance",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Normalized",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Spline Length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get position in array3/spline at distance from start",
+    "tags": [
+        "path",
+        "curve",
+        "position along",
+        "arc length",
+        "follow",
+        "walk"
+    ],
+    "youtubeids": []
 }

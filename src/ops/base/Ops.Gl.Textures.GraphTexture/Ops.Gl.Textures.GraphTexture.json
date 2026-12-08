@@ -1,56 +1,16 @@
 {
     "authorName": "pandur",
-    "id": "98d1c79e-71ea-468b-81fc-17da2cd3da89",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572942675116,
+            "message": "Ops.Gl.Textures.Graph renamed to Ops.Gl.Textures.GraphTexture"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519837569086,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "0",
-                "name": "value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "index",
-                "subType": "integer"
-            },
-            {
-                "type": "1",
-                "name": "reset"
-            },
-            {
-                "type": "0",
-                "name": "Show Min/Max",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Color Random Seed",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Texture Width",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Texture Height",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Texture"
-            }
-        ]
-    },
-    "summary": "draw a graph of a value into a texture",
     "docs": {
         "ports": [
             {
@@ -63,19 +23,69 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Textures.Graph renamed to Ops.Gl.Textures.GraphTexture",
-            "author": "pandur",
-            "date": 1572942675116
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "eqfKTx",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "98d1c79e-71ea-468b-81fc-17da2cd3da89",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "reset",
+                "type": "1"
+            },
+            {
+                "name": "Show Min/Max",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Color Random Seed",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Texture Width",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Texture Height",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "draw a graph of a value into a texture",
+    "tags": [
+        "plot",
+        "graph",
+        "chart",
+        "history",
+        "oscilloscope",
+        "scope",
+        "line chart",
+        "visualize"
+    ],
+    "youtubeids": []
 }

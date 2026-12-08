@@ -1,40 +1,20 @@
 {
-    "id": "874380ae-4a10-4a53-92d9-4982f4c1f3a2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1557471942484,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "New version: will trigger on patch load, if input port is linked",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1738162776711
+            "date": 1738162776711,
+            "message": "New version: will trigger on patch load, if input port is linked",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1738162711082,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "triggers when string has changed",
     "docs": {
         "ports": [
             {
@@ -51,7 +31,36 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "ohxBci",
-    "isReleased": true
+    "id": "874380ae-4a10-4a53-92d9-4982f4c1f3a2",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers when string has changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "text changed"
+    ]
 }

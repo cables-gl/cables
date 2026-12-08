@@ -1,56 +1,64 @@
 {
-    "id": "26be55ca-23c0-4f22-bdea-0fd4c63b2067",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1618901978480
+            "date": 1618901978480,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.GlGetError renamed to Ops.Debug.GlLogErrors",
             "author": "pandur",
-            "date": 1618903069151
+            "date": 1618903069151,
+            "message": "Ops.User.pandur.GlGetError renamed to Ops.Debug.GlLogErrors"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1618901980551,
+    "docs": {
+        "ports": []
+    },
+    "id": "26be55ca-23c0-4f22-bdea-0fd4c63b2067",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Limit Error Logs Num",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Stop trigger after limit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "show gl history"
+                "name": "show gl history",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "execute glGetError after every gl command and log to browser console",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "webgl errors",
+        "glGetError",
+        "gpu",
+        "troubleshoot",
+        "debug",
+        "diagnose"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

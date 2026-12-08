@@ -1,71 +1,80 @@
 {
-    "updated": 1528822523875,
     "authorName": "pandur",
-    "id": "97a5b376-3d47-4039-8708-c8968cc29857",
     "created": 1528301168147,
+    "docs": {
+        "ports": []
+    },
+    "id": "97a5b376-3d47-4039-8708-c8968cc29857",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "link"
+                "name": "link",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Text",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Add Preset"
+                "name": "Add Preset",
+                "type": "1"
             },
             {
-                "type": "1",
-                "name": "Update current Preset"
+                "name": "Update current Preset",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "Preset 0"
+                "name": "Preset 0",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 1"
+                "name": "Preset 1",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 2"
+                "name": "Preset 2",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 3"
+                "name": "Preset 3",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 4"
+                "name": "Preset 4",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 5"
+                "name": "Preset 5",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 6"
+                "name": "Preset 6",
+                "type": "2"
             },
             {
-                "type": "2",
-                "name": "Preset 7"
+                "name": "Preset 7",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Children"
+                "name": "Children",
+                "type": "2"
             }
         ]
     },
+    "license": "MIT",
     "summary": "manage sidebar presets",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "snapshot",
+        "save state",
+        "recall",
+        "scenes",
+        "parameters",
+        "store",
+        "gui"
+    ],
+    "updated": 1528822523875
 }

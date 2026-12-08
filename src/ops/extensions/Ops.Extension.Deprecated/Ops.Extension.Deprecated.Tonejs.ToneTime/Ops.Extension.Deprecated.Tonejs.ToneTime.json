@@ -1,30 +1,6 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Makes it convenient to create Tone.js time-strings (e.g. \"C4\")",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Time"
-            },
-            {
-                "type": "0",
-                "name": "Time Type"
-            },
-            {
-                "type": "0",
-                "name": "Relative To Now"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Tone Time"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [],
     "docs": {
         "ports": [
             {
@@ -46,8 +22,32 @@
         ]
     },
     "id": "cfab7c5e-2ccd-451b-95fc-8b3005d214c0",
-    "authorName": "pandur",
-    "changelog": [],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Time",
+                "type": "0"
+            },
+            {
+                "name": "Time Type",
+                "type": "0"
+            },
+            {
+                "name": "Relative To Now",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Tone Time",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Makes it convenient to create Tone.js time-strings (e.g. \"C4\")"
 }

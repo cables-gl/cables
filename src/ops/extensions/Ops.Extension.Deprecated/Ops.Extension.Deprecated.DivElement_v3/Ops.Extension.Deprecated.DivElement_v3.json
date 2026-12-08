@@ -1,65 +1,36 @@
 {
-    "id": "d55d398c-e68e-486b-b0ce-d9c4bdf7df05",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335654025,
+            "message": "Ops.Html.DivElement2 renamed to Ops.Html.DivElement_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1675343717091,
+            "message": "cloned op from Ops.Html.DivElement_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1675343740590,
+            "message": "Ops.User.pandur.DivElement3 renamed to Ops.Html.DivElement_v3",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1734352703070,
+            "message": "Html.DivElement_v3 renamed to Ops.Html.Elements.DivElement_v3",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1762248697065,
+            "message": "op Html.Elements.DivElement_v3 was deprecated",
+            "type": "deprecation"
+        }
+    ],
     "created": 1675343717091,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 5,
-                "name": "Id"
-            },
-            {
-                "type": 5,
-                "name": "Class"
-            },
-            {
-                "type": 5,
-                "name": "Style"
-            },
-            {
-                "type": 0,
-                "name": "Interactive",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Convert Line Breaks",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Propagate Click-Events",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "DOM Element",
-                "objType": "element"
-            },
-            {
-                "type": 0,
-                "name": "Hover",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Clicked"
-            }
-        ]
-    },
-    "summary": "Create a html DIV element",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -100,40 +71,69 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Html.DivElement2 renamed to Ops.Html.DivElement_v2",
-            "author": "pandur",
-            "date": 1560335654025
-        },
-        {
-            "message": "cloned op from Ops.Html.DivElement_v2",
-            "author": "pandur",
-            "date": 1675343717091
-        },
-        {
-            "message": "Ops.User.pandur.DivElement3 renamed to Ops.Html.DivElement_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1675343740590
-        },
-        {
-            "message": "Html.DivElement_v3 renamed to Ops.Html.Elements.DivElement_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734352703070
-        },
-        {
-            "message": "op Html.Elements.DivElement_v3 was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1762248697065
-        }
-    ],
+    "exampleProjectId": "pOQqlo",
+    "id": "d55d398c-e68e-486b-b0ce-d9c4bdf7df05",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Id",
+                "type": 5
+            },
+            {
+                "name": "Class",
+                "type": 5
+            },
+            {
+                "name": "Style",
+                "type": 5
+            },
+            {
+                "name": "Interactive",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Convert Line Breaks",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Propagate Click-Events",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "DOM Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Hover",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clicked",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a html DIV element",
     "youtubeids": [
         "ooW2FL0vnWM"
-    ],
-    "exampleProjectId": "pOQqlo",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

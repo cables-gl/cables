@@ -1,8 +1,8 @@
 {
-    "name": "Ops.Extension.ReactionDiffusion",
-    "summary": "Cellular automata system as feedback loop texture",
     "licence": {
         "name": "MIT"
     },
-    "license": "MIT"
+    "license": "MIT",
+    "name": "Ops.Extension.ReactionDiffusion",
+    "summary": "Cellular automata system as feedback loop texture"
 }

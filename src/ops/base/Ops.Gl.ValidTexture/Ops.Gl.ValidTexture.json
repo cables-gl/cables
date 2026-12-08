@@ -1,54 +1,59 @@
 {
-    "id": "51c24850-aa8b-41e4-936e-68ba718b5e39",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1593415973445,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1593416037892,
+    "docs": {},
+    "id": "51c24850-aa8b-41e4-936e-68ba718b5e39",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Default index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Empty",
                     "Stripes"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Is Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "output current input texture or a default texture",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Pass through a texture or use a default texture when none is connected",
+    "tags": [
+        "fallback",
+        "default",
+        "placeholder",
+        "valid",
+        "null check",
+        "pass through",
+        "coalesce"
+    ]
 }

@@ -1,66 +1,74 @@
 {
-    "summary": "modulo pixel color values",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1618244630693,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1618244630693,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FOpoxm",
+    "id": "9105dc83-9cb9-4a5e-9ec0-db641436dbe2",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mask Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
-                "name": "Amount",
                 "group": "Blending",
-                "subType": "number"
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "modulo",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "9105dc83-9cb9-4a5e-9ec0-db641436dbe2",
-    "created": 1618244630693,
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "pandur",
-            "date": 1618244630693,
-            "type": "new op"
-        }
+    "license": "MIT",
+    "summary": "modulo pixel color values",
+    "tags": [
+        "mod",
+        "modulo",
+        "remainder",
+        "wrap",
+        "repeat",
+        "math"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "FOpoxm",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

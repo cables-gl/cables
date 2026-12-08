@@ -1,52 +1,52 @@
 {
-    "id": "cc754210-d25b-4b9e-9662-87b838de06a4",
-    "created": 1756987143881,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1756987143910
+            "date": 1756987143910,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "op Dev.CssPropertyVar was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1791389551675
+            "date": 1791389551675,
+            "message": "op Dev.CssPropertyVar was deprecated",
+            "type": "deprecation"
         }
     ],
+    "created": 1756987143881,
+    "id": "cc754210-d25b-4b9e-9662-87b838de06a4",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
+                "group": "Element",
                 "name": "Element",
-                "group": "Element"
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Property",
-                "group": "Attributes"
-            },
-            {
-                "type": 0,
-                "name": "Value",
                 "group": "Attributes",
-                "subType": "number"
+                "name": "Property",
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "Attributes",
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Attributes",
                 "name": "Value Suffix",
-                "group": "Attributes"
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "HTML Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

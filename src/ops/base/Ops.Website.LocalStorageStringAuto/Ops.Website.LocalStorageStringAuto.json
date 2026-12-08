@@ -1,0 +1,54 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "f908fc2e-70b6-4ca4-8afd-4302b35ff570",
+            "date": 1793975647161,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1793975647160,
+    "docs": {
+        "ports": [
+            {
+                "name": "String",
+                "text": "storage value"
+            },
+            {
+                "name": "Stored String",
+                "text": "the stored value"
+            }
+        ]
+    },
+    "exampleProjectId": "FicE7D",
+    "id": "705426fb-1777-4ec8-9e31-50ab83f83aa6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Stored String",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Store and retrieve a string in browser local storage without any setup",
+    "tags": [
+        "browser storage",
+        "persist",
+        "save",
+        "remember",
+        "settings",
+        "localstorage",
+        "text",
+        "store"
+    ]
+}

@@ -1,86 +1,94 @@
 {
-    "id": "9359a744-a18b-437a-9249-094f605727fb",
     "authorName": "pandur",
-    "created": 1546949708427,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "iterations",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.outlineGrowPixels renamed to Ops.Gl.TextureEffects.GrowPixels",
             "author": "pandur",
-            "date": 1572620886436
+            "date": 1572620886436,
+            "message": "Ops.User.pandur.outlineGrowPixels renamed to Ops.Gl.TextureEffects.GrowPixels"
         },
         {
-            "message": "Ops.Gl.TextureEffects.GrowPixels renamed to Ops.Gl.ImageCompose.GrowPixels",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701854730592
+            "date": 1701854730592,
+            "message": "Ops.Gl.TextureEffects.GrowPixels renamed to Ops.Gl.ImageCompose.GrowPixels",
+            "type": "rename"
         }
     ],
-    "summary": "Make one pixel lines thicker via postprocessing",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1546949708427,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "3WSXCU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "9359a744-a18b-437a-9249-094f605727fb",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "iterations",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Make one pixel lines thicker via postprocessing",
+    "tags": [
+        "dilate",
+        "thicken",
+        "expand",
+        "outline",
+        "morphology",
+        "erode"
+    ],
+    "youtubeids": []
 }

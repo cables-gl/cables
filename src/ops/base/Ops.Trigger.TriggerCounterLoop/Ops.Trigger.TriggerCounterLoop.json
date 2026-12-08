@@ -1,43 +1,13 @@
 {
     "authorName": "andro",
-    "id": "d3356c53-e278-433f-af0b-d8327cd99a2d",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643887814335,
+            "message": "add current count in extended title"
+        }
+    ],
     "created": 1557391819548,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "trigger in"
-            },
-            {
-                "type": 1,
-                "name": "reset"
-            },
-            {
-                "type": 0,
-                "name": "Loop min",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Loop max",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger out"
-            },
-            {
-                "type": 0,
-                "name": "current count",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Increments with each trigger and loops depending on min and max loop values.",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -66,14 +36,54 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "add current count in extended title",
-            "author": "stephan",
-            "date": 1643887814335
-        }
-    ],
     "exampleProjectId": "V8TekF",
+    "id": "d3356c53-e278-433f-af0b-d8327cd99a2d",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "trigger in",
+                "type": 1
+            },
+            {
+                "name": "reset",
+                "type": 1
+            },
+            {
+                "name": "Loop min",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Loop max",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger out",
+                "type": 1
+            },
+            {
+                "name": "current count",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Increments with each trigger and loops depending on min and max loop values.",
+    "tags": [
+        "count",
+        "counter",
+        "loop",
+        "wrap",
+        "cycle",
+        "increment",
+        "modulo",
+        "step through"
+    ],
+    "youtubeid": ""
 }

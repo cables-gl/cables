@@ -1,75 +1,75 @@
 {
-    "id": "5188f2f5-8e05-460e-a8f0-9c52c7a7e685",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663505106203
+            "date": 1663505106203,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.User.pandur.SG_Mul",
             "author": "pandur",
-            "date": 1663567446198
+            "date": 1663567446198,
+            "message": "cloned op from Ops.User.pandur.SG_Mul"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663687950612
+            "date": 1663687950612,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_Noise renamed to Ops.Gl.ShaderGraph.SG_Noise",
             "author": "pandur",
-            "date": 1663688870461
+            "date": 1663688870461,
+            "message": "Ops.User.pandur.SG_Noise renamed to Ops.Gl.ShaderGraph.SG_Noise"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderGraph.SG_Noise",
             "author": "pandur",
-            "date": 1663737112330
+            "date": 1663737112330,
+            "message": "cloned op from Ops.Gl.ShaderGraph.SG_Noise"
         },
         {
-            "message": "Ops.User.pandur.SG_Color renamed to Ops.Gl.ShaderGraph.Color",
             "author": "pandur",
-            "date": 1663740999523
+            "date": 1663740999523,
+            "message": "Ops.User.pandur.SG_Color renamed to Ops.Gl.ShaderGraph.Color"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.Color renamed to Ops.Dev.Gl.ShaderGraph.Color",
             "author": "pandur",
-            "date": 1666621269715
+            "date": 1666621269715,
+            "message": "Ops.Gl.ShaderGraph.Color renamed to Ops.Dev.Gl.ShaderGraph.Color"
         },
         {
+            "author": "pandur",
+            "date": 1679584984404,
             "message": "Ops.Dev.Gl.ShaderGraph.Color renamed to Ops.Team.ShaderGraph.Color",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679584984404
+            "type": "rename"
         },
         {
-            "message": "op Team.ShaderGraph.Color was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1786536449687
+            "date": 1786536449687,
+            "message": "op Team.ShaderGraph.Color was deprecated",
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1663737112330,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Color index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "result",
-                "objType": "sg_vec4"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1663737112330,
+    "id": "5188f2f5-8e05-460e-a8f0-9c52c7a7e685",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Color index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec4",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

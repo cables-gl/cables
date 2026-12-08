@@ -1,73 +1,78 @@
 {
-    "id": "d232ba93-6279-4707-9a74-b832a475d979",
-    "created": 1786370873905,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1786370873917,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786370873917
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1786537779621,
             "message": "Extension.MiniGpu.SgCompile renamed to Ops.Extension.MiniGpu.CompileWgsl",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786537779621
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1786539250398,
             "message": "Extension.MiniGpu.CompileWgsl renamed to Ops.Extension.ShaderGraph.CompileWgsl",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539250398
+            "type": "rename"
         },
         {
-            "message": "op Extension.ShaderGraph.CompileWgsl was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1787821019517
+            "date": 1787821019517,
+            "message": "op Extension.ShaderGraph.CompileWgsl was deprecated",
+            "type": "deprecation"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1786370873905,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "id": "d232ba93-6279-4707-9a74-b832a475d979",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Graph"
+                "name": "Graph",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Base Code"
+                "name": "Base Code",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Debug comments",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Set Type Title",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Show id",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Code"
+                "name": "Code",
+                "type": 5
             },
             {
-                "type": 3,
-                "name": "Uniforms"
+                "name": "Uniforms",
+                "type": 3
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
-    ],
-    "libs": []
+    "license": "MIT"
 }

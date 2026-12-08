@@ -1,118 +1,37 @@
 {
-    "id": "41a9655a-6e05-47ee-82b9-f19a33a5cfd4",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1600674650971
+            "date": 1600674650971,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.RGBOffset",
             "author": "pandur",
-            "date": 1650966987036
+            "date": 1650966987036,
+            "message": "cloned op from Ops.Gl.TextureEffects.RGBOffset"
         },
         {
-            "message": "Ops.User.pandur.RGBOffsetV2 renamed to Ops.Dev.RGBOffsetV2",
             "author": "pandur",
-            "date": 1650967083268
+            "date": 1650967083268,
+            "message": "Ops.User.pandur.RGBOffsetV2 renamed to Ops.Dev.RGBOffsetV2"
         },
         {
-            "message": "Ops.Dev.RGBOffsetV2 renamed to Ops.Gl.TextureEffects.RGBOffset_v2",
             "author": "pandur",
-            "date": 1653286729992
+            "date": 1653286729992,
+            "message": "Ops.Dev.RGBOffsetV2 renamed to Ops.Gl.TextureEffects.RGBOffset_v2"
         },
         {
-            "message": "Ops.Gl.TextureEffects.RGBOffset_v2 renamed to Ops.Gl.ImageCompose.RGBOffset_v2",
-            "type": "rename",
             "author": "stephan",
-            "date": 1701856347744
+            "date": 1701856347744,
+            "message": "Ops.Gl.TextureEffects.RGBOffset_v2 renamed to Ops.Gl.ImageCompose.RGBOffset_v2",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650966987036,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Red offset X",
-                "group": "Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Red offset Y",
-                "group": "Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Red amount",
-                "group": "Red",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Green offset X",
-                "group": "Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Green offset Y",
-                "group": "Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Green amount",
-                "group": "Green",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blue offset X",
-                "group": "Blue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blue offset Y",
-                "group": "Blue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Blue amount",
-                "group": "Blue",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Offsets the xy components of an RGB texture",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -174,9 +93,97 @@
         ]
     },
     "exampleProjectId": "pzC9rn",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "41a9655a-6e05-47ee-82b9-f19a33a5cfd4",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Red",
+                "name": "Red offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Red",
+                "name": "Red offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Red",
+                "name": "Red amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Green",
+                "name": "Green offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Green",
+                "name": "Green offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Green",
+                "name": "Green amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blue",
+                "name": "Blue offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blue",
+                "name": "Blue offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Blue",
+                "name": "Blue amount",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Offsets the xy components of an RGB texture",
+    "tags": [
+        "rgb split",
+        "color shift",
+        "glitch",
+        "chromatic aberration",
+        "channel offset"
+    ],
+    "youtubeids": []
 }

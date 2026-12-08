@@ -1,55 +1,64 @@
 {
-    "id": "7b539bb3-8e86-4367-9e00-a637d3cfd87a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1565717313677,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Added prefix parameter, e.g. to make lists starting with \"-\"",
-            "type": "feature",
             "author": "pandur",
-            "date": 1776589736124
+            "date": 1776589736124,
+            "message": "Added prefix parameter, e.g. to make lists starting with \"-\"",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1565717348413,
-    "summary": "Join array values to a string (concat)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "U4M4J5",
+    "id": "7b539bb3-8e86-4367-9e00-a637d3cfd87a",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 5,
-                "name": "Seperator"
+                "name": "Seperator",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Prefix"
+                "name": "Prefix",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "New Line",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "exampleProjectId": "U4M4J5",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Join array values to a string (concat)",
+    "tags": [
+        "join",
+        "concat",
+        "text",
+        "implode",
+        "combine",
+        "csv",
+        "serialize"
+    ],
+    "youtubeids": []
 }

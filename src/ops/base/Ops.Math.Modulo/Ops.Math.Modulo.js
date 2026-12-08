@@ -1,13 +1,13 @@
 const
-    number1 = op.inValueFloat("number1", 1),
-    number2 = op.inValueFloat("number2", 2),
+    number1 = op.inFloat("number1", 1),
+    number2 = op.inFloat("number2", 2),
     pingpong = op.inBool("pingpong"),
     result = op.outNumber("result");
 
 let calculateFunction = calculateModule;
 
 number1.onChange =
-number2.onChange = exec;
+    number2.onChange = exec;
 
 pingpong.onChange = updatePingPong;
 
@@ -40,4 +40,6 @@ function updatePingPong()
 {
     if (pingpong.get()) calculateFunction = calculatePingPong;
     else calculateFunction = calculateModule;
+
+    calculateFunction();
 }

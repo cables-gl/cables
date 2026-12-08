@@ -1,33 +1,42 @@
 {
     "authorName": "stephan",
-    "id": "39a006e8-bbc7-4d76-9617-c5611e498b71",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1737713155895,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "m6RX9a",
+    "id": "39a006e8-bbc7-4d76-9617-c5611e498b71",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Value"
+                "name": "Value",
+                "type": 3
             }
         ]
     },
-    "summary": "Get an array variable value at time of trigger",
-    "coreLibs": [
-        "vargetset"
-    ],
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "m6RX9a",
-    "isReleased": true
+    "summary": "Get an array variable value at time of trigger",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "on trigger",
+        "value",
+        "array",
+        "lookup"
+    ]
 }

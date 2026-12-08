@@ -1,59 +1,70 @@
 {
-    "id": "6afea9f4-728d-4f3c-9e75-62ddc1448bf0",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550741229551
+            "date": 1550741229551,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1550741239052,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "5",
-                "name": "Format"
-            },
-            {
-                "type": "5",
-                "name": "String A"
-            },
-            {
-                "type": "5",
-                "name": "String B"
-            },
-            {
-                "type": "5",
-                "name": "String C"
-            },
-            {
-                "type": "5",
-                "name": "String D"
-            },
-            {
-                "type": "5",
-                "name": "String E"
-            },
-            {
-                "type": "5",
-                "name": "String F"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Combine multiple Values to a new String",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "U4M4J5",
+    "id": "6afea9f4-728d-4f3c-9e75-62ddc1448bf0",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Format",
+                "type": "5"
+            },
+            {
+                "name": "String A",
+                "type": "5"
+            },
+            {
+                "name": "String B",
+                "type": "5"
+            },
+            {
+                "name": "String C",
+                "type": "5"
+            },
+            {
+                "name": "String D",
+                "type": "5"
+            },
+            {
+                "name": "String E",
+                "type": "5"
+            },
+            {
+                "name": "String F",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Combine multiple Values to a new String",
+    "tags": [
+        "format",
+        "template",
+        "combine",
+        "build",
+        "join",
+        "placeholders",
+        "sprintf",
+        "printf",
+        "interpolate"
+    ],
+    "youtubeid": ""
 }

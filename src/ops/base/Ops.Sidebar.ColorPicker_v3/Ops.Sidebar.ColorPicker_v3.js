@@ -5,10 +5,10 @@ const DEFAULT_COLOR_HEX = "#07F78C";
 const parentPort = op.inObject("Link");
 const labelPort = op.inString("Text", "Hex Color");
 const defaultColorArr = hexToRgbNorm(DEFAULT_COLOR_HEX);
-const inputRedPort = op.inValueSlider("Input Red", defaultColorArr[0]);
-const inputGreenPort = op.inValueSlider("Input Green", defaultColorArr[1]);
-const inputBluePort = op.inValueSlider("Input Blue", defaultColorArr[2]);
-const inputOpaPort = op.inValueSlider("Input Opacity", 1);
+const inputRedPort = op.inFloatSlider("Input Red", defaultColorArr[0]);
+const inputGreenPort = op.inFloatSlider("Input Green", defaultColorArr[1]);
+const inputBluePort = op.inFloatSlider("Input Blue", defaultColorArr[2]);
+const inputOpaPort = op.inFloatSlider("Input Opacity", 1);
 const setDefaultValueButtonPort = op.inTriggerButton("Set Default");
 const defaultValuePort = op.inValueString("Default", DEFAULT_COLOR_HEX);
 const showOpacity = op.inBool("Show Opacity", false);
@@ -25,28 +25,16 @@ const outOpa = op.outNumber("Opacity", 1.0);
 const outHex = op.outString("Hex", DEFAULT_COLOR_HEX);
 const outEle = op.outObject("Element", null, "element");
 
+inputGreenPort.ignoreValueSerialize =
+    inputRedPort.ignoreValueSerialize =
+    inputBluePort.ignoreValueSerialize =
+    inputOpaPort.ignoreValueSerialize = true;
+
 // vars
 const el = document.createElement("div");
 el.dataset.op = op.id;
 el.classList.add("cablesEle");
-el.addEventListener("dblclick", function ()
-{
-    let defaultValue = defaultValuePort.get();
-    input.setAttribute("value", defaultValue);
-    if (defaultValue)
-    {
-        if (defaultValue.length === 6 && defaultValue.charAt(0) !== "#")
-        {
-            defaultValue = "#" + defaultValue;
-        }
-        if (defaultValue.length === 7)
-        {
-            input.value = defaultValue;
-            colorInput.value = defaultValue;
-            setColorOutPorts(defaultValue);
-        }
-    }
-});
+el.addEventListener("dblclick", onDefaultValueChanged);
 
 inVisible.onChange = function ()
 {
@@ -83,29 +71,29 @@ colorInput.style.backgroundColor = defaultValuePort.get();
 colorInput.addEventListener("click", function ()
 {
     const cr = new ColorRick(
+    {
+        "ele": this,
+        "color": this.style.backgroundColor || "#ff0000",
+        "opacity": inputOpaPort.get(),
+        "showOpacity": showOpacity.get(),
+        "onChange": (col, opacity) =>
         {
-            "ele": this,
-            "color": this.style.backgroundColor || "#ff0000",
-            "opacity": inputOpaPort.get(),
-            "showOpacity": showOpacity.get(),
-            "onChange": (col, opacity) =>
+            if (opacity != undefined)
             {
-                if (opacity != undefined)
-                {
-                    inputOpaPort.set(opacity);
-                    outOpa.set(opacity);
-                }
-                const hex = col.hex();
-                this.style.backgroundColor = hex;
-                setColorOutPorts(hex);
-
-                input.value = hex;
-                outHex.set(hex);
-                setInputsByHex(hex);
-
-                op.refreshParams();
+                inputOpaPort.set(opacity);
+                outOpa.set(opacity);
             }
-        });
+            const hex = col.hex();
+            this.style.backgroundColor = hex;
+            setColorOutPorts(hex);
+
+            input.value = hex;
+            outHex.set(hex);
+            setInputsByHex(hex);
+
+            op.refreshParams();
+        }
+    });
     outEle.setRef(cr._elContainer);
 });
 
@@ -148,26 +136,11 @@ function getInputColorHex()
 
 function setDefaultColor()
 {
-    // let hexCol = inputValuePort.get().trim();
     const hex = getInputColorHex();
     defaultValuePort.set(hex);
     outHex.set(hex);
     op.refreshParams();
 }
-
-/*
-function onInputValuePortChange() {
-    let hexCol = inputValuePort.get().trim();
-    if(hexCol.length === 6 && hexCol.charAt(0) !== '#') {
-        hexCol = '#' + hexCol;
-    }
-    if(hexCol.length === 7) {
-        colorInput.value = hexCol;
-        input.value = hexCol;
-        setColorOutPorts(hexCol);
-    }
-}
-*/
 
 function hexToRgbNorm(hexColor)
 {
@@ -253,7 +226,8 @@ function onDefaultValueChanged()
         if (defaultValue.length === 7)
         {
             input.value = defaultValue;
-            colorInput.value = defaultValue;
+            colorInput.style.backgroundColor = defaultValue;
+            setInputsByHex(defaultValue);
             setColorOutPorts(defaultValue);
         }
     }

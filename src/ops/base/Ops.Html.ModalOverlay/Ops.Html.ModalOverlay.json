@@ -1,70 +1,80 @@
 {
-    "id": "a8ba593a-4d5a-4b55-8ee7-9b6f9920da1f",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1583501445338
+            "date": 1583501445338,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ModalOverlay renamed to Ops.Html.ModalOverlay",
             "author": "pandur",
-            "date": 1583505264321
+            "date": 1583505264321,
+            "message": "Ops.User.pandur.ModalOverlay renamed to Ops.Html.ModalOverlay"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1583501447053,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Content Element"
-            },
-            {
-                "type": 1,
-                "name": "Show"
-            },
-            {
-                "type": 1,
-                "name": "Close"
-            },
-            {
-                "type": 0,
-                "name": "Show Closebutton",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Opacity",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Closed"
-            },
-            {
-                "type": 2,
-                "name": "Element"
-            }
-        ]
-    },
-    "summary": "create a modal HTML overlay with a darkened background",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "RXU-K2",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a8ba593a-4d5a-4b55-8ee7-9b6f9920da1f",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Content Element",
+                "type": 2
+            },
+            {
+                "name": "Show",
+                "type": 1
+            },
+            {
+                "name": "Close",
+                "type": 1
+            },
+            {
+                "name": "Show Closebutton",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Opacity",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Visible",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Closed",
+                "type": 1
+            },
+            {
+                "name": "Element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "create a modal HTML overlay with a darkened background",
+    "tags": [
+        "popup",
+        "dialog",
+        "lightbox",
+        "overlay",
+        "dim",
+        "window",
+        "modal",
+        "curtain"
+    ],
+    "youtubeids": []
 }

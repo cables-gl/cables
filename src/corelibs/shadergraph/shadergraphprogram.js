@@ -111,6 +111,7 @@ export class ShaderGraphProgram extends Events
 
         // this._headFuncSrc += "// addfunc " + node.name + "::" + node.srcUni + "\n";
 
+        if (!node) return;
         if (node.srcUni && this._opIdsHeadUniSrc[op.id] != node.srcUni)
         {
             this._headFuncSrc += (node.srcUni || "") + "\n";
@@ -146,6 +147,7 @@ export class ShaderGraphProgram extends Events
 
         this.execNode(otherPort.op);
 
+        if (!otherNode) return;
         if (otherNode.type == "bindstruct")
         {
             paramStr += otherPort.op.tempData.shaderNode.name + "." + otherPort.name;
@@ -154,10 +156,9 @@ export class ShaderGraphProgram extends Events
         {
             const otp = otherNode.params[0].port;
 
-            if (otp && otp.links.length)
+            const sourcePort = otp && ShaderGraphProgram.getSourcePort(otp);
+            if (sourcePort)
             {
-                const sourcePort = otp.links[0].getOtherPort(otp);
-
                 this.execNode(sourcePort.op);
 
                 this.log(node, "component", otp.name, param.port.name);
@@ -208,6 +209,7 @@ export class ShaderGraphProgram extends Events
         /** @type {ShaderNode} */
         const node = op.tempData.shaderNode;
 
+        if (!node) return;
         if (node.srcInline) this._codeLines.push(node.srcInline);
 
         this.addOpShaderFuncCode(op);
@@ -266,7 +268,8 @@ export class ShaderGraphProgram extends Events
                 if (port.type != Port.TYPE_OBJECT) continue;
 
                 // parameters...
-                if (port.isLinked())
+                const otherPort = ShaderGraphProgram.getSourcePort(port);
+                if (otherPort)
                 {
                     // let doConvertTypes = true;
 
@@ -274,17 +277,11 @@ export class ShaderGraphProgram extends Events
                     {
                         // doConvertTypes = false;
                         if (i == 0) paramStr += node.name + "(";
-                        if (port.links.length > 1) this.log(node, "WARNING: param should only have one connection" + port.name);
                     }
 
-                    for (let j = 0; j < port.links.length; j++)
-                    {
-                        const otherPort = port.links[j].getOtherPort(port);
+                    paramStr += this._getPortParamStr(otherPort, node, param);
 
-                        paramStr += this._getPortParamStr(otherPort, node, param);
-
-                        this.addOpShaderFuncCode(otherPort.op);
-                    }
+                    this.addOpShaderFuncCode(otherPort.op);
 
                     if (node.type == "constructor")
                         if (i == op.portsIn.length - 1)paramStr += ")";
@@ -371,6 +368,8 @@ export class ShaderGraphProgram extends Events
      */
     compile(options)
     {
+        if (this._compiling) return; // type changes while compiling trigger change events that call compile again
+        this._compiling = true;
 
         const port = this.#port;
 
@@ -389,35 +388,38 @@ export class ShaderGraphProgram extends Events
         if (!port.ports)
         {
             // delete this after upgrading "short"
-            const l = port.links;
-            for (let i = 0; i < l.length; i++)
-            {
-                const lnk = l[i];
-                this.execNode(lnk.getOtherPort(port).op);
-            }
+            const src = ShaderGraphProgram.getSourcePort(port);
+            if (src) this.execNode(src.op);
         }
         else
         {
             for (let i = 0; i < port.ports.length; i++)
             {
-                if (port.ports[i].isLinked())
-                {
-                    const lnk = port.ports[i].links[0];
-                    this.execNode(lnk.getOtherPort(port.ports[i]).op);
-                }
+                const src = ShaderGraphProgram.getSourcePort(port.ports[i]);
+                if (src) this.execNode(src.op);
             }
         }
         port.emitEvent("heavyEvent", { "name": "program" });
         this.srcMain = this._codeLines.join("\n");
         this.srcHeader = this._headSrc + this._headFuncSrc;
+        this._compiling = false;
 
         this.emitEvent("compiled");
-        console.log("compiled " + (this.options.name || "") + " " + this.options.reason);
     }
 
     static getNewId()
     {
         return String(++shaderIdCounter);
+    }
+
+    /**
+     * @param {Port} port
+     * @returns {Port|null}
+     */
+    static getSourcePort(port)
+    {
+        const v = port.get();
+        return (v && v.sgPort) || null;
     }
 
     /**
@@ -454,9 +456,9 @@ export class ShaderGraphProgram extends Events
         for (let j = 0; j < params.length; j++)
         {
             if (!params[j].port) continue;
-            for (let i = 0; i < params[j].port.links.length; i++)
+            const otherport = ShaderGraphProgram.getSourcePort(params[j].port);
+            if (otherport)
             {
-                const otherport = params[j].port.links[i].getOtherPort(params[j].port);
                 const otherop = otherport.op;
                 const r = otherop.tempData.shaderNode.op.getResult(otherport.name);
 

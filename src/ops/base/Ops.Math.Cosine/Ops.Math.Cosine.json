@@ -1,44 +1,6 @@
 {
     "authorName": "action",
-    "id": "b51166c4-e0a8-441a-b724-1531effdc52f",
     "created": 1527699215931,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Phase",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Amplitude",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "asine",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Calculates the cosine of an angle.",
     "docs": {
         "ports": [
             {
@@ -52,6 +14,51 @@
         ]
     },
     "exampleProjectId": "RhfUW2",
+    "id": "b51166c4-e0a8-441a-b724-1531effdc52f",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Phase",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Amplitude",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "asine",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Calculates the cosine of an angle.",
+    "tags": [
+        "cos",
+        "trigonometry",
+        "wave",
+        "oscillate",
+        "angle"
+    ]
 }

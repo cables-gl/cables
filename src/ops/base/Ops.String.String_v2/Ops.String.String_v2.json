@@ -1,33 +1,42 @@
 {
     "authorName": "pandur",
-    "id": "d697ff82-74fd-4f31-8f54-295bc64e713d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560332798890,
+            "message": "Ops.String.ValueString_v2 renamed to Ops.String.String_v2"
+        }
+    ],
     "created": 1541806036665,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FXRsii",
+    "id": "d697ff82-74fd-4f31-8f54-295bc64e713d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "value"
+                "name": "value",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ]
     },
-    "summary": "String input/output ",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.String.ValueString_v2 renamed to Ops.String.String_v2",
-            "author": "pandur",
-            "date": 1560332798890
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "FXRsii",
-    "isReleased": true
+    "summary": "String input/output ",
+    "tags": [
+        "text",
+        "constant",
+        "value",
+        "input",
+        "label",
+        "word",
+        "characters"
+    ]
 }

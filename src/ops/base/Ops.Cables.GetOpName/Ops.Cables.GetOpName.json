@@ -1,48 +1,56 @@
 {
-    "id": "d31bd751-3298-4529-9d0d-89e757bc5463",
-    "created": 1740736168391,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1740736168415
+            "date": 1740736168415,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "OpId"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            },
-            {
-                "type": 5,
-                "name": "Shortname"
-            },
-            {
-                "type": 0,
-                "name": "Version",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get op name by id",
+    "created": 1740736168391,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Hmk7iO",
-    "isReleased": true
+    "id": "d31bd751-3298-4529-9d0d-89e757bc5463",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "OpId",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Shortname",
+                "type": 5
+            },
+            {
+                "name": "Version",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get op name by id",
+    "tags": [
+        "id to name",
+        "lookup",
+        "op name",
+        "identifier",
+        "resolve",
+        "debug"
+    ]
 }

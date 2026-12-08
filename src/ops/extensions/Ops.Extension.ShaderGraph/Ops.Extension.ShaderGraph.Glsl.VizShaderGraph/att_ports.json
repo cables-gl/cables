@@ -1,0 +1,22 @@
+{
+    "ports": [
+        {
+            "id": "pjt7yb40l",
+            "title": "color",
+            "dir": 0,
+            "type": 2,
+            "objType": "sg_vec4",
+            "uiDisplay": "sg",
+            "order": 0
+        },
+        {
+            "id": "b0da9phl4",
+            "title": "texture",
+            "dir": 1,
+            "type": 2,
+            "objType": "texture",
+            "uiDisplay": "texture",
+            "order": 1001
+        }
+    ]
+}

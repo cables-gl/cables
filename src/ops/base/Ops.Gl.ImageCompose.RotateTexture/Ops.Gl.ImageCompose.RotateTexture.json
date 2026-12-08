@@ -1,5 +1,17 @@
 {
-    "summary": "Rotates a texture",
+    "authorName": "andro",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701856200847,
+            "message": "Ops.Gl.TextureEffects.RotateTexture renamed to Ops.Gl.ImageCompose.RotateTexture",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1542819941105,
     "docs": {
         "ports": [
             {
@@ -28,69 +40,64 @@
             }
         ]
     },
-    "authorName": "andro",
+    "exampleProjectId": "flURFr",
     "id": "207bf2af-a3fc-458d-9efb-eb108a854072",
-    "created": 1542819941105,
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Multiplier",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Blend Mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Crop",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "flURFr",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.RotateTexture renamed to Ops.Gl.ImageCompose.RotateTexture",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856200847
-        }
+    "license": "MIT",
+    "summary": "Rotates a texture",
+    "tags": [
+        "rotate",
+        "turn",
+        "angle",
+        "spin",
+        "rotation"
     ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

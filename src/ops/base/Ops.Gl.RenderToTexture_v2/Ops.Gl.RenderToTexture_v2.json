@@ -1,115 +1,124 @@
 {
-    "summary": "Render into an Image",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "texture height",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Auto Aspect",
-                "group": "Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "filter index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "MSAA index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Depth",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Clear",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "textureDepth",
-                "objType": "texture"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "c4b5893e-bdfe-4f2d-a274-8a2b486492eb",
-    "created": 1687444885322,
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [
-        "XmOk70epdf0"
-    ],
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.Render2Texture",
             "author": "pandur",
-            "date": 1687444885322
+            "date": 1687444885322,
+            "message": "cloned op from Ops.Gl.Render2Texture"
         },
         {
+            "author": "pandur",
+            "date": 1687445363475,
             "message": "Ops.Patch.PheLezz.Render2Texture2 renamed to Ops.Gl.Render2Texture_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687445363475
+            "type": "rename"
         },
         {
-            "message": "Ops.Gl.Render2Texture_v2 renamed to Ops.Gl.RenderToTexture_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694675870051
+            "date": 1694675870051,
+            "message": "Ops.Gl.Render2Texture_v2 renamed to Ops.Gl.RenderToTexture_v2",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1687444885322,
+    "docs": {
+        "ports": []
+    },
+    "id": "c4b5893e-bdfe-4f2d-a274-8a2b486492eb",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "texture height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Auto Aspect",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "MSAA index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Pixel Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Depth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "textureDepth",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Render the scene into a texture",
+    "tags": [
+        "framebuffer",
+        "fbo",
+        "offscreen",
+        "render target",
+        "buffer",
+        "post processing",
+        "capture scene"
+    ],
+    "youtubeids": [
+        "XmOk70epdf0"
+    ]
 }

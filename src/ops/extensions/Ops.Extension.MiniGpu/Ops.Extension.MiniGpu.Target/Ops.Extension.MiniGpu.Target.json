@@ -1,78 +1,87 @@
 {
-    "id": "268b17ff-df87-4eca-8b5c-4278bc6dc468",
-    "created": 1786077644500,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1786077644512
+            "date": 1786077644512,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.MiniGpu.Clear renamed to Ops.Extension.MiniGpu.Target",
-            "type": "rename",
             "author": "pandur",
-            "date": 1786092964798
+            "date": 1786092964798,
+            "message": "Extension.MiniGpu.Clear renamed to Ops.Extension.MiniGpu.Target",
+            "type": "rename"
         }
     ],
+    "created": 1786077644500,
+    "id": "268b17ff-df87-4eca-8b5c-4278bc6dc468",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "loadOp index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "clear",
                     "load"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "a",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "texture color",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ]
-    }
+    },
+    "license": "MIT",
+    "summary": "Render target for WebGPU output",
+    "tags": [
+        "webgpu",
+        "render target",
+        "output",
+        "framebuffer",
+        "canvas",
+        "texture target"
+    ]
 }

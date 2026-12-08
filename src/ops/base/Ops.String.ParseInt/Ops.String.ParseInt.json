@@ -1,24 +1,32 @@
 {
-    "updated": 1511012667950,
     "author": "5a0fe67d9641cedb39929853",
     "authorName": "pandur",
-    "id": "e150fd12-d0ab-4b3f-b3a8-2bbd9a64452b",
     "created": 1511012653499,
+    "id": "e150fd12-d0ab-4b3f-b3a8-2bbd9a64452b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "String"
+                "name": "String",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Number"
+                "name": "Number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "parse a string to a integer number",
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "convert",
+        "string to number",
+        "integer",
+        "cast",
+        "number",
+        "parse"
+    ],
+    "updated": 1511012667950
 }

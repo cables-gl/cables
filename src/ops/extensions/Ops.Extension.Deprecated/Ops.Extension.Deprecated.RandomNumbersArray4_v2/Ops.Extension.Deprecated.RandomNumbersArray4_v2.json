@@ -1,75 +1,19 @@
 {
-    "id": "23c28491-06d3-4ea8-9e0d-c615b0783817",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579773994512
+            "date": 1579773994512,
+            "message": "created op"
         },
         {
-            "message": "Ops.Array.RandomNumbersArray4_v2 renamed to Ops.Deprecated.Array.RandomNumbersArray4_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685959119759
+            "date": 1685959119759,
+            "message": "Ops.Array.RandomNumbersArray4_v2 renamed to Ops.Deprecated.Array.RandomNumbersArray4_v2",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1579774018264,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "numValues",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "random seed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Last == First",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Integer",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "values"
-            },
-            {
-                "type": 0,
-                "name": "Tuple Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Generates a random array of numbers in 4-tuples",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -111,6 +55,62 @@
         ]
     },
     "exampleProjectId": "662MM-",
+    "id": "23c28491-06d3-4ea8-9e0d-c615b0783817",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "numValues",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "random seed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Last == First",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "values",
+                "type": 3
+            },
+            {
+                "name": "Tuple Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generates a random array of numbers in 4-tuples",
+    "youtubeids": []
 }

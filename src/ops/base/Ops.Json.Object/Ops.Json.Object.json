@@ -1,39 +1,49 @@
 {
-    "id": "d618f2e1-4e60-4ac4-91aa-218bab2a6742",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1692304937920,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Became simple passthrough op, old object op is now called \"emptyobject\"",
             "author": "pandur",
             "date": 1712929758277,
+            "message": "Became simple passthrough op, old object op is now called \"emptyobject\"",
             "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1712929758277,
+    "docs": {
+        "ports": []
+    },
+    "id": "d618f2e1-4e60-4ac4-91aa-218bab2a6742",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "An empty Object",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "json",
+        "dictionary",
+        "hashmap",
+        "store",
+        "value",
+        "create",
+        "data",
+        "input"
+    ]
 }

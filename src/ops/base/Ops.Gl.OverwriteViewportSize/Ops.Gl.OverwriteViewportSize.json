@@ -1,40 +1,48 @@
 {
     "authorName": "pandur",
-    "id": "20e370c7-d6e9-4e29-acab-1dd2eb4b921f",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517517729437,
+    "docs": {
+        "ports": []
+    },
+    "id": "20e370c7-d6e9-4e29-acab-1dd2eb4b921f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Force a manually set viewport size for connected ops",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "viewport",
+        "resolution",
+        "render size",
+        "override",
+        "fixed size",
+        "resize"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,0 +1,120 @@
+{
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1791707777077,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "k6NCV8",
+    "id": "0024a60a-cf00-4781-9d5e-6cbf76d83a73",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Render",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Heightmap",
+                "name": "Heights",
+                "type": 3
+            },
+            {
+                "group": "Heightmap",
+                "name": "Resolution X",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Heightmap",
+                "name": "Resolution Z",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Friction",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Collision Groups",
+                "name": "Collision Group",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Collision Groups",
+                "name": "Collides With",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Min Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Collider",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Heightfield physics body / landscape,heightmap",
+    "tags": [
+        "rapier",
+        "physics",
+        "simulation",
+        "terrain",
+        "landscape",
+        "heightmap",
+        "ground",
+        "collider",
+        "mountains"
+    ]
+}

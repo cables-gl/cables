@@ -1,51 +1,61 @@
 {
-    "id": "a28591ba-e219-4537-bb6f-d96f83e9b0df",
-    "created": 1730305012425,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1728549843370
+            "date": 1728549843370,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Patch.Pwv67Xp.ArrayRamp renamed to Ops.Array.ArrayNumberRamp",
-            "type": "rename",
             "author": "pandur",
-            "date": 1728550251321
+            "date": 1728550251321,
+            "message": "Ops.Patch.Pwv67Xp.ArrayRamp renamed to Ops.Array.ArrayNumberRamp",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Start Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "End Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Entries",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Create an array that contains X numbers between start and end values",
+    "created": 1730305012425,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "LfNG9t",
-    "isReleased": true
+    "id": "a28591ba-e219-4537-bb6f-d96f83e9b0df",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Start Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "End Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Entries",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create an array that contains X numbers between start and end values",
+    "tags": [
+        "range",
+        "sequence",
+        "linspace",
+        "counting",
+        "0 to 1",
+        "steps",
+        "series",
+        "indices"
+    ]
 }

@@ -1,88 +1,96 @@
 {
-    "id": "13c54eb4-60ef-4b9c-8425-d52a431f5c87",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1621835175710,
             "message": "created op",
-            "author": "pandur",
-            "date": 1621835175710
+            "type": "new op"
         },
         {
-            "message": "Ops.Dev.VizNumber renamed to Ops.Dev.VizGraph",
             "author": "pandur",
-            "date": 1637848482452
-        },
-        {
-            "message": "Ops.Dev.VizGraph renamed to Ops.Ui.VizGraph",
-            "author": "pandur",
-            "date": 1637850777604
+            "date": 1792049869366,
+            "message": "Graph is sampled based on canvas framerate, not UI target framerate, so the curve now has the same shape , even when UI is slowed down on purpose",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1621835195647,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Number 1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 3",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 4",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 5",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 6",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 7",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number 8",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fill Graph",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "Displays graphs for the numbers on the input port in the patchfield",
-    "issues": "",
-    "youtubeids": [
-        "-1vMiU6BcDg"
-    ],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "4D2DnR",
-    "caniusequery": "",
+    "id": "13c54eb4-60ef-4b9c-8425-d52a431f5c87",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number 1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 3",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 4",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 5",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 6",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 7",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number 8",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Fill Graph",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": []
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Displays graphs for the numbers on the input port in the patchfield",
+    "tags": [
+        "plot",
+        "line chart",
+        "debug",
+        "visualize",
+        "history",
+        "oscilloscope",
+        "curve",
+        "number graph",
+        "scope"
+    ],
+    "youtubeids": [
+        "-1vMiU6BcDg"
+    ]
 }

@@ -1,43 +1,51 @@
 {
-    "id": "65bd64bc-ab1b-4d04-8f85-5eccdf7198b4",
-    "created": 1756456942571,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1756456942571
+            "date": 1756456942571,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1756456942571,
+    "docs": {
+        "ports": []
+    },
+    "id": "65bd64bc-ab1b-4d04-8f85-5eccdf7198b4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Classname"
+                "name": "Classname",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Has Class",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Does the element currently have a specific class set",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "classlist",
+        "contains",
+        "test",
+        "css class",
+        "check",
+        "bool"
+    ]
 }

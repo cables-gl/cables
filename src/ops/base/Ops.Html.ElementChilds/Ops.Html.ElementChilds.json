@@ -1,75 +1,85 @@
 {
-    "id": "65c535ef-70f0-47f6-bb82-5b6c8e6d9dd9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1556520624739
+            "date": 1556520624739,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1556520686795,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Parent"
-            },
-            {
-                "type": 2,
-                "name": "Child 1"
-            },
-            {
-                "type": 2,
-                "name": "Child 2"
-            },
-            {
-                "type": 2,
-                "name": "Child 3"
-            },
-            {
-                "type": 2,
-                "name": "Child 4"
-            },
-            {
-                "type": 2,
-                "name": "Child 5"
-            },
-            {
-                "type": 2,
-                "name": "Child 6"
-            },
-            {
-                "type": 2,
-                "name": "Child 7"
-            },
-            {
-                "type": 2,
-                "name": "Child 8"
-            },
-            {
-                "type": 2,
-                "name": "Child 9"
-            },
-            {
-                "type": 2,
-                "name": "Child 10"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Parent Out"
-            }
-        ]
-    },
-    "summary": "Set childs of a HTML Element",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "S4VD0H",
+    "id": "65c535ef-70f0-47f6-bb82-5b6c8e6d9dd9",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Parent",
+                "type": 2
+            },
+            {
+                "name": "Child 1",
+                "type": 2
+            },
+            {
+                "name": "Child 2",
+                "type": 2
+            },
+            {
+                "name": "Child 3",
+                "type": 2
+            },
+            {
+                "name": "Child 4",
+                "type": 2
+            },
+            {
+                "name": "Child 5",
+                "type": 2
+            },
+            {
+                "name": "Child 6",
+                "type": 2
+            },
+            {
+                "name": "Child 7",
+                "type": 2
+            },
+            {
+                "name": "Child 8",
+                "type": 2
+            },
+            {
+                "name": "Child 9",
+                "type": 2
+            },
+            {
+                "name": "Child 10",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Parent Out",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set the child elements of a parent HTML element",
+    "tags": [
+        "children",
+        "append",
+        "nest",
+        "parent",
+        "dom",
+        "hierarchy",
+        "add elements",
+        "appendchild"
+    ],
+    "youtubeid": ""
 }

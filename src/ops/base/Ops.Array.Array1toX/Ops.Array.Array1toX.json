@@ -1,114 +1,123 @@
 {
-    "id": "6a8947be-79c8-4998-9853-1e0912654800",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1610634340065,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fixed -1 to 1 mapping",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1744022351425
+            "date": 1744022351425,
+            "message": "fixed -1 to 1 mapping",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1610634355312,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array1x"
-            },
-            {
-                "type": 0,
-                "name": "Format index",
-                "values": [
-                    "AB",
-                    "ABC",
-                    "ABCD"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "A index",
-                "values": [
-                    "Input",
-                    "index",
-                    "0-1",
-                    "-1-1",
-                    "0",
-                    "1"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "B index",
-                "values": [
-                    "Input",
-                    "index",
-                    "0-1",
-                    "-1-1",
-                    "0",
-                    "1"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "C index",
-                "values": [
-                    "Input",
-                    "index",
-                    "0-1",
-                    "-1-1",
-                    "0",
-                    "1"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "D index",
-                "values": [
-                    "Input",
-                    "index",
-                    "0-1",
-                    "-1-1",
-                    "0",
-                    "1"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array3x"
-            },
-            {
-                "type": 0,
-                "name": "Total points",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Convert an array1 to array2,3,4 by choosing content for new axis",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "omZrLu",
+    "id": "6a8947be-79c8-4998-9853-1e0912654800",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array1x",
+                "type": 3
+            },
+            {
+                "name": "Format index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "AB",
+                    "ABC",
+                    "ABCD"
+                ]
+            },
+            {
+                "name": "A index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Input",
+                    "index",
+                    "0-1",
+                    "-1-1",
+                    "0",
+                    "1"
+                ]
+            },
+            {
+                "name": "B index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Input",
+                    "index",
+                    "0-1",
+                    "-1-1",
+                    "0",
+                    "1"
+                ]
+            },
+            {
+                "name": "C index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Input",
+                    "index",
+                    "0-1",
+                    "-1-1",
+                    "0",
+                    "1"
+                ]
+            },
+            {
+                "name": "D index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Input",
+                    "index",
+                    "0-1",
+                    "-1-1",
+                    "0",
+                    "1"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array3x",
+                "type": 3
+            },
+            {
+                "name": "Total points",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Convert an array1 to array2,3,4 by choosing content for new axis",
+    "tags": [
+        "convert",
+        "expand",
+        "stride",
+        "channels",
+        "array2",
+        "array3",
+        "array4"
+    ],
+    "youtubeids": []
 }

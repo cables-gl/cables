@@ -1,98 +1,108 @@
 {
-    "summary": "Generates a texture which reads Text",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572942535115,
+            "message": "Ops.Gl.Textures.Text renamed to Ops.Gl.Textures.TextTexture"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1534259128310,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "RZsPWU",
+    "id": "84a1d08e-c0c7-4f73-9e15-06dd86e854d3",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "text",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "fontSize",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Maximize Size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "texture width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "texture height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "align",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "vertical align",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "font",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "line distance",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "border",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "1",
-                "name": "Refresh"
+                "name": "Refresh",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "Reuse Texture",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "texture"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Ratio",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
+    "summary": "Generates a texture which reads Text",
+    "tags": [
+        "text",
+        "font",
+        "type",
+        "typography",
+        "label",
+        "letters",
+        "string",
+        "write"
+    ],
     "updated": 1541970665777,
-    "authorName": "pandur",
-    "id": "84a1d08e-c0c7-4f73-9e15-06dd86e854d3",
-    "created": 1534259128310,
-    "youtubeid": "z1Qf9dE67-w",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Textures.Text renamed to Ops.Gl.Textures.TextTexture",
-            "author": "pandur",
-            "date": 1572942535115
-        }
-    ],
-    "exampleProjectId": "RZsPWU",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "z1Qf9dE67-w"
 }

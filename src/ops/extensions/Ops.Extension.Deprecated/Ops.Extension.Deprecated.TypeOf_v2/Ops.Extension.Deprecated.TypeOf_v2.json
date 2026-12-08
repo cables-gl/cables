@@ -1,21 +1,14 @@
 {
     "authorName": "pandur",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "input",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "result"
-            }
-        ]
-    },
-    "summary": "Outputs the type of the input-port (boolean, number, string).  ",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701853867463,
+            "message": "Ops.Value.TypeOf_v2 renamed to Ops.Deprecated.TypeOf_v2",
+            "type": "rename"
+        }
+    ],
+    "created": 1608736316172,
     "docs": {
         "ports": [
             {
@@ -24,17 +17,24 @@
             }
         ]
     },
-    "id": "50fd0008-7bcb-4ab3-8a8c-82fc55a3e7a9",
-    "created": 1608736316172,
     "exampleProjectId": "",
-    "changelog": [
-        {
-            "message": "Ops.Value.TypeOf_v2 renamed to Ops.Deprecated.TypeOf_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853867463
-        }
-    ],
+    "id": "50fd0008-7bcb-4ab3-8a8c-82fc55a3e7a9",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "input",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs the type of the input-port (boolean, number, string).  "
 }

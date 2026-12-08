@@ -1,53 +1,13 @@
 {
-    "id": "c3b01c76-a300-44d3-8e1a-c8ae7a776463",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "cables",
-            "date": 1560858958571
+            "date": 1560858958571,
+            "message": "created op"
         }
     ],
-    "authorName": "simod",
     "created": 1560859040306,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "MIDI Event In",
-                "group": "MIDI"
-            },
-            {
-                "type": 0,
-                "name": "MIDI Channel index",
-                "group": "MIDI",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Transpose Amount",
-                "group": "Transpose",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "learn",
-                "group": "MIDI"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "MIDI Event Out"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            }
-        ]
-    },
-    "summary": "transpose incoming midi notes",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -77,6 +37,55 @@
         ]
     },
     "exampleProjectId": "dfF3DI",
+    "id": "c3b01c76-a300-44d3-8e1a-c8ae7a776463",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "MIDI",
+                "name": "MIDI Event In",
+                "type": 2
+            },
+            {
+                "group": "MIDI",
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Transpose",
+                "name": "Transpose Amount",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "MIDI",
+                "name": "learn",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": 2
+            },
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "transpose incoming midi notes",
+    "tags": [
+        "shift",
+        "pitch",
+        "semitones",
+        "octave",
+        "key change",
+        "offset",
+        "notes"
+    ],
+    "youtubeids": []
 }

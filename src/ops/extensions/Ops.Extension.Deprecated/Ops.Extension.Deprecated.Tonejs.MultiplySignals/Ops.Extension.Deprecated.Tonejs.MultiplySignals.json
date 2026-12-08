@@ -1,32 +1,32 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "multiplies two audio signals",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Signal 1"
-            },
-            {
-                "type": "2",
-                "name": "Signal 2"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "e0adb208-4373-4f6c-af38-73458d86f7d3",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "e0adb208-4373-4f6c-af38-73458d86f7d3",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Signal 1",
+                "type": "2"
+            },
+            {
+                "name": "Signal 2",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "multiplies two audio signals"
 }

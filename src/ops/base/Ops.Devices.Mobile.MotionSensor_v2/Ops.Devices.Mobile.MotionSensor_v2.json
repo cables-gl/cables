@@ -1,115 +1,124 @@
 {
-    "id": "f4102f07-e5ff-4c1e-ac5b-6a4758b81727",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1574870824963,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Output status string of permissions",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1740419904960
+            "date": 1740419904960,
+            "message": "Output status string of permissions",
+            "type": "improvement"
         },
         {
-            "message": "fix null pointer exception in event handler, add triggerbutton to \"request permissions\"",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1764756355207
+            "date": 1764756355207,
+            "message": "fix null pointer exception in event handler, add triggerbutton to \"request permissions\"",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1574870880964,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "rPImVz",
+    "id": "f4102f07-e5ff-4c1e-ac5b-6a4758b81727",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Mul Orientation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Request Permissions"
+                "name": "Request Permissions",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Orientation Alpha",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Orientation Beta",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Orientation Gamma",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration X no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Y no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Acceleration Z no gravity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Rate Alpha",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Rate Beta",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Rate Gamma",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Permissions"
+                "name": "Permissions",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ]
     },
-    "summary": "get values from the device motion sensor mobile",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "dZ8wQ0",
     "license": "MIT",
-    "isReleased": true
+    "summary": "get values from the device motion sensor mobile",
+    "tags": [
+        "accelerometer",
+        "gyroscope",
+        "tilt",
+        "shake",
+        "phone",
+        "acceleration",
+        "devicemotion"
+    ]
 }

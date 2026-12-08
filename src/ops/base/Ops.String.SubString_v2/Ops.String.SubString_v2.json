@@ -1,41 +1,51 @@
 {
     "authorName": "pandur",
-    "id": "6e994ba8-01d1-4da6-98b4-af7e822a2e6c",
     "created": 1541835679396,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FvIvci",
+    "id": "6e994ba8-01d1-4da6-98b4-af7e822a2e6c",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Start",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "End",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "End of string",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "summary": "Subset of a string between one index and another",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "FvIvci",
-    "isReleased": true
+    "summary": "Subset of a string between one index and another",
+    "tags": [
+        "slice",
+        "substr",
+        "part",
+        "cut",
+        "extract",
+        "range",
+        "characters",
+        "crop"
+    ]
 }

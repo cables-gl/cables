@@ -1,49 +1,59 @@
 {
-    "id": "20f7bcab-ed71-45d1-9fae-d89aacf3961b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1559301644607,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "handle non numeric input values",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1779780558717
+            "date": 1779780558717,
+            "message": "handle non numeric input values",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1694609742924,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1TD5yn",
+    "id": "20f7bcab-ed71-45d1-9fae-d89aacf3961b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": 2
             }
         ]
     },
-    "summary": "Set number at key in an object",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true,
-    "exampleProjectId": "1TD5yn"
+    "summary": "Set number at key in an object",
+    "tags": [
+        "write",
+        "key",
+        "property",
+        "set",
+        "assign",
+        "json",
+        "store",
+        "value"
+    ]
 }

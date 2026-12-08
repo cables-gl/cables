@@ -1,46 +1,7 @@
 {
     "authorName": "tim",
-    "id": "0e299bb2-d9e8-4b95-9dd5-ad730c26a791",
+    "changelog": [],
     "created": 1517603369892,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 0,
-                "name": "Event Name",
-                "subType": "string"
-            },
-            {
-                "type": 0,
-                "name": "Use Capture",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Prevent Default",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Stop Propagation",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Event Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Event Object"
-            }
-        ]
-    },
-    "summary": "Add a custom event listener",
     "docs": {
         "ports": [
             {
@@ -69,7 +30,56 @@
             }
         ]
     },
-    "changelog": [],
+    "id": "0e299bb2-d9e8-4b95-9dd5-ad730c26a791",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Event Name",
+                "subType": "string",
+                "type": 0
+            },
+            {
+                "name": "Use Capture",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Prevent Default",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Stop Propagation",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Event Trigger",
+                "type": 1
+            },
+            {
+                "name": "Event Object",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Listen for browser or custom events on an HTML element",
+    "tags": [
+        "click",
+        "addeventlistener",
+        "mouse",
+        "dom events",
+        "keyboard",
+        "listen",
+        "callback",
+        "handler"
+    ]
 }

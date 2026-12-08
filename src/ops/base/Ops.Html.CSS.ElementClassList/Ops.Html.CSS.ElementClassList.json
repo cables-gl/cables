@@ -1,31 +1,14 @@
 {
-    "id": "1f0670a2-e239-4657-99dc-2aecd35c54d1",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1744018564634
+            "date": 1744018564634,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "stephan",
     "created": 1734698328808,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "HTML Element",
-                "objType": "element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Classes"
-            }
-        ]
-    },
-    "summary": "get css classes of an element",
     "docs": {
         "ports": [
             {
@@ -38,7 +21,32 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "ZMlDjH",
-    "isReleased": true
+    "id": "1f0670a2-e239-4657-99dc-2aecd35c54d1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "HTML Element",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Classes",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get the CSS class names of an HTML element",
+    "tags": [
+        "classes",
+        "read",
+        "css class",
+        "names",
+        "dom",
+        "get"
+    ]
 }

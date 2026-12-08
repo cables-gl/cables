@@ -1,119 +1,22 @@
 {
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "af6c3fe2-58a9-4f81-be41-4c21aabffde9",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1565358593987,
+            "message": "Added speed control for camera speed"
+        },
+        {
+            "author": "pandur",
+            "date": 1643616438582,
+            "message": "added active toggle to completly disable it"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1509796773993,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Enable pointer lock",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mouse Speed",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Allow Flying",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Move X+",
-                "group": "Move",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Move X-",
-                "group": "Move",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Move Y+",
-                "group": "Move",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Move Y-",
-                "group": "Move",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "isLocked",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "posX",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posY",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posZ",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Left"
-            },
-            {
-                "type": 1,
-                "name": "Mouse Right"
-            },
-            {
-                "type": 0,
-                "name": "Dir X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Dir Z",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "simple camera you control with W,A,S,D keys like in a FPS game",
     "docs": {
         "ports": [
             {
@@ -174,24 +77,132 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Added speed control for camera speed",
-            "author": "cables",
-            "date": 1565358593987
-        },
-        {
-            "message": "added active toggle to completly disable it",
-            "author": "pandur",
-            "date": 1643616438582
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "oLCaao",
+    "id": "af6c3fe2-58a9-4f81-be41-4c21aabffde9",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Enable pointer lock",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mouse Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Allow Flying",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Move",
+                "name": "Move X+",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Move",
+                "name": "Move X-",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Move",
+                "name": "Move Y+",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Move",
+                "name": "Move Y-",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "isLocked",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "posX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "posY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "posZ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mouse Left",
+                "type": 1
+            },
+            {
+                "name": "Mouse Right",
+                "type": 1
+            },
+            {
+                "name": "Dir X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Dir Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "simple camera you control with W,A,S,D keys like in a FPS game",
+    "tags": [
+        "fps",
+        "first person",
+        "keyboard",
+        "fly",
+        "free camera",
+        "walk",
+        "navigation",
+        "game camera",
+        "controls"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

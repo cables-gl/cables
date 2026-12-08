@@ -1,26 +1,14 @@
 {
-    "summary": "Multiplies two numbers",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1704977966249,
+            "message": "adjusted default values",
+            "type": "improvement"
+        }
+    ],
+    "created": 1523828700087,
     "docs": {
         "ports": [
             {
@@ -29,18 +17,37 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "1bbdae06-fbb2-489b-9bcc-36c9d65bd441",
-    "created": 1523828700087,
-    "changelog": [
-        {
-            "message": "adjusted default values",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1704977966249
-        }
-    ],
     "exampleProjectId": "0010r1",
+    "id": "1bbdae06-fbb2-489b-9bcc-36c9d65bd441",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Multiplies two numbers",
+    "tags": [
+        "times",
+        "*",
+        "product",
+        "scale",
+        "multiplication"
+    ]
 }

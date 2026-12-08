@@ -1,0 +1,69 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "38765d09-75d3-424a-9179-bb2c276499d2",
+            "date": 1789039621303,
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dRect",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796204896046,
+            "message": "Extension.ShaderGraph.Glsl.Shape2dRect renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dRect",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789039621303,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DY5LuA",
+    "id": "5b4dfc15-21c3-4474-8352-7320aab218f3",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "uv",
+                "objType": "sg_vec2",
+                "type": 2
+            },
+            {
+                "name": "siz",
+                "objType": "sg_vec2",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "2D rectangle shape",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "rectangle",
+        "square",
+        "box",
+        "quad",
+        "sdf",
+        "2d shape"
+    ]
+}

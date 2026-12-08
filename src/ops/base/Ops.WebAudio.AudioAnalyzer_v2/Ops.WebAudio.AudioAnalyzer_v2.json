@@ -1,90 +1,21 @@
 {
     "authorName": "simod",
-    "id": "ff9bf46c-676f-4aa1-95bf-5595a6813ed7",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1606233766582,
+            "message": "cloned op from Ops.WebAudio.AudioAnalyzer"
+        },
+        {
+            "author": "cables",
+            "date": 1606239122057,
+            "message": "Ops.User.cables.AudioAnalyzer_v2 renamed to Ops.WebAudio.AudioAnalyzer_v2"
+        }
+    ],
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1606233766581,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In",
-                "group": "Inputs"
-            },
-            {
-                "type": 2,
-                "name": "Audio In",
-                "group": "Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "FFT size index",
-                "group": "FFT Options",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Smoothing",
-                "group": "FFT Options",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min",
-                "group": "Range (in dBFS)",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "group": "Range (in dBFS)",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 2,
-                "name": "Audio Out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 3,
-                "name": "FFT Array"
-            },
-            {
-                "type": 3,
-                "name": "Waveform Array"
-            },
-            {
-                "type": 3,
-                "name": "Frequencies by Index Array"
-            },
-            {
-                "type": 0,
-                "name": "Array Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average Volume",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average Volume Time-Domain",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "RMS Volume",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Extracts FFT, RMS & Waveform data from an incoming audio signal",
     "docs": {
         "ports": [
             {
@@ -141,24 +72,105 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "cloned op from Ops.WebAudio.AudioAnalyzer",
-            "author": "cables",
-            "date": 1606233766582
-        },
-        {
-            "message": "Ops.User.cables.AudioAnalyzer_v2 renamed to Ops.WebAudio.AudioAnalyzer_v2",
-            "author": "cables",
-            "date": 1606239122057
-        }
-    ],
     "exampleProjectId": "h2eBh-",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "ff9bf46c-676f-4aa1-95bf-5595a6813ed7",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Inputs",
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Inputs",
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "FFT Options",
+                "name": "FFT size index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "FFT Options",
+                "name": "Smoothing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Range (in dBFS)",
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Range (in dBFS)",
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "FFT Array",
+                "type": 3
+            },
+            {
+                "name": "Waveform Array",
+                "type": 3
+            },
+            {
+                "name": "Frequencies by Index Array",
+                "type": 3
+            },
+            {
+                "name": "Array Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average Volume",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average Volume Time-Domain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "RMS Volume",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Extracts FFT, RMS & Waveform data from an incoming audio signal",
+    "tags": [
+        "fft",
+        "rms",
+        "level",
+        "volume",
+        "spectrum",
+        "waveform",
+        "beat",
+        "frequency",
+        "meter",
+        "visualizer"
+    ],
+    "youtubeids": []
 }

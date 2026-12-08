@@ -1,54 +1,17 @@
 {
     "authorName": "andro",
-    "id": "5c128ea4-14df-4248-a02e-b05d2783ed58",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1701855945372,
+            "message": "Ops.Gl.TextureEffects.Twirl_v3 renamed to Ops.Gl.ImageCompose.Twirl_v3",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1548408376629,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Twist amount",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Center X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Center Y",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Creates a twirl/swirl/spiral effect in a texture",
     "docs": {
         "ports": [
             {
@@ -81,20 +44,65 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "2_pmJ5",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Twirl_v3 renamed to Ops.Gl.ImageCompose.Twirl_v3",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701855945372
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "5c128ea4-14df-4248-a02e-b05d2783ed58",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Twist amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Center X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Center Y",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a twirl/swirl/spiral effect in a texture",
+    "tags": [
+        "swirl",
+        "spiral",
+        "twist",
+        "vortex",
+        "whirl",
+        "distort"
+    ],
+    "youtubeids": []
 }

@@ -1,41 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "38b77ea5-b44b-48b3-9433-09a83753a209",
     "created": 1519509686054,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Write"
-            },
-            {
-                "type": 0,
-                "name": "Length",
-                "subType": "integer"
-            },
-            {
-                "type": 1,
-                "name": "Reset Index"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Array of fixed size, index is automatically incremented and restarts after reaching the end",
     "docs": {
         "ports": [
             {
@@ -65,6 +30,50 @@
         ]
     },
     "exampleProjectId": "NwwS97",
+    "id": "38b77ea5-b44b-48b3-9433-09a83753a209",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Write",
+                "type": 1
+            },
+            {
+                "name": "Length",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Reset Index",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Index",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Store values in a fixed-size array that wraps to the start when full",
+    "tags": [
+        "circular",
+        "fifo",
+        "history",
+        "trail",
+        "wrap",
+        "buffer",
+        "queue"
+    ]
 }

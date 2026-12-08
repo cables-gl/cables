@@ -30,15 +30,16 @@ let result = mat4.create();
 
 inTrigger.onTriggered = () =>
 {
+    firsttime = false;
     let t = CABLES.now() / 1000;
 
     let perc = anim.getValue(t);
     if (inCustomEase.get())
     {
         const easeAn = inCustomEase.get();
-        if (inCursomEaseFlip.get())perc = 1 - perc;
+        if (inCursomEaseFlip.get()) perc = 1 - perc;
         perc = easeAn.getValue(perc * easeAn.getLength());
-        if (inCursomEaseFlip.get())perc = 1 - perc;
+        if (inCursomEaseFlip.get()) perc = 1 - perc;
     }
 
     if (arr1 && arr2) ipMat(perc);
@@ -89,6 +90,9 @@ function init()
     if (cycle == 1) cycle = 0;
     else cycle = 1;
 
+    // values set before the first update start without animation instead of animating from identity
+    if (firsttime) mat4.copy(result, inMat.get());
+
     if (cycle == 0)
     {
         arr1 = inMat.get();
@@ -106,8 +110,6 @@ function init()
     {
         // result=outArr.get();
     });
-
-    firsttime = false;
 }
 
 function ip(val1, val2, perc)
@@ -120,10 +122,11 @@ function ipMat(perc)
     if (!arr1 || !arr2 || arr1.length != arr2.length)
     {
         outArr.set(null);
-        op.logError("arrays wrong", arr1.length, arr2.length);
+        op.setUiError("arrays", "both matrices have to be set and have the same length", 1);
     }
     else
     {
+        op.setUiError("arrays", null);
         getYPR(a, arr1);
         getYPR(b, arr2);
 

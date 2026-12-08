@@ -1,0 +1,142 @@
+{
+    "author": "59db805b08bab26e1ab7a0f2",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1652087190355,
+            "message": "cloned op from Ops.Gl.QrCode",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1794569367464,
+            "message": "Rework: outputs canvas image, adds no dom elements, added size/colors/error correction parameter ",
+            "type": "improvement"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1794569344083,
+    "credits": [
+        {
+            "author": "davidshimjs",
+            "date": 1790182360956,
+            "licence": "MIT",
+            "title": "qrcode.js",
+            "url": "https://davidshimjs.github.io/qrcodejs/",
+            "username": "stephan",
+            "version": ""
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./qrcode.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "QjlEo-",
+    "id": "ee94a1b8-bc80-416a-9501-7f86dbc43d52",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Error Correction index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "L",
+                    "M",
+                    "Q",
+                    "H"
+                ]
+            },
+            {
+                "group": "Dark Color",
+                "name": "Dark R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dark Color",
+                "name": "Dark G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dark Color",
+                "name": "Dark B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Dark Color",
+                "name": "Dark A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Color",
+                "name": "Light R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Color",
+                "name": "Light G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Color",
+                "name": "Light B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Light Color",
+                "name": "Light A",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Image",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate a qr code as a texture",
+    "tags": [
+        "qr",
+        "barcode",
+        "link",
+        "scan",
+        "code",
+        "url",
+        "generate"
+    ]
+}

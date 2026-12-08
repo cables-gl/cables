@@ -6,6 +6,18 @@
             "date": 1724229085946,
             "message": "op created",
             "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796593083881,
+            "message": "Option to ignore hidden files",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1796593097812,
+            "message": "Option to output absolute patch for each file",
+            "type": "feature"
         }
     ],
     "coreLibs": [
@@ -17,7 +29,6 @@
     },
     "exampleProjectId": "I6buun",
     "id": "3a645c72-42f7-432a-bbbf-a4516e0d8598",
-    "isReleased": true,
     "layout": {
         "portsIn": [
             {
@@ -46,5 +57,9 @@
         ]
     },
     "license": "MIT",
-    "summary": "Read all entries in a directory"
+    "summary": "Read all entries in a directory",
+    "isReleased": true,
+    "name": "Absolute Paths",
+    "subType": "boolean",
+    "type": 0
 }

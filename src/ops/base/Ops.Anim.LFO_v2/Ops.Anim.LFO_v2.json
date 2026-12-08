@@ -1,64 +1,76 @@
 {
-    "id": "621f3334-f428-4310-b0da-66eb8259df33",
-    "created": 1711374326617,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "added range min/max inputs ",
-            "type": "feature",
             "author": "pandur",
-            "date": 1711374926839
+            "date": 1711374926839,
+            "message": "added range min/max inputs ",
+            "type": "feature"
         }
     ],
+    "created": 1711374326617,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9EOrS8",
+    "id": "621f3334-f428-4310-b0da-66eb8259df33",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Frequency",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Type index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Phase",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Range Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Range Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
     "license": "MIT",
-    "exampleProjectId": "9EOrS8",
-    "docs": {
-        "ports": []
-    },
     "summary": "Low-frequency oscillation for animations",
+    "tags": [
+        "oscillator",
+        "sine",
+        "wave",
+        "square",
+        "sawtooth",
+        "triangle",
+        "random",
+        "modulation",
+        "periodic",
+        "tremolo"
+    ],
     "youtubeids": [
         "cn_PcwI7vO0"
-    ],
-    "isReleased": true
+    ]
 }

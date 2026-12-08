@@ -1,76 +1,83 @@
 {
-    "id": "aaab7bb4-1193-450a-bf3e-e34d234ec877",
-    "created": 1727873067897,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1727873067898
+            "date": 1727873067898,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "C",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "M",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "K",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Output the CMYK value of a RGB color",
-    "docs": {},
-    "exampleProjectId": "Du0rvs",
-    "isReleased": true,
+    "created": 1727873067897,
+    "credits": [
+        {
+            "author": "Gregor Aisch",
+            "date": 1790246950306,
+            "licence": "Apache-2.0",
+            "title": "chroma.js",
+            "url": "https://github.com/gka/chroma.js",
+            "username": "stephan",
+            "version": "2.4.2"
+        }
+    ],
     "dependencies": [
         {
             "src": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
             "type": "op"
         }
     ],
-    "credits": [
-        {
-            "title": "chroma.js",
-            "author": "Gregor Aisch",
-            "url": "https://github.com/gka/chroma.js",
-            "licence": "Apache-2.0",
-            "version": "2.4.2",
-            "username": "stephan",
-            "date": 1790246950306
-        }
+    "docs": {},
+    "exampleProjectId": "Du0rvs",
+    "id": "aaab7bb4-1193-450a-bf3e-e34d234ec877",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "C",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "M",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "K",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Output the CMYK value of a RGB color",
+    "tags": [
+        "print",
+        "cmyk",
+        "convert",
+        "color space",
+        "ink"
     ]
 }

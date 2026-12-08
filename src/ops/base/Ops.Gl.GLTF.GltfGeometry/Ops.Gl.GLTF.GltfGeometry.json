@@ -1,81 +1,90 @@
 {
-    "id": "2e59da07-455a-457c-99d8-1c23a1ddeea2",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1655703351713,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Show warning when no nodes found\t",
-            "type": "feature",
             "author": "pandur",
-            "date": 1768302326756
+            "date": 1768302326756,
+            "message": "Show warning when no nodes found\t",
+            "type": "feature"
         },
         {
-            "message": "Added match option to select geometry which name starts with the entered string",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1768310694683
+            "date": 1768310694683,
+            "message": "Added match option to select geometry which name starts with the entered string",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1655703434519,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "XKXmf6",
+    "id": "2e59da07-455a-457c-99d8-1c23a1ddeea2",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Name"
+                "name": "Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Name Match index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "exact",
                     "starts with",
                     "contains"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Submesh",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "expose geometry from gltf meshes, also possible to expose submaterial geometries",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "XKXmf6",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "expose geometry from gltf meshes, also possible to expose submaterial geometries",
+    "tags": [
+        "mesh",
+        "vertices",
+        "extract",
+        "geometry",
+        "data",
+        "faces",
+        "model data"
+    ],
+    "youtubeids": []
 }

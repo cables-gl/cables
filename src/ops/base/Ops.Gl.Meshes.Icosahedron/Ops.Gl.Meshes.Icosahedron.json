@@ -1,28 +1,9 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "smooth",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            }
-        ]
-    },
-    "summary": "Renders a icosahedron (polyhedron with 20 faces)",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1542701625850,
     "docs": {
         "ports": [
             {
@@ -39,13 +20,40 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "109cead5-8eda-4726-9e3d-b23afe201abd",
-    "created": 1542701625850,
     "exampleProjectId": "Ie6iQ6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "109cead5-8eda-4726-9e3d-b23afe201abd",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "smooth",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Renders a icosahedron (polyhedron with 20 faces)",
+    "tags": [
+        "polyhedron",
+        "d20",
+        "dice",
+        "geodesic",
+        "low poly sphere",
+        "platonic solid"
+    ]
 }

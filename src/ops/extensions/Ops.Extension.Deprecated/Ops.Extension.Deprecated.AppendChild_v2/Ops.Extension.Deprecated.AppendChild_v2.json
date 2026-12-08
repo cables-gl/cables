@@ -1,34 +1,29 @@
 {
     "authorName": "pandur",
-    "id": "e15cfbc7-d2fa-4348-8964-66d02aec77aa",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1605277835250,
+            "message": "cloned op from Ops.Html.AppendChild",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1762955836208,
+            "message": "fix bug when it was not readding the child again when parent changed",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1789390156495,
+            "message": "op Html.AppendChild_v2 was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1605277835250,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Parent",
-                "objType": "element"
-            },
-            {
-                "type": 2,
-                "name": "Child",
-                "objType": "element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Parent Out",
-                "objType": "element"
-            },
-            {
-                "type": 2,
-                "name": "Child Out",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Appends a HTML DOM Element to another",
     "docs": {
         "ports": [
             {
@@ -45,30 +40,35 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Html.AppendChild",
-            "author": "pandur",
-            "date": 1605277835250,
-            "type": "new"
-        },
-        {
-            "message": "fix bug when it was not readding the child again when parent changed",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1762955836208
-        },
-        {
-            "message": "op Html.AppendChild_v2 was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1789390156495
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "PakK8i",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "e15cfbc7-d2fa-4348-8964-66d02aec77aa",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Parent",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Child",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Parent Out",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Child Out",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Appends a HTML DOM Element to another"
 }

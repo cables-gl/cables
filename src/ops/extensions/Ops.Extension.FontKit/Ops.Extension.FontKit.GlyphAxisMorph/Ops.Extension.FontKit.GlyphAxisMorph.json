@@ -1,124 +1,134 @@
 {
-    "id": "41cd7c16-b839-4fdb-83f7-561f968f00dd",
-    "created": 1771197364191,
-    "license": "MIT",
     "authorName": "bust",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "bust",
-            "date": 1771117441035
+            "date": 1771117441035,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1771197364191,
     "dependencies": [
         {
             "src": "./fontkit.min.js",
             "type": "commonjs"
         }
     ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Fgz9lb",
+    "id": "41cd7c16-b839-4fdb-83f7-561f968f00dd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Font Object"
+                "name": "Font Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Tracking",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Line Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Axis Tag"
+                "name": "Axis Tag",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Axis Min",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis Max",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Morph Values"
+                "name": "Morph Values",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Default Morph",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Skip Combined Path",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Center Lines",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Glyph Paths"
+                "name": "Glyph Paths",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Glyph Positions"
+                "name": "Glyph Positions",
+                "type": 3
             },
             {
-                "type": 5,
-                "name": "Combined SVG Path"
+                "name": "Combined SVG Path",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Text Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Text Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Glyph Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Text Out"
+                "name": "Text Out",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Tracking Out",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Ready",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "Fgz9lb",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Pre-calculates glyph outlines at axis min and max values, then interpolates coordinates arithmetically at render time — zero fontkit calls per frame.",
-    "isReleased": true
+    "tags": [
+        "variable font",
+        "weight",
+        "width",
+        "morph",
+        "typography",
+        "animation",
+        "glyph outlines",
+        "text animation"
+    ]
 }

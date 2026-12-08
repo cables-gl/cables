@@ -1,0 +1,64 @@
+{
+    "authorName": "60hz",
+    "changelog": [
+        {
+            "author": "60hz",
+            "date": 1790631071541,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1790631071541,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "pxP9Nd",
+    "id": "472da8f4-6a55-42bb-bc0e-54c65a85d68c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Landmarks",
+                "type": 3
+            },
+            {
+                "name": "Landmark index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Face Landmark positions (chin,eye,brow etc)",
+    "tags": [
+        "mediapipe",
+        "computer vision",
+        "tracking",
+        "face",
+        "landmarks",
+        "eyes",
+        "mouth",
+        "chin",
+        "brow",
+        "nose",
+        "webcam",
+        "points"
+    ]
+}

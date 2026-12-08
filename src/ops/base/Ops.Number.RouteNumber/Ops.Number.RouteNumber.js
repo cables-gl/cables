@@ -5,8 +5,8 @@ let lastIdx = null;
 
 // input
 const indexPort = op.inInt("Index", 0);
-const valuePort = op.inValue("Value", 1);
-const defaultValuePort = op.inValue("Default VaonlyOnePortlue", DEFAULT_VALUE_DEFAULT);
+const valuePort = op.inFloat("Value", 1);
+const defaultValuePort = op.inFloat("Default Value", DEFAULT_VALUE_DEFAULT);
 const onlyOnePort = op.inBool("Set inactive to default", false);
 
 // output
@@ -89,3 +89,15 @@ function onlyOnePortChange()
         update();
     }
 }
+
+/* minimalcore:start */
+function updateUi()
+{
+    if (!CABLES.UI) return;
+    for (let i = 0; i < valuePorts.length; i++) valuePorts[i].setUiAttribs({ "arrow": i == indexPort.get() });
+}
+
+indexPort.on("change", updateUi);
+updateUi();
+
+/* minimalcore:end */

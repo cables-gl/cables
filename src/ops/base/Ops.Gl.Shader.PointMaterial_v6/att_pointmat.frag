@@ -76,7 +76,7 @@ void main()
             atlasIdx=texture(texAtlasLookup,texCoord).r;
         #endif
 
-        float anx=min(0.0001,atlasNumX);
+        float anx=max(1.0,atlasNumX);
         #ifdef ATLAS_XFADE
             vec2 pointCoord2=vec2(origPointCoord);
             pointCoord2.x=origPointCoord.x/anx+ceil(atlasIdx)*(1.0/anx);

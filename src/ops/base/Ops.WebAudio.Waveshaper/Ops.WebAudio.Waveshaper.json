@@ -1,79 +1,26 @@
 {
-    "id": "c7c957a7-4531-4909-8721-172e568ee076",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1618823400024
+            "date": 1618823400024,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.TestDistortion renamed to Ops.WebAudio.Waveshaper",
             "author": "simod",
-            "date": 1618845684382
+            "date": 1618845684382,
+            "message": "Ops.User.simod.TestDistortion renamed to Ops.WebAudio.Waveshaper"
         },
         {
-            "message": "fix: use default values on creation",
             "author": "pandur",
-            "date": 1644222283756
+            "date": 1644222283756,
+            "message": "fix: use default values on creation"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1618823414227,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "audio in",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Dry/Wet",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Oversampling index",
-                "group": "Waveshape Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Distortion Amount",
-                "group": "Waveshape Settings",
-                "subType": "integer"
-            },
-            {
-                "type": 3,
-                "name": "Waveshape Array In",
-                "group": "Waveshape Settings"
-            },
-            {
-                "type": 0,
-                "name": "Output Gain",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "audio out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 3,
-                "name": "Curve Out"
-            },
-            {
-                "type": 0,
-                "name": "Curve Length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "add waveshaping (distortion, overdrive, fuzz) to an audio stream",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -111,9 +58,71 @@
         ]
     },
     "exampleProjectId": "6Vl87I",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "c7c957a7-4531-4909-8721-172e568ee076",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "audio in",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Dry/Wet",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Waveshape Settings",
+                "name": "Oversampling index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Waveshape Settings",
+                "name": "Distortion Amount",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Waveshape Settings",
+                "name": "Waveshape Array In",
+                "type": 3
+            },
+            {
+                "name": "Output Gain",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "audio out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Curve Out",
+                "type": 3
+            },
+            {
+                "name": "Curve Length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add waveshaping (distortion, overdrive, fuzz) to an audio stream",
+    "tags": [
+        "distortion",
+        "overdrive",
+        "fuzz",
+        "saturation",
+        "clipping",
+        "crunch",
+        "guitar"
+    ],
+    "youtubeids": []
 }

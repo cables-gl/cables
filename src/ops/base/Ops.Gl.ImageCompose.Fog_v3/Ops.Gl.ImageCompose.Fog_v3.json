@@ -1,126 +1,27 @@
 {
-    "id": "bad0307c-470e-415b-9206-ae04508013cf",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1604488025107
+            "date": 1604488025107,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.Fog_v3 renamed to Ops.Gl.TextureEffects.Fog_v3",
             "author": "simod",
-            "date": 1604488474831
+            "date": 1604488474831,
+            "message": "Ops.User.simod.Fog_v3 renamed to Ops.Gl.TextureEffects.Fog_v3"
         },
         {
-            "message": "Ops.Gl.TextureEffects.Fog_v3 renamed to Ops.Gl.ImageCompose.Fog_v3",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701854759043
+            "date": 1701854759043,
+            "message": "Ops.Gl.TextureEffects.Fog_v3 renamed to Ops.Gl.ImageCompose.Fog_v3",
+            "type": "rename"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1604488036224,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "blendMode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Depth Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Gradient Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Background Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Fog Start",
-                "group": "Fog Options",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog End",
-                "group": "Fog Options",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog Density",
-                "group": "Fog Options",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "nearplane",
-                "group": "Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "farplane",
-                "group": "Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog R",
-                "group": "Fog Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog G",
-                "group": "Fog Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog B",
-                "group": "Fog Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fog A",
-                "group": "Fog Color",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "add post processing fog (nebula) to a scene",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -194,9 +95,115 @@
         ]
     },
     "exampleProjectId": "L6GbDe",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "bad0307c-470e-415b-9206-ae04508013cf",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "blendMode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Textures",
+                "name": "Depth Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Gradient Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Background Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Fog Options",
+                "name": "Fog Start",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Options",
+                "name": "Fog End",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Options",
+                "name": "Fog Density",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frustum",
+                "name": "nearplane",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frustum",
+                "name": "farplane",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Color",
+                "name": "Fog R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Color",
+                "name": "Fog G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Color",
+                "name": "Fog B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fog Color",
+                "name": "Fog A",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add post processing fog (nebula) to a scene",
+    "tags": [
+        "mist",
+        "haze",
+        "atmosphere",
+        "depth fade",
+        "distance"
+    ],
+    "youtubeids": []
 }

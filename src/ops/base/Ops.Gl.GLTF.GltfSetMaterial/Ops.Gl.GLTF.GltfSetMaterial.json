@@ -1,43 +1,21 @@
 {
-    "id": "baf968ea-e4df-4fca-9cda-e6ddd38a4200",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1575752740946
+            "date": 1575752740946,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.GltfSetMaterial renamed to Ops.Gl.GLTF.GltfSetMaterial",
             "author": "pandur",
-            "date": 1581323165523
+            "date": 1581323165523,
+            "message": "Ops.Gl.GltfSetMaterial renamed to Ops.Gl.GLTF.GltfSetMaterial"
         }
     ],
-    "authorName": "pandur",
-    "created": 1575752915505,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Shader",
-                "objType": "shader"
-            },
-            {
-                "type": 5,
-                "name": "Material Name"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Material"
-            }
-        ]
-    },
-    "summary": "Assigns a material to a node inside of the gltfScene op",
-    "issues": "",
-    "youtubeids": [
-        "QNLw21hSweg"
+    "coreLibs": [
+        "cgl"
     ],
+    "created": 1575752915505,
     "docs": {
         "ports": [
             {
@@ -55,9 +33,39 @@
         ]
     },
     "exampleProjectId": "Mk3Dv2",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "baf968ea-e4df-4fca-9cda-e6ddd38a4200",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Shader",
+                "objType": "shader",
+                "type": 2
+            },
+            {
+                "name": "Material Name",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Material",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Assigns a material to a node inside of the gltfScene op",
+    "tags": [
+        "assign material",
+        "override",
+        "replace shader",
+        "change look",
+        "material",
+        "apply"
+    ],
+    "youtubeids": [
+        "QNLw21hSweg"
+    ]
 }

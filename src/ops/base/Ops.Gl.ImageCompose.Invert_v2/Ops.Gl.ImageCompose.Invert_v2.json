@@ -1,92 +1,98 @@
 {
-    "summary": "Invert image colors",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650548755478,
+            "message": "cloned op from Ops.Gl.TextureEffects.Invert"
+        },
+        {
+            "author": "pandur",
+            "date": 1650550787024,
+            "message": "Ops.User.pandur.InvertV2 renamed to Ops.Dev.InvertV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1652093157669,
+            "message": "Ops.Dev.InvertV2 renamed to Ops.Gl.TextureEffects.Invert_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701855301443,
+            "message": "Ops.Gl.TextureEffects.Invert_v2 renamed to Ops.Gl.ImageCompose.Invert_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1650548755477,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Ld3nT6",
+    "id": "56e8c95b-da89-423b-9d31-23351c263bb6",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mask Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Invert R",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert G",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert B",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "56e8c95b-da89-423b-9d31-23351c263bb6",
-    "created": 1650548755477,
-    "exampleProjectId": "Ld3nT6",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Invert",
-            "author": "pandur",
-            "date": 1650548755478
-        },
-        {
-            "message": "Ops.User.pandur.InvertV2 renamed to Ops.Dev.InvertV2",
-            "author": "pandur",
-            "date": 1650550787024
-        },
-        {
-            "message": "Ops.Dev.InvertV2 renamed to Ops.Gl.TextureEffects.Invert_v2",
-            "author": "pandur",
-            "date": 1652093157669
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Invert_v2 renamed to Ops.Gl.ImageCompose.Invert_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855301443
-        }
+    "license": "MIT",
+    "summary": "Invert image colors",
+    "tags": [
+        "negative",
+        "inverse",
+        "reverse colors",
+        "flip colors"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,8 +1,32 @@
 {
     "authorName": "tim",
-    "id": "594105c8-1fdb-4f3c-bbd5-29b9ad6b33e0",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560416939855,
+            "message": "Ops.Value.Gate renamed to Ops.Value.GateNumber"
+        },
+        {
+            "author": "pandur",
+            "date": 1701852557296,
+            "message": "Ops.Value.GateNumber renamed to Ops.Number.GateNumber",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1712929293359,
+            "message": "Added option to set output to custom value if passThrough is false\t",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1749032363942,
+            "message": "update on changing custom default value",
+            "type": "improvement"
+        }
+    ],
     "created": 1519832716109,
-    "summary": "Let’s a number through only if control bool is true, like a gate",
     "docs": {
         "ports": [
             {
@@ -19,72 +43,57 @@
             }
         ]
     },
+    "exampleProjectId": "JJSflJ",
+    "id": "594105c8-1fdb-4f3c-bbd5-29b9ad6b33e0",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value In",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Pass Through",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "When False index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "keep last number",
                     "custom"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Custom Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Value Out",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.Gate renamed to Ops.Value.GateNumber",
-            "author": "pandur",
-            "date": 1560416939855
-        },
-        {
-            "message": "Ops.Value.GateNumber renamed to Ops.Number.GateNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852557296
-        },
-        {
-            "message": "Added option to set output to custom value if passThrough is false\t",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1712929293359
-        },
-        {
-            "message": "update on changing custom default value",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1749032363942
-        }
+    "license": "MIT",
+    "summary": "Let’s a number through only if control bool is true, like a gate",
+    "tags": [
+        "pass",
+        "block",
+        "switch",
+        "allow",
+        "if",
+        "conditional",
+        "mute"
     ],
-    "issues": "",
-    "exampleProjectId": "JJSflJ",
     "youtubeids": [
         "gT1jXP5As9A"
-    ],
-    "caniusequery": "",
-    "license": "MIT",
-    "isReleased": true
+    ]
 }

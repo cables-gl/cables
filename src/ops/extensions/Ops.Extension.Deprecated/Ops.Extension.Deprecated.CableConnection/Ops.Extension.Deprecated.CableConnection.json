@@ -1,48 +1,48 @@
 {
-    "libs": [
-        "socket.io.min.js"
-    ],
     "authorName": "pandur",
-    "id": "70661298-2632-4564-a733-7e1f53b88439",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1623913714473,
+            "message": "Ops.Admin.CableConnect.CableConnection renamed to Ops.Deprecated.CableConnect.CableConnection"
+        }
+    ],
     "created": 1548490959351,
+    "docs": {
+        "ports": []
+    },
+    "id": "70661298-2632-4564-a733-7e1f53b88439",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "URL",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Channel",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Connection"
+                "name": "Connection",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "Connected",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
-    "summary": "internal test op",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Admin.CableConnect.CableConnection renamed to Ops.Deprecated.CableConnect.CableConnection",
-            "author": "pandur",
-            "date": 1623913714473
-        }
+    "libs": [
+        "socket.io.min.js"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "internal test op",
+    "youtubeid": ""
 }

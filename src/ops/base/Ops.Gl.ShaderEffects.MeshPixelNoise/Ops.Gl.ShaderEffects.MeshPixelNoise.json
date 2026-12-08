@@ -1,76 +1,32 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "WorldSpace",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "group": "Position",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "3d space noise for mesh materials",
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "3eeb7a13-339c-4409-9de7-3dfcab303663",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1595498025032,
+            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1595498113151,
+            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise2_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1595498133519,
+            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise2_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1595498174473,
+            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1505485212802,
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -115,32 +71,85 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2",
-            "author": "pandur",
-            "date": 1595498025032
-        },
-        {
-            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise2_v2",
-            "author": "pandur",
-            "date": 1595498113151
-        },
-        {
-            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise2_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2",
-            "author": "pandur",
-            "date": 1595498133519
-        },
-        {
-            "message": "Ops.Gl.ShaderEffects.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise",
-            "author": "pandur",
-            "date": 1595498174473
-        }
-    ],
     "exampleProjectId": "V7rjQ6",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "3eeb7a13-339c-4409-9de7-3dfcab303663",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "3d space noise for mesh materials",
+    "tags": [
+        "3d noise",
+        "grain",
+        "dirt",
+        "surface noise",
+        "texture",
+        "procedural",
+        "noise"
+    ],
+    "youtubeids": []
 }

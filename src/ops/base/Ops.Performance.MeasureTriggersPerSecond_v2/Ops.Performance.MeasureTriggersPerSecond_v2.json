@@ -1,24 +1,14 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "cps",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Counts how often the port is triggered per second",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1790858212577,
+            "message": "created as a new version of Ops.Trigger.TriggersPerSecond",
+            "type": "new op"
+        }
+    ],
+    "created": 1790858212577,
     "docs": {
         "ports": [
             {
@@ -31,18 +21,38 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "c8caf622-e4f7-43f5-aca9-ed7459a631b8",
-    "created": 1790858212577,
-    "changelog": [
-        {
-            "message": "created as a new version of Ops.Trigger.TriggersPerSecond",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1790858212577
-        }
-    ],
     "exampleProjectId": "JCkpVJ",
+    "id": "c8caf622-e4f7-43f5-aca9-ed7459a631b8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "cps",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Counts how often the port is triggered per second / profiling",
+    "tags": [
+        "profile",
+        "rate",
+        "frequency",
+        "hz",
+        "counter",
+        "benchmark",
+        "activity",
+        "speed"
+    ]
 }

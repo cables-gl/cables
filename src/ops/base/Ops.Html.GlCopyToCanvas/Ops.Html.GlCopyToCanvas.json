@@ -1,47 +1,55 @@
 {
-    "id": "0a70d9aa-6e90-4ea9-8ed3-1f197598cb0d",
-    "created": 1756389095553,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1756389095580
+            "date": 1756389095580,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 2,
-                "name": "Canvas",
-                "objType": "element"
-            },
-            {
-                "type": 0,
-                "name": "Smooth",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "Copy GL canvas content to another canvas",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1756389095553,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "u2vAu1",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "0a70d9aa-6e90-4ea9-8ed3-1f197598cb0d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Canvas",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Copy GL canvas content to another canvas",
+    "tags": [
+        "mirror",
+        "second canvas",
+        "duplicate",
+        "copy",
+        "webgl to 2d",
+        "preview"
+    ]
 }

@@ -1,84 +1,93 @@
 {
-    "id": "02247569-4a2d-4a1b-952d-3585b1c677a8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587737466134
+            "date": 1587737466134,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.GltfNodeTransforms renamed to Ops.Gl.GLTF.GltfNodeTransforms",
             "author": "pandur",
-            "date": 1587794804783
+            "date": 1587794804783,
+            "message": "Ops.User.pandur.GltfNodeTransforms renamed to Ops.Gl.GLTF.GltfNodeTransforms"
         },
         {
-            "message": "cloned op from Ops.Gl.GLTF.GltfNodeTransforms",
             "author": "pandur",
-            "date": 1617902808681
+            "date": 1617902808681,
+            "message": "cloned op from Ops.Gl.GLTF.GltfNodeTransforms"
         },
         {
-            "message": "Ops.User.pandur.GltfNodeTransforms2 renamed to Ops.Gl.GLTF.GltfNodeTransforms_v2",
             "author": "pandur",
-            "date": 1617903101851
+            "date": 1617903101851,
+            "message": "Ops.User.pandur.GltfNodeTransforms2 renamed to Ops.Gl.GLTF.GltfNodeTransforms_v2"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1617902808681,
+    "docs": {
+        "ports": []
+    },
+    "id": "02247569-4a2d-4a1b-952d-3585b1c677a8",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Search"
+                "name": "Search",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Order index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Space index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Positions"
+                "name": "Positions",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Scale"
+                "name": "Scale",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Rotation"
+                "name": "Rotation",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Names"
+                "name": "Names",
+                "type": 3
             }
         ]
     },
+    "license": "MIT",
     "summary": "output all transformations of nodes starting with [search]",
-    "issues": "",
+    "tags": [
+        "positions",
+        "rotations",
+        "multiple nodes",
+        "filter",
+        "matching",
+        "matrices",
+        "array"
+    ],
     "youtubeids": [
         "I_eD5nml_5A"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -11,12 +11,13 @@ new CABLES.ShaderGraphOp(this,
             { "type": "sampler", "port": sampler },
             { "type": "vec2", "name": "coord" }
         ],
-        "result": { "type": "vec4", "port": op.outObject("result") }
+        "results": [{ "type": "vec4", "port": op.outObject("result") }]
 
     });
 
 tex.onChange = () =>
 {
-    if (tex.links[0]) sampler.attribs.sg = tex.links[0].getOtherPort(tex).op.tempData.shaderNode.resultVarName + "_sampler";
+    const src = CABLES.ShaderGraphProgram.getSourcePort(tex);
+    if (src) sampler.attribs.sg = src.op.tempData.shaderNode.resultVarName + "_sampler";
     else console.log("tex not linked");
 };

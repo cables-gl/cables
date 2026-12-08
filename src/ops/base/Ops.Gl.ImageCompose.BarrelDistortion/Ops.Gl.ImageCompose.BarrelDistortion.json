@@ -1,43 +1,50 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "amount",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "57eda803-bda4-4b22-b578-608cabb9859e",
-    "created": 1508766254270,
-    "summary": "simulate fisheye effect",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "qIOrS-",
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.BarrelDistortion renamed to Ops.Gl.ImageCompose.BarrelDistortion",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701855474824
+            "date": 1701855474824,
+            "message": "Ops.Gl.TextureEffects.BarrelDistortion renamed to Ops.Gl.ImageCompose.BarrelDistortion",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1508766254270,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qIOrS-",
+    "id": "57eda803-bda4-4b22-b578-608cabb9859e",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "amount",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simulate fisheye effect",
+    "tags": [
+        "fisheye",
+        "lens distortion",
+        "wide angle",
+        "warp",
+        "pincushion"
+    ]
 }

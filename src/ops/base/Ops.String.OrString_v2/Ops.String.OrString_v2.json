@@ -1,0 +1,70 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1587710036528,
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1792577011880,
+            "message": "New version v2: Port will now show an arrow indicating which value is used",
+            "type": "improvement"
+        }
+    ],
+    "created": 1792576075624,
+    "docs": {
+        "ports": [
+            {
+                "name": "String 0",
+                "text": "String 0 in"
+            },
+            {
+                "name": "String 1",
+                "text": "String 1 in"
+            },
+            {
+                "name": "Result",
+                "text": "Selected string output"
+            }
+        ]
+    },
+    "exampleProjectId": "I6O77D",
+    "id": "5e2d1f5e-ce62-45b0-b081-4dee351a9bee",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "String ",
+                "longPort": 2,
+                "name": "String 0",
+                "type": 5
+            },
+            {
+                "group": "String ",
+                "name": "String 1",
+                "type": 5,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Fallback to another string if the first is not a string",
+    "tags": [
+        "select",
+        "choose",
+        "index",
+        "switch",
+        "pick",
+        "fallback",
+        "or"
+    ]
+}

@@ -1,29 +1,6 @@
 {
-    "summary": "Divides a number by another",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "86fcfd8c-038d-4b91-9820-a08114f6b7eb",
     "created": 1511163171260,
     "docs": {
         "ports": [
@@ -41,6 +18,37 @@
             }
         ]
     },
+    "exampleProjectId": "nceLTy",
+    "id": "86fcfd8c-038d-4b91-9820-a08114f6b7eb",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Divides a number by another",
+    "tags": [
+        "division",
+        "divide",
+        "quotient",
+        "/",
+        "ratio"
+    ]
 }

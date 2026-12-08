@@ -1,45 +1,54 @@
 {
     "authorName": "pandur",
-    "id": "84d4f2a6-5ab7-4c97-85e0-2985bfcba70d",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519808862751,
+    "docs": {
+        "ports": []
+    },
+    "id": "84d4f2a6-5ab7-4c97-85e0-2985bfcba70d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "-1 to 1",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Result Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "convert screen pixel coordinates to range 0-1",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "0-1",
+        "uv",
+        "pixel to uv",
+        "convert",
+        "relative",
+        "percent",
+        "mouse position"
+    ]
 }

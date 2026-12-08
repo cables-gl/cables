@@ -1,7 +1,7 @@
 {
+    "description": "",
+    "license": "MIT",
     "name": "Ops.Extension.Deprecated.",
     "summary": "",
-    "description": "",
-    "visibility": "unlisted",
-    "license": "MIT"
+    "visibility": "unlisted"
 }

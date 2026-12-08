@@ -1,38 +1,47 @@
 {
-    "id": "1be97de1-1577-4eaa-8de2-5cd18904c26c",
-    "created": 1724411851643,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724411851645
+            "date": 1724411851645,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 5,
-                "name": "Base64"
-            },
-            {
-                "type": 5,
-                "name": "Filename"
-            }
-        ]
-    },
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "Create a binary file on the local file system from a base64 string",
+    "created": 1724411851643,
     "docs": {
         "ports": []
     },
-    "isReleased": true
+    "id": "1be97de1-1577-4eaa-8de2-5cd18904c26c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Base64",
+                "type": 5
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a binary file on the local file system from a base64 string",
+    "tags": [
+        "save",
+        "write",
+        "binary",
+        "disk",
+        "decode",
+        "export",
+        "filesystem"
+    ]
 }

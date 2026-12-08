@@ -1,0 +1,65 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796206620880,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1796206620856,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "LSTGEC",
+    "id": "158655ec-3563-47ec-b076-a68480b96bba",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "color",
+                "objType": "sg_vec4",
+                "type": 2
+            },
+            {
+                "name": "exposure",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "contrast",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "highlights",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "shadows",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "whites",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "blacks",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_vec4",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT"
+}

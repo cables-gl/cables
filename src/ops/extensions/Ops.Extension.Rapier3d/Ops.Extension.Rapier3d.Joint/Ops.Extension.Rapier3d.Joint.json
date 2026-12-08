@@ -1,143 +1,156 @@
 {
-    "id": "48690c46-8374-4c66-ab74-001e23b08706",
-    "created": 1768998437659,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1768998437659
+            "date": 1768998437659,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Add Motor config options to return to a default angle",
-            "type": "feature",
             "author": "pandur",
-            "date": 1788190174639
+            "date": 1788190174639,
+            "message": "Add Motor config options to return to a default angle",
+            "type": "feature"
         }
     ],
+    "created": 1768998437659,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lKlUW8",
+    "id": "48690c46-8374-4c66-ab74-001e23b08706",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 3,
-                "name": "Objects A"
+                "name": "Objects A",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Objects B"
+                "name": "Objects B",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Type index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Revolute",
                     "Prismatic",
                     "Spherical"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor1 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor1 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor1 Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor2 X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor2 Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Anchor2 Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Axis Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Limit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Limit Start",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Limit End",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Config Motor",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Motor Angle",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Motor Force",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Motor resist",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "exampleProjectId": "lKlUW8",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Physics Joints: Revolute/Hinge, Prismapic,Spherical/Pendulum",
-    "isReleased": true
+    "tags": [
+        "rapier",
+        "physics",
+        "simulation",
+        "hinge",
+        "revolute",
+        "spherical",
+        "prismatic",
+        "constraint",
+        "chain",
+        "connect bodies",
+        "rope"
+    ]
 }

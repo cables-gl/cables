@@ -1,0 +1,73 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "cloneOf": "0c44192d-bb51-4b58-a6f3-5da3b76c8c02",
+            "date": 1789040118915,
+            "message": "cloned op from Ops.Extension.ShaderGraph.Wgsl.Shape2dRectRound",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796204940761,
+            "message": "Extension.ShaderGraph.Glsl.Shape2dRectRound renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.SdfShape2dRectRound",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1789040118914,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DY5LuA",
+    "id": "7682400e-37b9-4686-abfe-541efded151a",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "uv",
+                "objType": "sg_vec2",
+                "type": 2
+            },
+            {
+                "name": "siz",
+                "objType": "sg_vec2",
+                "type": 2
+            },
+            {
+                "name": "round",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "2D rounded rectangle shape",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "rounded rectangle",
+        "rounded corners",
+        "pill",
+        "sdf",
+        "2d shape"
+    ]
+}

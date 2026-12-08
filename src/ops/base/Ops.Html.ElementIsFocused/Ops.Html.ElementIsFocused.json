@@ -1,40 +1,48 @@
 {
-    "id": "7cb651bf-a057-4b80-a8ec-a41534793164",
-    "created": 1757847314209,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1757847314234
+            "date": 1757847314234,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            },
-            {
-                "type": 1,
-                "name": "Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Has Focus",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Is the connected element currently focused",
+    "created": 1757847314209,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "9jTwz1",
-    "isReleased": true
+    "id": "7cb651bf-a057-4b80-a8ec-a41534793164",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Has Focus",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is the connected element currently focused",
+    "tags": [
+        "focus",
+        "active",
+        "input",
+        "keyboard",
+        "test",
+        "bool"
+    ]
 }

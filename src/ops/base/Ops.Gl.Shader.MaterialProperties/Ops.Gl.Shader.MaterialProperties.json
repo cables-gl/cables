@@ -1,0 +1,170 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796648525864,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1783079337366,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "AvtJ7D",
+    "id": "23a29d93-2417-4d5e-a451-d250d0329e71",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "group": "Color",
+                "name": "Set Color",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Set Roughness",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Roughness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Set Metalness",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Metalness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Set Unlit",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "PBR",
+                "name": "Unlit",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Set Tex Transform",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Repeat X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Repeat Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Textures",
+                "name": "Diffuse Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Normal Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Metal/Roughness Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Occlusion Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Lightmap Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Emission Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Supported Properties",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Overwrite and set material properties"
+}

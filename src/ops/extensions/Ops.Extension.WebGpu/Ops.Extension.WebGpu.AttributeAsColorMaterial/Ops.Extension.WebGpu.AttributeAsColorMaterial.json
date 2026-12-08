@@ -1,30 +1,39 @@
 {
-    "id": "9f577404-ad81-4e02-9c96-08b42ebd9734",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "Op created1",
-            "type": "new",
             "author": "pandur",
-            "date": 1738596408366
+            "date": 1738596408366,
+            "message": "Op created1",
+            "type": "new"
         },
         {
-            "message": "Extension.WebGpu.Dev.AttributeAsColorMaterial renamed to Ops.Extension.WebGpu.AttributeAsColorMaterial",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375126547
+            "date": 1744375126547,
+            "message": "Extension.WebGpu.Dev.AttributeAsColorMaterial renamed to Ops.Extension.WebGpu.AttributeAsColorMaterial",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgp"
+    ],
     "created": 1726060079939,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FM4hQB",
+    "id": "9f577404-ad81-4e02-9c96-08b42ebd9734",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Attribute index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Position",
                     "TexCoords",
@@ -32,25 +41,25 @@
                     "Normal Mat",
                     "Tangents",
                     "BiTangents"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
     "license": "MIT",
-    "exampleProjectId": "FM4hQB",
-    "docs": {
-        "ports": []
-    },
     "summary": "Render mesh attribultes as color",
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    "tags": [
+        "webgpu",
+        "gpu",
+        "debug",
+        "normals",
+        "vertex attributes",
+        "visualize",
+        "material"
+    ]
 }

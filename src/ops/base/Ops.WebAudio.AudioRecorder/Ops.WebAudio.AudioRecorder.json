@@ -1,113 +1,21 @@
 {
-    "id": "b4d46521-a8f8-4d54-abdb-98f1bfb80edd",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1614686486102
+            "date": 1614686486102,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.AudioRecorder renamed to Ops.WebAudio.AudioRecorder",
             "author": "simod",
-            "date": 1614687911878
+            "date": 1614687911878,
+            "message": "Ops.User.simod.AudioRecorder renamed to Ops.WebAudio.AudioRecorder"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1614686502999,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio In",
-                "objType": "audioNode"
-            },
-            {
-                "type": 1,
-                "name": "Start Recording",
-                "group": "Recording"
-            },
-            {
-                "type": 1,
-                "name": "Stop Recording",
-                "group": "Recording"
-            },
-            {
-                "type": 0,
-                "name": "Input Gain",
-                "group": "Recording",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Start Playback",
-                "group": "Playback"
-            },
-            {
-                "type": 1,
-                "name": "Stop Playback",
-                "group": "Playback"
-            },
-            {
-                "type": 1,
-                "name": "Clear Buffer",
-                "group": "Playback"
-            },
-            {
-                "type": 0,
-                "name": "Playback Gain",
-                "group": "Playback",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Loop Playback",
-                "group": "Playback",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Download .wav File"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Audio Out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 2,
-                "name": "Recorded Audio Out",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Is Recording",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Playing Back",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "State"
-            },
-            {
-                "type": 2,
-                "name": "AudioBuffer Out",
-                "objType": "audioBuffer"
-            },
-            {
-                "type": 5,
-                "name": "Data URL"
-            }
-        ]
-    },
-    "summary": "record, playback and download audio",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -177,9 +85,110 @@
         ]
     },
     "exampleProjectId": "nEKhbI",
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "b4d46521-a8f8-4d54-abdb-98f1bfb80edd",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Recording",
+                "name": "Start Recording",
+                "type": 1
+            },
+            {
+                "group": "Recording",
+                "name": "Stop Recording",
+                "type": 1
+            },
+            {
+                "group": "Recording",
+                "name": "Input Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Playback",
+                "name": "Start Playback",
+                "type": 1
+            },
+            {
+                "group": "Playback",
+                "name": "Stop Playback",
+                "type": 1
+            },
+            {
+                "group": "Playback",
+                "name": "Clear Buffer",
+                "type": 1
+            },
+            {
+                "group": "Playback",
+                "name": "Playback Gain",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Playback",
+                "name": "Loop Playback",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Download .wav File",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Recorded Audio Out",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "name": "Is Recording",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Playing Back",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "State",
+                "type": 5
+            },
+            {
+                "name": "AudioBuffer Out",
+                "objType": "audioBuffer",
+                "type": 2
+            },
+            {
+                "name": "Data URL",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "record, playback and download audio",
+    "tags": [
+        "record",
+        "capture",
+        "save",
+        "download",
+        "wav",
+        "microphone",
+        "sampler"
+    ],
+    "youtubeids": []
 }

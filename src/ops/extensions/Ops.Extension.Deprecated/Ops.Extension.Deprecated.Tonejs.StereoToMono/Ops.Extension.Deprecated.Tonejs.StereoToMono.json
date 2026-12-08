@@ -1,32 +1,32 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Splits a stereo-signal into two mono-signals",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Stereo"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Left"
-            },
-            {
-                "type": "2",
-                "name": "Right"
-            }
-        ]
-    },
-    "id": "e8e65dda-93f7-47e6-a6df-34c2123edfd4",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "e8e65dda-93f7-47e6-a6df-34c2123edfd4",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Stereo",
+                "type": "2"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Left",
+                "type": "2"
+            },
+            {
+                "name": "Right",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Splits a stereo-signal into two mono-signals"
 }

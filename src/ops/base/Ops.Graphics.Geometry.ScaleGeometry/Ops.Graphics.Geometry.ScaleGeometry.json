@@ -1,82 +1,91 @@
 {
     "authorName": "pandur",
-    "id": "7730e67b-5916-4481-bcd1-54fa6e3a1d02",
-    "created": 1521756312631,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Geometry"
-            },
-            {
-                "type": 0,
-                "name": "Method index",
-                "values": [
-                    "Factor",
-                    "Target Size X",
-                    "Target Size Y",
-                    "Target Size Z"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "uititle": "Target Size X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply Z",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result",
-                "objType": "geometry"
-            }
-        ]
-    },
-    "summary": "Scaling of geometry vertices",
-    "docs": {
-        "ports": []
-    },
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1685951099728,
             "message": "Ops.Gl.Geometry.ScaleGeometry renamed to Ops.Graphics.Geometry.ScaleGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951099728
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1776780213543,
             "message": "Add scaling multiplier per axis",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1776780213543
+            "type": "feature"
         },
         {
-            "message": "Added option for scaling to a target size for each axis",
-            "type": "feature",
             "author": "pandur",
-            "date": 1776780288029
+            "date": 1776780288029,
+            "message": "Added option for scaling to a target size for each axis",
+            "type": "feature"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1521756312631,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1o9Lrn",
+    "id": "7730e67b-5916-4481-bcd1-54fa6e3a1d02",
     "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Geometry",
+                "type": 2
+            },
+            {
+                "name": "Method index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Factor",
+                    "Target Size X",
+                    "Target Size Y",
+                    "Target Size Z"
+                ]
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0,
+                "uititle": "Target Size X"
+            },
+            {
+                "name": "Multiply X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply Z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "exampleProjectId": "1o9Lrn"
+    "summary": "Scaling of geometry vertices",
+    "tags": [
+        "resize",
+        "size",
+        "grow",
+        "shrink",
+        "bake scale",
+        "vertices",
+        "enlarge"
+    ]
 }

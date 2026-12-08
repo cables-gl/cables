@@ -1,331 +1,429 @@
 {
-    "summary": "draw multiple images at once",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1620223088189,
+            "message": "cloned op from Ops.Gl.TextureEffects.Invert"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1620223088189,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "dr8EeE",
+    "id": "4df51ead-c46c-471d-ac5e-1872219a3174",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Mask Invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 1",
                 "name": "Texture 1",
-                "group": "Image 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 1",
                 "name": "Blendmode 1 index",
-                "group": "Image 1",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 1",
                 "name": "Mask 1",
-                "group": "Image 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 1",
                 "name": "Mask Source 1 index",
-                "group": "Image 1",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 1",
                 "name": "Opacity 1 index",
-                "group": "Image 1",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 1",
                 "name": "Amount 1",
-                "group": "Image 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 2",
                 "name": "Texture 2",
-                "group": "Image 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 2",
                 "name": "Blendmode 2 index",
-                "group": "Image 2",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 2",
                 "name": "Mask 2",
-                "group": "Image 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 2",
                 "name": "Mask Source 2 index",
-                "group": "Image 2",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 2",
                 "name": "Opacity 2 index",
-                "group": "Image 2",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 2",
                 "name": "Amount 2",
-                "group": "Image 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 3",
                 "name": "Texture 3",
-                "group": "Image 3",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 3",
                 "name": "Blendmode 3 index",
-                "group": "Image 3",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 3",
                 "name": "Mask 3",
-                "group": "Image 3",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 3",
                 "name": "Mask Source 3 index",
-                "group": "Image 3",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 3",
                 "name": "Opacity 3 index",
-                "group": "Image 3",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 3",
                 "name": "Amount 3",
-                "group": "Image 3",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 4",
                 "name": "Texture 4",
-                "group": "Image 4",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 4",
                 "name": "Blendmode 4 index",
-                "group": "Image 4",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 4",
                 "name": "Mask 4",
-                "group": "Image 4",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 4",
                 "name": "Mask Source 4 index",
-                "group": "Image 4",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 4",
                 "name": "Opacity 4 index",
-                "group": "Image 4",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 4",
                 "name": "Amount 4",
-                "group": "Image 4",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 5",
                 "name": "Texture 5",
-                "group": "Image 5",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 5",
                 "name": "Blendmode 5 index",
-                "group": "Image 5",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 5",
                 "name": "Mask 5",
-                "group": "Image 5",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 5",
                 "name": "Mask Source 5 index",
-                "group": "Image 5",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 5",
                 "name": "Opacity 5 index",
-                "group": "Image 5",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 5",
                 "name": "Amount 5",
-                "group": "Image 5",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 6",
                 "name": "Texture 6",
-                "group": "Image 6",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 6",
                 "name": "Blendmode 6 index",
-                "group": "Image 6",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 6",
                 "name": "Mask 6",
-                "group": "Image 6",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 6",
                 "name": "Mask Source 6 index",
-                "group": "Image 6",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 6",
                 "name": "Opacity 6 index",
-                "group": "Image 6",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 6",
                 "name": "Amount 6",
-                "group": "Image 6",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 7",
                 "name": "Texture 7",
-                "group": "Image 7",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 7",
                 "name": "Blendmode 7 index",
-                "group": "Image 7",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 7",
                 "name": "Mask 7",
-                "group": "Image 7",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 7",
                 "name": "Mask Source 7 index",
-                "group": "Image 7",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 7",
                 "name": "Opacity 7 index",
-                "group": "Image 7",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 7",
                 "name": "Amount 7",
-                "group": "Image 7",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 8",
                 "name": "Texture 8",
-                "group": "Image 8",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 8",
                 "name": "Blendmode 8 index",
-                "group": "Image 8",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Image 8",
                 "name": "Mask 8",
-                "group": "Image 8",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Image 8",
                 "name": "Mask Source 8 index",
-                "group": "Image 8",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "R inv",
+                    "A",
+                    "A inv"
+                ]
             },
             {
-                "type": 0,
+                "group": "Image 8",
                 "name": "Opacity 8 index",
-                "group": "Image 8",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Normal",
+                    "Prev A",
+                    "Prev R"
+                ]
             },
             {
-                "type": 0,
-                "name": "Amount 8",
                 "group": "Image 8",
-                "subType": "number"
+                "name": "Amount 8",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "4df51ead-c46c-471d-ac5e-1872219a3174",
-    "created": 1620223088189,
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.Invert",
-            "author": "pandur",
-            "date": 1620223088189
-        }
+    "license": "MIT",
+    "summary": "draw multiple images at once",
+    "tags": [
+        "images",
+        "sprites",
+        "instances",
+        "many",
+        "particles",
+        "tiles",
+        "atlas",
+        "blit"
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "dr8EeE",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

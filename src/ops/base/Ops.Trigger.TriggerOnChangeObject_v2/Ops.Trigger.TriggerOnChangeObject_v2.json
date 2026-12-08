@@ -1,45 +1,23 @@
 {
-    "id": "67969ea9-7d2b-48e5-8bb0-a2e4f6c4888d",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1557471901737
+            "date": 1557471901737,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Trigger.TriggerOnChangeArray",
             "author": "pandur",
-            "date": 1611658197625
+            "date": 1611658197625,
+            "message": "cloned op from Ops.Trigger.TriggerOnChangeArray"
         },
         {
-            "message": "Ops.User.pandur.TriggerOnChangeObject renamed to Ops.Trigger.TriggerOnChangeObject",
             "author": "pandur",
-            "date": 1611658315070
+            "date": 1611658315070,
+            "message": "Ops.User.pandur.TriggerOnChangeObject renamed to Ops.Trigger.TriggerOnChangeObject"
         }
     ],
-    "authorName": "pandur",
     "created": 1739808252186,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 2,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "triggers when Object has changed",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -56,6 +34,37 @@
             }
         ]
     },
+    "id": "67969ea9-7d2b-48e5-8bb0-a2e4f6c4888d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "triggers when Object has changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "json changed"
+    ],
+    "youtubeid": ""
 }

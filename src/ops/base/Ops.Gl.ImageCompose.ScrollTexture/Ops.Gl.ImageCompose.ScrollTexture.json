@@ -1,57 +1,66 @@
 {
+    "author": "pandur",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572941492771,
+            "message": "Ops.Gl.TextureEffects.Scroll renamed to Ops.Gl.TextureEffects.ScrollTexture"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1510252566722,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DutaW6",
+    "id": "9b151d99-7888-4948-81c7-cd23b334e8d4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "amountX",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "amountY",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Mask",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Repeat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "author": "pandur",
-    "authorName": "pandur",
-    "id": "9b151d99-7888-4948-81c7-cd23b334e8d4",
-    "created": 1510252566722,
+    "license": "MIT",
     "summary": "scroll image",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.Scroll renamed to Ops.Gl.TextureEffects.ScrollTexture",
-            "author": "pandur",
-            "date": 1572941492771
-        }
-    ],
-    "exampleProjectId": "DutaW6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "scroll",
+        "pan",
+        "offset",
+        "move",
+        "translate",
+        "shift",
+        "slide"
+    ]
 }

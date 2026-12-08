@@ -5,6 +5,8 @@ import { Anim } from "./anim.js";
 import { PatchVariable } from "./core_variable.js";
 import { Op } from "./core_op.js";
 
+// nsrtetsrneisrt
+
 /**
  * @typedef PortUiAttribs
  * @property  {String} [title] overwrite title of port (by default this is portname)
@@ -13,6 +15,7 @@ import { Op } from "./core_op.js";
  * @property  {Boolean} [hidePort] port will be hidden from op
  * @property  {Boolean} [hideParam] port params will be hidden from parameter panel
  * @property  {Boolean} [showIndex] only for dropdowns - show value index (e.g. `0 - normal` )
+ * @property  {String[]} [valueLabels] only for dropdowns - text shown instead of the value with the same index
  * @property  {String} [editorSyntax] set syntax highlighting theme for editor port
  * @property  {Boolean} [ignoreObjTypeErrors] do not auto check object types
  * @property  {string} [group] do not set manually - group ports, usually set by op.setPortGroup...
@@ -49,6 +52,7 @@ import { Op } from "./core_op.js";
  * @property  {boolean} [ignoreBigPort]
  * @property  {boolean} [multiPort2]
  * @property  {boolean} [stringTrim]
+ * @property  {boolean} [arrow] arrow on port for switch/route
 */
 
 /**
@@ -180,6 +184,9 @@ export class Port extends Events
         this.canLink = null; // function can be overwritten
         this.preserveLinks = null;
         this.indexPort = null;
+
+        /** @type {Port} on stack copy outputs: the head output whose links get the values and triggers */
+        this.proxyPort = null;
     }
 
     // re-declared here because typescript declaration emit drops the "extends events"
@@ -393,12 +400,19 @@ export class Port extends Events
     /** Get value of port. */
     get()
     {
+        if (this.#op.isStacked && this.direction == Port.DIR_IN && this.#op.patch.isInLoop() && !this.#op.patch.isHeadLoopKey())
+        {
+            const p = this.#op.getStackCopyPort(this);
+            if (p) return p.get();
+        }
 
-        if (CABLES.UI && this.#animated && this.lastAnimTime == this.#op.patch.timer.getTime() && !CABLES.UI.keyframeAutoCreate)
+        if (!this.#animated) return this.value;
+
+        if (CABLES.UI && this.lastAnimTime == this.#op.patch.timer.getTime() && !CABLES.UI.keyframeAutoCreate)
         {
             return this.value;
         }
-        if (!this.animMuted && this.#animated && this.lastAnimFrame != this.#op.patch.getFrameNum())
+        if (!this.animMuted && this.lastAnimFrame != this.#op.patch.getFrameNum())
         {
             this.lastAnimTime = this.#op.patch.timer.getTime();
             this.lastAnimFrame = this.#op.patch.getFrameNum();
@@ -442,10 +456,10 @@ export class Port extends Events
     {
         if (v === undefined) v = null;
 
-        if (CABLES.UI && CABLES.UI.showDevInfos)
+        if (this.type == Port.TYPE_OBJECT && this.direction == Port.DIR_OUT && CABLES.UI && CABLES.UI.showDevInfos)
         {
             CABLES.UI.countSetWarns = CABLES.UI.countSetWarns || 0;
-            if (CABLES.UI.countSetWarns < 20 && this.direction == Port.DIR_OUT && this.type == Port.TYPE_OBJECT && v && !this.forceRefChange)
+            if (CABLES.UI.countSetWarns < 20 && v && !this.forceRefChange)
             {
                 this.#log.warn("object port [" + this.name + "] uses .set [" + this.op.objName + "]");
 
@@ -455,15 +469,18 @@ export class Port extends Events
 
         if (this.#op.enabled && !this.crashed)
         {
-            if (v !== this.value || this.changeAlways || this.type == Port.TYPE_TEXTURE || this.type == Port.TYPE_ARRAY)
+            if (this.#op.isStacked && this.direction == Port.DIR_IN && this.#op.routeStackedValue(this, v)) return;
+
+            // in loops every iteration can go to another stack copy, so outputs forward unchanged values too
+            if (v !== this.value || this.changeAlways || this.type == Port.TYPE_TEXTURE || this.type == Port.TYPE_ARRAY || (this.direction == Port.DIR_OUT && this.#op.patch.isInLoop()))
             {
-                if (CABLES.UI && this.#animated)
+                if (this.#animated && CABLES.UI)
                 {
                     CABLES.UI.PREVISKEYVAL = null;
                     if (!CABLES.UI.keyframeAutoCreate) CABLES.UI.PREVISKEYVAL = v;
                 }
 
-                if (CABLES.UI && this.#animated && CABLES.UI.keyframeAutoCreate)
+                if (this.#animated && CABLES.UI && CABLES.UI.keyframeAutoCreate)
                 {
                     let t = this.#op.patch.timer.getTime();
                     if (CABLES.UI && CABLES.Patch.getGui().glTimeline) CABLES.Patch.getGui().glTimeline.createKey(this.anim, t, v);
@@ -489,12 +506,37 @@ export class Port extends Events
                         this.#op.patch.emitEvent(Port.EVENT_EXCEPTION, ex, this.#op);
                     }
 
-                    if (this.#op && this.#op.patch && this.#op.patch.isEditorMode() && this.type == Port.TYPE_TEXTURE)CABLES.Patch.getGui().texturePreview().updateTexturePort(this);
+                    if (this.type == Port.TYPE_TEXTURE && this.#op && this.#op.patch && this.#op.patch.isEditorMode())CABLES.Patch.getGui().texturePreview().updateTexturePort(this);
                 }
 
                 if (this.direction == Port.DIR_OUT) for (let i = 0; i < this.links.length; ++i) this.links[i].setValue();
             }
+
+            if (this.proxyPort) this.forwardToProxy();
         }
+    }
+
+    /**
+     * stack copies send their output through the head links, with their own loop key as current key
+     */
+    forwardToProxy()
+    {
+        const patch = this.#op.patch;
+        const links = this.proxyPort.links;
+        patch.pushLoopKey(this.#op.stackKeyIndices);
+        for (let i = 0; i < links.length; i++) links[i].setValueFromStackCopy(this.value, this.forceRefChange);
+        patch.popLoopKey();
+    }
+
+    /**
+     * sets the value without checking if it changed
+     * @param {any} v
+     */
+    setValueForced(v)
+    {
+        this.value = v;
+        this.forceChange();
+        if (this.direction == Port.DIR_OUT) for (let i = 0; i < this.links.length; ++i) this.links[i].setValue();
     }
 
     updateAnim()
@@ -513,6 +555,13 @@ export class Port extends Events
 
     forceChange()
     {
+        if (this.#op.isStacked && this.direction == Port.DIR_IN && this.type != Port.TYPE_FUNCTION && this.#op.patch.isInLoop() && !this.#op.patch.isHeadLoopKey())
+        {
+            const p = this.#op.getStackCopyPort(this);
+            if (p) p.forceChange();
+            return;
+        }
+
         if (this.onValueChanged || this.onChange)
         {
 
@@ -653,9 +702,9 @@ export class Port extends Events
 
                 const otherp = this.links[i].getOtherPort(this);
                 // check if functions exist, are defined in core_extend_ops code in ui
-                if (otherp.op.isInBlueprint2 && this.op.isInBlueprint2)
+                if (otherp.op.isInSubpatchop && this.op.isInSubpatchop)
                 {
-                    if (otherp.op.isInBlueprint2() && !this.op.isInBlueprint2())
+                    if (otherp.op.isInSubpatchop() && !this.op.isInSubpatchop())
                     {
                         obj.links = obj.links || [];
                         obj.links.push(this.links[i].getSerialized());
@@ -840,6 +889,18 @@ export class Port extends Events
     /** Triggers the linked ports (usually invoked on an output trigger port). */
     trigger()
     {
+        // copies trigger through the head port, so the head only resends at its own key
+        if (this.direction == Port.DIR_OUT && this.#op.patch.isInLoop() && (this.#op.isStackCopy || (this.#op.isStacked && this.#op.patch.isHeadLoopKey()))) this.#op.resendStackOutputs();
+
+        if (this.proxyPort)
+        {
+            const patch = this.#op.patch;
+            patch.pushLoopKey(this.#op.stackKeyIndices);
+            this.proxyPort.trigger();
+            patch.popLoopKey();
+            return;
+        }
+
         const linksLength = this.links.length;
 
         this._activity();
@@ -1016,6 +1077,11 @@ export class Port extends Events
      */
     setAnimated(a)
     {
+        if (a && this.#op.isStacked)
+        {
+            this.#log.warn("stacked ops can not have animated ports", this.#op.objName, this.name);
+            return;
+        }
         let changed = false;
         if (this.#animated != a)
         {
@@ -1117,7 +1183,9 @@ export class Port extends Events
     _onTriggered(name)
     {
         this._activity();
-        this.#op.updateAnims();
+        if (this.#op.hasAnimPort) this.#op.updateAnims();
+
+        if (this.#op.isStacked && this.#op.enabled && this.#op.routeStackedTrigger(this, name)) return;
         if (this.#op.enabled && this.onTriggered) this.onTriggered();
 
         if (this.#op.enabled) this.emitEvent(Port.EVENT_TRIGGER, name);
@@ -1175,5 +1243,5 @@ export class Port extends Events
 
         /* minimalcore:end */
     }
-
+// rtsnetsrneisrt
 }

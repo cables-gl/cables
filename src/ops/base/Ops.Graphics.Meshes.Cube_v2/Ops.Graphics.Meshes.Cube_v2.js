@@ -1,12 +1,12 @@
 const
     render = op.inTrigger("Render"),
     inDraw = op.inBool("Render Mesh", true),
-    width = op.inValue("Width", 1),
-    len = op.inValue("Length", 1),
-    height = op.inValue("Height", 1),
+    width = op.inFloat("Width", 1),
+    len = op.inFloat("Length", 1),
+    height = op.inFloat("Height", 1),
     center = op.inBool("Center", true),
     mapping = op.inSwitch("Mapping", ["Side", "Cube +-", "SideWrap"], "Side"),
-    mappingBias = op.inValue("Bias", 0),
+    mappingBias = op.inFloat("Bias", 0),
     inFlipX = op.inBool("Flip X", true),
     sideTop = op.inBool("Top", true),
     sideBottom = op.inBool("Bottom", true),
@@ -61,7 +61,7 @@ render.onLinkChanged = function ()
 
 render.onTriggered = function ()
 {
-    if (needsRebuild)buildMesh();
+    if (needsRebuild) buildMesh();
     if (inDraw.get() && mesh && meshvalid) mesh.render();
     trigger.trigger();
 };
@@ -69,12 +69,12 @@ render.onTriggered = function ()
 op.preRender = function ()
 {
     buildMesh();
-    if (mesh && cgl)mesh.render();
+    if (mesh && cgl) mesh.render();
 };
 
 function buildMesh()
 {
-    if (!geom)geom = new CGL.Geometry("cubemesh");
+    if (!geom) geom = new CGL.Geometry("cubemesh");
     geom.clear();
 
     let x = width.get();
@@ -116,7 +116,7 @@ function buildMesh()
     if (geom.verticesIndices.length === 0) meshvalid = false;
     else meshvalid = true;
 
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     if (op.patch.cg) mesh = op.patch.cg.createMesh(geom, { "opId": op.id });
 
     geomOut.setRef(geom);
@@ -126,7 +126,7 @@ function buildMesh()
 
 op.onDelete = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
 };
 
 function sideMappedCube(geom, x, y, z)
@@ -173,7 +173,7 @@ function sideMappedCube(geom, x, y, z)
         z * u0, y * v1,
         z * u1, y * v1,
         z * u1, y * v0,
-        z * u0, y * v0,
+        z * u0, y * v0
     ]);
 }
 

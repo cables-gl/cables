@@ -1,39 +1,39 @@
 {
-    "updated": 1507028634257,
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "bc75e57b-84cb-4f05-bd26-bd7e524c340d",
-    "created": 1507028522066,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Time"
-            },
-            {
-                "type": "2",
-                "name": "mask"
-            },
-            {
-                "type": "0",
-                "name": "Primitive"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1507028522066,
+    "id": "bc75e57b-84cb-4f05-bd26-bd7e524c340d",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Time",
+                "type": "0"
+            },
+            {
+                "name": "mask",
+                "type": "2"
+            },
+            {
+                "name": "Primitive",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "updated": 1507028634257
 }

@@ -1,75 +1,83 @@
 {
-    "summary": "post processing antialiasing",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701854775052,
+            "message": "Ops.Gl.TextureEffects.FXAA renamed to Ops.Gl.ImageCompose.FXAA",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540922733116,
+    "credits": [
+        {
+            "author": "mattdesl",
+            "licence": "MIT",
+            "title": "FXAA WebGL implementation",
+            "url": "https://github.com/mattdesl/glsl-fxaa"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "c5uYnO",
+    "id": "3e679c17-f050-4bc8-bfe5-5b9190e7ce40",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "span index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "reduceMin",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "reduceMul",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "use viewport size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "width",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "height",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
-    "credits": [
-        {
-            "title": "FXAA WebGL implementation",
-            "author": "mattdesl",
-            "url": "https://github.com/mattdesl/glsl-fxaa",
-            "licence": "MIT"
-        }
-    ],
-    "authorName": "pandur",
-    "id": "3e679c17-f050-4bc8-bfe5-5b9190e7ce40",
-    "created": 1540922733116,
-    "exampleProjectId": "c5uYnO",
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.FXAA renamed to Ops.Gl.ImageCompose.FXAA",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854775052
-        }
-    ],
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "post processing antialiasing",
+    "tags": [
+        "antialiasing",
+        "anti-aliasing",
+        "aa",
+        "smooth edges",
+        "jaggies",
+        "post processing"
+    ]
 }

@@ -1,81 +1,57 @@
 {
-    "id": "7c835fa8-1852-4e9f-8820-bc95969c4680",
-    "created": 1788080344589,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1788080344589,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786367312431
-        },
-        {
-            "message": "Patch.PxuvFTr.TestShaderOp renamed to Ops.Extension.MiniGpu.Sg.Smoothstep",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786367915194
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786434225533
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786527288419
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1786527318727
-        },
-        {
-            "message": "Extension.MiniGpu.Sg.Round renamed to Ops.Extension.ShaderGraph.Sl.Round",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539193626
-        },
-        {
-            "message": "Extension.ShaderGraph.Sl.Round renamed to Ops.Extension.ShaderGraph.Lang.Round",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1786539229619
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1788080318709
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1788080344589
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1788080344589,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gjfpuA",
+    "id": "7c835fa8-1852-4e9f-8820-bc95969c4680",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "number",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "result",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ]
     },
-    "coreLibs": [
-        "shadergraph"
+    "license": "MIT",
+    "summary": "Fractional part of a number",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "math",
+        "fractional",
+        "decimal part",
+        "frac",
+        "repeat",
+        "sawtooth"
     ]
 }

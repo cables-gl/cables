@@ -1,63 +1,72 @@
 {
+    "author": "59d794f763898eb73bd67a7e",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560333507524,
+            "message": "Ops.Gl.TextureEffects.toNormalMap renamed to Ops.Gl.TextureEffects.ToNormalMap"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1647697092030,
+    "credits": [
+        {
+            "author": "moka",
+            "title": "NormalMap Shader",
+            "url": "https://forum.openframeworks.cc/t/compute-normal-map-from-image/1400/11"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "V7z4v4",
+    "id": "147ed29e-f04e-4f7c-b9d7-133d7c6cbef9",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Output RGB index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "credits": [
-        {
-            "title": "NormalMap Shader",
-            "author": "moka",
-            "url": "https://forum.openframeworks.cc/t/compute-normal-map-from-image/1400/11"
-        }
-    ],
-    "author": "59d794f763898eb73bd67a7e",
-    "authorName": "pandur",
-    "id": "147ed29e-f04e-4f7c-b9d7-133d7c6cbef9",
-    "created": 1647697092030,
+    "license": "MIT",
     "summary": "Convert a RGB Texture to Hue/Saturation/Lightness values as RGB colors",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.TextureEffects.toNormalMap renamed to Ops.Gl.TextureEffects.ToNormalMap",
-            "author": "pandur",
-            "date": 1560333507524
-        }
+    "tags": [
+        "hsv",
+        "hsl",
+        "hue",
+        "saturation",
+        "value",
+        "color space",
+        "convert"
     ],
     "todos": [
         {
-            "message": "Make texture size dynamic, right now fixed at 1024!",
             "author": "simod",
-            "id": "20d29ae3-7a58-4ad2-9b24-4c7c2ba6f314",
             "date": 1572519515040,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1654245403986
+            "deletedDate": 1654245403986,
+            "id": "20d29ae3-7a58-4ad2-9b24-4c7c2ba6f314",
+            "message": "Make texture size dynamic, right now fixed at 1024!"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "V7z4v4",
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

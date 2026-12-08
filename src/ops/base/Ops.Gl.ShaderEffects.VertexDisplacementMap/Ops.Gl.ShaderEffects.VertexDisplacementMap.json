@@ -1,85 +1,94 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1508265581954,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "aSWlLu",
+    "id": "94ffa0de-2926-4d02-842e-a1ad6f5846c2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "texture"
+                "name": "texture",
+                "type": "2"
             },
             {
-                "type": "0",
                 "name": "extrude",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Ignore Zero Values",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "invert",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "offset X",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "offset Y",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "colorize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "colorize add",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "mode index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "mode",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "94ffa0de-2926-4d02-842e-a1ad6f5846c2",
-    "created": 1508265581954,
+    "license": "MIT",
     "summary": "Displace the vertices of a mesh with the pixels brightness values from a texture",
-    "docs": {
-        "ports": []
-    },
-    "youtubeid": "NjG85Qbbl0w",
-    "exampleProjectId": "aSWlLu",
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "heightmap",
+        "displacement",
+        "bump",
+        "relief",
+        "terrain",
+        "texture driven",
+        "elevation"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": "NjG85Qbbl0w"
 }

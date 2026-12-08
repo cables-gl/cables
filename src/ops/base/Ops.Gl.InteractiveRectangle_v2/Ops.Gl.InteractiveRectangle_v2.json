@@ -1,155 +1,168 @@
 {
-    "id": "334728ca-60a2-4a42-a059-d9b5f3fe4d32",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1599663936812
+            "date": 1599663936812,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1795093342030,
             "message": "Fix problems with positioning when using forceCanvasSize",
             "type": "bugfix",
-            "author": "pandur",
-            "date": 1712913031408
+            "url": "https://github.com/cables-gl/cables/issues/8409"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1599663953139,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger in"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "ID"
-            },
-            {
-                "type": 5,
-                "name": "Class"
-            },
-            {
-                "type": 0,
-                "name": "Pivot x index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Pivot y index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Axis index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Is Interactive",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Render Rectangle",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Show Boundings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Cursor index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Render",
-                "uititle": "Active",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger out"
-            },
-            {
-                "type": 2,
-                "name": "geometry"
-            },
-            {
-                "type": 0,
-                "name": "Pointer Hover",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pointer Down",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pointer X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pointer Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Top",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Left",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Bottom",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Left Click"
-            },
-            {
-                "type": 2,
-                "name": "Dom Element"
-            }
-        ]
-    },
-    "summary": "An area which is interactive",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "P_SED0",
+    "id": "334728ca-60a2-4a42-a059-d9b5f3fe4d32",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger in",
+                "type": 1
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "ID",
+                "type": 5
+            },
+            {
+                "name": "Class",
+                "type": 5
+            },
+            {
+                "name": "Pivot x index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Pivot y index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Is Interactive",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Render Rectangle",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Show Boundings",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Cursor index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Render",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "Active"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger out",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Pointer Hover",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pointer Down",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Pointer X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pointer Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Top",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Left",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Bottom",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Left Click",
+                "type": 1
+            },
+            {
+                "name": "Dom Element",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Make a rectangular area respond to mouse and touch",
+    "tags": [
+        "hit area",
+        "button",
+        "hover",
+        "click",
+        "mouse",
+        "touch",
+        "pointer",
+        "ui",
+        "hotspot",
+        "clickable"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

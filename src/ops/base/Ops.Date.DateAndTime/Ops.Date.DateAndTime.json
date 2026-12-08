@@ -1,51 +1,6 @@
 {
-    "summary": "Returns current date and time and timestamp",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Update Rate",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Year",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Month",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Day",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Hours",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Minutes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Seconds",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Timestamp",
-                "subType": "number"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "created": 1525244144566,
     "docs": {
         "ports": [
             {
@@ -82,10 +37,68 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "beff95ec-7b50-4b6e-80b8-a7e4ab97d8cc",
-    "created": 1525244144566,
     "exampleProjectId": "GuzKSD",
+    "id": "beff95ec-7b50-4b6e-80b8-a7e4ab97d8cc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update Rate",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Year",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Month",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Day",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Hours",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Minutes",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Seconds",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Timestamp",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Returns current date and time and timestamp",
+    "tags": [
+        "clock",
+        "now",
+        "current time",
+        "timestamp",
+        "today",
+        "year",
+        "month",
+        "day",
+        "hour",
+        "minute",
+        "second"
+    ]
 }

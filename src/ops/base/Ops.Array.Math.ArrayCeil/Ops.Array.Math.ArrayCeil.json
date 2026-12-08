@@ -1,29 +1,13 @@
 {
     "authorName": "andro",
-    "id": "a21f03eb-e5a5-44e2-bc0d-a76359ed1cf1",
-    "created": 1557300925128,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "In"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "fixed array length is now correctly updated",
             "author": "andro",
-            "date": 1557302487932
+            "date": 1557302487932,
+            "message": "fixed array length is now correctly updated"
         }
     ],
-    "summary": "Round numbers up",
+    "created": 1557300925128,
     "docs": {
         "ports": [
             {
@@ -36,7 +20,28 @@
             }
         ]
     },
-    "license": "MIT",
     "exampleProjectId": "7xdJrG",
-    "isReleased": true
+    "id": "a21f03eb-e5a5-44e2-bc0d-a76359ed1cf1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Round numbers up",
+    "tags": [
+        "round up",
+        "ceiling",
+        "integer"
+    ]
 }

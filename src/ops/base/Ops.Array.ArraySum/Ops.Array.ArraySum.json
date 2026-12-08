@@ -1,27 +1,14 @@
 {
     "authorName": "andro",
-    "id": "c6b5bf63-0be8-4eea-acc0-9d32973e665a",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1715181844921,
+            "message": "Copy over array stride information",
+            "type": "improvement"
+        }
+    ],
     "created": 1540461245768,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "In"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Add one number to all values in an array",
     "docs": {
         "ports": [
             {
@@ -38,17 +25,34 @@
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
-    "exampleProjectId": "uIYNcn",
-    "changelog": [
-        {
-            "message": "Copy over array stride information",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1715181844921
-        }
-    ],
+    "id": "c6b5bf63-0be8-4eea-acc0-9d32973e665a",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "In",
+                "type": 3
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Add one number to all values in an array",
+    "tags": [
+        "add",
+        "plus",
+        "+",
+        "offset",
+        "all values"
+    ]
 }

@@ -1,23 +1,6 @@
 {
     "authorName": "tim",
-    "id": "822f925c-33e8-4b8a-8a89-be5d2e358ed7",
     "created": 1524055401690,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Became Zero Trigger"
-            }
-        ]
-    },
-    "summary": "Triggers when the input value became zero",
     "docs": {
         "ports": [
             {
@@ -30,6 +13,32 @@
             }
         ]
     },
+    "id": "822f925c-33e8-4b8a-8a89-be5d2e358ed7",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Became Zero Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers when the input value became zero",
+    "tags": [
+        "zero",
+        "reached zero",
+        "equals zero",
+        "0",
+        "edge",
+        "detect",
+        "countdown finished"
+    ]
 }

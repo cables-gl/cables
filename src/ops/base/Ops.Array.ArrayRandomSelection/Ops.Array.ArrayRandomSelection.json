@@ -1,38 +1,6 @@
 {
     "authorName": "andro",
-    "id": "3dc059c8-bcb3-4d63-b806-ce81215da3b5",
     "created": 1558451659688,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Elements",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Extract a definable amount of values from an array",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -53,8 +21,48 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "ZYDYpH",
+    "id": "3dc059c8-bcb3-4d63-b806-ce81215da3b5",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Elements",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Extract a definable amount of values from an array",
+    "tags": [
+        "random",
+        "pick",
+        "sample",
+        "subset",
+        "choose",
+        "draw"
+    ],
+    "youtubeids": []
 }

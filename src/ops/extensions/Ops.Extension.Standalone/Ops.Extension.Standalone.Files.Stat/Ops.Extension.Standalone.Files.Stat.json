@@ -1,55 +1,64 @@
 {
-    "id": "a0354814-baa6-4a17-badd-54e72b9b57a2",
-    "created": 1724229611788,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724229611788
+            "date": 1724229611788,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "standalone_electron"
+    ],
+    "created": 1724229611788,
+    "docs": {
+        "ports": []
+    },
+    "id": "a0354814-baa6-4a17-badd-54e72b9b57a2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Path"
+                "name": "Path",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Stats"
+                "name": "Stats",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Is Directory",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Is File",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Has Error",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Error"
+                "name": "Error",
+                "type": 5
             }
         ]
     },
-    "coreLibs": [
-        "standalone_electron"
-    ],
+    "license": "MIT",
     "summary": "Get statistics about a file on the local file system",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "tags": [
+        "file info",
+        "size",
+        "modified",
+        "date",
+        "attributes",
+        "filesystem",
+        "metadata"
+    ]
 }

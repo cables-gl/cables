@@ -1,84 +1,28 @@
 {
     "authorName": "pandur",
-    "id": "fbe5f1c6-019b-4fa7-a65a-050a7cd7720e",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344369982,
+            "message": "added : Blend modes",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1587376356713,
+            "message": "Ops.Gl.TextureEffects.Rectangle_v2 renamed to Ops.Gl.TextureEffects.RectangleTexture_v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1701856412402,
+            "message": "Ops.Gl.TextureEffects.RectangleTexture_v2 renamed to Ops.Gl.ImageCompose.RectangleTexture_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1536072067728,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Rotate",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "roundness",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "a",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Draw a 2D rectangle with controllable parameters",
     "docs": {
         "ports": [
             {
@@ -131,31 +75,95 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "added : Blend modes",
-            "author": "andro",
-            "date": 1548344369982,
-            "type": "feature"
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Rectangle_v2 renamed to Ops.Gl.TextureEffects.RectangleTexture_v2",
-            "author": "pandur",
-            "date": 1587376356713
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.RectangleTexture_v2 renamed to Ops.Gl.ImageCompose.RectangleTexture_v2",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856412402
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "TmgMD-",
+    "id": "fbe5f1c6-019b-4fa7-a65a-050a7cd7720e",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Rotate",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "roundness",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Draw a 2D rectangle with controllable parameters",
+    "tags": [
+        "rect",
+        "square",
+        "box",
+        "quad",
+        "shape",
+        "2d"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

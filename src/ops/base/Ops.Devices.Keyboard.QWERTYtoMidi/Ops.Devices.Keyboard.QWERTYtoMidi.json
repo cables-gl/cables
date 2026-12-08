@@ -1,56 +1,66 @@
 {
-    "summary": "Emulates a MIDI keyboard using your regular keyboard",
+    "authorName": "tim",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560414273881,
+            "message": "Ops.Devices.Keyboard.MidiKeyboard renamed to Ops.Devices.Keyboard.QWERTYtoMidi"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1525706396391,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "PfZk-4",
+    "id": "0aecef8b-3bcb-44ac-ae62-38ce8cd4051e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "canvas only",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Note Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Velocity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Channel",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Command",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "tim",
-    "id": "0aecef8b-3bcb-44ac-ae62-38ce8cd4051e",
-    "created": 1525706396391,
-    "changelog": [
-        {
-            "message": "Ops.Devices.Keyboard.MidiKeyboard renamed to Ops.Devices.Keyboard.QWERTYtoMidi",
-            "author": "pandur",
-            "date": 1560414273881
-        }
+    "license": "MIT",
+    "summary": "Emulates a MIDI keyboard using your regular keyboard",
+    "tags": [
+        "piano",
+        "keyboard",
+        "notes",
+        "music",
+        "play",
+        "instrument",
+        "midi emulation",
+        "typing"
     ],
-    "exampleProjectId": "PfZk-4",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

@@ -1,101 +1,109 @@
 {
     "authorName": "andro",
-    "id": "b8a37747-1e84-4665-b1cc-29256d55cc7c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1565450488807,
+            "message": "added circular mode"
+        },
+        {
+            "author": "stephan",
+            "date": 1701856058064,
+            "message": "Ops.Gl.TextureEffects.Stripes_v2 renamed to Ops.Gl.ImageCompose.Stripes_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1541169517706,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "b8a37747-1e84-4665-b1cc-29256d55cc7c",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Rotate",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Gradients",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Circular",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "r",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "g",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "b",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Draw stripes into the current ImageCompose",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "added circular mode",
-            "author": "pandur",
-            "date": 1565450488807
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Stripes_v2 renamed to Ops.Gl.ImageCompose.Stripes_v2",
-            "type": "rename",
-            "author": "stephan",
-            "date": 1701856058064
-        }
+    "tags": [
+        "lines",
+        "bars",
+        "stripes",
+        "pattern",
+        "zebra",
+        "hatch"
     ],
-    "exampleProjectId": "",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

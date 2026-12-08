@@ -1,42 +1,44 @@
 {
-    "id": "1598fbdf-eab9-41a1-98de-794795255359",
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1620741256742,
             "message": "created op",
-            "author": "pandur",
-            "date": 1620741256742
-        },
-        {
-            "message": "Ops.User.pandur.IsNumberRising renamed to Ops.Math.IsNumberRising",
-            "author": "pandur",
-            "date": 1623845388368
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1620741333163,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Rising",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "detect if a number rising or falling ",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "UN11cI",
+    "id": "1598fbdf-eab9-41a1-98de-794795255359",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Rising",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "detect if a number rising or falling ",
+    "tags": [
+        "rising",
+        "falling",
+        "direction",
+        "increasing",
+        "decreasing",
+        "trend"
+    ]
 }

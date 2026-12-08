@@ -1,74 +1,84 @@
 {
-    "id": "0a349745-20c8-44c4-8a70-214c7ccf87e9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1593869457023,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "Better handling of data URLs/file URLs/simple filenames",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1757578403078
+            "date": 1757578403078,
+            "message": "Better handling of data URLs/file URLs/simple filenames",
+            "type": "improvement"
         },
         {
-            "message": "Add suffixes for data URLs with mimetype",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1757578451440
+            "date": 1757578451440,
+            "message": "Add suffixes for data URLs with mimetype",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1593869652925,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "RyrLMg",
+    "id": "0a349745-20c8-44c4-8a70-214c7ccf87e9",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "URL"
+                "name": "URL",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Protocol"
+                "name": "Protocol",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Host"
+                "name": "Host",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Full Path"
+                "name": "Full Path",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Filename"
+                "name": "Filename",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "basename"
+                "name": "basename",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Suffix"
+                "name": "Suffix",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Is URL"
+                "name": "Is URL",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "queryParams"
+                "name": "queryParams",
+                "type": 5
             }
         ]
     },
-    "summary": "information about a filename, like url protocol, suffix etc",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "RyrLMg",
-    "isReleased": true
+    "summary": "information about a filename, like url protocol, suffix etc",
+    "tags": [
+        "path",
+        "url",
+        "extension",
+        "protocol",
+        "parse",
+        "file name",
+        "directory",
+        "split path"
+    ]
 }

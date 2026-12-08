@@ -1,52 +1,60 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "a01d592b-0e5e-48f3-a9fd-54b87ffd623b",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596093928557,
+            "message": "Ops.Gl.Shader.VertexColorMaterial renamed to Ops.Deprecated.Gl.Shader.VertexColorMaterial"
+        },
+        {
+            "author": "pandur",
+            "date": 1603023905272,
+            "message": "Ops.Deprecated.Gl.Shader.VertexColorMaterial renamed to Ops.Gl.Shader.VertexColorMaterial"
+        },
+        {
+            "author": "pandur",
+            "date": 1643616985264,
+            "message": "fix: now works with meshinstancer"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1513331905182,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6MsLhR",
+    "id": "a01d592b-0e5e-48f3-a9fd-54b87ffd623b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "opacity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "summary": "Draw a mesh, showing only its vertex colors",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Shader.VertexColorMaterial renamed to Ops.Deprecated.Gl.Shader.VertexColorMaterial",
-            "author": "pandur",
-            "date": 1596093928557
-        },
-        {
-            "message": "Ops.Deprecated.Gl.Shader.VertexColorMaterial renamed to Ops.Gl.Shader.VertexColorMaterial",
-            "author": "pandur",
-            "date": 1603023905272
-        },
-        {
-            "message": "fix: now works with meshinstancer",
-            "author": "pandur",
-            "date": 1643616985264
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "6MsLhR",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Draw a mesh, showing only its vertex colors",
+    "tags": [
+        "vertex colors",
+        "colors",
+        "gouraud",
+        "painted",
+        "debug",
+        "attribute"
+    ]
 }

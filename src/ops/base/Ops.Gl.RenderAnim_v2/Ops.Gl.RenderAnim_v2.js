@@ -11,13 +11,14 @@ const
     inFps = op.inInt("FPS", 30),
     inTransparency = op.inBool("Transparency", false),
     useCanvasSize = op.inBool("Use Canvas Size", true),
-    inWidth = op.inValueInt("texture width", 512),
-    inHeight = op.inValueInt("texture height", 512),
+    inWidth = op.inInt("texture width", 512),
+    inHeight = op.inInt("texture height", 512),
     inStart = op.inTriggerButton("Start"),
+    inStop = op.inTriggerButton("Stop"),
     outProgress = op.outNumber("Progress", 0),
     outFrame = op.outNumber("Frame", 0),
     outStatus = op.outString("Status", "Waiting"),
-    outStarted = op.outBool("Started"),
+    outStarted = op.outBoolNum("Started"),
     outUrl = op.outString("Data URL"),
     outFinished = op.outTrigger("Finished");
 
@@ -48,7 +49,9 @@ let zip = null;
 
 let oldSizeW = op.patch.cgl.canvasWidth;
 let oldSizeH = op.patch.cgl.canvasHeight;
+let stopping = false;
 
+inStop.onTriggered = () => { stopping = true; };
 inType.onChange = updateQuality;
 useCanvasSize.onChange = updateSize;
 
@@ -79,19 +82,11 @@ inStart.onTriggered = function ()
     outStatus.set("Starting");
     fps = inFps.get();
     numFrames = inDuration.get() * fps;
-    if (inDurType.get() == "Frames")numFrames = inDuration.get();
+    if (inDurType.get() == "Frames") numFrames = inDuration.get();
     shortId = CABLES.shortId();
     updateTime();
 
     if (inZip.get()) zip = new JSZip();
-
-    if (!useCanvasSize.get())
-    {
-        oldSizeW = CABLES.patch.cgl.canvasWidth;
-        oldSizeH = CABLES.patch.cgl.canvasHeight;
-        op.patch.cgl.setSize(inWidth.get() / CABLES.patch.cgl.pixelDensity, inHeight.get() / CABLES.patch.cgl.pixelDensity);
-        op.patch.cgl.updateSize();
-    }
 
     if (numFrames == 0)
     {
@@ -112,7 +107,7 @@ function updateTime()
     {
         time = Math.max(0, countFrames * (1.0 / fps));
         op.patch.timer.setTime(time);
-        CABLES.overwriteTime = time;// - 1 / fps;
+        CABLES.overwriteTime = time; // - 1 / fps;
         op.patch.freeTimer.setTime(time);
     }
 }
@@ -138,6 +133,14 @@ function render()
 
     if (started)
     {
+        if (!useCanvasSize.get())
+        {
+            oldSizeW = CABLES.patch.cgl.canvasWidth;
+            oldSizeH = CABLES.patch.cgl.canvasHeight;
+            op.patch.cgl.setSize(inWidth.get() / CABLES.patch.cgl.pixelDensity, inHeight.get() / CABLES.patch.cgl.pixelDensity);
+            op.patch.cgl.updateSize();
+        }
+
         CABLES.internalNow = function ()
         {
             return time * 1000;
@@ -167,8 +170,9 @@ function render()
     CABLES.internalNow = oldInternalNow;
 
     frameStarted = false;
-    if (countFrames > numFrames)
+    if (countFrames > numFrames || stopping)
     {
+        stopping = false;
         op.log("FINISHED...");
         op.log("ffmpeg -y -framerate 30 -f image2 -i " + filenamePrefix + "_%d.png  -b 9999k -vcodec mpeg4 " + shortId + ".mp4");
 
@@ -193,7 +197,11 @@ function render()
                     stopRendering();
                     if (outUrl.isLinked())
                     {
-                        blobToDataURL(blob, (dataUrl) => { outUrl.set(dataUrl); outFinished.trigger(); });
+                        blobToDataURL(blob, (dataUrl) =>
+                        {
+                            outUrl.set(dataUrl);
+                            outFinished.trigger();
+                        });
                     }
                     else
                     {
@@ -224,7 +232,11 @@ function render()
                 stopRendering();
                 if (outUrl.isLinked())
                 {
-                    blobToDataURL(video, (dataUrl) => { outUrl.set(dataUrl); outFinished.trigger(); });
+                    blobToDataURL(video, (dataUrl) =>
+                    {
+                        outUrl.set(dataUrl);
+                        outFinished.trigger();
+                    });
                 }
                 else
                 {

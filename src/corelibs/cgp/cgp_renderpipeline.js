@@ -92,7 +92,6 @@ export class RenderPipeline extends Pipeline
 
         if (shader.bindingsNeedPipeUpdate())
         {
-            console.log("binding needs uptate");
             needsRebuildReason = "bindings needs update";
             this.needsRebuildBindgroup = true;
         }
@@ -163,7 +162,6 @@ export class RenderPipeline extends Pipeline
             this.cgp.popErrorScope(
                 () =>
                 {
-                    console.log("this.#pipeCfg", this.#pipeCfg);
                 });
         }
 
@@ -229,6 +227,20 @@ export class RenderPipeline extends Pipeline
                 "arrayStride": 3 * 4, // 3 floats, 4 bytes each
                 "attributes": [
                     { "shaderLocation": 1, "offset": 0, "format": "float32x3" },
+                ],
+            },
+            // tangents
+            {
+                "arrayStride": 3 * 4,
+                "attributes": [
+                    { "shaderLocation": 3, "offset": 0, "format": "float32x3" },
+                ],
+            },
+            // bitangents
+            {
+                "arrayStride": 3 * 4,
+                "attributes": [
+                    { "shaderLocation": 4, "offset": 0, "format": "float32x3" },
                 ],
             }];
 

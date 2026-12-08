@@ -1,61 +1,18 @@
 {
-    "id": "469abc8f-598a-4a42-a5df-881bf80ee363",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1571299650828
+            "date": 1571299650828,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.MidiNRPNOut renamed to Ops.Devices.Midi.MidiNRPNOut",
             "author": "simod",
-            "date": 1571309227667
+            "date": 1571309227667,
+            "message": "Ops.User.simod.MidiNRPNOut renamed to Ops.Devices.Midi.MidiNRPNOut"
         }
     ],
-    "authorName": "simod",
     "created": 1571299706473,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "MIDI Channel index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "NRPN Index",
-                "group": "NRPN",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "NRPN Value",
-                "group": "NRPN",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Min In Value",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Max In Value",
-                "group": "Value Range",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "MIDI Event Out"
-            }
-        ]
-    },
-    "summary": "send midi NRPN data to a midi output",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -85,6 +42,57 @@
         ]
     },
     "exampleProjectId": "VbaQXU",
+    "id": "469abc8f-598a-4a42-a5df-881bf80ee363",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "MIDI Channel index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "NRPN",
+                "name": "NRPN Index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "NRPN",
+                "name": "NRPN Value",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Min In Value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Value Range",
+                "name": "Max In Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "MIDI Event Out",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "send midi NRPN data to a midi output",
+    "tags": [
+        "send",
+        "high resolution",
+        "14 bit",
+        "parameter number",
+        "midi out",
+        "transmit"
+    ],
+    "youtubeids": []
 }

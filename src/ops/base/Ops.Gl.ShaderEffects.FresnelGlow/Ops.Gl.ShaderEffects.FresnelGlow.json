@@ -1,71 +1,18 @@
 {
-    "id": "89979937-68a6-4736-8241-3c6b748103d4",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
             "date": 1591873359998,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "simod",
-    "created": 1591873381967,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel Intensity",
-                "group": "Fresnel Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel Exponent",
-                "group": "Fresnel Settings",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "add fresnel glow to any material",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1591873381967,
     "docs": {
         "ports": [
             {
@@ -107,6 +54,68 @@
         ]
     },
     "exampleProjectId": "e02kYa",
+    "id": "89979937-68a6-4736-8241-3c6b748103d4",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel Settings",
+                "name": "Fresnel Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel Settings",
+                "name": "Fresnel Exponent",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add fresnel glow to any material",
+    "tags": [
+        "rim light",
+        "rim",
+        "edge glow",
+        "outline",
+        "glow",
+        "fresnel",
+        "silhouette"
+    ],
+    "youtubeids": []
 }

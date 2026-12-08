@@ -1,145 +1,291 @@
 {
-    "id": "3041441d-a776-4682-a320-8a4fc16dc885",
-    "created": 1773656452899,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Build Windows executable in seperate files (not one \"portable\" exe) ",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Fix copypaste of local ops into subpatch ops",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Fix export not working in some cases",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1771844763902,
             "message": "Prevent op-errors when entering directories or files with no permission in file-ports",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1771844763902
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1772447867005,
             "message": "Add commandline parameters to control screen/offset to open window",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1772447867005,
             "message": "Fix bug when selecting aspect ratio of canvas",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1772447867005,
             "message": "Fix location of extension ops when developing in cables-development setup",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1772447867005
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1773656485308,
             "message": "Add usersetting to open popout- and external-canvas in a transparent window (pull request by Uuoocl, thank you!)",
-            "type": "feature",
-            "author": "stephan",
-            "date": 1773656485308
+            "type": "feature"
         },
         {
+            "author": "stephan",
+            "date": 1776324471434,
             "message": "Fix bug where creation of new op was not possible until new project was re-opened once",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1776324471434
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1776869620611,
             "message": "Remove version number from name of executable, always show version number in title",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1776869620611
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1777881236301,
             "message": "Do not show intro-tour / hints when started as fullscreen or maximized",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1777881236301
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1785918384276,
             "message": "Updated electron version to 43.2.0",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785918384276
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1785918522712,
             "message": "Add cmd/ctrl-0 shortcut to reset zoom",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1785918522712
+            "type": "improvement"
         },
         {
+            "author": "stephan",
+            "date": 1790079975653,
             "message": "Fix a bug where ops would not appear in patch when deleted on disk",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1790079975653
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1790084178439,
             "message": "Fixed bug when adding assets via drag and drop introduced by new electron version",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1790084178439
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1790094623601,
             "message": "Made local op-dir not removable, fix bug when removing other op-dirs",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1790094623601
+            "type": "bugfix"
         },
         {
+            "author": "stephan",
+            "date": 1790094668811,
             "message": "Fixed bug with opening the local directory of any op from \"manage op\"",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1790094668811
+            "type": "bugfix"
         },
         {
-            "message": "Fixed loading/adding of extension ops in opselect",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1790250799795
+            "date": 1790250799795,
+            "message": "Fixed loading/adding of extension ops in opselect",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896623043,
+            "message": "Op directories are not stored in userpreferences (BREAKS existing patches using custom op-dirs, readd the directories once to use the ops in all patches!)",
+            "type": "critical change"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896671716,
+            "message": "Removed the shared op-directory in the user-home, move ops somewhere else or add that folder again, once",
+            "type": "critical change"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896712616,
+            "message": "Increased startup speed by building up caches faster, might take a bit longer on very first time",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896755436,
+            "message": "Fixed multiple bugs with ops not showing up in opselect, needing a restart",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896850550,
+            "message": "Fixed renaming and cloning of operators, sort them in the right directories",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896886608,
+            "message": "Made assets that reside next to the patchfile not show up twice in export",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896971823,
+            "message": "Added webserial capabilities, see Ops.Devices.Serial.SerialPort and its attachments for implementation details",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1791896999298,
+            "message": "Formating sourcecode is not possible in the editor in standalone",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1791974834100,
+            "message": "Added Ops.Mcp.McpServer to the build",
+            "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1792061257951,
+            "message": "Added Opdirectories can now be moved to top of the list to give them highest priority",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1792071845079,
+            "message": "Show used op directories and which ops in \"analyze patch\"",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1792081040324,
+            "message": "Prevented duplicate opening/showing of \"unsaved changes\" warning dialog",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1792082648552,
+            "message": "Made \"maximize renderer on start\" more stable",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8117"
+        },
+        {
+            "author": "stephan",
+            "date": 1792148108503,
+            "message": "Show all ops in directory in manage op directories",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1792148136539,
+            "message": "Keep all ops in a history file to be able to show the opname on a missing op",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1793869843454,
+            "message": "Reload patch on changes in ui an core when developing locally",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1793869870801,
+            "message": "Remove ops from opselect when removing opdirectories",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1794300356428,
+            "message": "Project title is now always the filename",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1794300374374,
+            "message": "Fix navigation items not working",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647694421,
+            "message": "Move Ops from one op-directory to another (e.g. via manage op)",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647722444,
+            "message": "Added more environment lightmaps to library",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647744203,
+            "message": "Fixed handling of links to cables.gl in many places",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1796647763099,
+            "message": "Added cables icon to application on windows",
+            "type": "bugfix"
         }
     ],
+    "created": 1773656452899,
+    "docs": {
+        "ports": []
+    },
+    "id": "3041441d-a776-4682-a320-8a4fc16dc885",
     "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Changelog",
-    "docs": {
-        "ports": []
-    }
+    "tags": [
+        "release notes",
+        "updates",
+        "news",
+        "version history",
+        "whats new"
+    ]
 }

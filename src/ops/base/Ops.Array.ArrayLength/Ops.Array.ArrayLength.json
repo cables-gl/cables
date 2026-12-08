@@ -1,25 +1,7 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Number of items in an array",
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "ea508405-833d-411a-86b4-1a012c135c8a",
     "created": 1514985490845,
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -33,6 +15,31 @@
         ]
     },
     "exampleProjectId": "",
+    "id": "ea508405-833d-411a-86b4-1a012c135c8a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Number of items in an array",
+    "tags": [
+        "size",
+        "count",
+        "number of items",
+        "how many",
+        "length"
+    ]
 }

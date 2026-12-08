@@ -1,20 +1,24 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "cps",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Counts how often the port is triggered per second",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560411540542,
+            "message": "Ops.Debug.CallsPerSecond renamed to Ops.Trigger.TriggersPerSecond"
+        },
+        {
+            "author": "stephan",
+            "date": 1643887850801,
+            "message": "add current count in extended title"
+        },
+        {
+            "author": "pandur",
+            "date": 1790858276417,
+            "message": "Trigger.TriggersPerSecond renamed to Ops.Performance.MeasureTriggersPerSecond",
+            "type": "rename"
+        }
+    ],
+    "created": 1542699364197,
     "docs": {
         "ports": [
             {
@@ -27,30 +31,36 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "ece2f153-eb31-4268-b0e5-8143ad2fdd81",
-    "created": 1542699364197,
-    "changelog": [
-        {
-            "message": "Ops.Debug.CallsPerSecond renamed to Ops.Trigger.TriggersPerSecond",
-            "author": "pandur",
-            "date": 1560411540542
-        },
-        {
-            "message": "add current count in extended title",
-            "author": "stephan",
-            "date": 1643887850801
-        },
-        {
-            "message": "Trigger.TriggersPerSecond renamed to Ops.Performance.MeasureTriggersPerSecond",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1790858276417
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "JCkpVJ",
+    "id": "ece2f153-eb31-4268-b0e5-8143ad2fdd81",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "cps",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Counts how often the port is triggered per second",
+    "tags": [
+        "profile",
+        "rate",
+        "frequency",
+        "hz",
+        "counter",
+        "benchmark",
+        "activity",
+        "speed"
+    ],
+    "youtubeids": []
 }

@@ -1,29 +1,40 @@
 {
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1544360226445,
+    "docs": {
+        "ports": []
+    },
+    "id": "766147f4-94c5-4197-8e0b-f41320aac2c6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "collect world space coordinates into an array",
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "766147f4-94c5-4197-8e0b-f41320aac2c6",
-    "created": 1544360226445,
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "record",
+        "store",
+        "points",
+        "trail",
+        "path",
+        "history",
+        "gather",
+        "world space",
+        "positions"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

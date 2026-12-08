@@ -1,0 +1,66 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1669366604638,
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1793783525619,
+            "message": "Moved out of dev",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1669366610877,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "_XNTKi",
+    "id": "5614f8a5-7267-4ed6-9cf9-b4a3c7531f7d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "WeightMul",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "replace a color with transparency"
+}

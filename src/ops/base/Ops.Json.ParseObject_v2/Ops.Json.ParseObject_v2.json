@@ -1,37 +1,14 @@
 {
-    "id": "2ce8a4d3-37d3-4cdc-abd1-a560fbe841ee",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1567760842315,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
     "created": 1567760862485,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "JSON String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result"
-            },
-            {
-                "type": 0,
-                "name": "Valid",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Parses a string to a JSON object ",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -49,6 +26,38 @@
         ]
     },
     "exampleProjectId": "Z17vG8",
+    "id": "2ce8a4d3-37d3-4cdc-abd1-a560fbe841ee",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "JSON String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 2
+            },
+            {
+                "name": "Valid",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Parses a string to a JSON object ",
+    "tags": [
+        "parse",
+        "string to json",
+        "deserialize",
+        "json.parse",
+        "convert",
+        "decode",
+        "text to object"
+    ],
+    "youtubeids": []
 }

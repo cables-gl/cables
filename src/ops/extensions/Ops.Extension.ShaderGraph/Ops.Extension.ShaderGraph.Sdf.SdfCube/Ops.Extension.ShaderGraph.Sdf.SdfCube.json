@@ -1,45 +1,72 @@
 {
-    "id": "2e2eb5c8-bfc4-4e52-8442-2083484983f1",
-    "created": 1790250755559,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1790250804800
+            "date": 1790250804800,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1790250755559,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "LFBkuA",
+    "id": "2e2eb5c8-bfc4-4e52-8442-2083484983f1",
+    "isReleased": false,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "size",
-                "objType": "sg_vec3"
+                "objType": "sg_vec3",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "transform",
-                "objType": "sg_mat4"
+                "objType": "sg_mat4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "color",
-                "objType": "sg_vec4"
+                "objType": "sg_vec4",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "active",
-                "objType": "sg_float"
+                "objType": "sg_float",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "sdf",
-                "objType": "sg_SdfShape"
+                "objType": "sg_SdfShape",
+                "type": 2
             }
         ]
-    }
+    },
+    "license": "MIT",
+    "summary": "Cube distance field shape",
+    "tags": [
+        "sdf",
+        "signed distance field",
+        "raymarching",
+        "shader graph",
+        "node",
+        "box",
+        "block",
+        "dice",
+        "shape",
+        "primitive"
+    ]
 }

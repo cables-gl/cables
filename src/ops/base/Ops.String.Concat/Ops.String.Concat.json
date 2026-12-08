@@ -1,34 +1,5 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "string1",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "string2",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "New Line",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "result",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "Joins two strings together",
-    "updated": 1520078051187,
     "authorName": "pandur",
-    "id": "63fe337f-0509-4e6b-be40-c39973c8cca0",
     "created": 1520077818308,
     "docs": {
         "ports": [
@@ -47,6 +18,45 @@
         ]
     },
     "exampleProjectId": "a8qVz6",
+    "id": "63fe337f-0509-4e6b-be40-c39973c8cca0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "string1",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "string2",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "New Line",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Joins two strings together",
+    "tags": [
+        "join",
+        "combine",
+        "append",
+        "add",
+        "merge",
+        "+",
+        "glue",
+        "string add"
+    ],
+    "updated": 1520078051187
 }

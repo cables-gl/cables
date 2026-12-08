@@ -1,86 +1,93 @@
 {
-    "id": "ad783119-cfbc-41d6-92f9-16c110e8d2a2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1688652953237
+            "date": 1688652953237,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.PI9EzHA.Cross renamed to Ops.Math.Cross",
-            "type": "rename",
             "author": "pandur",
-            "date": 1688653205752
+            "date": 1688653205752,
+            "message": "Ops.Patch.PI9EzHA.Cross renamed to Ops.Math.Cross",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1688653053202,
+    "docs": {
+        "ports": []
+    },
+    "id": "ad783119-cfbc-41d6-92f9-16c110e8d2a2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "X1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "X2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1688653053202,
+    "license": "MIT",
     "summary": "Computes the cross product of two vec3's ",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "cross product",
+        "vector",
+        "perpendicular",
+        "normal",
+        "vec3"
+    ]
 }

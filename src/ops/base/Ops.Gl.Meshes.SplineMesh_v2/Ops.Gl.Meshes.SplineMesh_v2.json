@@ -1,46 +1,17 @@
 {
-    "id": "287abf6c-5501-4bc9-a627-70ec3c3766d2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1590416759152,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1590416826044,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 3,
-                "name": "Points"
-            },
-            {
-                "type": 0,
-                "name": "Tesselate Edges",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Render Mesh",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
-    "summary": "draw splines/lines",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -50,9 +21,47 @@
         ]
     },
     "exampleProjectId": "3l5Uu-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "287abf6c-5501-4bc9-a627-70ec3c3766d2",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Points",
+                "type": 3
+            },
+            {
+                "name": "Tesselate Edges",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Render Mesh",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draw splines or polylines as a mesh",
+    "tags": [
+        "curve",
+        "path",
+        "tube",
+        "ribbon",
+        "thick line",
+        "polyline",
+        "stroke"
+    ],
+    "youtubeids": []
 }

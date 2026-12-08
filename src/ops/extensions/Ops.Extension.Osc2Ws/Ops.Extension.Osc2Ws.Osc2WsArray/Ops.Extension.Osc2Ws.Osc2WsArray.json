@@ -1,72 +1,30 @@
 {
-    "id": "441207d6-f3d5-444e-ac12-32bee2c33651",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1570544585161
+            "date": 1570544585161,
+            "message": "created op"
         },
         {
-            "message": "Ops.Devices.OSC.OscArray renamed to Ops.Extension.Osc.OscArray",
             "author": "stephan",
-            "date": 1671009436589
+            "date": 1671009436589,
+            "message": "Ops.Devices.OSC.OscArray renamed to Ops.Extension.Osc.OscArray"
         },
         {
+            "author": "pandur",
+            "date": 1765105055289,
             "message": "Extension.Osc.OscArray renamed to Ops.Extension.Osc.Osc2WsArray",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1765105055289
+            "type": "rename"
         },
         {
-            "message": "Extension.Osc.Osc2WsArray renamed to Ops.Extension.Osc2Ws.Osc2WsArray",
-            "type": "rename",
             "author": "pandur",
-            "date": 1765105175035
+            "date": 1765105175035,
+            "message": "Extension.Osc.Osc2WsArray renamed to Ops.Extension.Osc2Ws.Osc2WsArray",
+            "type": "rename"
         }
     ],
-    "authorName": "andro",
     "created": 1570544607041,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Message"
-            },
-            {
-                "type": "5",
-                "name": "Address"
-            },
-            {
-                "type": "1",
-                "name": "Learn"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Result Message"
-            },
-            {
-                "type": "3",
-                "name": "Array out"
-            },
-            {
-                "type": "0",
-                "name": "Array length",
-                "subType": "number"
-            },
-            {
-                "type": "1",
-                "name": "Received"
-            }
-        ]
-    },
-    "summary": "Outputs an array of data from a user defined OSC address",
-    "issues": "",
-    "relatedops": [
-        "Ops.Net.WebSocket.WebSocket"
-    ],
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -100,6 +58,58 @@
         ]
     },
     "exampleProjectId": "F77YvQ",
+    "id": "441207d6-f3d5-444e-ac12-32bee2c33651",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Message",
+                "type": "2"
+            },
+            {
+                "name": "Address",
+                "type": "5"
+            },
+            {
+                "name": "Learn",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Message",
+                "type": "2"
+            },
+            {
+                "name": "Array out",
+                "type": "3"
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Received",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Net.WebSocket.WebSocket"
+    ],
+    "summary": "Outputs an array of data from a user defined OSC address",
+    "tags": [
+        "osc",
+        "open sound control",
+        "websocket",
+        "touchosc",
+        "max msp",
+        "network",
+        "controller",
+        "array"
+    ],
+    "youtubeids": []
 }

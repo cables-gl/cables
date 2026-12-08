@@ -1,69 +1,79 @@
 {
-    "id": "63286e09-ef59-4026-ba46-e8bf38fc9bd9",
-    "created": 1737384687637,
-    "license": "MIT",
     "authorName": "pandur",
+    "caniusequery": "webgpu",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1737384687638
+            "date": 1737384687638,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.FullScreenRect renamed to Ops.Extension.WebGpu.FullScreenRect",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375015112
+            "date": 1744375015112,
+            "message": "Extension.WebGpu.Dev.FullScreenRect renamed to Ops.Extension.WebGpu.FullScreenRect",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Scale index",
-                "values": [
-                    "Stretch",
-                    "Fit"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip X",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "coreLibs": [
         "cgp_webgpuop",
         "cgp"
     ],
-    "exampleProjectId": "PNx2LB",
+    "created": 1737384687637,
     "docs": {
         "ports": []
     },
-    "caniusequery": "webgpu",
+    "exampleProjectId": "PNx2LB",
+    "id": "63286e09-ef59-4026-ba46-e8bf38fc9bd9",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Scale index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Stretch",
+                    "Fit"
+                ]
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Render a rectangle that fills the whole canvas",
-    "isReleased": true
+    "tags": [
+        "webgpu",
+        "gpu",
+        "fullscreen quad",
+        "screen quad",
+        "background",
+        "post processing",
+        "full screen",
+        "rectangle"
+    ]
 }

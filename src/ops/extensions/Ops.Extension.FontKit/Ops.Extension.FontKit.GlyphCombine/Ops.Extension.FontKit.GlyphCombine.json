@@ -1,57 +1,66 @@
 {
-    "id": "a0fcd923-c590-44f0-a830-9f35cb4b30a4",
-    "created": 1771170955957,
-    "license": "MIT",
     "authorName": "bust",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "bust",
-            "date": 1771117441035
+            "date": 1771117441035,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1771170955957,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "767gjb",
+    "id": "a0fcd923-c590-44f0-a830-9f35cb4b30a4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Glyph Paths"
+                "name": "Glyph Paths",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Glyph Positions"
+                "name": "Glyph Positions",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "SVG Path"
+                "name": "SVG Path",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Path Data"
+                "name": "Path Data",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Text Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Text Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Glyph Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "767gjb",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Takes the per-glyph SVG paths and positions arrays and reconstructs a single combined SVG path string, ready for triangulation",
-    "isReleased": true
+    "tags": [
+        "text",
+        "svg paths",
+        "layout",
+        "glyph positions",
+        "letters",
+        "typography",
+        "merge"
+    ]
 }

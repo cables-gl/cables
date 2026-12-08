@@ -1,107 +1,21 @@
 {
     "authorName": "simod",
-    "id": "8d7dc3dc-b71d-4ba8-830f-83dca2638359",
-    "created": 1569852450800,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger In"
-            },
-            {
-                "type": "0",
-                "name": "Intensity",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Radius",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular R",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular G",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular B",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Falloff",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.simod.SimosPointLight_v2 renamed to Ops.Admin.SimosPointLight_v2",
             "author": "simod",
-            "date": 1570629926049
+            "date": 1570629926049,
+            "message": "Ops.User.simod.SimosPointLight_v2 renamed to Ops.Admin.SimosPointLight_v2"
         },
         {
-            "message": "Ops.Admin.SimosPointLight_v2 renamed to Ops.Gl.Phong.PointLight_v4",
             "author": "pandur",
-            "date": 1572940931025
+            "date": 1572940931025,
+            "message": "Ops.Admin.SimosPointLight_v2 renamed to Ops.Gl.Phong.PointLight_v4"
         }
     ],
-    "summary": "point light for phong shading",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1569852450800,
     "docs": {
         "ports": [
             {
@@ -163,9 +77,105 @@
         ]
     },
     "exampleProjectId": "MybtXU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "8d7dc3dc-b71d-4ba8-830f-83dca2638359",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": "1"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Radius",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "point light for phong shading",
+    "tags": [
+        "lamp",
+        "bulb",
+        "omni",
+        "light source",
+        "glow",
+        "candle",
+        "lighting",
+        "omnidirectional"
+    ],
+    "youtubeids": []
 }

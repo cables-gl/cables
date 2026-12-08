@@ -1,34 +1,42 @@
 {
-    "id": "31e56b8f-1422-4976-aa02-4ab43abc6559",
-    "created": 1758095604735,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1758095604736
+            "date": 1758095604736,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Active Element"
-            }
-        ]
-    },
-    "summary": "Outputs the currently active/focused element",
+    "created": 1758095604735,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0iRDu1",
-    "isReleased": true
+    "id": "31e56b8f-1422-4976-aa02-4ab43abc6559",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Active Element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs the currently active/focused element",
+    "tags": [
+        "focus",
+        "focused",
+        "current",
+        "selected",
+        "document.activeelement",
+        "input"
+    ]
 }

@@ -1,59 +1,67 @@
 {
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344250583,
+            "message": "added : Blend modes"
+        },
+        {
+            "author": "pandur",
+            "date": 1701856322607,
+            "message": "Ops.Gl.TextureEffects.Posterize renamed to Ops.Gl.ImageCompose.Posterize",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1542698279938,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "_MMoT6",
+    "id": "6828f239-09be-45fd-afab-7962596fd2a4",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Render"
+                "name": "Render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "levels",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "reduce number of colors",
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "6828f239-09be-45fd-afab-7962596fd2a4",
-    "created": 1542698279938,
-    "changelog": [
-        {
-            "message": "added : Blend modes",
-            "author": "andro",
-            "date": 1548344250583
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.Posterize renamed to Ops.Gl.ImageCompose.Posterize",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856322607
-        }
-    ],
-    "exampleProjectId": "_MMoT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "reduce colors",
+        "quantize",
+        "levels",
+        "banding",
+        "poster",
+        "comic"
+    ]
 }

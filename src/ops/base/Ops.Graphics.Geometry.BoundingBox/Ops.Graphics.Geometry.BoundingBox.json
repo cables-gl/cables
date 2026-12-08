@@ -1,51 +1,55 @@
 {
-    "id": "73dc3511-7c1d-4e42-9e00-f86bc952058a",
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1594041582774,
             "message": "created op",
-            "author": "pandur",
-            "date": 1594041582774
-        },
-        {
-            "message": "Ops.Geometry.BoundingBox renamed to Ops.Graphics.Geometry.BoundingBox",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685951309231
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1594041625407,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0i7kRy",
+    "id": "73dc3511-7c1d-4e42-9e00-f86bc952058a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Depth",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "2",
-                "name": "Result"
+                "name": "Result",
+                "type": "2"
             }
         ]
     },
-    "summary": "create a simple bounding box from width,height,depth",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Bounding box of a given width, height and depth",
+    "tags": [
+        "bounds",
+        "aabb",
+        "box",
+        "dimensions",
+        "extent",
+        "size",
+        "wireframe cube",
+        "volume"
+    ]
 }

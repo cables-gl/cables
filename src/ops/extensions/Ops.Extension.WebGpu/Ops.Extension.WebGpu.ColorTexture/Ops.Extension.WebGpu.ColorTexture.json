@@ -1,68 +1,78 @@
 {
-    "id": "d5a7e3b8-a900-4090-8e2d-9544118bccf3",
-    "created": 1726833905711,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1726833905712
+            "date": 1726833905712,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.ColorTexture renamed to Ops.Extension.WebGpu.ColorTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375199371
+            "date": 1744375199371,
+            "message": "Extension.WebGpu.Dev.ColorTexture renamed to Ops.Extension.WebGpu.ColorTexture",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "b",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "a",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "texture_out",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "A texture containing only one color",
+    "coreLibs": [
+        "cgp"
+    ],
+    "created": 1726833905711,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "13IW3I",
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    "id": "d5a7e3b8-a900-4090-8e2d-9544118bccf3",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "texture_out",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "A texture containing only one color",
+    "tags": [
+        "webgpu",
+        "gpu",
+        "solid color",
+        "fill",
+        "flat",
+        "single color",
+        "swatch",
+        "texture"
+    ]
 }

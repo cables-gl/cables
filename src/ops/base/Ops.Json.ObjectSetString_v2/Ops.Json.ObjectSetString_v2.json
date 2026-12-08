@@ -1,53 +1,63 @@
 {
-    "id": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1584025826276
+            "date": 1584025826276,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Json.ObjectSetString",
             "author": "pandur",
-            "date": 1694609466138
+            "date": 1694609466138,
+            "message": "cloned op from Ops.Json.ObjectSetString"
         },
         {
+            "author": "pandur",
+            "date": 1694609540103,
             "message": "Ops.Patch.PpiMxeG.ObjectSetString_v2 renamed to Ops.Json.ObjectSetString_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694609540103
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1694609466137,
-    "summary": "set a string value by key in an object",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
+    "id": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "Value"
+                "name": "Value",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result Object"
+                "name": "Result Object",
+                "type": 2
             }
         ]
     },
     "license": "MIT",
-    "isReleased": true
+    "summary": "set a string value by key in an object",
+    "tags": [
+        "write",
+        "key",
+        "property",
+        "set",
+        "assign",
+        "json",
+        "store",
+        "text"
+    ],
+    "youtubeids": []
 }

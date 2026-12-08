@@ -1,30 +1,39 @@
 {
-    "id": "02d45073-7936-4830-81ad-59a162febf1f",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1678290894635
+            "date": 1678290894635,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1678290913751,
             "message": "Ops.User.pandur.patchoutput2 renamed to Ops.Dev.Ui.PatchOutput",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678290913751
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.Ui.PatchOutput renamed to Ops.Ui.SubPatchOutput",
-            "type": "rename",
             "author": "pandur",
-            "date": 1702029936449
+            "date": 1702029936449,
+            "message": "Ops.Dev.Ui.PatchOutput renamed to Ops.Ui.SubPatchOutput",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1678290896829,
+    "id": "02d45073-7936-4830-81ad-59a162febf1f",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Output of a subpatch, passes a value back to the parent patch",
+    "tags": [
+        "subpatch",
+        "output",
+        "port",
+        "return",
+        "result",
+        "interface"
+    ]
 }

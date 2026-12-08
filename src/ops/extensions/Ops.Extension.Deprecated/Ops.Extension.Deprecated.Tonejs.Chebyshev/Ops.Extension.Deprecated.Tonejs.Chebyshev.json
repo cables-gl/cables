@@ -1,40 +1,40 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Effect which is good for making different types of distortion sounds",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "0",
-                "name": "Order"
-            },
-            {
-                "type": "0",
-                "name": "align"
-            },
-            {
-                "type": "4",
-                "name": "Wet"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "295573a9-1565-4165-af60-138d8696225c",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "295573a9-1565-4165-af60-138d8696225c",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Order",
+                "type": "0"
+            },
+            {
+                "name": "align",
+                "type": "0"
+            },
+            {
+                "name": "Wet",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Effect which is good for making different types of distortion sounds"
 }

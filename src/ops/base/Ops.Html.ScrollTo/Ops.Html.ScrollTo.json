@@ -1,37 +1,45 @@
 {
-    "id": "f7136579-7fed-4c80-ae45-1ea20feff368",
-    "created": 1754132019144,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1754132019144
+            "date": 1754132019144,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            },
-            {
-                "type": 1,
-                "name": "Scroll to top"
-            },
-            {
-                "type": 1,
-                "name": "Scroll to bottom"
-            }
-        ]
-    },
-    "summary": "Trigger the browser to scroll to top or bottom of an element",
+    "created": 1754132019144,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "JEThu1",
-    "isReleased": true
+    "id": "f7136579-7fed-4c80-ae45-1ea20feff368",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Scroll to top",
+                "type": 1
+            },
+            {
+                "name": "Scroll to bottom",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Trigger the browser to scroll to top or bottom of an element",
+    "tags": [
+        "scroll top",
+        "scroll bottom",
+        "jump",
+        "smooth scroll",
+        "navigate",
+        "anchor"
+    ]
 }

@@ -1,37 +1,37 @@
 {
-    "updated": 1519813719743,
     "authorName": "pandur",
-    "id": "ff9bc6a6-2cb3-4a85-8fd7-c9c61f402869",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596093966744,
+            "message": "Ops.Value.ValueOrAssignment renamed to Ops.Deprecated.Value.ValueOrAssignment"
+        }
+    ],
     "created": 1519813027619,
+    "docs": {
+        "ports": []
+    },
+    "id": "ff9bc6a6-2cb3-4a85-8fd7-c9c61f402869",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "Value"
+                "name": "Value",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Default Value"
+                "name": "Default Value",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Result"
+                "name": "Result",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "outputs value or if false, default value",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Value.ValueOrAssignment renamed to Ops.Deprecated.Value.ValueOrAssignment",
-            "author": "pandur",
-            "date": 1596093966744
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519813719743
 }

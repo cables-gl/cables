@@ -1,30 +1,30 @@
 {
-    "libs": [
-        "tone.js"
-    ],
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
+    "changelog": [],
     "id": "233fc8ec-b644-4b2c-940d-1e109be43c45",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "Note"
+                "name": "Note",
+                "type": "0"
             },
             {
-                "type": "0",
-                "name": "Octave"
+                "name": "Octave",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
-                "name": "Note String"
+                "name": "Note String",
+                "type": "0"
             }
         ]
     },
-    "summary": "Converts a note to a frequency e.g. A4 to 440 ",
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Converts a note to a frequency e.g. A4 to 440 "
 }

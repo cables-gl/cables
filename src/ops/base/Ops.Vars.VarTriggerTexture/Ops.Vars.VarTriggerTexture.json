@@ -1,39 +1,17 @@
 {
-    "id": "ade7c65c-0a61-4130-aebe-47221369393b",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "cloned op from Ops.Vars.VarTriggerObject",
             "author": "pandur",
             "date": 1715862839403,
+            "message": "cloned op from Ops.Vars.VarTriggerObject",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
-    "created": 1715862839403,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Value",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "vargetset"
     ],
-    "summary": "Set an object variable by trigger",
-    "issues": "",
+    "created": 1715862839403,
     "docs": {
         "ports": [
             {
@@ -42,6 +20,37 @@
             }
         ]
     },
+    "id": "ade7c65c-0a61-4130-aebe-47221369393b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Value",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set an object variable by trigger",
+    "tags": [
+        "write",
+        "variable",
+        "store",
+        "on trigger",
+        "set",
+        "image",
+        "save"
+    ]
 }

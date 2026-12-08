@@ -1,41 +1,40 @@
 {
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1684941790516,
+            "message": "cloned op from Ops.Gl.Textures.TextureToBase64"
+        },
+        {
+            "author": "pandur",
+            "date": 1684941850017,
+            "message": "Ops.Patch.Pg2VScx.TextureToBase64_2 renamed to Ops.Gl.Textures.TextureToBase64_v2",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1686647152700,
+            "message": "cloned op from Ops.Gl.Textures.TextureToBase64_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1686647182008,
+            "message": " added core lib: cgl_pixelreader",
+            "type": ""
+        },
+        {
+            "author": "pandur",
+            "date": 1686647401397,
+            "message": "Ops.Patch.P___SYovy.TextureToBase64_v2 renamed to Ops.Gl.Textures.TextureToBase64_v3",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl_pixelreader",
+        "cgl"
+    ],
     "created": 1686647152700,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Use JPEG",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Output dataUrl",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Base64 string"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Converts a texture into a base-64 image string",
     "docs": {
         "ports": [
             {
@@ -64,44 +63,55 @@
             }
         ]
     },
-    "id": "0b1732f8-553d-4a71-9f44-be7a71d33207",
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "dNuMWr",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.Textures.TextureToBase64",
-            "author": "pandur",
-            "date": 1684941790516
-        },
-        {
-            "message": "Ops.Patch.Pg2VScx.TextureToBase64_2 renamed to Ops.Gl.Textures.TextureToBase64_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1684941850017
-        },
-        {
-            "message": "cloned op from Ops.Gl.Textures.TextureToBase64_v2",
-            "author": "pandur",
-            "date": 1686647152700
-        },
-        {
-            "message": " added core lib: cgl_pixelreader",
-            "type": "",
-            "author": "pandur",
-            "date": 1686647182008
-        },
-        {
-            "message": "Ops.Patch.P___SYovy.TextureToBase64_v2 renamed to Ops.Gl.Textures.TextureToBase64_v3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686647401397
-        }
-    ],
-    "coreLibs": [
-        "cgl_pixelreader",
-        "cgl"
-    ],
+    "id": "0b1732f8-553d-4a71-9f44-be7a71d33207",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Use JPEG",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Output dataUrl",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Base64 string",
+                "type": 5
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a texture into a base-64 image string",
+    "tags": [
+        "encode",
+        "export",
+        "data url",
+        "image string",
+        "save",
+        "png",
+        "convert",
+        "base64"
+    ],
+    "youtubeids": []
 }

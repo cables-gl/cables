@@ -1,70 +1,70 @@
 {
-    "id": "938618ae-333b-4667-bf9b-77916487cae9",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663334784358
+            "date": 1663334784358,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663686975347
+            "date": 1663686975347,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_fragColor renamed to Ops.Gl.ShaderGraph.FragColor",
             "author": "pandur",
-            "date": 1663688573149
+            "date": 1663688573149,
+            "message": "Ops.User.pandur.SG_fragColor renamed to Ops.Gl.ShaderGraph.FragColor"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.FragColor renamed to Ops.Dev.Gl.ShaderGraph.FragColor",
             "author": "pandur",
-            "date": 1666621294745
+            "date": 1666621294745,
+            "message": "Ops.Gl.ShaderGraph.FragColor renamed to Ops.Dev.Gl.ShaderGraph.FragColor"
         },
         {
+            "author": "pandur",
+            "date": 1679585004006,
             "message": "Ops.Dev.Gl.ShaderGraph.FragColor renamed to Ops.Team.ShaderGraph.FragColor",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679585004006
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Team.ShaderGraph.FragColor",
             "author": "pandur",
-            "date": 1688490630943
+            "date": 1688490630943,
+            "message": "cloned op from Ops.Team.ShaderGraph.FragColor"
         },
         {
-            "message": "cloned op from Ops.Team.ShaderGraph.Desaturate",
             "author": "pandur",
-            "date": 1688547734358
+            "date": 1688547734358,
+            "message": "cloned op from Ops.Team.ShaderGraph.Desaturate"
         },
         {
+            "author": "pandur",
+            "date": 1786536726003,
             "message": "op Team.ShaderGraph.VecFloats was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1786536726003
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1688547734358,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "col",
-                "objType": "sg_vec3"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result",
-                "objType": "sg_float"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1688547734358,
+    "id": "938618ae-333b-4667-bf9b-77916487cae9",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "col",
+                "objType": "sg_vec3",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

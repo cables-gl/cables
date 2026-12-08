@@ -1,49 +1,47 @@
 {
-    "summary": "Sends an audio signal to your speakers",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Audio In",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Volume",
-                "group": "Volume Settings",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mute",
-                "group": "Volume Settings",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Show Audio Suspended Button",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Current Volume",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Number Of Channels",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Context State"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "90b95403-b0c4-4980-ab3b-b6c354771c81",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1606754727181,
+            "message": "op created",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1669644919920,
+            "message": " added core lib: interactionneededbutton",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1746535503469,
+            "message": "disconnect audiosource properly with multiple inputs",
+            "type": "bugfix"
+        },
+        {
+            "author": "stephan",
+            "date": 1746634426447,
+            "message": "add \"number of channels\" outport",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1789385800355,
+            "message": "WebAudio.Output_v2 renamed to Ops.WebAudio.AudioOutput_v2",
+            "type": "rename"
+        },
+        {
+            "author": "stephan",
+            "date": 1791373304687,
+            "message": "Added removal of listener when deleting op",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "interactionneededbutton",
+        "webaudio"
+    ],
     "created": 1606754727180,
     "docs": {
         "ports": [
@@ -61,49 +59,60 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "author": "cables",
-            "date": 1606754727181,
-            "type": "new"
-        },
-        {
-            "message": " added core lib: interactionneededbutton",
-            "author": "pandur",
-            "date": 1669644919920,
-            "type": "improvement"
-        },
-        {
-            "message": "disconnect audiosource properly with multiple inputs",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1746535503469
-        },
-        {
-            "message": "add \"number of channels\" outport",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1746634426447
-        },
-        {
-            "message": "WebAudio.Output_v2 renamed to Ops.WebAudio.AudioOutput_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1789385800355
-        },
-        {
-            "message": "Added removal of listener when deleting op",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1791373304687
-        }
-    ],
     "exampleProjectId": "teZhCp",
-    "coreLibs": [
-        "interactionneededbutton",
-        "webaudio"
-    ],
+    "id": "90b95403-b0c4-4980-ab3b-b6c354771c81",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Volume Settings",
+                "name": "Volume",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Volume Settings",
+                "name": "Mute",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Show Audio Suspended Button",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Current Volume",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Number Of Channels",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Context State",
+                "type": 5
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Sends an audio signal to your speakers",
+    "tags": [
+        "speakers",
+        "destination",
+        "master",
+        "sound out",
+        "headphones",
+        "play",
+        "audio context"
+    ]
 }

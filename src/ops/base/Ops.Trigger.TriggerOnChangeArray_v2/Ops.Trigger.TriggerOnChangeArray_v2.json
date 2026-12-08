@@ -1,35 +1,13 @@
 {
-    "id": "cd51b224-eef4-4f32-a4ca-7d5a5a594b7a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1557471901737
+            "date": 1557471901737,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1739808237363,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "triggers when array has changed",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -46,6 +24,37 @@
             }
         ]
     },
+    "id": "cd51b224-eef4-4f32-a4ca-7d5a5a594b7a",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "triggers when array has changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "array changed"
+    ],
+    "youtubeid": ""
 }

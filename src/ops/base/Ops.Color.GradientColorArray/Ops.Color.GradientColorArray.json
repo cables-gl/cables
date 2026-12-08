@@ -1,89 +1,68 @@
 {
     "authorName": "pandur",
-    "id": "4fe35363-bf00-40c4-bd15-eb2386fa24a0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1709211890849,
+            "message": "fixed radial mode: flip option was ignored / default gradient was not shown without making changes",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1709212147269,
+            "message": "optimized/reduced unnecessary recreation ",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1710259310909,
+            "message": "Radial mode is more compatible/same colors like the simple gradient",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1710259917788,
+            "message": "Added XY and YX mode to generate diagonal color gradients",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1722863478104,
+            "message": "Fix problems with flickering because texture was generated not early enough",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1724921254702,
+            "message": "Added option to add dithering to reduce color banding",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1724921301763,
+            "message": "Add XX and YY option to have a one axis gradient that is size*size pixels big and not size*1 pixels (e.g. needed to add dithering)",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1725011824866,
+            "message": "Opening the gradient editor at the bottom edge of the window will now move the gradient editor up so it is fully visible",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1734084346359,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1734085793734,
+            "message": "Patch.PoJUzEw.GradientColorArray renamed to Ops.Color.GradientColorArray",
+            "type": "rename"
+        }
+    ],
     "created": 1734084346358,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Gradient",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Direction index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Smoothstep",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Step",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "sRGB",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Oklab",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Dither",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Gradient Array"
-            },
-            {
-                "type": 1,
-                "name": "Randomize Colors"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Color Array"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Colors"
-            },
-            {
-                "type": 3,
-                "name": "Colors Pos"
-            }
-        ]
-    },
-    "summary": "texture containing a colour gradient that can be altered with an editor",
     "docs": {
         "ports": [
             {
@@ -104,69 +83,99 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "fixed radial mode: flip option was ignored / default gradient was not shown without making changes",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1709211890849
-        },
-        {
-            "message": "optimized/reduced unnecessary recreation ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1709212147269
-        },
-        {
-            "message": "Radial mode is more compatible/same colors like the simple gradient",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1710259310909
-        },
-        {
-            "message": "Added XY and YX mode to generate diagonal color gradients",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1710259917788
-        },
-        {
-            "message": "Fix problems with flickering because texture was generated not early enough",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1722863478104
-        },
-        {
-            "message": "Added option to add dithering to reduce color banding",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1724921254702
-        },
-        {
-            "message": "Add XX and YY option to have a one axis gradient that is size*size pixels big and not size*1 pixels (e.g. needed to add dithering)",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1724921301763
-        },
-        {
-            "message": "Opening the gradient editor at the bottom edge of the window will now move the gradient editor up so it is fully visible",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1725011824866
-        },
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1734084346359
-        },
-        {
-            "message": "Patch.PoJUzEw.GradientColorArray renamed to Ops.Color.GradientColorArray",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734085793734
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "xAdV8x",
-    "isReleased": true
+    "id": "4fe35363-bf00-40c4-bd15-eb2386fa24a0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Gradient",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Direction index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Smoothstep",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Step",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "sRGB",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Oklab",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Size",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Dither",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gradient Array",
+                "type": 3
+            },
+            {
+                "name": "Randomize Colors",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Color Array",
+                "type": 3
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Colors",
+                "type": 3
+            },
+            {
+                "name": "Colors Pos",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "texture containing a colour gradient that can be altered with an editor",
+    "tags": [
+        "ramp",
+        "fade",
+        "color transition",
+        "lookup",
+        "gradient texture",
+        "colors",
+        "strip"
+    ]
 }

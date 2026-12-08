@@ -1,117 +1,17 @@
 {
     "authorName": "pandur",
-    "id": "37b92ba4-cea5-42ae-bf28-a513ca28549c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1750154552653,
+            "message": "Gl.Meshes.Cube_v2 renamed to Ops.Graphics.Meshes.Cube_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1588860433700,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Render Mesh",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Length",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "group": "Geometry",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center",
-                "group": "Geometry",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Mapping index",
-                "values": [
-                    "Side",
-                    "Cube +-",
-                    "SideWrap"
-                ],
-                "group": "Mapping",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Bias",
-                "group": "Mapping",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Flip X",
-                "group": "Mapping",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Top",
-                "group": "Sides",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Bottom",
-                "group": "Sides",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Left",
-                "group": "Sides",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Right",
-                "group": "Sides",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Front",
-                "group": "Sides",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Back",
-                "group": "Sides",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "geometry",
-                "objType": "geometry"
-            }
-        ]
-    },
-    "summary": "draw a cube",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -121,17 +21,128 @@
         ]
     },
     "exampleProjectId": "0ghhQ6",
+    "id": "37b92ba4-cea5-42ae-bf28-a513ca28549c",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Render Mesh",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Geometry",
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Geometry",
+                "name": "Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Geometry",
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Geometry",
+                "name": "Center",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Mapping index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Side",
+                    "Cube +-",
+                    "SideWrap"
+                ]
+            },
+            {
+                "group": "Mapping",
+                "name": "Bias",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Mapping",
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Top",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Bottom",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Front",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Sides",
+                "name": "Back",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "geometry",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "Gl.Meshes.Cube_v2 renamed to Ops.Graphics.Meshes.Cube_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1750154552653
-        }
+    "summary": "draw a cube",
+    "tags": [
+        "box",
+        "dice",
+        "die",
+        "block",
+        "hexahedron",
+        "brick",
+        "crate",
+        "square 3d",
+        "3d box"
     ],
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "youtubeids": []
 }

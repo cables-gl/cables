@@ -1,52 +1,62 @@
 {
     "authorName": "pandur",
-    "id": "d2374316-90b1-4f50-bdb6-0d7296bbea75",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1648808530498,
+            "message": "added unicode support",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1710264090560,
+            "message": "added seed, removed trigger ",
+            "type": "feature"
+        }
+    ],
     "created": 1709282901310,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "HqmXN8",
+    "id": "d2374316-90b1-4f50-bdb6-0d7296bbea75",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "chars"
+                "name": "chars",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Seed",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 5,
-                "name": "Result"
+                "name": "Result",
+                "type": 5
             }
         ]
     },
-    "summary": "Generate a random string of given characters",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added unicode support",
-            "author": "stephan",
-            "date": 1648808530498,
-            "type": "feature"
-        },
-        {
-            "message": "added seed, removed trigger ",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1710264090560
-        }
-    ],
-    "caniusequery": "",
     "license": "MIT",
-    "exampleProjectId": "HqmXN8",
-    "isReleased": true
+    "summary": "Generate a random string of given characters",
+    "tags": [
+        "random",
+        "characters",
+        "generate",
+        "id",
+        "token",
+        "password",
+        "text",
+        "noise"
+    ]
 }

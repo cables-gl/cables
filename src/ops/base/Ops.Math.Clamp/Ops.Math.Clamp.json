@@ -1,36 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "val",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "min",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "ignore outside values",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Makes sure a value is within range  cuts off the rest",
+    "authorName": "pandur",
+    "created": 1541052219739,
     "docs": {
         "ports": [
             {
@@ -51,9 +21,49 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "7JyhRy",
     "id": "cda1a98e-5e16-40bd-9b18-a67e9eaad5a1",
-    "created": 1541052219739,
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "val",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "ignore outside values",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Limits a number to a min and max",
+    "tags": [
+        "limit",
+        "min",
+        "max",
+        "constrain",
+        "range",
+        "saturate",
+        "bounds"
+    ]
 }

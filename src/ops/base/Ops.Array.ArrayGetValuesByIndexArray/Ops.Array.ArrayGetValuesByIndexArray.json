@@ -1,16 +1,14 @@
 {
-    "id": "fe4e2125-f533-4fcf-9cca-cf5691dfb268",
+    "authorName": "kikohs",
     "changelog": [
         {
-            "message": "created op",
             "author": "kikohs",
             "date": 1677604479625,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "kikohs",
     "created": 1678108947352,
-    "summary": "Pick values from input array at given indices and stride",
     "docs": {
         "ports": [
             {
@@ -27,30 +25,41 @@
             }
         ]
     },
+    "exampleProjectId": "bOBgTq",
+    "id": "fe4e2125-f533-4fcf-9cca-cf5691dfb268",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Array Stride index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Indices"
+                "name": "Indices",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Results"
+                "name": "Results",
+                "type": 3
             }
         ]
     },
-    "exampleProjectId": "bOBgTq",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Pick values from input array at given indices and stride",
+    "tags": [
+        "pick",
+        "gather",
+        "select",
+        "indices",
+        "lookup",
+        "stride",
+        "remap"
+    ]
 }

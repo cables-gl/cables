@@ -1,5 +1,5 @@
 const
-    speed = op.inValue("Speed", 0.01),
+    speed = op.inFloat("Speed", 0.01),
     inputType = op.inSwitch("Input Type", ["All", "Mouse", "Touch"], "All"),
     area = op.inSwitch("Area", ["Canvas Area", "Canvas", "Document"], "Canvas Area"),
     active = op.inBool("Active", true),
@@ -20,7 +20,7 @@ let startX = 0;
 let startY = 0;
 
 inputType.onChange =
-area.onChange = updateArea;
+    area.onChange = updateArea;
 
 updateArea();
 
@@ -106,12 +106,12 @@ function updateArea()
     else if (area.get() == "Document") listenerElement = sizeElement = document;
     else listenerElement = sizeElement = op.patch.cgl.canvas;
 
-    if (active.get())addListener();
+    if (active.get()) addListener();
 }
 
 function addListener()
 {
-    if (!listenerElement)updateArea();
+    if (!listenerElement) updateArea();
 
     if (inputType.get() == "All" || inputType.get() == "Mouse")
     {
@@ -146,7 +146,7 @@ function removeListener()
 
 active.onChange = function ()
 {
-    if (active.get())addListener();
+    if (active.get()) addListener();
     else removeListener();
 };
 

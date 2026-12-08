@@ -1,95 +1,31 @@
 {
-    "id": "105d8812-e641-47f2-bbaf-e45d5bc3ea8b",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1602105139180,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "fixed positioning problems when using the current pointmaterial for pointCloudFromTexture and with other operators",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1710518296722
+            "date": 1710518296722,
+            "message": "fixed positioning problems when using the current pointmaterial for pointCloudFromTexture and with other operators",
+            "type": "bugfix"
         },
         {
-            "message": "Only modifies PSMUL pointsize multiplier when POINTMATERIAL is defined / fixes crashes with non pointmaterials",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1723208124845
+            "date": 1723208124845,
+            "message": "Only modifies PSMUL pointsize multiplier when POINTMATERIAL is defined / fixes crashes with non pointmaterials",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
-    "created": 1614467987844,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Num Points",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Axis index",
-                "values": [
-                    "XYZ",
-                    "XY"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Point Size",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Normalize",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Remove Point at 0",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Ignore Alpha 0",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Total Points",
-                "subType": "number"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "Visualize a RGB texture as XYZ coordinates as points",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [
-        "PrkdnENo8wQ"
-    ],
+    "created": 1614467987844,
     "docs": {
         "ports": [
             {
@@ -115,6 +51,78 @@
         ]
     },
     "exampleProjectId": "bhWkpX",
+    "id": "105d8812-e641-47f2-bbaf-e45d5bc3ea8b",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Num Points",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "XYZ",
+                    "XY"
+                ]
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Point Size",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Normalize",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Remove Point at 0",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Ignore Alpha 0",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Total Points",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Visualize a RGB texture as XYZ coordinates as points",
+    "tags": [
+        "points",
+        "particles",
+        "dots",
+        "scatter",
+        "cloud",
+        "pixels"
+    ],
+    "youtubeids": [
+        "PrkdnENo8wQ"
+    ]
 }

@@ -1,156 +1,165 @@
 {
-    "id": "685c632b-b9da-4c6e-aa22-0cfefb533dbf",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1636701596931,
+            "message": "created op",
             "type": "new"
         },
         {
-            "message": "remove autoDownload option",
             "author": "stephan",
             "date": 1644588080538,
+            "message": "remove autoDownload option",
             "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1671035015041,
             "message": "write correct error message to output port",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1671035015041
+            "type": "bugfix"
         },
         {
-            "message": "fix audio-only mode",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1684936426970
+            "date": 1684936426970,
+            "message": "fix audio-only mode",
+            "type": "bugfix"
         },
         {
-            "message": "Add default canvas option to use the current WebGL canvas, which also works better with popout canvas",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1729690850970
+            "date": 1729690850970,
+            "message": "Add default canvas option to use the current WebGL canvas, which also works better with popout canvas",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
-    "created": 1729690431847,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Recording",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Filename"
-            },
-            {
-                "type": 0,
-                "name": "Download Video",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Mimetype index",
-                "group": "Encoding",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "MBit",
-                "group": "Encoding",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max FPS",
-                "group": "Encoding",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Force FPS",
-                "group": "Encoding",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Media index",
-                "values": [
-                    "Video",
-                    "Audio",
-                    "Audio+Video"
-                ],
-                "group": "Inputs",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Audio In",
-                "group": "Inputs",
-                "objType": "audioNode"
-            },
-            {
-                "type": 0,
-                "name": "Canvas index",
-                "values": [
-                    "Default",
-                    "By Id"
-                ],
-                "group": "Canvas",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Video Canvas Id",
-                "group": "Canvas"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "State"
-            },
-            {
-                "type": 5,
-                "name": "Error"
-            },
-            {
-                "type": 5,
-                "name": "Final Mimetype"
-            },
-            {
-                "type": 3,
-                "name": "Valid Mimetypes"
-            },
-            {
-                "type": 0,
-                "name": "Duration",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Finished Recording"
-            },
-            {
-                "type": 5,
-                "name": "Video DataUrl"
-            }
-        ]
-    },
-    "summary": "Record the renderer-output to video",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "youtubeids": [
-        "zWfwC-GH7qk"
-    ],
-    "exampleProjectId": "ioiDIR",
     "coreLibs": [
         "cgl",
         "webaudio"
     ],
-    "isReleased": true
+    "created": 1729690431847,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ioiDIR",
+    "id": "685c632b-b9da-4c6e-aa22-0cfefb533dbf",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Recording",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "Download Video",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Encoding",
+                "name": "Mimetype index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Encoding",
+                "name": "MBit",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Encoding",
+                "name": "Max FPS",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Encoding",
+                "name": "Force FPS",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Inputs",
+                "name": "Media index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Video",
+                    "Audio",
+                    "Audio+Video"
+                ]
+            },
+            {
+                "group": "Inputs",
+                "name": "Audio In",
+                "objType": "audioNode",
+                "type": 2
+            },
+            {
+                "group": "Canvas",
+                "name": "Canvas index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Default",
+                    "By Id"
+                ]
+            },
+            {
+                "group": "Canvas",
+                "name": "Video Canvas Id",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "State",
+                "type": 5
+            },
+            {
+                "name": "Error",
+                "type": 5
+            },
+            {
+                "name": "Final Mimetype",
+                "type": 5
+            },
+            {
+                "name": "Valid Mimetypes",
+                "type": 3
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Finished Recording",
+                "type": 1
+            },
+            {
+                "name": "Video DataUrl",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Record the renderer-output to video",
+    "tags": [
+        "record",
+        "video",
+        "capture",
+        "webm",
+        "screen recording",
+        "export",
+        "render to video"
+    ],
+    "youtubeids": [
+        "zWfwC-GH7qk"
+    ]
 }

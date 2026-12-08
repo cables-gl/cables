@@ -1,102 +1,111 @@
 {
     "authorName": "pandur",
-    "id": "54eeb750-1491-4fdf-bfd5-290e1b29bafd",
-    "created": 1652866606731,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Translate X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Translate Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Repeat X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Repeat Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Flip X",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Rotation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3",
             "author": "pandur",
-            "date": 1596029978529
+            "date": 1596029978529,
+            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3",
             "author": "pandur",
-            "date": 1615314888700
+            "date": 1615314888700,
+            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3"
         },
         {
-            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex",
             "author": "pandur",
-            "date": 1615315844236
+            "date": 1615315844236,
+            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex"
         },
         {
-            "message": "fix: can be stacked now",
             "author": "pandur",
-            "date": 1643617007326
+            "date": 1643617007326,
+            "message": "fix: can be stacked now"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.TransformVertex",
             "author": "pandur",
-            "date": 1652866606731
+            "date": 1652866606731,
+            "message": "cloned op from Ops.Gl.ShaderEffects.TransformVertex"
         },
         {
-            "message": "Ops.User.pandur.TransformTextureCoordinates renamed to Ops.Gl.ShaderEffects.TransformTextureCoordinates",
             "author": "pandur",
-            "date": 1652867062756
+            "date": 1652867062756,
+            "message": "Ops.User.pandur.TransformTextureCoordinates renamed to Ops.Gl.ShaderEffects.TransformTextureCoordinates"
         }
     ],
-    "summary": "Transform and repeat texture coordinates of a mesh via vertex shader",
-    "issues": "",
-    "youtubeids": [
-        "SaKWF6RnsyI"
-    ],
-    "docs": {
-        "ports": []
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
+    "created": 1652866606731,
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "YzNrx8",
-    "caniusequery": "",
+    "id": "54eeb750-1491-4fdf-bfd5-290e1b29bafd",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Translate X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Translate Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Repeat X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Repeat Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Rotation",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Transform and repeat texture coordinates of a mesh via vertex shader",
+    "tags": [
+        "uv",
+        "tile",
+        "repeat",
+        "offset",
+        "scale texture",
+        "uv transform",
+        "tiling"
+    ],
+    "youtubeids": [
+        "SaKWF6RnsyI"
+    ]
 }

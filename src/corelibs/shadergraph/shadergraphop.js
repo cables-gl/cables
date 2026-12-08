@@ -48,10 +48,7 @@ export class ShaderGraphOp
 
         this.listeners[port.name] = port.on("change", () =>
         {
-            this.updateGraph.bind(this);
-
-            const result = this.op.tempData.shaderNode.results[0];
-            result.port.setRef(this.getResultValue(result));
+            this.updateGraph();
         });
 
     }
@@ -183,7 +180,10 @@ export class ShaderGraphOp
         {
             if (this.op.portsOut[i].type != Port.TYPE_OBJECT) continue;
             const result = shaderNode.results.find((r) => { return r.port == this.op.portsOut[i]; });
-            this.op.portsOut[i].setRef(this.getResultValue(result));
+            const value = this.getResultValue(result);
+            // the program follows this instead of links, values also pass subpatch borders
+            value.sgPort = this.op.portsOut[i];
+            this.op.portsOut[i].setRef(value);
         }
     }
 

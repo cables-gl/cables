@@ -1,61 +1,31 @@
 {
-    "id": "2db05f08-ea89-4e56-bba9-8668d963a461",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1586341751085
+            "date": 1586341751085,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.CubeMapCamera_v2 renamed to Ops.Gl.CubeMap.CubeMapCamera_v2",
             "author": "simod",
-            "date": 1586341874965
+            "date": 1586341874965,
+            "message": "Ops.User.cables.CubeMapCamera_v2 renamed to Ops.Gl.CubeMap.CubeMapCamera_v2"
         },
         {
-            "message": " added core lib: cgl_cubemapframebuffer",
             "author": "cables",
-            "date": 1595947131060
+            "date": 1595947131060,
+            "message": " added core lib: cgl_cubemapframebuffer"
         },
         {
-            "message": "Ops.Gl.CubeMap.CubeMapCamera_v2 renamed to Ops.Gl.CubeMap.RenderToCubemap_v2",
             "author": "pandur",
-            "date": 1665557133848
+            "date": 1665557133848,
+            "message": "Ops.Gl.CubeMap.CubeMapCamera_v2 renamed to Ops.Gl.CubeMap.RenderToCubemap_v2"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1586341790593,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "32bit float tex",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Size index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "cubemap",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "render a scene into a cubemap",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -76,10 +46,48 @@
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
     "exampleProjectId": "Z3KuUQ",
+    "id": "2db05f08-ea89-4e56-bba9-8668d963a461",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "32bit float tex",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "cubemap",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Render a scene into a 6-sided cubemap texture",
+    "tags": [
+        "reflection probe",
+        "environment",
+        "dynamic reflections",
+        "360",
+        "capture scene",
+        "render target"
+    ],
+    "youtubeids": []
 }

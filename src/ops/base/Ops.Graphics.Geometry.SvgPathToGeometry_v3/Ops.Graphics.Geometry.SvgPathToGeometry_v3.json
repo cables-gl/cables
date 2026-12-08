@@ -1,48 +1,58 @@
 {
-    "id": "243b5c57-1f4d-417d-a0dc-5fd4a51194ae",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1647416911262,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "SVG Path"
-            },
-            {
-                "type": 0,
-                "name": "Bezier Stepsize",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Geometry",
-                "objType": "geometry"
-            }
-        ]
-    },
-    "authorName": "pandur",
-    "created": 1776780957090,
-    "libs": [],
-    "summary": "Generate a SVG path string of a string using an opentype font",
-    "exampleProjectId": "Cp5VS3",
-    "docs": {},
     "coreLibs": [
         "cgl"
     ],
-    "license": "MIT",
-    "isReleased": true,
+    "created": 1776780957090,
     "dependencies": [
         {
             "src": "./earcut.js",
             "type": "commonjs"
         }
+    ],
+    "docs": {},
+    "exampleProjectId": "Cp5VS3",
+    "id": "243b5c57-1f4d-417d-a0dc-5fd4a51194ae",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "SVG Path",
+                "type": 5
+            },
+            {
+                "name": "Bezier Stepsize",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            }
+        ]
+    },
+    "libs": [],
+    "license": "MIT",
+    "summary": "Generate a SVG path string of a string using an opentype font",
+    "tags": [
+        "vector",
+        "font outline",
+        "text to mesh",
+        "svg",
+        "opentype",
+        "letters",
+        "path",
+        "glyph"
     ]
 }

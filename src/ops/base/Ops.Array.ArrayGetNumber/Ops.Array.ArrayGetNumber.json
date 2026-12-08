@@ -1,38 +1,14 @@
 {
-    "summary": "Return a value from an array",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "array"
-            },
-            {
-                "type": 0,
-                "name": "index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Value Invalid Index",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Valid Index",
-                "subType": "boolean"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "d1189078-70cf-437d-9a37-b2ebe89acdaf",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1712927716937,
+            "message": "Added input vor value when index is invalid (negative or too big)",
+            "type": "feature"
+        }
+    ],
     "created": 1509636003597,
     "docs": {
         "ports": [
@@ -50,15 +26,48 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Added input vor value when index is invalid (negative or too big)",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1712927716937
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "38AIji",
-    "isReleased": true
+    "id": "d1189078-70cf-437d-9a37-b2ebe89acdaf",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "array",
+                "type": 3
+            },
+            {
+                "name": "index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Value Invalid Index",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Valid Index",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Return a value from an array",
+    "tags": [
+        "element",
+        "index",
+        "read",
+        "value at",
+        "lookup",
+        "item",
+        "access"
+    ]
 }

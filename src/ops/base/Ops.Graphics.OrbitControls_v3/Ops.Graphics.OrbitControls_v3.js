@@ -1,18 +1,18 @@
 const
     render = op.inTrigger("render"),
-    minDist = op.inValueFloat("min distance", 1),
-    maxDist = op.inValueFloat("max distance", 999999),
+    minDist = op.inFloat("min distance", 1),
+    maxDist = op.inFloat("max distance", 999999),
 
-    minRotY = op.inValue("min rot y", 0),
-    maxRotY = op.inValue("max rot y", 0),
+    minRotY = op.inFloat("min rot y", 0),
+    maxRotY = op.inFloat("max rot y", 0),
 
-    initialRadius = op.inValue("initial radius", 2),
-    initialAxis = op.inValueSlider("initial axis y", 0.5),
-    initialX = op.inValueSlider("initial axis x", 0.25),
+    initialRadius = op.inFloat("initial radius", 2),
+    initialAxis = op.inFloatSlider("initial axis y", 0.5),
+    initialX = op.inFloatSlider("initial axis x", 0.25),
 
-    smoothness = op.inValueSlider("Smoothness", 1.0),
-    speedX = op.inValue("Speed X", 1),
-    speedY = op.inValue("Speed Y", 1),
+    smoothness = op.inFloatSlider("Smoothness", 1.0),
+    speedX = op.inFloat("Speed X", 1),
+    speedY = op.inFloat("Speed Y", 1),
 
     active = op.inBool("Active", true),
 
@@ -27,7 +27,7 @@ const
     outRadius = op.outNumber("radius"),
     outXDeg = op.outNumber("Rot X"),
     outYDeg = op.outNumber("Rot Y");
-    // outCoords = op.outArray("Eye/Target Pos");
+// outCoords = op.outArray("Eye/Target Pos");
 
 op.setPortGroup("Initial Values", [initialAxis, initialX, initialRadius]);
 op.setPortGroup("Interaction", [smoothness, speedX, speedY]);
@@ -51,15 +51,19 @@ const
 let eye = vec3.create(),
     mouseDown = false,
     radius = 5,
-    lastMouseX = 0, lastMouseY = 0,
-    percX = 0, percY = 0,
+    lastMouseX = 0,
+    lastMouseY = 0,
+    percX = 0,
+    percY = 0,
     px = 0,
     py = 0,
     divisor = 1,
     element = null,
     initializing = true,
     eyeTargetCoord = [0, 0, 0, 0, 0, 0],
-    lastPy = 0;
+    lastPy = 0,
+    lastRender = 0,
+    idleInterval = null;
 
 op.onDelete = unbind;
 smoothness.onChange = updateSmoothness;
@@ -118,6 +122,7 @@ render.onTriggered = function ()
     const cgl = op.patch.cg;
     if (!cgl) return;
 
+    lastRender = performance.now();
     if (!element)
     {
         setElement(cgl.canvas);
@@ -164,14 +169,6 @@ render.onTriggered = function ()
     finalCenter[1] = ip(finalCenter[1], tempCenter[1]);
     finalCenter[2] = ip(finalCenter[2], tempCenter[2]);
 
-    // eyeTargetCoord[0] = finalEye[0];
-    // eyeTargetCoord[1] = finalEye[1];
-    // eyeTargetCoord[2] = finalEye[2];
-    // eyeTargetCoord[3] = finalCenter[0];
-    // eyeTargetCoord[4] = finalCenter[1];
-    // eyeTargetCoord[5] = finalCenter[2];
-    // outCoords.setRef(eyeTargetCoord);
-
     const empty = vec3.create();
 
     if (inIdentity.get()) mat4.identity(cgl.vMatrix);
@@ -194,7 +191,8 @@ function circlePosi(vec, perc)
 
     outRadius.set(radius);
 
-    let i = 0, degInRad = 0;
+    let i = 0,
+        degInRad = 0;
 
     degInRad = 360 * perc / 2 * CGL.DEG2RAD;
     vec3.set(vec,
@@ -206,12 +204,13 @@ function circlePosi(vec, perc)
 
 function circlePos(perc)
 {
-    if (radius < minDist.get())radius = minDist.get();
-    if (radius > maxDist.get())radius = maxDist.get();
+    if (radius < minDist.get()) radius = minDist.get();
+    if (radius > maxDist.get()) radius = maxDist.get();
 
     outRadius.set(radius);
 
-    let i = 0, degInRad = 0;
+    let i = 0,
+        degInRad = 0;
     const vec = vec3.create();
     degInRad = 360 * perc / 2 * CGL.DEG2RAD;
     vec3.set(vec,
@@ -223,6 +222,7 @@ function circlePos(perc)
 
 function onmousemove(event)
 {
+    if (event.buttons === 0) mouseDown = false;
     if (!mouseDown) return;
 
     const x = event.clientX;
@@ -254,8 +254,8 @@ function onmousemove(event)
 
             if (restricted.get())
             {
-                if (percY > 0.5)percY = 0.5;
-                if (percY < -0.5)percY = -0.5;
+                if (percY > 0.5) percY = 0.5;
+                if (percY < -0.5) percY = -0.5;
             }
         }
     }
@@ -290,9 +290,7 @@ function lockChange()
         document.addEventListener("mousemove", onmousemove, false);
 }
 
-function onMouseEnter(e)
-{
-}
+function onMouseEnter(e) {}
 
 initialX.onChange = function ()
 {
@@ -332,7 +330,7 @@ const ontouchmove = function (event)
 
 active.onChange = function ()
 {
-    if (active.get())bind();
+    if (active.get()) bind();
     else unbind();
 };
 
@@ -353,18 +351,31 @@ function bind()
     element.addEventListener("pointerup", onMouseUp);
     element.addEventListener("pointerleave", onMouseUp);
     element.addEventListener("pointerenter", onMouseEnter);
-    element.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    element.addEventListener("contextmenu", onContextMenu);
     element.addEventListener("wheel", onMouseWheel, { "passive": true });
+
+    clearInterval(idleInterval);
+    idleInterval = setInterval(() =>
+    {
+        if (performance.now() - lastRender < 500) return;
+        unbind();
+        element = null;
+    }, 500);
 }
 
 function unbind()
 {
+    mouseDown = false;
+    clearInterval(idleInterval);
     if (!element) return;
 
     element.removeEventListener("pointermove", onmousemove);
     element.removeEventListener("pointerdown", onMouseDown);
     element.removeEventListener("pointerup", onMouseUp);
     element.removeEventListener("pointerleave", onMouseUp);
-    element.removeEventListener("pointerenter", onMouseUp);
+    element.removeEventListener("pointerenter", onMouseEnter);
     element.removeEventListener("wheel", onMouseWheel);
+    element.removeEventListener("contextmenu", onContextMenu);
 }
+
+function onContextMenu(e) { e.preventDefault(); }

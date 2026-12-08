@@ -1,58 +1,65 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "axis index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "width",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "offset",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "flip",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "59d794f763898eb73bd67a7e",
     "authorName": "pandur",
-    "id": "10d3c769-9a7f-4bd3-a849-7354d3e5f7f0",
-    "created": 1510252944606,
-    "summary": "mirroring image effect",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "MVFoT6",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1701856261260
+            "date": 1701856261260,
+            "message": "op created",
+            "type": "new op"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1510252944606,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "MVFoT6",
+    "id": "10d3c769-9a7f-4bd3-a849-7354d3e5f7f0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "axis index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "offset",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "flip",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "mirroring image effect",
+    "tags": [
+        "reflect",
+        "symmetry",
+        "flip",
+        "kaleidoscope",
+        "mirrored"
+    ]
 }

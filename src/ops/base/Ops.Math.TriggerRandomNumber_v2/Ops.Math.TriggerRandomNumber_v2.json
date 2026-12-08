@@ -1,68 +1,76 @@
 {
-    "id": "26f446cc-9107-4164-8209-5254487fa132",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579793372912
+            "date": 1579793372912,
+            "message": "created op"
         },
         {
-            "message": "fix infinite loop bug, when activated no dupes and min max is the same number",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1671034348389
+            "date": 1671034348389,
+            "message": "fix infinite loop bug, when activated no dupes and min max is the same number",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1579793391418,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Generate"
-            },
-            {
-                "type": 0,
-                "name": "min",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "max",
-                "group": "Value Range",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Integer",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "No consecutive duplicates",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "next"
-            },
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "generate random number between min and max (was: random2)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "s3FP7f",
+    "id": "26f446cc-9107-4164-8209-5254487fa132",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Generate",
+                "type": 1
+            },
+            {
+                "group": "Value Range",
+                "name": "min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range",
+                "name": "max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "No consecutive duplicates",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": 1
+            },
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "generate random number between min and max (was: random2)",
+    "tags": [
+        "random",
+        "rand",
+        "dice",
+        "on trigger",
+        "chance",
+        "range"
+    ],
+    "youtubeids": []
 }

@@ -1,8 +1,14 @@
 {
     "authorName": "tim",
-    "id": "0efefbb7-461c-4a34-b7fd-28b89b0ceb3f",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701852628100,
+            "message": "Ops.Value.MaximumSafeInteger renamed to Ops.Number.MaximumSafeInteger",
+            "type": "rename"
+        }
+    ],
     "created": 1520347604810,
-    "summary": "Returns the maximum safe integer (number, constant)",
     "docs": {
         "ports": [
             {
@@ -11,24 +17,25 @@
             }
         ]
     },
+    "id": "0efefbb7-461c-4a34-b7fd-28b89b0ceb3f",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Max Int",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.MaximumSafeInteger renamed to Ops.Number.MaximumSafeInteger",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852628100
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Returns the maximum safe integer (number, constant)",
+    "tags": [
+        "max int",
+        "limit",
+        "9007199254740991",
+        "constant",
+        "biggest"
+    ]
 }

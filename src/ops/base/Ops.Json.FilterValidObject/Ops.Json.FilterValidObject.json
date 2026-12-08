@@ -1,39 +1,47 @@
 {
-    "id": "a851cddb-74e5-41e7-ac75-709beae914fd",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1587048683316
+            "date": 1587048683316,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1587048768999,
-    "summary": "Filter valid objects",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
+    "id": "a851cddb-74e5-41e7-ac75-709beae914fd",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Last Valid Object"
+                "name": "Last Valid Object",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Is Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Filter valid objects",
+    "tags": [
+        "null check",
+        "undefined",
+        "valid",
+        "hold last",
+        "clean",
+        "not empty"
+    ],
+    "youtubeids": []
 }

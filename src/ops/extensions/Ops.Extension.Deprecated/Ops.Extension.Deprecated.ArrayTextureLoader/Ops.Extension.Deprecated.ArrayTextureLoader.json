@@ -1,26 +1,26 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "3",
-                "name": "URLs"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Textures"
-            }
-        ]
-    },
-    "updated": 1534439700913,
     "authorName": "pandur",
-    "id": "3bc1e505-6bff-4c6a-a2b9-1bf7211a526f",
-    "created": 1534439700918,
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1534439700918,
+    "id": "3bc1e505-6bff-4c6a-a2b9-1bf7211a526f",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "URLs",
+                "type": "3"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Textures",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "updated": 1534439700913
 }

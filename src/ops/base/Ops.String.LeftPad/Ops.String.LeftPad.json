@@ -1,39 +1,48 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Char",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Num",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "String",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "create a fixed length string from a number 1 -> 0001",
-    "updated": 1539329157039,
     "authorName": "pandur",
-    "id": "9f4302de-6ae1-4fd0-8be7-c8ed0eca4deb",
     "created": 1519940376160,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "8LJxz7",
+    "id": "9f4302de-6ae1-4fd0-8be7-c8ed0eca4deb",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Char",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "String",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "create a fixed length string from a number 1 -> 0001",
+    "tags": [
+        "zero pad",
+        "padding",
+        "leading zeros",
+        "format",
+        "fixed length",
+        "digits",
+        "number format"
+    ],
+    "updated": 1539329157039
 }

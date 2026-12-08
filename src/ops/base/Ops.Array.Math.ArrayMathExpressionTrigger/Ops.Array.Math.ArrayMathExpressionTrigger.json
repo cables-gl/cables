@@ -1,83 +1,13 @@
 {
-    "id": "e0d5da32-8463-4dfb-89f5-0d755167cd49",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1595496753560
+            "date": 1595496753560,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1664273671849,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 3,
-                "name": "A",
-                "group": "Parameters"
-            },
-            {
-                "type": 3,
-                "name": "B",
-                "group": "Parameters"
-            },
-            {
-                "type": 3,
-                "name": "C",
-                "group": "Parameters"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "group": "Parameters",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "Expression",
-                "group": "Expression"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 3,
-                "name": "Result Array"
-            },
-            {
-                "type": 0,
-                "name": "Array Length",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Expression Valid",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Calculate a user-defined mathematical expression",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -123,6 +53,84 @@
         ]
     },
     "exampleProjectId": "_o2Mue",
+    "id": "e0d5da32-8463-4dfb-89f5-0d755167cd49",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "group": "Parameters",
+                "name": "A",
+                "type": 3
+            },
+            {
+                "group": "Parameters",
+                "name": "B",
+                "type": 3
+            },
+            {
+                "group": "Parameters",
+                "name": "C",
+                "type": 3
+            },
+            {
+                "group": "Parameters",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Parameters",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Parameters",
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Expression",
+                "name": "Expression",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Result Array",
+                "type": 3
+            },
+            {
+                "name": "Array Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Expression Valid",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Calculate a user-defined mathematical expression",
+    "tags": [
+        "formula",
+        "equation",
+        "expression",
+        "calculate",
+        "parser",
+        "on trigger"
+    ],
+    "youtubeids": []
 }

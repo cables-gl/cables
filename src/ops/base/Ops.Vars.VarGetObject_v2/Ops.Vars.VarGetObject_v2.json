@@ -1,46 +1,49 @@
 {
-    "id": "321419d9-69c7-4310-a327-93d310bc2b8e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1593236804398
+            "date": 1593236804398,
+            "message": "created op"
         },
         {
-            "message": " added core lib: vargetset",
             "author": "stephan",
-            "date": 1594107141217
+            "date": 1594107141217,
+            "message": " added core lib: vargetset"
         }
     ],
-    "authorName": "pandur",
-    "created": 1593236823526,
     "coreLibs": [
         "vargetset"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Variable",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Value"
-            }
-        ]
-    },
-    "summary": "Get a variable object",
-    "issues": "",
-    "youtubeids": [
-        "sUR6b0zvuSY"
-    ],
+    "created": 1593236823526,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0pVTp6",
+    "id": "321419d9-69c7-4310-a327-93d310bc2b8e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Value",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get a variable object",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "wireless",
+        "global",
+        "receive",
+        "json"
+    ],
+    "youtubeids": [
+        "sUR6b0zvuSY"
+    ]
 }

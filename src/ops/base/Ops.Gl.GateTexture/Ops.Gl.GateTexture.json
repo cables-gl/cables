@@ -1,52 +1,18 @@
 {
-    "id": "bcf93617-0687-4692-b3aa-16318af686ef",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "op created",
             "author": "pandur",
             "date": 1715862463349,
+            "message": "op created",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1715862463348,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object In",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Pass Through",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "When False index",
-                "values": [
-                    "keep last texture",
-                    "empty texture"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Only Valid Textures",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Object Out",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "Will only allow an Object to be output if the pass through parameter evaluates to true",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -63,10 +29,53 @@
             }
         ]
     },
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "bcf93617-0687-4692-b3aa-16318af686ef",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object In",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Pass Through",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "When False index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "keep last texture",
+                    "empty texture"
+                ]
+            },
+            {
+                "name": "Only Valid Textures",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Object Out",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Will only allow an Object to be output if the pass through parameter evaluates to true",
+    "tags": [
+        "pass",
+        "block",
+        "switch",
+        "allow",
+        "if",
+        "conditional",
+        "mute"
+    ]
 }

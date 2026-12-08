@@ -1,37 +1,37 @@
 {
-    "updated": 1540811817369,
     "authorName": "pandur",
-    "id": "6c33809b-aa32-4ca2-9903-4dbba1ffa299",
-    "created": 1540811679686,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.Gl.TextureEffects.ClearAlpha renamed to Ops.Deprecated.Gl.TextureEffects.ClearAlpha",
             "author": "pandur",
-            "date": 1606807538641
+            "date": 1606807538641,
+            "message": "Ops.Gl.TextureEffects.ClearAlpha renamed to Ops.Deprecated.Gl.TextureEffects.ClearAlpha"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1540811679686,
+    "id": "6c33809b-aa32-4ca2-9903-4dbba1ffa299",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "updated": 1540811817369
 }

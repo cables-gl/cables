@@ -1,31 +1,5 @@
 {
-    "summary": "Triggers all ops below x times (for loop / while)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "exe"
-            },
-            {
-                "type": "0",
-                "name": "num",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "0",
-                "name": "index",
-                "subType": "number"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "0f4d6489-ea7a-436b-b1b3-25a739e150c6",
     "created": 1517218976788,
     "docs": {
         "ports": [
@@ -47,9 +21,44 @@
             }
         ]
     },
-    "youtubeid": "jiOLZaMUH78",
-    "issues": "",
     "exampleProjectId": "VFAfgg",
+    "id": "0f4d6489-ea7a-436b-b1b3-25a739e150c6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": "1"
+            },
+            {
+                "name": "num",
+                "subType": "integer",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "index",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers all ops below x times (for loop / while)",
+    "tags": [
+        "loop",
+        "for loop",
+        "iterate",
+        "multiple times",
+        "count",
+        "while",
+        "cycle"
+    ],
+    "youtubeid": "jiOLZaMUH78"
 }

@@ -1,106 +1,115 @@
 {
     "authorName": "pandur",
-    "id": "68ca4a91-c3ce-4e81-bb84-3ba5f50dfaa1",
-    "created": 1615314888700,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Translate X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Translate Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Translate Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rotation Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Transform normals",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3",
             "author": "pandur",
-            "date": 1596029978529
+            "date": 1596029978529,
+            "message": "Ops.User.pandur.Twist3 renamed to Ops.Gl.ShaderEffects.Twist_v3"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3",
             "author": "pandur",
-            "date": 1615314888700
+            "date": 1615314888700,
+            "message": "cloned op from Ops.Gl.ShaderEffects.Twist_v3"
         },
         {
-            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex",
             "author": "pandur",
-            "date": 1615315844236
+            "date": 1615315844236,
+            "message": "Ops.User.pandur.TransformVertex renamed to Ops.Gl.ShaderEffects.TransformVertex"
         },
         {
-            "message": "fix: can be stacked now",
             "author": "pandur",
-            "date": 1643617007326
+            "date": 1643617007326,
+            "message": "fix: can be stacked now"
         }
     ],
-    "summary": "transform vertices of a mesh via vertex shader",
-    "issues": "",
-    "youtubeids": [
-        "SaKWF6RnsyI"
-    ],
-    "docs": {
-        "ports": []
-    },
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
+    "created": 1615314888700,
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "u1iOhI",
+    "id": "68ca4a91-c3ce-4e81-bb84-3ba5f50dfaa1",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Translate X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Translate Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Translate Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotation X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotation Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Rotation Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Transform normals",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "transform vertices of a mesh via vertex shader",
+    "tags": [
+        "move",
+        "rotate",
+        "scale",
+        "vertex shader",
+        "offset",
+        "deform",
+        "displace"
+    ],
+    "youtubeids": [
+        "SaKWF6RnsyI"
+    ]
 }

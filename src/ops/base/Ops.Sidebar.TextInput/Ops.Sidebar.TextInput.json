@@ -1,38 +1,6 @@
 {
     "authorName": "tim",
-    "id": "5eb07499-79c5-4ed9-b8dc-e904ea4d0e6a",
     "created": 1525809996949,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Link"
-            },
-            {
-                "type": "0",
-                "name": "Text",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Default",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Children"
-            },
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Enter text in the sidebar",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -58,6 +26,48 @@
         ]
     },
     "exampleProjectId": "wa-KH-",
+    "id": "5eb07499-79c5-4ed9-b8dc-e904ea4d0e6a",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": "2"
+            },
+            {
+                "name": "Text",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Default",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": "2"
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Enter text in the sidebar",
+    "tags": [
+        "text field",
+        "input",
+        "string",
+        "type",
+        "textbox",
+        "ui",
+        "gui",
+        "interface"
+    ],
+    "youtubeid": ""
 }

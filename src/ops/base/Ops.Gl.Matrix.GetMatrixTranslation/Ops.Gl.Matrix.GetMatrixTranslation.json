@@ -1,0 +1,57 @@
+{
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1536679364744,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Zz52On",
+    "id": "d5ba91a4-d419-4805-b37f-595c261615b3",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Matrix",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "get translation of a matrix",
+    "tags": [
+        "position",
+        "extract",
+        "read",
+        "location",
+        "mat4",
+        "get position"
+    ]
+}

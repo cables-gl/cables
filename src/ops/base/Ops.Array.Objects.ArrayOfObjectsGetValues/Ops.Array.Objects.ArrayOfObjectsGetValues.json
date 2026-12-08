@@ -1,50 +1,55 @@
 {
-    "id": "e068629a-7963-48b0-853f-a89348d03654",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1571058125240,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1571058175202,
+    "docs": {},
+    "exampleProjectId": "KQGGeT",
+    "id": "e068629a-7963-48b0-853f-a89348d03654",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 5,
-                "name": "Key"
+                "name": "Key",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Numbers Only",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Remove empty/invalid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             }
         ]
     },
-    "summary": "Get an array of values by key of objects in an array",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "KQGGeT",
     "license": "MIT",
-    "isReleased": true
+    "summary": "Extract values for a given key from an array of objects",
+    "tags": [
+        "json",
+        "pluck",
+        "extract",
+        "column",
+        "property",
+        "objects",
+        "map"
+    ]
 }

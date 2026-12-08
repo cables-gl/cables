@@ -1,102 +1,102 @@
 {
-    "id": "95db6f2b-423c-409b-baf1-c759426d82af",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1663503060244
+            "date": 1663503060244,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_shadergraph",
             "author": "pandur",
-            "date": 1663687955934
+            "date": 1663687955934,
+            "message": " added core lib: cgl_shadergraph"
         },
         {
-            "message": "Ops.User.pandur.SG_Sin renamed to Ops.Gl.ShaderGraph.Sin",
             "author": "pandur",
-            "date": 1663688593576
+            "date": 1663688593576,
+            "message": "Ops.User.pandur.SG_Sin renamed to Ops.Gl.ShaderGraph.Sin"
         },
         {
-            "message": "Ops.Gl.ShaderGraph.Sin renamed to Ops.Dev.Gl.ShaderGraph.Sin",
             "author": "pandur",
-            "date": 1666621359755
+            "date": 1666621359755,
+            "message": "Ops.Gl.ShaderGraph.Sin renamed to Ops.Dev.Gl.ShaderGraph.Sin"
         },
         {
-            "message": "cloned op from Ops.Dev.Gl.ShaderGraph.Sin",
             "author": "pandur",
-            "date": 1671099900086
+            "date": 1671099900086,
+            "message": "cloned op from Ops.Dev.Gl.ShaderGraph.Sin"
         },
         {
-            "message": "cloned op from Ops.User.pandur.Max",
             "author": "pandur",
-            "date": 1671099986631
+            "date": 1671099986631,
+            "message": "cloned op from Ops.User.pandur.Max"
         },
         {
+            "author": "pandur",
+            "date": 1671100287148,
             "message": "Ops.User.pandur.Min renamed to Ops.Dev.Gl.ShaderGraph.Min",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1671100287148
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Dev.Gl.ShaderGraph.Min",
             "author": "pandur",
-            "date": 1671101530187
+            "date": 1671101530187,
+            "message": "cloned op from Ops.Dev.Gl.ShaderGraph.Min"
         },
         {
+            "author": "pandur",
+            "date": 1671101592322,
             "message": "Ops.User.pandur.Distance renamed to Ops.Dev.Gl.ShaderGraph.Distance",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1671101592322
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1679584993818,
             "message": "Ops.Dev.Gl.ShaderGraph.Distance renamed to Ops.Team.ShaderGraph.Distance",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1679584993818
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Team.ShaderGraph.Distance",
             "author": "pandur",
-            "date": 1688545762456
+            "date": 1688545762456,
+            "message": "cloned op from Ops.Team.ShaderGraph.Distance"
         },
         {
+            "author": "pandur",
+            "date": 1786536624688,
             "message": "op Team.ShaderGraph.Smoothstep was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1786536624688
+            "type": "deprecation"
         }
     ],
-    "authorName": "pandur",
-    "created": 1688545762456,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "edge 0",
-                "objType": "sg_float"
-            },
-            {
-                "type": 2,
-                "name": "edge 1",
-                "objType": "sg_float"
-            },
-            {
-                "type": 2,
-                "name": "x",
-                "objType": "sg_genType"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "result",
-                "objType": "sg_float"
-            }
-        ]
-    },
     "coreLibs": [
         "cgl_shadergraph",
         "cgl"
     ],
+    "created": 1688545762456,
+    "id": "95db6f2b-423c-409b-baf1-c759426d82af",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "edge 0",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "edge 1",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "x",
+                "objType": "sg_genType",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT"
 }

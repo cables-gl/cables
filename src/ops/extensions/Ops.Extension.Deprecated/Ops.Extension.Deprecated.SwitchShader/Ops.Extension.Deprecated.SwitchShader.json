@@ -1,59 +1,59 @@
 {
-    "summary": "Switch between two shaders",
     "authorName": "pandur",
-    "id": "34ae93a7-ceb4-4e02-8d6f-a38f5e6c732b",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335437028,
+            "message": "Ops.Gl.Shader.ShaderSwitch renamed to Ops.Gl.Shader.SwitchShader"
+        },
+        {
+            "author": "pandur",
+            "date": 1750153858684,
+            "message": "op Gl.Shader.SwitchShader was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519816251808,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cDlpii",
+    "id": "34ae93a7-ceb4-4e02-8d6f-a38f5e6c732b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "value",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "shader true"
+                "name": "shader true",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "shader false"
+                "name": "shader false",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "shaderOut"
+                "name": "shaderOut",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Shader.ShaderSwitch renamed to Ops.Gl.Shader.SwitchShader",
-            "author": "pandur",
-            "date": 1560335437028
-        },
-        {
-            "message": "op Gl.Shader.SwitchShader was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1750153858684
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "cDlpii",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Switch between two shaders"
 }

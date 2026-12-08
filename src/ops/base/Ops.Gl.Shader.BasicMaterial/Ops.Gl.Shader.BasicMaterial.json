@@ -1,102 +1,16 @@
 {
-    "summary": "A material without shading",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "a",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "texture"
-            },
-            {
-                "type": "2",
-                "name": "textureOpacity"
-            },
-            {
-                "type": "0",
-                "name": "colorizeTexture",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "billboard",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Opacity TexCoords Transform",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "preMultiplied alpha",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "diffuseRepeatX",
-                "group": "Transform Texture",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "diffuseRepeatY",
-                "group": "Transform Texture",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Tex Offset X",
-                "group": "Transform Texture",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Tex Offset Y",
-                "group": "Transform Texture",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "2",
-                "name": "shader"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "85ae5cfa-5eca-4dd8-8b30-850ac34f7cd5",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559048514854,
+            "message": "code cleanup - ports "
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1505310811893,
     "docs": {
         "ports": [
@@ -130,18 +44,115 @@
             }
         ]
     },
-    "youtubeid": "F-CUdHq40Pc",
-    "changelog": [
-        {
-            "message": "code cleanup - ports ",
-            "author": "andro",
-            "date": 1559048514854
-        }
-    ],
     "exampleProjectId": "SKCL88",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "85ae5cfa-5eca-4dd8-8b30-850ac34f7cd5",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "texture",
+                "type": "2"
+            },
+            {
+                "name": "textureOpacity",
+                "type": "2"
+            },
+            {
+                "name": "colorizeTexture",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "billboard",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Opacity TexCoords Transform",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "preMultiplied alpha",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Transform Texture",
+                "name": "diffuseRepeatX",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Transform Texture",
+                "name": "diffuseRepeatY",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Transform Texture",
+                "name": "Tex Offset X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Transform Texture",
+                "name": "Tex Offset Y",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "shader",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "A material without shading",
+    "tags": [
+        "unlit",
+        "flat",
+        "color",
+        "texture",
+        "simple",
+        "standard material",
+        "default",
+        "no lighting",
+        "diffuse color"
+    ],
+    "youtubeid": "F-CUdHq40Pc"
 }

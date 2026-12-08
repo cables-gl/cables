@@ -1,56 +1,23 @@
 {
-    "id": "699023ff-8297-441d-ab21-5234d904ed0d",
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Home"
-            },
-            {
-                "type": 5,
-                "name": "Downloads"
-            },
-            {
-                "type": 5,
-                "name": "Documents"
-            },
-            {
-                "type": 5,
-                "name": "Desktop"
-            },
-            {
-                "type": 5,
-                "name": "Exe"
-            },
-            {
-                "type": 5,
-                "name": "Patch"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "license": "MIT",
-    "created": 1724316833337,
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1724316833338
+            "date": 1724316833338,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "add patchdir output port",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1770825929988
+            "date": 1770825929988,
+            "message": "add patchdir output port",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
         "standalone_electron"
     ],
-    "summary": "Get Default System Directories Paths",
-    "exampleProjectId": "7hftun",
+    "created": 1724316833337,
     "docs": {
         "ports": [
             {
@@ -79,5 +46,48 @@
             }
         ]
     },
-    "isReleased": true
+    "exampleProjectId": "7hftun",
+    "id": "699023ff-8297-441d-ab21-5234d904ed0d",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Home",
+                "type": 5
+            },
+            {
+                "name": "Downloads",
+                "type": 5
+            },
+            {
+                "name": "Documents",
+                "type": 5
+            },
+            {
+                "name": "Desktop",
+                "type": 5
+            },
+            {
+                "name": "Exe",
+                "type": 5
+            },
+            {
+                "name": "Patch",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get Default System Directories Paths",
+    "tags": [
+        "home",
+        "documents",
+        "desktop",
+        "downloads",
+        "temp",
+        "user folder",
+        "paths",
+        "appdata"
+    ]
 }

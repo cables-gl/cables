@@ -1,90 +1,99 @@
 {
-    "id": "dbd46acc-d915-4800-980d-5868577859bd",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "added pixelformat selection",
-            "type": "feature",
             "author": "pandur",
-            "date": 1765974967213
+            "date": 1765974967213,
+            "message": "added pixelformat selection",
+            "type": "feature"
         },
         {
-            "message": "Added scale parameter to control the width/height of the resulting grid",
-            "type": "feature",
             "author": "pandur",
-            "date": 1769505653738
+            "date": 1769505653738,
+            "message": "Added scale parameter to control the width/height of the resulting grid",
+            "type": "feature"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1769504440461,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 2,
-                "name": "RGBE Texture",
-                "uititle": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Aspect",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Threshold",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Format index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Repeats",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Repeats Spacing",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "HDR Texture",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "convert a texture to a 3d coordinate grid storing coordinates in texture RGB channels",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [
-        "PrkdnENo8wQ"
-    ],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "nMBUVW",
+    "id": "dbd46acc-d915-4800-980d-5868577859bd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "RGBE Texture",
+                "objType": "texture",
+                "type": 2,
+                "uititle": "Texture"
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pixel Format index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Repeats",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Repeats Spacing",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "HDR Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "convert a texture to a 3d coordinate grid storing coordinates in texture RGB channels",
+    "tags": [
+        "positions",
+        "points",
+        "pixels to xyz",
+        "displacement",
+        "3d grid",
+        "data",
+        "convert"
+    ],
+    "youtubeids": [
+        "PrkdnENo8wQ"
+    ]
 }

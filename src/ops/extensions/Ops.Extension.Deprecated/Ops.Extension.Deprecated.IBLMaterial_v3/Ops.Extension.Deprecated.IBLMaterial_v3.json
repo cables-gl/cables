@@ -1,192 +1,16 @@
 {
     "authorName": "pandur",
-    "id": "72b76873-b2da-42ff-b965-f152e8664b7c",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1654583757101,
+            "message": "Ops.Gl.Shader.IBLMaterial_v3 renamed to Ops.Deprecated.Gl.Shader.IBLMaterial_v3"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1554116584894,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "2",
-                "name": "Lightmap"
-            },
-            {
-                "type": "2",
-                "name": "Diffuse"
-            },
-            {
-                "type": "2",
-                "name": "Reflection Cubemap",
-                "group": "Reflection"
-            },
-            {
-                "type": "0",
-                "name": "Reflection Amount",
-                "group": "Reflection",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Reflection Mask",
-                "group": "Reflection"
-            },
-            {
-                "type": "0",
-                "name": "SampleRotation",
-                "group": "Reflection",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Roughness",
-                "group": "Roughness",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Roughness Map",
-                "group": "Roughness"
-            },
-            {
-                "type": "0",
-                "name": "Screenspace Normals",
-                "group": "Normals",
-                "subType": "boolean"
-            },
-            {
-                "type": "2",
-                "name": "Normal Map",
-                "group": "Normals"
-            },
-            {
-                "type": "0",
-                "name": "Normal Intensity",
-                "group": "Normals",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Normal Flip",
-                "group": "Normals",
-                "subType": "boolean"
-            },
-            {
-                "type": "2",
-                "name": "AO",
-                "group": "AO Map"
-            },
-            {
-                "type": "0",
-                "name": "AO Intensity",
-                "group": "AO Map",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Opacity Map"
-            },
-            {
-                "type": "0",
-                "name": "Opacity Source Channel index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Opacity Source Channel",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Opacity",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Fresnel",
-                "group": "Fresnel",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "Amount",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Width",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Exponent",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "r",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Repeat X",
-                "group": "Texture Transform",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Repeat Y",
-                "group": "Texture Transform",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset X",
-                "group": "Texture Transform",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Offset Y",
-                "group": "Texture Transform",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Transform Opacity",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "2",
-                "name": "Shader"
-            }
-        ]
-    },
-    "summary": " image based lighting material using cubemaps",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -315,18 +139,194 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "mhtbcl",
-    "changelog": [
-        {
-            "message": "Ops.Gl.Shader.IBLMaterial_v3 renamed to Ops.Deprecated.Gl.Shader.IBLMaterial_v3",
-            "author": "pandur",
-            "date": 1654583757101
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "72b76873-b2da-42ff-b965-f152e8664b7c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Lightmap",
+                "type": "2"
+            },
+            {
+                "name": "Diffuse",
+                "type": "2"
+            },
+            {
+                "group": "Reflection",
+                "name": "Reflection Cubemap",
+                "type": "2"
+            },
+            {
+                "group": "Reflection",
+                "name": "Reflection Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Reflection",
+                "name": "Reflection Mask",
+                "type": "2"
+            },
+            {
+                "group": "Reflection",
+                "name": "SampleRotation",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Roughness",
+                "name": "Roughness",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Roughness",
+                "name": "Roughness Map",
+                "type": "2"
+            },
+            {
+                "group": "Normals",
+                "name": "Screenspace Normals",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Normals",
+                "name": "Normal Map",
+                "type": "2"
+            },
+            {
+                "group": "Normals",
+                "name": "Normal Intensity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Normals",
+                "name": "Normal Flip",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "AO Map",
+                "name": "AO",
+                "type": "2"
+            },
+            {
+                "group": "AO Map",
+                "name": "AO Intensity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Opacity Map",
+                "type": "2"
+            },
+            {
+                "name": "Opacity Source Channel index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Opacity Source Channel",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Opacity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "Amount",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "Width",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "Exponent",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Fresnel",
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Repeat X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Repeat Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Offset X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Texture Transform",
+                "name": "Offset Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Transform Opacity",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "Shader",
+                "type": "2"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": " image based lighting material using cubemaps",
+    "youtubeids": []
 }

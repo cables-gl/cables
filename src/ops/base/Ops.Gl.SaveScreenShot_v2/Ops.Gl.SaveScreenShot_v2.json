@@ -1,50 +1,17 @@
 {
-    "id": "06bb7f67-dc32-4417-8d89-c86f7f533735",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1599662719074
+            "date": 1599662719074,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1599662777064,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Filename"
-            },
-            {
-                "type": 0,
-                "name": "Use Canvas Size",
-                "subType": "boolean"
-            },
-            {
-                "type": 1,
-                "name": "Screenshot"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "Download the current screen content as png file",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -66,10 +33,52 @@
         ]
     },
     "exampleProjectId": "OB0Qmi",
-    "caniusequery": "",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "06bb7f67-dc32-4417-8d89-c86f7f533735",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "Use Canvas Size",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Screenshot",
+                "type": 1
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Download the current screen content as png file",
+    "tags": [
+        "screenshot",
+        "capture",
+        "png",
+        "export",
+        "download",
+        "save image",
+        "print screen"
+    ],
+    "youtubeids": []
 }

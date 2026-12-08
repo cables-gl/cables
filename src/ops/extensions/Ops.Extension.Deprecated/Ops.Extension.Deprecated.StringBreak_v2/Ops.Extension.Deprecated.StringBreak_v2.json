@@ -1,40 +1,40 @@
 {
-    "id": "f45945ab-88c7-458d-ab2a-38b39050a984",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1596094375376,
+            "message": "Ops.String.StringBreak_v2 renamed to Ops.Deprecated.String.StringBreak_v2"
+        }
+    ],
     "created": 1543053907746,
+    "docs": {
+        "ports": []
+    },
+    "id": "f45945ab-88c7-458d-ab2a-38b39050a984",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "5",
-                "name": "String"
+                "name": "String",
+                "type": "5"
             },
             {
-                "type": "0",
                 "name": "Max Line Chars",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "breaks into a string after [num] chars",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.String.StringBreak_v2 renamed to Ops.Deprecated.String.StringBreak_v2",
-            "author": "pandur",
-            "date": 1596094375376
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

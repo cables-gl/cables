@@ -1,60 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Chrome File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Firefox File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Safari File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "IE <= 11 File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Edge File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Opera File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Default File",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Browser Specific File",
-                "subType": "string"
-            },
-            {
-                "type": "0",
-                "name": "Detected Browser",
-                "subType": "string"
-            }
-        ]
-    },
     "authorName": "tim",
-    "id": "3bf999bc-3433-4893-9c85-9633e096c01d",
     "created": 1521035142050,
-    "summary": "Outputs a specific file for each browser",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -96,6 +42,69 @@
         ]
     },
     "exampleProjectId": "CfJkIk",
+    "id": "3bf999bc-3433-4893-9c85-9633e096c01d",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Chrome File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Firefox File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Safari File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "IE <= 11 File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Edge File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Opera File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Default File",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Browser Specific File",
+                "subType": "string",
+                "type": "0"
+            },
+            {
+                "name": "Detected Browser",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs a specific file for each browser",
+    "tags": [
+        "safari",
+        "chrome",
+        "firefox",
+        "detect browser",
+        "fallback",
+        "compatibility",
+        "codec"
+    ],
+    "youtubeid": ""
 }

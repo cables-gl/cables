@@ -1,28 +1,19 @@
 {
     "authorName": "pandur",
-    "id": "63ec7ad7-a436-4f72-8b5e-257cc20049d4",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560412383059,
+            "message": "Ops.Value.TriggerOnChange renamed to Ops.Value.TriggerOnChangeNumber"
+        },
+        {
+            "author": "pandur",
+            "date": 1701853513618,
+            "message": "Ops.Value.TriggerOnChangeNumber renamed to Ops.Number.TriggerOnChangeNumber",
+            "type": "rename"
+        }
+    ],
     "created": 1739808305213,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "triggers every time the input value changed",
     "docs": {
         "ports": [
             {
@@ -39,33 +30,51 @@
             }
         ]
     },
+    "exampleProjectId": "8y5hVJ",
+    "id": "63ec7ad7-a436-4f72-8b5e-257cc20049d4",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers every time the input value changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "value changed"
+    ],
     "todos": [
         {
-            "message": "rename to Ops.Value.TriggerOnChangeNumber",
             "author": "pandur",
-            "id": "c5a06cf4-8651-42cb-81ff-e23fec6bfcdb",
             "date": 1557996991073,
             "deleted": true,
             "deletedBy": "stephan",
-            "deletedDate": 1628170082434
+            "deletedDate": 1628170082434,
+            "id": "c5a06cf4-8651-42cb-81ff-e23fec6bfcdb",
+            "message": "rename to Ops.Value.TriggerOnChangeNumber"
         }
     ],
-    "changelog": [
-        {
-            "message": "Ops.Value.TriggerOnChange renamed to Ops.Value.TriggerOnChangeNumber",
-            "author": "pandur",
-            "date": 1560412383059
-        },
-        {
-            "message": "Ops.Value.TriggerOnChangeNumber renamed to Ops.Number.TriggerOnChangeNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853513618
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "8y5hVJ",
-    "license": "MIT",
-    "isReleased": true
+    "youtubeids": []
 }

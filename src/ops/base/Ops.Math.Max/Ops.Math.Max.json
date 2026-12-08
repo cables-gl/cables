@@ -1,26 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Maximum",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Sets the output to the input value which is higher",
+    "authorName": "pandur",
+    "created": 1542026227242,
     "docs": {
         "ports": [
             {
@@ -37,10 +17,36 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1542026227242,
-    "id": "07f0be49-c226-4029-8039-3b620145dc2a",
-    "license": "MIT",
     "exampleProjectId": "hV3X7i",
-    "isReleased": true
+    "id": "07f0be49-c226-4029-8039-3b620145dc2a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Maximum",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sets the output to the input value which is higher",
+    "tags": [
+        "larger",
+        "maximum",
+        "highest",
+        "bigger of two"
+    ]
 }

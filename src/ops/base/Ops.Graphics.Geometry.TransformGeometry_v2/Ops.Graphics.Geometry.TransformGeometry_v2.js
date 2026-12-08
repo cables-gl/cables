@@ -3,9 +3,9 @@ const
     transX = op.inFloat("Translate X"),
     transY = op.inFloat("Translate Y"),
     transZ = op.inFloat("Translate Z"),
-    scaleX = op.inValueSlider("Scale X", 1),
-    scaleY = op.inValueSlider("Scale Y", 1),
-    scaleZ = op.inValueSlider("Scale Z", 1),
+    scaleX = op.inFloatSlider("Scale X", 1),
+    scaleY = op.inFloatSlider("Scale Y", 1),
+    scaleZ = op.inFloatSlider("Scale Z", 1),
     rotX = op.inFloat("Rotation X"),
     rotY = op.inFloat("Rotation Y"),
     rotZ = op.inFloat("Rotation Z"),
@@ -26,6 +26,22 @@ const rotVec = vec3.create();
 const emptyVec = vec3.create();
 const transVec = vec3.create();
 const centerVec = vec3.create();
+
+function rotateDirections(arr)
+{
+    for (let i = 0; i < arr.length; i += 3)
+    {
+        vec3.set(rotVec, arr[i + 0], arr[i + 1], arr[i + 2]);
+
+        vec3.rotateZ(rotVec, rotVec, emptyVec, rotZ.get() * CGL.DEG2RAD);
+        vec3.rotateY(rotVec, rotVec, emptyVec, rotY.get() * CGL.DEG2RAD);
+        vec3.rotateX(rotVec, rotVec, emptyVec, rotX.get() * CGL.DEG2RAD);
+
+        arr[i + 0] = rotVec[0];
+        arr[i + 1] = rotVec[1];
+        arr[i + 2] = rotVec[2];
+    }
+}
 
 function update()
 {
@@ -62,6 +78,10 @@ function update()
             geom.vertices[i + 1] = rotVec[1];
             geom.vertices[i + 2] = rotVec[2];
         }
+
+        rotateDirections(geom.vertexNormals);
+        rotateDirections(geom.tangents);
+        rotateDirections(geom.biTangents);
 
         outGeom.setRef(geom);
     }

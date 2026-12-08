@@ -1,81 +1,90 @@
 {
-    "id": "bccdb19d-6786-4656-90d7-e798346ea644",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1592575974267
+            "date": 1592575974267,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.GLTF.GltfNodeTransform renamed to Ops.Gl.GLTF.GltfTransformNode",
             "author": "pandur",
-            "date": 1592717084269
+            "date": 1592717084269,
+            "message": "Ops.Gl.GLTF.GltfNodeTransform renamed to Ops.Gl.GLTF.GltfTransformNode"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1592576017304,
+    "docs": {
+        "ports": []
+    },
+    "id": "bccdb19d-6786-4656-90d7-e798346ea644",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Translate X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Translate Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rotation Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "set transformation of a gltf node",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "move node",
+        "rotate",
+        "scale",
+        "override transform",
+        "animate part",
+        "manipulate",
+        "set"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

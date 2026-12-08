@@ -1,26 +1,13 @@
 {
-    "updated": 1538043807835,
     "authorName": "pandur",
-    "id": "13acd08f-fbd6-4cea-b577-53a76d7d8bed",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1572948022924,
+            "message": "Ops.Devices.Midi.LaunchPadScroller renamed to Ops.Deprecated.Devices.Midi.LaunchPadScroller"
+        }
+    ],
     "created": 1516129311279,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Event Input"
-            },
-            {
-                "type": "1",
-                "name": "exec"
-            },
-            {
-                "type": "0",
-                "name": "Offset X",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Scroller for Novation Launchpad Mini",
     "docs": {
         "ports": [
             {
@@ -37,14 +24,27 @@
             }
         ]
     },
-    "youtubeid": "",
-    "changelog": [
-        {
-            "message": "Ops.Devices.Midi.LaunchPadScroller renamed to Ops.Deprecated.Devices.Midi.LaunchPadScroller",
-            "author": "pandur",
-            "date": 1572948022924
-        }
-    ],
+    "id": "13acd08f-fbd6-4cea-b577-53a76d7d8bed",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Event Input",
+                "type": "2"
+            },
+            {
+                "name": "exec",
+                "type": "1"
+            },
+            {
+                "name": "Offset X",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Scroller for Novation Launchpad Mini",
+    "updated": 1538043807835,
+    "youtubeid": ""
 }

@@ -1,62 +1,72 @@
 {
-    "id": "8933d01f-39ac-428c-a64b-902c534a4fc0",
+    "authorName": "GeertVanDamme",
     "changelog": [
         {
-            "message": "created op",
             "author": "GeertVanDamme",
-            "date": 1605644922445
+            "date": 1605644922445,
+            "message": "created op"
         },
         {
-            "message": " added lib: moment.js",
             "author": "pandur",
-            "date": 1606335426722
+            "date": 1606335426722,
+            "message": " added lib: moment.js"
         }
     ],
-    "authorName": "GeertVanDamme",
     "created": 1605644930764,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Timestamp",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Date"
-            },
-            {
-                "type": "5",
-                "name": "Format"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "StringDate"
-            }
-        ]
-    },
-    "summary": "String representation of a date",
-    "docs": {},
-    "exampleProjectId": "mzfGGl",
-    "isReleased": true,
+    "credits": [
+        {
+            "author": "OpenJS Foundation",
+            "date": 1790182925369,
+            "licence": "Public Domain",
+            "title": "moment.js",
+            "url": "https://momentjs.com/",
+            "username": "stephan",
+            "version": ""
+        }
+    ],
     "dependencies": [
         {
             "src": "./moment.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "moment.js",
-            "author": "OpenJS Foundation",
-            "url": "https://momentjs.com/",
-            "licence": "Public Domain",
-            "version": "",
-            "username": "stephan",
-            "date": 1790182925369
-        }
-    ],
-    "license": "MIT"
+    "docs": {},
+    "exampleProjectId": "mzfGGl",
+    "id": "8933d01f-39ac-428c-a64b-902c534a4fc0",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Timestamp",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Date",
+                "type": "2"
+            },
+            {
+                "name": "Format",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "StringDate",
+                "type": "5"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "String representation of a date",
+    "tags": [
+        "format",
+        "string",
+        "locale",
+        "pretty",
+        "display date",
+        "strftime",
+        "text",
+        "toLocaleString"
+    ]
 }

@@ -1,71 +1,27 @@
 {
-    "id": "3305b74b-d48a-4671-b456-fd9a64e8d0f3",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1594817106853
+            "date": 1594817106853,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1701855818691,
             "message": "Ops.Gl.TextureEffects.LumaKey_v2 renamed to Ops.Gl.ImageCompose.LumaKey_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855818691
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Gl.ImageCompose.LumaKey_v2",
             "author": "pandur",
-            "date": 1702920093206
+            "date": 1702920093206,
+            "message": "cloned op from Ops.Gl.ImageCompose.LumaKey_v2"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1702920093206,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Invert",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Black White",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Remove Alpha",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Remap",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Threshold low ",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Threshold high",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Remove darkest or brightest parts of the image",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -95,9 +51,61 @@
         ]
     },
     "exampleProjectId": "ukO5qe",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "3305b74b-d48a-4671-b456-fd9a64e8d0f3",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Black White",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Remove Alpha",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Remap",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Threshold low ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Threshold high",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Remove darkest or brightest parts of the image",
+    "tags": [
+        "luminance",
+        "key",
+        "brightness mask",
+        "matte",
+        "cutout",
+        "threshold"
+    ]
 }

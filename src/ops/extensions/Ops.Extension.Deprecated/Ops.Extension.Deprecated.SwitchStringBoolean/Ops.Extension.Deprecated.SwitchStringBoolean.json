@@ -1,23 +1,19 @@
 {
-    "id": "19e3c428-22ce-45a3-b903-fddfc46fc0a3",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1550740418598
+            "date": 1550740418598,
+            "message": "created op"
         },
         {
-            "message": "Ops.String.SwitchStringBoolean renamed to Ops.Deprecated.String.SwitchStringBoolean",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706775967492
+            "date": 1706775967492,
+            "message": "Ops.String.SwitchStringBoolean renamed to Ops.Deprecated.String.SwitchStringBoolean",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1550740548820,
-    "summary": "Switch between two strings with a boolean",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -38,29 +34,33 @@
             }
         ]
     },
+    "id": "19e3c428-22ce-45a3-b903-fddfc46fc0a3",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "5",
-                "name": "True"
+                "name": "True",
+                "type": "5"
             },
             {
-                "type": "5",
-                "name": "False"
+                "name": "False",
+                "type": "5"
             }
         ],
         "portsOut": [
             {
-                "type": "5",
-                "name": "Result"
+                "name": "Result",
+                "type": "5"
             }
         ]
     },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Switch between two strings with a boolean",
+    "youtubeid": ""
 }

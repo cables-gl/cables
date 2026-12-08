@@ -1,36 +1,13 @@
 {
-    "id": "02ca1ecb-b087-4000-90f9-de96dca2f459",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1597848371922
+            "date": 1597848371922,
+            "message": "created op"
         }
     ],
-    "authorName": "andro",
     "created": 1597848388840,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            },
-            {
-                "type": 0,
-                "name": "Convert to numbers",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array out"
-            }
-        ]
-    },
-    "summary": "Turn a string into an array of single characters or ASCII numbers",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -48,6 +25,37 @@
         ]
     },
     "exampleProjectId": "30a1rn",
+    "id": "02ca1ecb-b087-4000-90f9-de96dca2f459",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            },
+            {
+                "name": "Convert to numbers",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Turn a string into an array of single characters or ASCII numbers",
+    "tags": [
+        "characters",
+        "letters",
+        "ascii",
+        "char codes",
+        "split",
+        "unicode"
+    ],
+    "youtubeids": []
 }

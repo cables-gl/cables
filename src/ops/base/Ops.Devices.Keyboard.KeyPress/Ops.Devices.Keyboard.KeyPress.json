@@ -1,25 +1,10 @@
 {
-    "updated": 1518868429004,
     "authorName": "pandur",
-    "id": "023d1e35-1231-4c50-a044-4a0e63609ba5",
+    "caniusequery": "",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1518868364510,
-    "layout": {
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "on press"
-            },
-            {
-                "type": "0",
-                "name": "key code"
-            },
-            {
-                "type": "0",
-                "name": "Char"
-            }
-        ]
-    },
-    "summary": "triggers when a key is pressed",
     "docs": {
         "ports": [
             {
@@ -33,12 +18,37 @@
         ]
     },
     "exampleProjectId": "lmGgPZ",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "023d1e35-1231-4c50-a044-4a0e63609ba5",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsOut": [
+            {
+                "name": "on press",
+                "type": "1"
+            },
+            {
+                "name": "key code",
+                "type": "0"
+            },
+            {
+                "name": "Char",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers when a key is pressed",
+    "tags": [
+        "keyboard",
+        "key down",
+        "keydown",
+        "input",
+        "hotkey",
+        "shortcut",
+        "button",
+        "type"
+    ],
+    "updated": 1518868429004,
+    "youtubeids": []
 }

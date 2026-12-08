@@ -1,62 +1,70 @@
 {
-    "id": "26e9b9cd-4069-4e0c-b2ee-ee1c5474c004",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1768473210492
+            "date": 1768473210492,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Added an array \"group\" output, containing the input index for each merged value",
-            "type": "feature",
             "author": "pandur",
-            "date": 1787736898077
+            "date": 1787736898077,
+            "message": "Added an array \"group\" output, containing the input index for each merged value",
+            "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1768473210492,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "T3Ir9a",
+    "id": "26e9b9cd-4069-4e0c-b2ee-ee1c5474c004",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Arrays_0",
+                "group": "Arrays",
                 "longPort": 3,
-                "group": "Arrays"
+                "name": "Arrays_0",
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_1",
-                "group": "Arrays"
+                "type": 3
             },
             {
-                "type": 3,
+                "group": "Arrays",
                 "name": "Arrays_2",
-                "uititle": "add port",
-                "group": "Arrays"
+                "type": 3,
+                "uititle": "add port"
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Groups"
+                "name": "Groups",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Merge multiple arrays - in consecutive order",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "T3Ir9a",
-    "isReleased": true
+    "summary": "Merge multiple arrays - in consecutive order",
+    "tags": [
+        "concat",
+        "join",
+        "combine",
+        "append",
+        "concatenate",
+        "many inputs"
+    ]
 }

@@ -1,52 +1,62 @@
 {
-    "id": "009745ac-fc86-42ef-a26d-2d782262d339",
-    "created": 1727173067469,
-    "license": "MIT",
     "authorName": "pandur",
+    "caniusequery": "webgpu",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1738596490753
+            "date": 1738596490753,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.DefaultTextures renamed to Ops.Extension.WebGpu.DefaultTextures",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744375034498
+            "date": 1744375034498,
+            "message": "Extension.WebGpu.Dev.DefaultTextures renamed to Ops.Extension.WebGpu.DefaultTextures",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Texture index",
-                "values": [
-                    "Default",
-                    "Error",
-                    "Empty"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result",
-                "objType": "texture"
-            }
-        ]
-    },
     "coreLibs": [
         "cgp_webgpuop",
         "cgp"
     ],
-    "exampleProjectId": "nQEVKB",
+    "created": 1727173067469,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "nQEVKB",
+    "id": "009745ac-fc86-42ef-a26d-2d782262d339",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Default",
+                    "Error",
+                    "Empty"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "Outputs textures",
-    "caniusequery": "webgpu",
-    "isReleased": true
+    "tags": [
+        "webgpu",
+        "gpu",
+        "white",
+        "black",
+        "placeholder",
+        "fallback",
+        "textures",
+        "defaults"
+    ]
 }

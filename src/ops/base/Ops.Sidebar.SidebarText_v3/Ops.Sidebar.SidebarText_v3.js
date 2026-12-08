@@ -5,6 +5,7 @@ const inId = op.inString("Id", "");
 
 // outputs
 const siblingsPort = op.outObject("childs");
+labelPort.setUiAttribs({ "display": "text" });
 
 // vars
 const el = document.createElement("div");
@@ -13,7 +14,7 @@ el.classList.add("cablesEle");
 el.classList.add("sidebar__item");
 el.classList.add("sidebar__text");
 const label = document.createElement("div");
-label.classList.add("sidebar__item-label");
+// label.classList.add("sidebar__item-label");
 const labelText = document.createElement("div"); // document.createTextNode(labelPort.get());
 const inVisible = op.inBool("Visible", true);
 

@@ -1,33 +1,26 @@
 {
     "authorName": "stephan",
-    "id": "574513c7-472b-433c-bf99-d906d3c737cd",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1736850815747,
+            "message": "change errorlevels, show hint when no path provided",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1741354786849,
+            "message": "change \"found\" port to boolNum type",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1747829069910,
+            "message": "show full path in extended title",
+            "type": "improvement"
+        }
+    ],
     "created": 1596729422402,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Object"
-            },
-            {
-                "type": 5,
-                "name": "Path"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Output"
-            },
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Returns the object at the position defined by a path",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -45,26 +38,44 @@
         ]
     },
     "exampleProjectId": "-Zlrln",
-    "changelog": [
-        {
-            "message": "change errorlevels, show hint when no path provided",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1736850815747
-        },
-        {
-            "message": "change \"found\" port to boolNum type",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1741354786849
-        },
-        {
-            "message": "show full path in extended title",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1747829069910
-        }
-    ],
+    "id": "574513c7-472b-433c-bf99-d906d3c737cd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Object",
+                "type": 2
+            },
+            {
+                "name": "Path",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Output",
+                "type": 2
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Returns the object at the position defined by a path",
+    "tags": [
+        "query",
+        "jsonpath",
+        "nested",
+        "lookup",
+        "get",
+        "object",
+        "path",
+        "access",
+        "dot notation"
+    ],
+    "youtubeids": []
 }

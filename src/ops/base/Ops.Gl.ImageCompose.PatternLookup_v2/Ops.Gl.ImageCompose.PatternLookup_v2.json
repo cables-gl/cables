@@ -1,0 +1,99 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796315888788,
+            "message": "created as a new version of Ops.Gl.ImageCompose.PatternLookup",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1796315888788,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "DvW9LC",
+    "id": "306c9e80-7414-41ad-b6ce-e1c7855df3b7",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Atlas",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Parts",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Columns",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Invert",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Flip Atlas Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Atlas Inset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Grid",
+                "name": "Crossfade",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "map a pattern to value levels of your texture",
+    "tags": [
+        "pattern",
+        "levels",
+        "halftone",
+        "hatching",
+        "threshold",
+        "map",
+        "tone"
+    ]
+}

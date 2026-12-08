@@ -77,6 +77,7 @@ function reload(addCachebuster, force = false)
 
     op.setUiAttrib({ "extendTitle": CABLES.basename(filename.get()) });
     op.setUiError("jsonerr", null);
+    op.setUiError("httperr", null);
 
     let httpClient = CABLES.ajax;
     if (jsonp.get()) httpClient = CABLES.jsonp;
@@ -95,36 +96,49 @@ function reload(addCachebuster, force = false)
                 outDuration.set(Math.round(performance.now() - startTime));
                 outData.set(null);
                 outString.set(null);
-                outStatus.set(xhr.status);
+                outStatus.set(xhr ? xhr.status : 0); // jsonp has no xhr
 
-                // if (err)
-                // {
-                //     op.logError(err);
-                //     // op.patch.loading.finished(loadingId);
-                //     // isLoading.set(false);
-                //     // return;
-                // }
-                try
+                let success = true;
+
+                if (xhr && xhr.status === 0)
                 {
+                    op.setUiError("httperr", "Request failed: network error, CORS or offline");
+                    success = false;
+                }
+                else
+                {
+                    if (err) op.setUiError("httperr", "HTTP status " + xhr.status, 1);
+
                     let data = _data;
-                    if (typeof data === "string" && inParseJson.get())
+                    if (typeof data === "string")
                     {
-                        data = JSON.parse(_data);
-                        outData.set(data);
+                        outString.set(data);
+                        if (inParseJson.get())
+                        {
+                            if (data.trim().length === 0) data = null; // empty body, e.g. 204 or HEAD
+                            else
+                            {
+                                try
+                                {
+                                    data = JSON.parse(data);
+                                }
+                                catch (e)
+                                {
+                                    op.setUiError("jsonerr", "Response is not valid JSON: " + e.message);
+                                    data = null;
+                                    success = false;
+                                }
+                            }
+                            outData.set(data);
+                        }
                     }
-                    outString.set(_data);
-                    op.uiAttr({ "error": null });
-                    op.patch.loading.finished(loadingId);
-                    outTrigger.trigger();
-                    isLoading.set(false);
+                    else outData.set(data);
                 }
-                catch (e)
-                {
-                    op.logError(e);
-                    op.setUiError("jsonerr", "Problem while loading json:<br/>" + e);
-                    op.patch.loading.finished(loadingId);
-                    isLoading.set(false);
-                }
+
+                op.patch.loading.finished(loadingId);
+                isLoading.set(false);
+
+                if (success) outTrigger.trigger();
             },
             inMethod.get(),
             (body && body.length > 0) ? body : null,

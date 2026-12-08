@@ -1,49 +1,58 @@
 {
-    "id": "c0233dfa-ef4c-4451-b86e-3b2aadc8e9a5",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1607441706495
+            "date": 1607441706495,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.MyRgbToHex renamed to Ops.Color.RgbToHex",
             "author": "pandur",
-            "date": 1607442172738
+            "date": 1607442172738,
+            "message": "Ops.User.pandur.MyRgbToHex renamed to Ops.Color.RgbToHex"
         }
     ],
-    "authorName": "pandur",
     "created": 1607441777367,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "r",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "g",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "b",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "5",
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "convert RGB float values to HEX color String",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Up7r8i",
+    "id": "c0233dfa-ef4c-4451-b86e-3b2aadc8e9a5",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "r",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "5"
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "convert RGB float values to HEX color String",
+    "tags": [
+        "hex",
+        "#ff0000",
+        "html color",
+        "css",
+        "convert",
+        "web color",
+        "string"
+    ]
 }

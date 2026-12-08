@@ -1,0 +1,64 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793366702337,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1793359825106,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "kYsT6D",
+    "id": "bdcd34ec-4db7-495a-a89d-3c07f7f3dbd1",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Linear R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Linear G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Linear B",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Color in SRGB color space to linear",
+    "tags": [
+        "gamma",
+        "color space",
+        "srgb",
+        "linear",
+        "convert",
+        "tone"
+    ]
+}

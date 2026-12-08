@@ -1,0 +1,59 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792492473905,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792492473894,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "c9ITAy",
+    "id": "810637ca-fdd5-4735-8039-a976f72deac7",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Delta",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frame",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Triggers every frame of the patch's render loop, like requestAnimationFrame",
+    "tags": [
+        "requestanimationframe",
+        "raf",
+        "every frame",
+        "loop",
+        "update",
+        "tick",
+        "render loop"
+    ]
+}

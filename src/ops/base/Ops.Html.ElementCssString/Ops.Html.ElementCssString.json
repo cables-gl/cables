@@ -1,35 +1,43 @@
 {
-    "id": "5f446f36-de03-454e-bce6-42eb878baa8b",
-    "created": 1723568596361,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1723568596362
+            "date": 1723568596362,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element",
-                "objType": "element"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "CSS"
-            }
-        ]
-    },
-    "summary": "Output css attributes of an element as a string",
+    "created": 1723568596361,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "8JmrBZ",
-    "isReleased": true
+    "id": "5f446f36-de03-454e-bce6-42eb878baa8b",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "CSS",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Output css attributes of an element as a string",
+    "tags": [
+        "inline style",
+        "style attribute",
+        "css text",
+        "read",
+        "dump",
+        "debug"
+    ]
 }

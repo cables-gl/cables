@@ -1,93 +1,16 @@
 {
     "authorName": "pandur",
-    "id": "e755e88e-a2a7-4db2-84b3-0e76c423bdb6",
-    "created": 1575287922281,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "Mode index",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Size",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Smooth",
-                "subType": "boolean"
-            },
-            {
-                "type": "0",
-                "name": "x",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "y",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "z",
-                "group": "Area Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Noise Scale",
-                "group": "Noise",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Noise X",
-                "group": "Noise",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Noise Y",
-                "group": "Noise",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Noise Z",
-                "group": "Noise",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.AreaTranslationFBM renamed to Ops.Gl.ShaderEffects.AreaTranslateFBMNoise",
             "author": "pandur",
-            "date": 1575370418046
+            "date": 1575370418046,
+            "message": "Ops.User.pandur.AreaTranslationFBM renamed to Ops.Gl.ShaderEffects.AreaTranslateFBMNoise"
         }
     ],
-    "summary": "Translate object positions with a noise function",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1575287922281,
     "docs": {
         "ports": [
             {
@@ -133,9 +56,96 @@
         ]
     },
     "exampleProjectId": "hDcUC-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "e755e88e-a2a7-4db2-84b3-0e76c423bdb6",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "Mode index",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "x",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Area Position",
+                "name": "z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Noise",
+                "name": "Noise Scale",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Noise",
+                "name": "Noise X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Noise",
+                "name": "Noise Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Noise",
+                "name": "Noise Z",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Translate object positions with a noise function",
+    "tags": [
+        "displace",
+        "wobble",
+        "noise",
+        "move",
+        "organic",
+        "volume",
+        "fractal",
+        "vertex"
+    ],
+    "youtubeids": []
 }

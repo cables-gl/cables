@@ -1,87 +1,97 @@
 {
-    "id": "0bad56de-b6fb-4610-b62e-8e447197381e",
-    "created": 1716900198502,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716900198536
+            "date": 1716900198536,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1716900198502,
+    "id": "0bad56de-b6fb-4610-b62e-8e447197381e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Radius",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Round Segments",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rounds",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius Add Round",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Radius Add Point",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point Offset XY",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Point Offset Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset Rotation",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Points"
+                "name": "Points",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Rotation"
+                "name": "Rotation",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array lengths",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Create points in circles and rounds with radius and offset steps",
+    "tags": [
+        "circle",
+        "ring",
+        "spiral",
+        "helix",
+        "coil",
+        "points",
+        "round"
+    ]
 }

@@ -1,79 +1,88 @@
 {
     "authorName": "pandur",
-    "id": "979df145-edc2-4014-9d7e-1e66ce1c4b06",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1648126657222,
+            "message": "cloned op from Ops.Audio.MidiJsonNote"
+        },
+        {
+            "author": "pandur",
+            "date": 1648128219030,
+            "message": "Ops.User.pandur.MidiJsonNote2 renamed to Ops.Audio.MidiJsonNote_v2"
+        }
+    ],
     "created": 1648126657222,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "979df145-edc2-4014-9d7e-1e66ce1c4b06",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Data"
+                "name": "Data",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Note"
+                "name": "Note",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Channel",
-                "subType": "string"
+                "subType": "string",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Beat Start",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Beat End",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time since last",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reseted"
+                "name": "Reseted",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "Filter MidiJson for notes",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Audio.MidiJsonNote",
-            "author": "pandur",
-            "date": 1648126657222
-        },
-        {
-            "message": "Ops.User.pandur.MidiJsonNote2 renamed to Ops.Audio.MidiJsonNote_v2",
-            "author": "pandur",
-            "date": 1648128219030
-        }
+    "tags": [
+        "notes",
+        "music",
+        "midi file",
+        "filter",
+        "pitch",
+        "sequence",
+        "select note"
     ],
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

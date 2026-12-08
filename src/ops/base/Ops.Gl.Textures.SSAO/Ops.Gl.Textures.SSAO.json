@@ -1,136 +1,145 @@
 {
-    "id": "7331692b-1e5a-4b1e-8c6d-4dc006daac0e",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1642868426174
+            "date": 1642868426174,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_texturecopy",
             "author": "pandur",
-            "date": 1642868439042
+            "date": 1642868439042,
+            "message": " added core lib: cgl_texturecopy"
         },
         {
-            "message": " added core lib: cgl_copytexture",
             "author": "pandur",
-            "date": 1642869069922
+            "date": 1642869069922,
+            "message": " added core lib: cgl_copytexture"
         },
         {
-            "message": "Ops.User.pandur.Rgbe2HdrTexture renamed to Ops.Dev.Rgbe2HdrTexture",
             "author": "pandur",
-            "date": 1642869809458
+            "date": 1642869809458,
+            "message": "Ops.User.pandur.Rgbe2HdrTexture renamed to Ops.Dev.Rgbe2HdrTexture"
         },
         {
-            "message": "Ops.Dev.Rgbe2HdrTexture renamed to Ops.Gl.Textures.RgbeToHdrTexture",
             "author": "pandur",
-            "date": 1644228758190
+            "date": 1644228758190,
+            "message": "Ops.Dev.Rgbe2HdrTexture renamed to Ops.Gl.Textures.RgbeToHdrTexture"
         },
         {
-            "message": "Ops.Gl.Textures.RgbeToHdrTexture renamed to Ops.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1654583702527
+            "date": 1654583702527,
+            "message": "Ops.Gl.Textures.RgbeToHdrTexture renamed to Ops.Gl.Textures.RgbeToFloat32Texture"
         },
         {
-            "message": "Ops.Gl.Textures.RgbeToFloat32Texture renamed to Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1654584335564
+            "date": 1654584335564,
+            "message": "Ops.Gl.Textures.RgbeToFloat32Texture renamed to Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture"
         },
         {
-            "message": "cloned op from Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture",
             "author": "pandur",
-            "date": 1673434160072
+            "date": 1673434160072,
+            "message": "cloned op from Ops.Deprecated.Gl.Textures.RgbeToFloat32Texture"
         },
         {
+            "author": "pandur",
+            "date": 1673436349528,
             "message": "Ops.User.pandur.SSAO3 renamed to Ops.Dev.SSAO3",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1673436349528
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.SSAO3 renamed to Ops.Gl.Textures.SSAO",
-            "type": "rename",
             "author": "pandur",
-            "date": 1694617670088
+            "date": 1694617670088,
+            "message": "Ops.Dev.SSAO3 renamed to Ops.Gl.Textures.SSAO",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "authorName": "pandur",
     "created": 1673434160072,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 2,
-                "name": "Depth Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "group": "SSAO",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max Dist",
-                "group": "SSAO",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Begin",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "End",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Strength",
-                "group": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Base",
-                "group": "Strength",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "SSAO",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "screen space ambient occlusion from depth texture",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "qt0JiG",
+    "id": "7331692b-1e5a-4b1e-8c6d-4dc006daac0e",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Depth Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "SSAO",
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "SSAO",
+                "name": "Max Dist",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Begin",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "End",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Strength",
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Strength",
+                "name": "Base",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "SSAO",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "screen space ambient occlusion from depth texture",
+    "tags": [
+        "ambient occlusion",
+        "ao",
+        "shadows",
+        "depth",
+        "contact shadows",
+        "post processing",
+        "shading"
+    ],
+    "youtubeids": []
 }

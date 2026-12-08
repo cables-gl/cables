@@ -1,60 +1,72 @@
 {
-    "id": "90680e4f-e14e-4708-a53b-420c0ea28913",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1680618208646
+            "date": 1680618208646,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1680626300291,
             "message": "Ops.Team.CreateOps.Dev.CreateArrayPushString renamed to Ops.Team.CompOps.Dev.CompArrayPushString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1680626300291
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1686661393830,
             "message": "Ops.Team.CompOps.Dev.CompArrayPushString renamed to Ops.Team.CompOps.CompArrayPushString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686661393830
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1687167283579,
             "message": "Ops.Team.CompOps.CompArrayPushString renamed to Ops.Data.Compose.CompArrayPushString",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1687167283579
+            "type": "rename"
         },
         {
-            "message": "Ops.Data.Compose.CompArrayPushString renamed to Ops.Data.Compose.Array.CompArrayPushString",
-            "type": "rename",
             "author": "pandur",
-            "date": 1706776230602
+            "date": 1706776230602,
+            "message": "Ops.Data.Compose.CompArrayPushString renamed to Ops.Data.Compose.Array.CompArrayPushString",
+            "type": "rename"
         }
     ],
+    "created": 1680618224201,
+    "docs": {
+        "ports": []
+    },
+    "id": "90680e4f-e14e-4708-a53b-420c0ea28913",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "created": 1680618224201,
+    "license": "MIT",
     "summary": "push/append a string to an array",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "push",
+        "append",
+        "add",
+        "array",
+        "compose",
+        "build",
+        "collect",
+        "list",
+        "string",
+        "text"
+    ]
 }

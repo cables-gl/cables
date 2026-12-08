@@ -1,8 +1,13 @@
 {
     "authorName": "pandur",
-    "id": "311e8179-9a7c-43de-9eb2-84577d702974",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1558434978061,
+            "message": "added a multiply amount"
+        }
+    ],
     "created": 1519296680513,
-    "summary": "returns PI (3.141592653589793) * multiply amount",
     "docs": {
         "ports": [
             {
@@ -15,31 +20,33 @@
             }
         ]
     },
+    "id": "311e8179-9a7c-43de-9eb2-84577d702974",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Multiply amount",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Pi",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "youtubeid": "",
-    "issues": "",
-    "changelog": [
-        {
-            "message": "added a multiply amount",
-            "author": "andro",
-            "date": 1558434978061
-        }
+    "license": "MIT",
+    "summary": "returns PI (3.141592653589793) * multiply amount",
+    "tags": [
+        "3.14159",
+        "circle",
+        "constant",
+        "tau",
+        "radians"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

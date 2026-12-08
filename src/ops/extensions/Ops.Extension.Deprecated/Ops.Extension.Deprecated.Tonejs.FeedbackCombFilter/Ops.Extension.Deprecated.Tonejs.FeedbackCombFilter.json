@@ -1,36 +1,36 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Comb filters are basic building blocks for physical modeling",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "4",
-                "name": "Delay Time"
-            },
-            {
-                "type": "4",
-                "name": "Resonance"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "ed6efbf5-aa6a-46e8-a30a-a679d53a4f4e",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "ed6efbf5-aa6a-46e8-a30a-a679d53a4f4e",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Delay Time",
+                "type": "4"
+            },
+            {
+                "name": "Resonance",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Comb filters are basic building blocks for physical modeling"
 }

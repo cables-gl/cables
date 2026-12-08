@@ -1,37 +1,44 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "f1c76976-4c8f-43a5-a9c7-6e4c7d21c749",
     "created": 1511652890319,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cWh78i",
+    "id": "f1c76976-4c8f-43a5-a9c7-6e4c7d21c749",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Add"
+                "name": "Add",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "add up numbers",
     "license": "MIT",
-    "exampleProjectId": "cWh78i",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true
+    "summary": "add up numbers",
+    "tags": [
+        "sum",
+        "add",
+        "plus",
+        "total",
+        "accumulate"
+    ]
 }

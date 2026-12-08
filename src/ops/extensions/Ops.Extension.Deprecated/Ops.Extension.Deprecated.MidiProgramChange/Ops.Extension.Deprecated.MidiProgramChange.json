@@ -1,64 +1,64 @@
 {
-    "id": "02764bff-ac5c-4ee4-92c4-37592cb3e757",
+    "authorName": "lofiddler",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1638459782238
+            "date": 1638459782238,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.Midiprogramchange renamed to Ops.Dev.MidiProgramChange",
             "author": "pandur",
-            "date": 1638459816708
+            "date": 1638459816708,
+            "message": "Ops.User.pandur.Midiprogramchange renamed to Ops.Dev.MidiProgramChange"
         },
         {
-            "message": "Ops.Dev.MidiProgramChange renamed to Ops.Deprecated.MidiProgramChange",
             "author": "pandur",
-            "date": 1666623257193
+            "date": 1666623257193,
+            "message": "Ops.Dev.MidiProgramChange renamed to Ops.Deprecated.MidiProgramChange"
         },
         {
+            "author": "pandur",
+            "date": 1724836773856,
             "message": "op Ops.Deprecated.MidiProgramChange was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1724836773856
+            "type": "deprecation"
         }
     ],
-    "authorName": "lofiddler",
     "created": 1638459795133,
+    "id": "02764bff-ac5c-4ee4-92c4-37592cb3e757",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
+                "group": "MIDI",
                 "name": "MIDI Event In",
-                "group": "MIDI"
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "MIDI Channel index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normalize index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Event"
+                "name": "Event",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Trigger Out"
+                "name": "Trigger Out",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Program Change Value Out",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "isReleased": true,
     "license": "MIT"
 }

@@ -1,0 +1,36 @@
+#define LEVELS_PIVOT 0.5
+#define LEVELS_POINT_STRENGTH 0.25
+
+float levelsLuma(vec3 c)
+{
+    return dot(c, vec3(0.2126, 0.7152, 0.0722));
+}
+
+vec3 levelsContrast(vec3 c, float contrast)
+{
+    vec3 base = clamp(c, 0.0, 1.0);
+    vec3 overflow = c - base;
+    vec3 k = vec3(exp2(contrast));
+    vec3 a = pow(base, k);
+    vec3 b = pow(1.0 - base, k);
+    return a / (a + b) + overflow;
+}
+
+vec4 levels(vec4 color, float exposure, float contrast, float highlights, float shadows, float whites, float blacks)
+{
+    vec3 c = color.rgb * exp2(exposure);
+
+    c = levelsContrast(c, contrast);
+
+    float luma = clamp(levelsLuma(c), 0.0, 1.0);
+    float shadowMask = 1.0 - smoothstep(0.0, LEVELS_PIVOT, luma);
+    float highlightMask = smoothstep(LEVELS_PIVOT, 1.0, luma);
+    c *= 1.0 + shadows * shadowMask;
+    c *= 1.0 + highlights * highlightMask;
+
+    float blackPoint = -blacks * LEVELS_POINT_STRENGTH;
+    float whitePoint = 1.0 - whites * LEVELS_POINT_STRENGTH;
+    c = (c - blackPoint) / (whitePoint - blackPoint);
+
+    return vec4(max(c, 0.0), color.a);
+}

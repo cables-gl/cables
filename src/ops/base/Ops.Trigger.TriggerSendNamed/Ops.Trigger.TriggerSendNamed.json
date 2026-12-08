@@ -1,39 +1,23 @@
 {
-    "id": "45d07cd7-bdfb-48b7-bc76-7606de5afd76",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1555063271731
+            "date": 1555063271731,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Trigger.TriggerSend",
             "author": "stephan",
-            "date": 1615984220319
+            "date": 1615984220319,
+            "message": "cloned op from Ops.Trigger.TriggerSend"
         },
         {
-            "message": "Ops.User.stephan.TriggerSendNamed renamed to Ops.Trigger.TriggerSendNamed",
             "author": "stephan",
-            "date": 1625235789789
+            "date": 1625235789789,
+            "message": "Ops.User.stephan.TriggerSendNamed renamed to Ops.Trigger.TriggerSendNamed"
         }
     ],
-    "authorName": "stephan",
     "created": 1615984220319,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 5,
-                "name": "Named Trigger"
-            }
-        ],
-        "portsOut": []
-    },
-    "summary": "Allows triggers to be sent to a TriggerReceive op with the same variable name",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -46,8 +30,34 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "Tc3pcI",
+    "id": "45d07cd7-bdfb-48b7-bc76-7606de5afd76",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Named Trigger",
+                "type": 5
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "Allows triggers to be sent to a TriggerReceive op with the same variable name",
+    "tags": [
+        "wireless",
+        "remote",
+        "event",
+        "message",
+        "named",
+        "broadcast",
+        "emit",
+        "bus"
+    ],
+    "youtubeids": []
 }

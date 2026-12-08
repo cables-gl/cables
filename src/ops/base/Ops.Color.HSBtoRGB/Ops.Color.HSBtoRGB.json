@@ -1,0 +1,65 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793259600837,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1793359640822,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cUnW6D",
+    "id": "d2617561-986e-45bf-8cc0-a930a1c4a89c",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Hue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Saturation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Brightness",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "HSB (hue/saturation/brightness) to RGB conversion",
+    "tags": [
+        "hsv",
+        "hue",
+        "saturation",
+        "brightness",
+        "convert",
+        "color space",
+        "hsl"
+    ]
+}

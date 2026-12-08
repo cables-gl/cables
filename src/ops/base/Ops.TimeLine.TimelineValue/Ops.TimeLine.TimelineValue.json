@@ -1,43 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "c5f260da-c8e3-4890-a37e-937d49b9da7d",
     "created": 1519128795735,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Time",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Unit index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Anim Array"
-            },
-            {
-                "type": 0,
-                "name": "Anim Finished",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "Animate and get value at \"time\" of timeline",
     "docs": {
         "ports": [
             {
@@ -54,9 +17,55 @@
             }
         ]
     },
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "xAg8P6",
+    "id": "c5f260da-c8e3-4890-a37e-937d49b9da7d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Unit index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Anim Array",
+                "type": 3
+            },
+            {
+                "name": "Anim Finished",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Animate and get value at \"time\" of timeline",
+    "tags": [
+        "animate",
+        "keyframes",
+        "curve",
+        "animated number",
+        "parameter",
+        "envelope",
+        "value over time"
+    ],
+    "youtubeids": []
 }

@@ -1,47 +1,56 @@
 {
     "authorName": "pandur",
-    "id": "05be9e0d-c6bd-42f6-9f2c-16ae5ad4db7a",
     "created": 1520687643177,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "bDqHdN",
+    "id": "05be9e0d-c6bd-42f6-9f2c-16ae5ad4db7a",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Axis"
+                "name": "Axis",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "DeadZone",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Angle",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "get axis and angle of a joystick/thumbstick",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "bDqHdN",
-    "isReleased": true
+    "summary": "get axis and angle of a joystick/thumbstick",
+    "tags": [
+        "thumbstick",
+        "analog stick",
+        "controller",
+        "direction",
+        "angle",
+        "axis",
+        "joystick"
+    ]
 }

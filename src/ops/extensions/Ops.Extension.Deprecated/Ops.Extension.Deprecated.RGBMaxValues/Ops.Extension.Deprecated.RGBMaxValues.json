@@ -1,57 +1,57 @@
 {
-    "id": "67fe651a-ec8c-4415-8d8f-21cb38b2b710",
-    "created": 1731672252166,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1731672252211,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1731672252211
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1731672301921,
             "message": "Ops.Patch.P0Omdcu.SubPatch0 renamed to Ops.Dev.RGBMaxValues",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1731672301921
+            "type": "rename"
         },
         {
-            "message": "op Dev.RGBMaxValues was deprecated",
-            "type": "deprecation",
             "author": "pandur",
-            "date": 1791389288806
+            "date": 1791389288806,
+            "message": "op Dev.RGBMaxValues was deprecated",
+            "type": "deprecation"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1731672252166,
+    "id": "67fe651a-ec8c-4415-8d8f-21cb38b2b710",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "c7eli7o9i",
+                "type": 1,
                 "uititle": "render"
             },
             {
-                "type": 2,
                 "name": "s0ibc22vb",
-                "uititle": "Position Texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2,
+                "uititle": "Position Texture"
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "iuqdv5507",
-                "uititle": "texture",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2,
+                "uititle": "texture"
             },
             {
-                "type": 1,
                 "name": "ecq8sxutk",
+                "type": 1,
                 "uititle": "render"
             }
         ]
-    }
+    },
+    "license": "MIT"
 }

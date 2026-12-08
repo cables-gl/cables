@@ -1,83 +1,91 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "0b3e04f7-323e-4ac8-8a22-a21e2f36e0e9",
-    "created": 1505078376060,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "posX",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posY",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "posZ",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "scale",
-                "group": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotX",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotY",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "rotZ",
-                "group": "Rotation",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "the most simple camera op / transform the viewmatrix",
-    "docs": {
-        "ports": []
-    },
-    "license": "MIT",
-    "youtubeids": [
-        "vIeAMFGA96E"
-    ],
-    "exampleProjectId": "0GAv8i",
     "changelog": [
         {
-            "message": "Gl.Matrix.TransformView renamed to Ops.Graphics.TransformView",
-            "type": "rename",
             "author": "pandur",
-            "date": 1750154232944
+            "date": 1750154232944,
+            "message": "Gl.Matrix.TransformView renamed to Ops.Graphics.TransformView",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": true
+    "created": 1505078376060,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "0GAv8i",
+    "id": "0b3e04f7-323e-4ac8-8a22-a21e2f36e0e9",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Position",
+                "name": "posX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "posY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "posZ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Scale",
+                "name": "scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotX",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotY",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "rotZ",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "the most simple camera op / transform the viewmatrix",
+    "tags": [
+        "camera",
+        "view matrix",
+        "move camera",
+        "simple camera",
+        "position view",
+        "eye"
+    ],
+    "youtubeids": [
+        "vIeAMFGA96E"
+    ]
 }

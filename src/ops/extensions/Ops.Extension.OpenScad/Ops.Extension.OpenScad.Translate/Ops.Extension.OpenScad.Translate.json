@@ -1,44 +1,54 @@
 {
-    "id": "4818ca73-32ef-4eb9-8dbd-8106581944a8",
-    "created": 1771744335150,
-    "license": "MIT",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771744335151,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1771744335150,
+    "id": "4818ca73-32ef-4eb9-8dbd-8106581944a8",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1771744335151
-        }
-    ],
-    "isReleased": true
+    "license": "MIT",
+    "summary": "Move an OpenSCAD shape",
+    "tags": [
+        "openscad",
+        "cad",
+        "move",
+        "offset",
+        "position",
+        "csg",
+        "solid modeling"
+    ]
 }

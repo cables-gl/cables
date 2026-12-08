@@ -1,45 +1,52 @@
 {
-    "id": "71494407-e618-425f-890b-dcf6c3d46cf1",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1612131172983
+            "date": 1612131172983,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ArraySumPrevious renamed to Ops.Array.ArraySumPrevious",
             "author": "pandur",
-            "date": 1613483120452
+            "date": 1613483120452,
+            "message": "Ops.User.pandur.ArraySumPrevious renamed to Ops.Array.ArraySumPrevious"
         }
     ],
-    "authorName": "pandur",
     "created": 1612131200890,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Padding",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "Sum up every number in an array with the sum of the previous",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "udsvLu",
+    "id": "71494407-e618-425f-890b-dcf6c3d46cf1",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Padding",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Sum up every number in an array with the sum of the previous",
+    "tags": [
+        "running total",
+        "cumulative",
+        "prefix sum",
+        "accumulate",
+        "integrate"
+    ],
+    "youtubeids": []
 }

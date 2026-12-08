@@ -1,329 +1,21 @@
 {
     "authorName": "simod",
-    "id": "32977fd9-d73e-44ec-aa20-396b6d78f849",
-    "created": 1589449607589,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "R",
-                "group": "Diffuse Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "group": "Diffuse Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "group": "Diffuse Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "A",
-                "group": "Diffuse Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Enable",
-                "group": "Oren-Nayar Diffuse",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Albedo",
-                "group": "Oren-Nayar Diffuse",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Roughness",
-                "group": "Oren-Nayar Diffuse",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "group": "Fresnel",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel Intensity",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel Width",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel Exponent",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel R",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel G",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fresnel B",
-                "group": "Fresnel",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Emissive Active",
-                "group": "Emissive Color",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Color Intensity",
-                "group": "Emissive Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Emissive R",
-                "group": "Emissive Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Emissive G",
-                "group": "Emissive Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Emissive B",
-                "group": "Emissive Color",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Shininess",
-                "group": "Specular",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular Amount",
-                "group": "Specular",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular Model index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Specular Model",
-                "group": "Specular"
-            },
-            {
-                "type": 0,
-                "name": "Energy Conservation",
-                "group": "Light Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Double Sided Material",
-                "group": "Light Options",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Falloff Mode index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Falloff Mode",
-                "group": "Light Options"
-            },
-            {
-                "type": 2,
-                "name": "Diffuse Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Specular Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Normal Map",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "AO Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Emissive Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Opacity Texture",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Environment Map",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Env Map Mask",
-                "group": "Textures",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Colorize Texture",
-                "group": "Texture Transforms",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Diffuse Repeat X",
-                "group": "Texture Transforms",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Diffuse Repeat Y",
-                "group": "Texture Transforms",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Texture Offset X",
-                "group": "Texture Transforms",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Texture Offset Y",
-                "group": "Texture Transforms",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Specular Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Normal Map Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "AO Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Emissive Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Env Map Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Env Mask Intensity",
-                "group": "Texture Intensities",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Alpha Mask Source index",
-                "subType": "integer"
-            },
-            {
-                "type": 5,
-                "name": "Alpha Mask Source",
-                "group": "Opacity Texture"
-            },
-            {
-                "type": 0,
-                "name": "Discard Transparent Pixels",
-                "group": "Opacity Texture",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Out"
-            },
-            {
-                "type": 2,
-                "name": "Shader",
-                "objType": "shader"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.cables.PhongMatNew renamed to Ops.Admin.PhongMaterial_v5",
             "author": "cables",
-            "date": 1589464726083
+            "date": 1589464726083,
+            "message": "Ops.User.cables.PhongMatNew renamed to Ops.Admin.PhongMaterial_v5"
         },
         {
-            "message": "Ops.Admin.PhongMaterial_v5 renamed to Ops.Gl.Phong.PhongMaterial_v5",
             "author": "pandur",
-            "date": 1596055546117
+            "date": 1596055546117,
+            "message": "Ops.Admin.PhongMaterial_v5 renamed to Ops.Gl.Phong.PhongMaterial_v5"
         }
     ],
-    "summary": "A shaded material for lighting objects",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1589449607589,
     "docs": {
         "ports": [
             {
@@ -529,9 +221,328 @@
         ]
     },
     "exampleProjectId": "L3HqYa",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "32977fd9-d73e-44ec-aa20-396b6d78f849",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Diffuse Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Diffuse Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Diffuse Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Diffuse Color",
+                "name": "A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Oren-Nayar Diffuse",
+                "name": "Enable",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Oren-Nayar Diffuse",
+                "name": "Albedo",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Oren-Nayar Diffuse",
+                "name": "Roughness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel Exponent",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Fresnel",
+                "name": "Fresnel B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Emissive Color",
+                "name": "Emissive Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Emissive Color",
+                "name": "Color Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Emissive Color",
+                "name": "Emissive R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Emissive Color",
+                "name": "Emissive G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Emissive Color",
+                "name": "Emissive B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular",
+                "name": "Shininess",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular",
+                "name": "Specular Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Specular Model index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Specular",
+                "name": "Specular Model",
+                "type": 5
+            },
+            {
+                "group": "Light Options",
+                "name": "Energy Conservation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Light Options",
+                "name": "Double Sided Material",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Falloff Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Light Options",
+                "name": "Falloff Mode",
+                "type": 5
+            },
+            {
+                "group": "Textures",
+                "name": "Diffuse Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Specular Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Normal Map",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "AO Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Emissive Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Opacity Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Environment Map",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Env Map Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Texture Transforms",
+                "name": "Colorize Texture",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Texture Transforms",
+                "name": "Diffuse Repeat X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transforms",
+                "name": "Diffuse Repeat Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transforms",
+                "name": "Texture Offset X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Transforms",
+                "name": "Texture Offset Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "Specular Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "Normal Map Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "AO Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "Emissive Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "Env Map Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Texture Intensities",
+                "name": "Env Mask Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Alpha Mask Source index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Opacity Texture",
+                "name": "Alpha Mask Source",
+                "type": 5
+            },
+            {
+                "group": "Opacity Texture",
+                "name": "Discard Transparent Pixels",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Shader",
+                "objType": "shader",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "A shaded material for lighting objects",
+    "tags": [
+        "shaded",
+        "lighting",
+        "lit",
+        "specular",
+        "shiny",
+        "glossy",
+        "blinn",
+        "standard material",
+        "diffuse"
+    ],
+    "youtubeids": []
 }

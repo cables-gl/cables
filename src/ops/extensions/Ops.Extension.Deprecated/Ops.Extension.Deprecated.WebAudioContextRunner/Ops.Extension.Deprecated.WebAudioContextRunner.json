@@ -1,28 +1,17 @@
 {
     "authorName": "tim",
-    "id": "9e670541-deda-4eff-89bf-b6c56a917256",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1632208918659,
+            "message": "Ops.WebAudio.WebAudioContextRunner renamed to Ops.Deprecated.WebAudio.WebAudioContextRunner"
+        }
+    ],
+    "coreLibs": [
+        "cgl",
+        "webaudio"
+    ],
     "created": 1525784461678,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Show Overlay",
-                "subType": "boolean"
-            },
-            {
-                "type": "1",
-                "name": "Resume"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Current State",
-                "subType": "string"
-            }
-        ]
-    },
-    "summary": "Resumes the Web Audio context (unmute on Chrome / iOS)",
     "docs": {
         "ports": [
             {
@@ -39,17 +28,28 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.WebAudio.WebAudioContextRunner renamed to Ops.Deprecated.WebAudio.WebAudioContextRunner",
-            "author": "pandur",
-            "date": 1632208918659
-        }
-    ],
-    "coreLibs": [
-        "cgl",
-        "webaudio"
-    ],
+    "id": "9e670541-deda-4eff-89bf-b6c56a917256",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Show Overlay",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "Resume",
+                "type": "1"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Current State",
+                "subType": "string",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Resumes the Web Audio context (unmute on Chrome / iOS)"
 }

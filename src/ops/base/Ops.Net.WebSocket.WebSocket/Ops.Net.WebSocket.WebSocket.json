@@ -1,40 +1,52 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "URL",
-                "subType": "string"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Result"
-            },
-            {
-                "type": "0",
-                "name": "Connected",
-                "subType": "number"
-            },
-            {
-                "type": "2",
-                "name": "Connection"
-            },
-            {
-                "type": "1",
-                "name": "Received Data"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "d45aca4c-1c62-4261-80b3-d338a3203bf6",
     "created": 1524496393613,
-    "summary": "create a websocket connection and receive data from it",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "gu7DBo",
+    "id": "d45aca4c-1c62-4261-80b3-d338a3203bf6",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "URL",
+                "subType": "string",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": "2"
+            },
+            {
+                "name": "Connected",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Connection",
+                "type": "2"
+            },
+            {
+                "name": "Received Data",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "create a websocket connection and receive data from it",
+    "tags": [
+        "realtime",
+        "network",
+        "socket",
+        "server",
+        "connect",
+        "receive",
+        "live data",
+        "ws",
+        "messaging",
+        "osc"
+    ]
 }

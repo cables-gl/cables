@@ -1,49 +1,49 @@
 {
-    "id": "b04ff547-f557-4a54-a3ad-8a668fe1303d",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1637912986143
+            "date": 1637912986143,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.VizString renamed to Ops.Ui.VizString",
             "author": "pandur",
-            "date": 1637913135317
+            "date": 1637913135317,
+            "message": "Ops.User.pandur.VizString renamed to Ops.Ui.VizString"
         },
         {
+            "author": "pandur",
+            "date": 1715764349114,
             "message": "op was deprecated",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1715764349114
+            "type": "deprecation"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "String"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Result"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1637913011187,
-    "summary": "Displays input string on the patchfield",
-    "issues": "",
-    "youtubeids": [
-        "-1vMiU6BcDg"
-    ],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "_5PAIR",
-    "caniusequery": "",
+    "id": "b04ff547-f557-4a54-a3ad-8a668fe1303d",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "String",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Displays input string on the patchfield",
+    "youtubeids": [
+        "-1vMiU6BcDg"
+    ]
 }

@@ -1,21 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Returns `true` if input value is `1`",
+    "authorName": "pandur",
+    "created": 1542699231847,
     "docs": {
         "ports": [
             {
@@ -28,9 +13,32 @@
             }
         ]
     },
-    "authorName": "pandur",
     "id": "695d35e2-ffe6-498d-9242-12dc4bcb3c2d",
-    "created": 1542699231847,
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Returns `true` if input value is `1`",
+    "tags": [
+        "equals one",
+        "==1",
+        "test",
+        "check",
+        "bool",
+        "compare"
+    ]
 }

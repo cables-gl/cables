@@ -1,5 +1,19 @@
 {
-    "summary": "Allows switching between objects",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335169456,
+            "message": "Ops.Json.ObjectSwitcher renamed to Ops.Json.SwitchObject"
+        },
+        {
+            "author": "andro",
+            "date": 1565014703967,
+            "message": "Now loads an object on patch load"
+        }
+    ],
+    "created": 1541226181893,
     "docs": {
         "ports": [
             {
@@ -8,74 +22,69 @@
             }
         ]
     },
-    "authorName": "pandur",
+    "exampleProjectId": "X55cRo",
     "id": "345d535e-267d-49fb-98c0-c8a8f9424160",
-    "created": 1541226181893,
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Object Index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
-                "name": "object port 0"
+                "name": "object port 0",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 1"
+                "name": "object port 1",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 2"
+                "name": "object port 2",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 3"
+                "name": "object port 3",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 4"
+                "name": "object port 4",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 5"
+                "name": "object port 5",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 6"
+                "name": "object port 6",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "object port 7"
+                "name": "object port 7",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "object out"
+                "name": "object out",
+                "type": 2
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Json.ObjectSwitcher renamed to Ops.Json.SwitchObject",
-            "author": "pandur",
-            "date": 1560335169456
-        },
-        {
-            "message": "Now loads an object on patch load",
-            "author": "andro",
-            "date": 1565014703967
-        }
+    "license": "MIT",
+    "summary": "Allows switching between objects",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "route"
     ],
-    "issues": "",
-    "exampleProjectId": "X55cRo",
     "youtubeids": [
         "TdHgjqOLpnM"
-    ],
-    "caniusequery": "",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

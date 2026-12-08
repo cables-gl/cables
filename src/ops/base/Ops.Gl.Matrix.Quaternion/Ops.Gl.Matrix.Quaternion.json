@@ -1,48 +1,56 @@
 {
     "authorName": "pandur",
-    "id": "e256892f-7f68-4113-9eb8-cd981026ea8b",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1517221902725,
+    "docs": {
+        "ports": []
+    },
+    "id": "e256892f-7f68-4113-9eb8-cd981026ea8b",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "x",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "w",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "multiplies current modelmatrix with a quaternion",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "rotation",
+        "orientation",
+        "rotate",
+        "quat",
+        "slerp",
+        "gimbal"
+    ]
 }

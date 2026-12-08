@@ -1,48 +1,9 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Gets the RMS of an input signal with some averaging applied. It can also get the raw value of the input signal.",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "1",
-                "name": "Update Value"
-            },
-            {
-                "type": "1",
-                "name": "Update Decibels"
-            },
-            {
-                "type": "0",
-                "name": "Smoothing",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            },
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Decibels",
-                "subType": "number"
-            }
-        ]
-    },
-    "updated": 1521132942749,
     "authorName": "tim",
-    "id": "ee321c83-68de-4567-bada-a317e7afca6a",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
+    ],
     "created": 1520420963917,
     "docs": {
         "ports": [
@@ -76,10 +37,49 @@
             }
         ]
     },
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
+    "id": "ee321c83-68de-4567-bada-a317e7afca6a",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Update Value",
+                "type": "1"
+            },
+            {
+                "name": "Update Decibels",
+                "type": "1"
+            },
+            {
+                "name": "Smoothing",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            },
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Decibels",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Gets the RMS of an input signal with some averaging applied. It can also get the raw value of the input signal.",
+    "updated": 1521132942749
 }

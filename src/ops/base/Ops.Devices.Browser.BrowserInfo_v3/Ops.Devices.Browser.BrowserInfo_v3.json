@@ -1,124 +1,37 @@
 {
-    "id": "ec3e0121-b2c2-4c31-bbda-a6982080f73f",
     "authorName": "pandur",
-    "created": 1602760318455,
     "changelog": [
         {
-            "message": "Ops.Browser.BrowserInfo_v3 renamed to Ops.Devices.Browser.BrowserInfo_v3",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701851073557
+            "date": 1701851073557,
+            "message": "Ops.Browser.BrowserInfo_v3 renamed to Ops.Devices.Browser.BrowserInfo_v3",
+            "type": "rename"
         },
         {
-            "message": "Outputs browser version",
-            "type": "feature",
             "author": "pandur",
-            "date": 1730306260966
+            "date": 1730306260966,
+            "message": "Outputs browser version",
+            "type": "feature"
         }
     ],
-    "layout": {
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Is Mobile",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Touchscreen",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is IE",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Edge",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Chrome",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Firefox",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Opera",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Safari",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Windows",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Linux",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Mac",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is iOS",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Android",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Is Electron",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Operating System"
-            },
-            {
-                "type": 5,
-                "name": "Browser Name"
-            },
-            {
-                "type": 5,
-                "name": "Browser Version"
-            },
-            {
-                "type": 5,
-                "name": "OS Version"
-            },
-            {
-                "type": 5,
-                "name": "Language"
-            },
-            {
-                "type": 5,
-                "name": "User Agent"
-            },
-            {
-                "type": 2,
-                "name": "Platform Object"
-            }
-        ]
-    },
-    "summary": "Reports the browser being used",
+    "created": 1602760318455,
+    "credits": [
+        {
+            "author": "Benjamin Tan",
+            "date": 1790247362091,
+            "licence": "MIT",
+            "title": "Platform.js",
+            "url": "https://github.com/bestiejs/platform.js/",
+            "username": "stephan",
+            "version": "1.3.6"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./platform.js",
+            "type": "commonjs"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -196,23 +109,121 @@
         ]
     },
     "exampleProjectId": "YOJiIk",
-    "license": "MIT",
+    "id": "ec3e0121-b2c2-4c31-bbda-a6982080f73f",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "./platform.js",
-            "type": "commonjs"
-        }
-    ],
-    "credits": [
-        {
-            "title": "Platform.js",
-            "author": "Benjamin Tan",
-            "url": "https://github.com/bestiejs/platform.js/",
-            "licence": "MIT",
-            "version": "1.3.6",
-            "username": "stephan",
-            "date": 1790247362091
-        }
+    "layout": {
+        "portsOut": [
+            {
+                "name": "Is Mobile",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Touchscreen",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is IE",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Edge",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Chrome",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Firefox",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Opera",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Safari",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Windows",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Linux",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Mac",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is iOS",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Android",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Is Electron",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Operating System",
+                "type": 5
+            },
+            {
+                "name": "Browser Name",
+                "type": 5
+            },
+            {
+                "name": "Browser Version",
+                "type": 5
+            },
+            {
+                "name": "OS Version",
+                "type": 5
+            },
+            {
+                "name": "Language",
+                "type": 5
+            },
+            {
+                "name": "User Agent",
+                "type": 5
+            },
+            {
+                "name": "Platform Object",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Reports the browser being used",
+    "tags": [
+        "user agent",
+        "chrome",
+        "safari",
+        "firefox",
+        "detect",
+        "platform",
+        "mobile",
+        "os",
+        "navigator"
     ]
 }

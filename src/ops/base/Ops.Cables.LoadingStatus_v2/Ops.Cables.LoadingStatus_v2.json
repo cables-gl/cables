@@ -1,69 +1,79 @@
 {
-    "id": "e62f7f4c-7436-437e-8451-6bc3c28545f7",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "option to log loading events to the dev tools console for debugging",
             "author": "pandur",
             "date": 1617722412332,
+            "message": "option to log loading events to the dev tools console for debugging",
             "type": "feature"
         }
     ],
-    "authorName": "pandur",
     "created": 1617722414517,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "exe"
-            },
-            {
-                "type": 0,
-                "name": "Play Timeline",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Console Logging",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Finished Initial Loading",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Loading",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Progress",
-                "subType": "number"
-            },
-            {
-                "type": 3,
-                "name": "Jobs"
-            },
-            {
-                "type": 1,
-                "name": "Trigger Loading Finished "
-            }
-        ]
-    },
-    "summary": "trigger events / get information about asset-loading status",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "5FQ08W",
+    "id": "e62f7f4c-7436-437e-8451-6bc3c28545f7",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "Play Timeline",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Console Logging",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Finished Initial Loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Loading",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Progress",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Jobs",
+                "type": 3
+            },
+            {
+                "name": "Trigger Loading Finished ",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "trigger events / get information about asset-loading status",
+    "tags": [
+        "loading",
+        "preloader",
+        "progress",
+        "percent",
+        "assets",
+        "loading screen",
+        "finished",
+        "ready"
+    ],
+    "youtubeids": []
 }

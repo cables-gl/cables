@@ -1,47 +1,47 @@
 {
     "authorName": "pandur",
-    "id": "e8196d70-d0a6-470a-9448-a7ac0c0e956e",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1721043406752,
+            "message": "op was deprecated - please use ifTrueThen",
+            "type": "deprecation"
+        }
+    ],
     "created": 1521025148805,
+    "docs": {
+        "ports": []
+    },
+    "id": "e8196d70-d0a6-470a-9448-a7ac0c0e956e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Value 1",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Value 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "then"
+                "name": "then",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "else"
+                "name": "else",
+                "type": 1
             }
         ]
     },
-    "summary": "triggers if value 1+2 are equal",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "op was deprecated - please use ifTrueThen",
-            "type": "deprecation",
-            "author": "pandur",
-            "date": 1721043406752
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "triggers if value 1+2 are equal"
 }

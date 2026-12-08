@@ -1,117 +1,125 @@
 {
     "authorName": "pandur",
-    "id": "fac012e2-43c8-4e21-85ac-189fe85d5723",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1548415252635,
+            "message": "code cleanup"
+        },
+        {
+            "author": "pandur",
+            "date": 1666622715677,
+            "message": " added core lib: cgl_shadergraph"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadergraph"
+    ],
     "created": 1519814244088,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "vS5fjz",
+    "id": "fac012e2-43c8-4e21-85ac-189fe85d5723",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Texture 0",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 1",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 2",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 3",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 4",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 5",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 6",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 7",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 8",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 9",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 10",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 11",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 12",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 13",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Texture 14",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "create an array of textures",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "code cleanup",
-            "author": "pandur",
-            "date": 1548415252635
-        },
-        {
-            "message": " added core lib: cgl_shadergraph",
-            "author": "pandur",
-            "date": 1666622715677
-        }
-    ],
-    "exampleProjectId": "vS5fjz",
-    "coreLibs": [
-        "cgl_shadergraph"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Combine multiple textures into an array",
+    "tags": [
+        "combine",
+        "collect",
+        "images",
+        "list",
+        "array",
+        "group"
+    ]
 }

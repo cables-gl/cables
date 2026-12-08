@@ -1,48 +1,48 @@
 {
-    "id": "572e1f62-f74c-49d3-854f-3de8fb6408b6",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1686738675838
+            "date": 1686738675838,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1686739764950,
             "message": " added core lib: subpatchop",
-            "type": "",
-            "author": "pandur",
-            "date": 1686739764950
+            "type": ""
         },
         {
+            "author": "pandur",
+            "date": 1686739873768,
             "message": "Ops.Patch.P4MMmVy.FirstStep renamed to Ops.Dev.FirstStepBlueprint2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686739873768
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.FirstStepBlueprint2 renamed to Ops.Templates.Blueprint2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1688457299899
+            "date": 1688457299899,
+            "message": "Ops.Dev.FirstStepBlueprint2 renamed to Ops.Templates.Blueprint2",
+            "type": "rename"
         }
     ],
+    "coreLibs": [
+        "subpatchop"
+    ],
+    "created": 1686738678686,
+    "docs": {
+        "ports": []
+    },
+    "id": "572e1f62-f74c-49d3-854f-3de8fb6408b6",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "patchId"
+                "name": "patchId",
+                "type": 5
             }
         ],
         "portsOut": []
     },
-    "authorName": "pandur",
-    "created": 1686738678686,
-    "coreLibs": [
-        "subpatchop"
-    ],
-    "summary": "Template code for blueprint ops",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Template code for blueprint ops"
 }

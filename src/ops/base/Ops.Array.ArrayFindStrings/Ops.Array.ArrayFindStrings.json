@@ -1,22 +1,20 @@
 {
-    "id": "0ecd5e41-d721-4883-a338-c6bc19320629",
+    "authorName": "stephan",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "stephan",
-            "date": 1744018540727
+            "date": 1744018540727,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Array.ArrayStringIndices renamed to Ops.Array.ArrayFindStrings",
-            "type": "rename",
             "author": "pandur",
-            "date": 1750065452813
+            "date": 1750065452813,
+            "message": "Array.ArrayStringIndices renamed to Ops.Array.ArrayFindStrings",
+            "type": "rename"
         }
     ],
-    "authorName": "stephan",
     "created": 1736441837092,
-    "summary": "Return all the indexes of a string in an array",
     "docs": {
         "ports": [
             {
@@ -37,30 +35,40 @@
             }
         ]
     },
+    "exampleProjectId": "p9sBjH",
+    "id": "0ecd5e41-d721-4883-a338-c6bc19320629",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 5,
-                "name": "SearchValue"
+                "name": "SearchValue",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Index"
+                "name": "Index",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
     "license": "MIT",
-    "exampleProjectId": "p9sBjH",
-    "isReleased": true
+    "summary": "Return all the indexes of a string in an array",
+    "tags": [
+        "search",
+        "find",
+        "indexof",
+        "locate",
+        "string",
+        "positions"
+    ]
 }

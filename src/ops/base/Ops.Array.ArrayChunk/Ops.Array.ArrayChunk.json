@@ -1,42 +1,14 @@
 {
     "authorName": "tim",
-    "id": "c7ee6c6e-ca88-4c24-b289-78bb922bf5f7",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1680075853075,
+            "message": "do not crash when setting floats as begin/size, round down to next int",
+            "type": "bugfix"
+        }
+    ],
     "created": 1519665635782,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Input Array"
-            },
-            {
-                "type": 0,
-                "name": "Begin Index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Chunk Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Circular",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Output Array"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Extracts x elements from an array",
     "docs": {
         "ports": [
             {
@@ -62,14 +34,50 @@
         ]
     },
     "exampleProjectId": "yGR5GA",
-    "changelog": [
-        {
-            "message": "do not crash when setting floats as begin/size, round down to next int",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1680075853075
-        }
-    ],
+    "id": "c7ee6c6e-ca88-4c24-b289-78bb922bf5f7",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Input Array",
+                "type": 3
+            },
+            {
+                "name": "Begin Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Chunk Size",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Circular",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Output Array",
+                "type": 3
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Extracts x elements from an array",
+    "tags": [
+        "slice",
+        "extract",
+        "subarray",
+        "part",
+        "range",
+        "segment"
+    ]
 }

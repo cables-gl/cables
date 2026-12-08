@@ -1,76 +1,87 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "posX",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "posY",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "posZ",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "rotX",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "rotY",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            },
-            {
-                "type": "0",
-                "name": "isLocked",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "posX",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "posY",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "posZ",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "camera controller like in a FPS game, move with WASD keys",
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "977aa8eb-ec74-4821-b976-50829de2a2cf",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1509795315530,
     "docs": {
         "ports": []
     },
-    "youtubeid": "",
     "exampleProjectId": "oLCaao",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "977aa8eb-ec74-4821-b976-50829de2a2cf",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "posX",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "posY",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "posZ",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "rotX",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "rotY",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            },
+            {
+                "name": "isLocked",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "posX",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "posY",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "posZ",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "camera controller like in a FPS game, move with WASD keys",
+    "tags": [
+        "fps",
+        "first person",
+        "keyboard",
+        "fly",
+        "free camera",
+        "walk",
+        "navigation",
+        "game camera",
+        "controls"
+    ],
+    "youtubeid": ""
 }

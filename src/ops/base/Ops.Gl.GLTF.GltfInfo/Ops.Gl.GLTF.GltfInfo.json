@@ -1,60 +1,70 @@
 {
-    "id": "525e57e5-9373-4cf2-a7f5-2887872a3e86",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1681833881060
+            "date": 1681833881060,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.PwAzPku.GltfInfo renamed to Ops.Gl.GLTF.GltfInfo",
-            "type": "rename",
             "author": "pandur",
-            "date": 1681834365181
+            "date": 1681834365181,
+            "message": "Ops.Patch.PwAzPku.GltfInfo renamed to Ops.Gl.GLTF.GltfInfo",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Exec"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Num Nodes",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Num Cams",
-                "subType": "number"
-            },
-            {
-                "type": 5,
-                "name": "FileUrl"
-            },
-            {
-                "type": 5,
-                "name": "FileName"
-            },
-            {
-                "type": 3,
-                "name": "Camera Names"
-            }
-        ]
-    },
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1681833901074,
-    "summary": "output some infos about the current parent GLTF scene",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Z7tacy",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "525e57e5-9373-4cf2-a7f5-2887872a3e86",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Num Nodes",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Num Cams",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "FileUrl",
+                "type": 5
+            },
+            {
+                "name": "FileName",
+                "type": 5
+            },
+            {
+                "name": "Camera Names",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "output some infos about the current parent GLTF scene",
+    "tags": [
+        "debug",
+        "scene info",
+        "statistics",
+        "nodes",
+        "meshes",
+        "materials",
+        "inspect",
+        "model info"
+    ]
 }

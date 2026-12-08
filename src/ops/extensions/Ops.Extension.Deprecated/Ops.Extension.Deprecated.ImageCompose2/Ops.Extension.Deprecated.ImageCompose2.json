@@ -1,99 +1,99 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1605553739550,
+            "message": "Ops.Exp.Gl.TextureEffects.ImageCompose renamed to Ops.Gl.TextureEffects.ImageCompose_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1605613398450,
+            "message": "Ops.Gl.TextureEffects.ImageCompose_v2 renamed to Ops.Exp.Gl.TextureEffects.ImageCompose"
+        },
+        {
+            "author": "pandur",
+            "date": 1606807817691,
+            "message": "Ops.Exp.Gl.TextureEffects.ImageCompose renamed to Ops.Deprecated.Exp.Gl.TextureEffects.ImageCompose2"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1515088012394,
+    "docs": {
+        "ports": []
+    },
+    "id": "89920a68-f1f2-4682-b399-a0ecb78ce467",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "use viewport size",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "width",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "height",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "filter index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "filter",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "wrap index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "wrap",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "HDR",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Clear",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             },
             {
-                "type": "2",
-                "name": "texture_out"
+                "name": "texture_out",
+                "type": "2"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "89920a68-f1f2-4682-b399-a0ecb78ce467",
-    "created": 1515088012394,
-    "changelog": [
-        {
-            "message": "Ops.Exp.Gl.TextureEffects.ImageCompose renamed to Ops.Gl.TextureEffects.ImageCompose_v2",
-            "author": "pandur",
-            "date": 1605553739550
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.ImageCompose_v2 renamed to Ops.Exp.Gl.TextureEffects.ImageCompose",
-            "author": "pandur",
-            "date": 1605613398450
-        },
-        {
-            "message": "Ops.Exp.Gl.TextureEffects.ImageCompose renamed to Ops.Deprecated.Exp.Gl.TextureEffects.ImageCompose2",
-            "author": "pandur",
-            "date": 1606807817691
-        }
-    ],
+    "license": "MIT",
     "summary": "Compose Images and effects as layers to generate new Images",
-    "issues": "",
     "youtubeids": [
         "ZZKdaQw1bMo"
-    ],
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

@@ -1,70 +1,79 @@
 {
-    "id": "1f634c57-fb61-485a-8d78-9b8ef2319b2e",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1599132769125
+            "date": 1599132769125,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
     "created": 1729845206491,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "J4cYet",
+    "id": "1f634c57-fb61-485a-8d78-9b8ef2319b2e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 2",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 3",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 4",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 5",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 6",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 7",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Number 8",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Output another number if input number is zero",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "J4cYet",
-    "isReleased": true
+    "summary": "Output another number if input number is zero",
+    "tags": [
+        "select",
+        "choose",
+        "index",
+        "switch",
+        "pick",
+        "fallback",
+        "or"
+    ]
 }

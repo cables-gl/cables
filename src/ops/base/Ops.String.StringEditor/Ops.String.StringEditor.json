@@ -4,7 +4,20 @@
         {
             "author": "pandur",
             "date": 1557742503222,
-            "message": "created op"
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1791874604472,
+            "message": "Fix bug with JSON syntax highlighting not working",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1791875155873,
+            "message": "Change syntax highlighting without reopening the editor",
+            "type": "improvement"
         }
     ],
     "created": 1557742505295,
@@ -43,5 +56,15 @@
         ]
     },
     "license": "MIT",
-    "summary": "string text editor"
+    "summary": "string text editor",
+    "tags": [
+        "text",
+        "multi line",
+        "textarea",
+        "write",
+        "edit",
+        "long text",
+        "notes",
+        "code"
+    ]
 }

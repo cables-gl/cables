@@ -1,42 +1,51 @@
 {
-    "updated": 1540486169974,
     "authorName": "pandur",
-    "id": "c71d4b27-ebde-4c51-a88a-95a4db1a01ae",
     "created": 1539329457443,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ps8ZHq",
+    "id": "c71d4b27-ebde-4c51-a88a-95a4db1a01ae",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Num",
-                "subType": "integer"
+                "subType": "integer",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "converts a number to a string with num decimal places, adds 0's",
-    "docs": {
-        "ports": []
-    },
+    "tags": [
+        "decimals",
+        "fixed",
+        "digits",
+        "format number",
+        "toFixed",
+        "precision",
+        "trailing zeros"
+    ],
     "todos": [
         {
-            "message": "needs new string type output",
             "author": "pandur",
+            "date": 1558351256513,
             "id": "5d4249fc-88d7-4b56-80dd-f226a88ff7ca",
-            "date": 1558351256513
+            "message": "needs new string type output"
         }
     ],
-    "exampleProjectId": "ps8ZHq",
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1540486169974
 }

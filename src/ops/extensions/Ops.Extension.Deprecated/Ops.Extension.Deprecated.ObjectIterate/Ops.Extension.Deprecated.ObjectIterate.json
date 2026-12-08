@@ -1,34 +1,34 @@
 {
     "authorName": "pandur",
-    "id": "128f5b07-17f9-43fb-ab61-c170a9a9cd8d",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1685959190959,
+            "message": "Ops.Json.ObjectIterate renamed to Ops.Deprecated.Json.ObjectIterate",
+            "type": "rename"
+        }
+    ],
     "created": 1519814860885,
+    "docs": {
+        "ports": []
+    },
+    "id": "128f5b07-17f9-43fb-ab61-c170a9a9cd8d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Key",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "iterate keys of an object",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Json.ObjectIterate renamed to Ops.Deprecated.Json.ObjectIterate",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685959190959
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "iterate keys of an object"
 }

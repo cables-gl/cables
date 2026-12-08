@@ -1,45 +1,32 @@
 {
     "authorName": "pandur",
-    "id": "18da81c9-bcae-4446-ac58-d3ba31808013",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1650881499840,
+            "message": "cloned op from Ops.Gl.TextureEffects.GammaCorrection"
+        },
+        {
+            "author": "pandur",
+            "date": 1650881891180,
+            "message": "Ops.User.pandur.GammaCorrectionV2 renamed to Ops.Dev.GammaCorrectionV2"
+        },
+        {
+            "author": "pandur",
+            "date": 1653286315106,
+            "message": "Ops.Dev.GammaCorrectionV2 renamed to Ops.Gl.TextureEffects.GammaCorrection_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1701854678963,
+            "message": "Ops.Gl.TextureEffects.GammaCorrection_v2 renamed to Ops.Gl.ImageCompose.GammaCorrection_v2",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1650881499839,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Multiply texture",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Gamma correction",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
-    "summary": "Allows for Gamma correction of a texture",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -53,32 +40,53 @@
         ]
     },
     "exampleProjectId": "WugPbx",
-    "changelog": [
-        {
-            "message": "cloned op from Ops.Gl.TextureEffects.GammaCorrection",
-            "author": "pandur",
-            "date": 1650881499840
-        },
-        {
-            "message": "Ops.User.pandur.GammaCorrectionV2 renamed to Ops.Dev.GammaCorrectionV2",
-            "author": "pandur",
-            "date": 1650881891180
-        },
-        {
-            "message": "Ops.Dev.GammaCorrectionV2 renamed to Ops.Gl.TextureEffects.GammaCorrection_v2",
-            "author": "pandur",
-            "date": 1653286315106
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.GammaCorrection_v2 renamed to Ops.Gl.ImageCompose.GammaCorrection_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701854678963
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "18da81c9-bcae-4446-ac58-d3ba31808013",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Multiply texture",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Gamma correction",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Allows for Gamma correction of a texture",
+    "tags": [
+        "gamma",
+        "srgb",
+        "linear",
+        "tone",
+        "brightness",
+        "curve"
+    ],
+    "youtubeid": ""
 }

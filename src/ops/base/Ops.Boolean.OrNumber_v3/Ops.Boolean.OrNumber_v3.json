@@ -1,0 +1,65 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1599132769125,
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1792576945483,
+            "message": "New version v3: Port will now show an arrow indicating which value is used",
+            "type": "improvement"
+        }
+    ],
+    "created": 1792576820119,
+    "docs": {
+        "ports": [
+            {
+                "name": "Result",
+                "text": "Selected string output"
+            }
+        ]
+    },
+    "exampleProjectId": "J4cYet",
+    "id": "aaf9c504-3c1f-43e4-b613-eebc5ffda890",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Number ",
+                "longPort": 2,
+                "name": "Number 0",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Number ",
+                "name": "Number 1",
+                "subType": "number",
+                "type": 0,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Switch between multiple numbers with an index",
+    "tags": [
+        "select",
+        "choose",
+        "index",
+        "switch",
+        "pick",
+        "fallback",
+        "or"
+    ]
+}

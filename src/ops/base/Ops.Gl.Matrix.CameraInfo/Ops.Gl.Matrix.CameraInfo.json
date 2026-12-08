@@ -1,146 +1,26 @@
 {
-    "id": "92a0c536-f2bf-4972-9f02-a9accf26c1df",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1573219140991
+            "date": 1573219140991,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.CameraDecompose renamed to Ops.Gl.Matrix.CameraDecompose",
             "author": "simod",
-            "date": 1573222642172
+            "date": 1573222642172,
+            "message": "Ops.User.simod.CameraDecompose renamed to Ops.Gl.Matrix.CameraDecompose"
         },
         {
-            "message": "Ops.Gl.Matrix.CameraDecompose renamed to Ops.Gl.Matrix.CameraInfo",
             "author": "simod",
-            "date": 1573224037749
+            "date": 1573224037749,
+            "message": "Ops.Gl.Matrix.CameraDecompose renamed to Ops.Gl.Matrix.CameraInfo"
         }
     ],
-    "authorName": "simod",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1573219149978,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Camera Type index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Up X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Up Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Up Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Forward X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Forward Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Forward Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Near Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Far Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Bottom Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Top Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Left Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Right Frustum",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "FOV",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Aspect Ratio",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "get camera attributes from current camera/orbit controls",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -238,9 +118,139 @@
         ]
     },
     "exampleProjectId": "YfJ4S-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "92a0c536-f2bf-4972-9f02-a9accf26c1df",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Camera Type index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Up X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Up Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Up Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Forward X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Forward Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Forward Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Near Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Far Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Bottom Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Top Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Left Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Right Frustum",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "FOV",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Aspect Ratio",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "get camera attributes from current camera/orbit controls",
+    "tags": [
+        "camera",
+        "fov",
+        "near",
+        "far",
+        "projection",
+        "orbit",
+        "read",
+        "parameters"
+    ],
+    "youtubeids": []
 }

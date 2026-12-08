@@ -1,61 +1,71 @@
 {
-    "id": "5d861342-3d23-4ea1-9b7d-5e6469526aae",
-    "created": 1771742116566,
-    "license": "MIT",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1771742116566,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1771742116566,
+    "id": "5d861342-3d23-4ea1-9b7d-5e6469526aae",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Update"
+                "name": "Update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Modifier index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "Debug",
                     "Disable",
                     "Only",
                     "Transp"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Size X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Center",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1771742116566
-        }
-    ],
-    "isReleased": true
+    "license": "MIT",
+    "summary": "OpenSCAD cube shape",
+    "tags": [
+        "openscad",
+        "cad",
+        "box",
+        "block",
+        "dice",
+        "csg",
+        "solid modeling"
+    ]
 }

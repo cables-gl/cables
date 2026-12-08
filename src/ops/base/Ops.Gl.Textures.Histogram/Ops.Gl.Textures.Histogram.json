@@ -1,49 +1,57 @@
 {
     "authorName": "pandur",
-    "id": "966cefee-8349-4ef3-b64e-69afca0395f5",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1789574355010,
+            "message": "Works again, bug related to point sprites rendering",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/8052"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1524902340627,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Histogram Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 2,
-                "name": "Histogram Data",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "graphical representation of distribution of color in a texture",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Z315nc",
-    "coreLibs": [
-        "cgl"
-    ],
-    "license": "MIT",
+    "id": "966cefee-8349-4ef3-b64e-69afca0395f5",
     "isReleased": true,
-    "changelog": [
-        {
-            "message": "Works again, bug related to point sprites rendering",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1789574355010,
-            "url": "https://github.com/cables-gl/cables/issues/8052"
-        }
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Histogram Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Histogram Data",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "graphical representation of distribution of color in a texture",
+    "tags": [
+        "distribution",
+        "levels",
+        "statistics",
+        "analyze",
+        "color distribution",
+        "chart"
     ]
 }

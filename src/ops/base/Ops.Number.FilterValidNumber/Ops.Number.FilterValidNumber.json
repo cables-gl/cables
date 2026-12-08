@@ -1,67 +1,72 @@
 {
-    "id": "5a4db4ef-33d2-4131-9825-aa926f1f5a98",
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1585905995389,
             "message": "created op",
-            "author": "pandur",
-            "date": 1585905995389
+            "type": "new op"
         },
         {
-            "message": "Ops.Value.ValidNumber renamed to Ops.Value.FilterValidNumber",
             "author": "pandur",
-            "date": 1587047929256
-        },
-        {
-            "message": "Ops.Value.FilterValidNumber renamed to Ops.Number.FilterValidNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852519240
+            "date": 1793365387202,
+            "message": "Fixed bug with infinity option being ignored",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1585906041486,
+    "docs": {
+        "ports": []
+    },
+    "id": "5a4db4ef-33d2-4131-9825-aa926f1f5a98",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invalid when 0",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invalid when &lt;0",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invalid when Infinity",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Last Valid Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Is Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "Filter valid numbers",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Filter valid numbers",
+    "tags": [
+        "nan",
+        "not a number",
+        "undefined",
+        "null check",
+        "valid",
+        "clean",
+        "hold last"
+    ],
+    "youtubeids": []
 }

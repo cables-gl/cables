@@ -1,121 +1,130 @@
 {
     "authorName": "pandur",
-    "id": "9ef53cbc-f47b-4631-92f1-470bd40c2866",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643888121397,
+            "message": "react properly to disconnecting parent",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1717403566911,
+            "message": "add op title to preset json",
+            "type": "improvement"
+        }
+    ],
     "created": 1591882841418,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KKabBN",
+    "id": "9ef53cbc-f47b-4631-92f1-470bd40c2866",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "link"
+                "name": "link",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 1,
-                "name": "Add Preset"
+                "name": "Add Preset",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Update current Preset"
+                "name": "Update current Preset",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Preset Title 0"
+                "name": "Preset Title 0",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 0"
+                "name": "Preset 0",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 1"
+                "name": "Preset Title 1",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 1"
+                "name": "Preset 1",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 2"
+                "name": "Preset Title 2",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 2"
+                "name": "Preset 2",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 3"
+                "name": "Preset Title 3",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 3"
+                "name": "Preset 3",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 4"
+                "name": "Preset Title 4",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 4"
+                "name": "Preset 4",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 5"
+                "name": "Preset Title 5",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 5"
+                "name": "Preset 5",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 6"
+                "name": "Preset Title 6",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 6"
+                "name": "Preset 6",
+                "type": 2
             },
             {
-                "type": 5,
-                "name": "Preset Title 7"
+                "name": "Preset Title 7",
+                "type": 5
             },
             {
-                "type": 2,
-                "name": "Preset 7"
+                "name": "Preset 7",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Children"
+                "name": "Children",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "manage sidebar presets",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888121397,
-            "type": "improvement"
-        },
-        {
-            "message": "add op title to preset json",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1717403566911
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "KKabBN",
-    "isReleased": true
+    "summary": "manage sidebar presets",
+    "tags": [
+        "snapshot",
+        "save state",
+        "recall",
+        "scenes",
+        "parameters",
+        "store",
+        "gui"
+    ]
 }

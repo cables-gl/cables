@@ -1,119 +1,129 @@
 {
-    "id": "ac562885-ea7b-4dc0-a832-0dda50ce49c1",
+    "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1730384737203,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1730384737203
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1736415753187,
             "message": "Added trigger input to force an update",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1736415753187
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1736416059848,
             "message": "Position offset inputs",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1736416059848
+            "type": "feature"
         },
         {
-            "message": "Update alignment after canvas was resized",
-            "type": "improvement",
             "author": "pandur",
-            "date": 1769506456441
+            "date": 1769506456441,
+            "message": "Update alignment after canvas was resized",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1730384737202,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "jKcTdv",
+    "id": "ac562885-ea7b-4dc0-a832-0dda50ce49c1",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 2,
                 "name": "Align Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Horizontal Align index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Center",
                     "Right"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Vertical Align index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Top",
                     "Center",
                     "Bottom"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Horizontal Orientation index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Left",
                     "Center",
                     "Right"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Vertical Orientation index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Top",
                     "Center",
                     "Bottom"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 1,
-                "name": "Force update"
+                "name": "Force update",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Offset X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Element passthrough"
+                "name": "Element passthrough",
+                "type": 2
             },
             {
-                "type": 2,
-                "name": "Aligned Element"
+                "name": "Aligned Element",
+                "type": 2
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
     "summary": "Align a HTML element to another, keep positioning",
-    "exampleProjectId": "jKcTdv",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "tags": [
+        "position",
+        "anchor",
+        "attach",
+        "place",
+        "layout",
+        "snap to",
+        "follow",
+        "dom"
+    ]
 }

@@ -1,32 +1,6 @@
 {
-    "summary": "Toggle a boolean value by triggering",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 1,
-                "name": "reset"
-            },
-            {
-                "type": 0,
-                "name": "Default",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "boolean"
-            }
-        ]
-    },
     "author": "58dabd06a0d7ec8d1a982e66",
     "authorName": "pandur",
-    "id": "712a25f4-3a93-4042-b8c5-2f56169186cc",
     "created": 1510696293583,
     "docs": {
         "ports": [
@@ -44,6 +18,41 @@
             }
         ]
     },
+    "id": "712a25f4-3a93-4042-b8c5-2f56169186cc",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "reset",
+                "type": 1
+            },
+            {
+                "name": "Default",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Toggle a boolean value by triggering",
+    "tags": [
+        "flip",
+        "switch",
+        "on off",
+        "flipflop",
+        "change",
+        "toggle button",
+        "latch"
+    ]
 }

@@ -1,69 +1,23 @@
 {
-    "id": "bc110e48-812d-489d-b1b3-b09c644c6982",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1561018699762
+            "date": 1561018699762,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.String.ConcatMulti",
             "author": "pandur",
-            "date": 1652941595204
+            "date": 1652941595204,
+            "message": "cloned op from Ops.String.ConcatMulti"
         },
         {
-            "message": "Ops.User.pandur.ConcatMulti_v2 renamed to Ops.String.ConcatMulti_v2",
             "author": "pandur",
-            "date": 1652941626053
+            "date": 1652941626053,
+            "message": "Ops.User.pandur.ConcatMulti_v2 renamed to Ops.String.ConcatMulti_v2"
         }
     ],
-    "authorName": "pandur",
     "created": 1652941595204,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "string 0"
-            },
-            {
-                "type": 5,
-                "name": "string 1"
-            },
-            {
-                "type": 5,
-                "name": "string 2"
-            },
-            {
-                "type": 5,
-                "name": "string 3"
-            },
-            {
-                "type": 5,
-                "name": "string 4"
-            },
-            {
-                "type": 5,
-                "name": "string 5"
-            },
-            {
-                "type": 5,
-                "name": "string 6"
-            },
-            {
-                "type": 5,
-                "name": "string 7"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "concat string"
-            }
-        ]
-    },
-    "summary": "Joins multiple strings together",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -113,6 +67,60 @@
         ]
     },
     "exampleProjectId": "DNW-QJ",
+    "id": "bc110e48-812d-489d-b1b3-b09c644c6982",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "string 0",
+                "type": 5
+            },
+            {
+                "name": "string 1",
+                "type": 5
+            },
+            {
+                "name": "string 2",
+                "type": 5
+            },
+            {
+                "name": "string 3",
+                "type": 5
+            },
+            {
+                "name": "string 4",
+                "type": 5
+            },
+            {
+                "name": "string 5",
+                "type": 5
+            },
+            {
+                "name": "string 6",
+                "type": 5
+            },
+            {
+                "name": "string 7",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "concat string",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Joins multiple strings together",
+    "tags": [
+        "join",
+        "combine",
+        "append",
+        "merge",
+        "glue",
+        "many strings"
+    ],
+    "youtubeids": []
 }

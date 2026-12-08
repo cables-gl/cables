@@ -6,7 +6,6 @@ const snippets = {
     "spot": attachments.snippet_body_spot_frag,
     "ambient": attachments.snippet_body_ambient_frag,
     "directional": attachments.snippet_body_directional_frag,
-    "area": attachments.snippet_body_area_frag,
 };
 const LIGHT_INDEX_REGEX = new RegExp("{{LIGHT_INDEX}}", "g");
 
@@ -62,7 +61,7 @@ inToggleOrenNayar.onChange = function ()
 // * FRESNEL *
 const inToggleFresnel = op.inBool("Active", false);
 inToggleFresnel.setUiAttribs({ "hidePort": true });
-const inFresnel = op.inValueSlider("Fresnel Intensity", 0.7);
+const inFresnel = op.inFloatSlider("Fresnel Intensity", 0.7);
 const inFresnelWidth = op.inFloat("Fresnel Width", 1);
 const inFresnelExponent = op.inFloat("Fresnel Exponent", 6);
 const inFresnelR = op.inFloat("Fresnel R", 1);
@@ -245,7 +244,6 @@ shaderOut.ignoreValueSerialize = true;
 const shader = new CGL.Shader(cgl, "phongmaterial_" + op.id, this);
 shader.op = this;
 shader.setModules(["MODULE_VERTEX_POSITION", "MODULE_COLOR", "MODULE_BEGIN_FRAG", "MODULE_BASE_COLOR", "MODULE_VERTEX_MODELVIEW"]);
-shader.setSource(attachments.simosphong_vert, attachments.simosphong_frag);
 // let recompileShader = false;
 shader.define("FALLOFF_MODE_A");
 
@@ -513,6 +511,7 @@ function updateEmissiveMaskTexture()
 }
 
 let updateEnvTextureLater = false;
+
 function updateEnvTexture()
 {
     shader.toggleDefine("HAS_TEXTURE_ENV", inEnvTexture.get());
@@ -529,8 +528,8 @@ function updateEnvTexture()
         {
             shader.removeDefine("TEX_FORMAT_EQUIRECT");
             shader.removeDefine("ENVMAP_MATCAP");
-            if (!inEnvMapIntensityUni)inEnvMapIntensityUni = new CGL.Uniform(shader, "f", "inEnvMapIntensity", inEnvMapIntensity);
-            if (!inEnvMapWidthUni)inEnvMapWidthUni = new CGL.Uniform(shader, "f", "inEnvMapWidth", inEnvTexture.get().cubemap.width);
+            if (!inEnvMapIntensityUni) inEnvMapIntensityUni = new CGL.Uniform(shader, "f", "inEnvMapIntensity", inEnvMapIntensity);
+            if (!inEnvMapWidthUni) inEnvMapWidthUni = new CGL.Uniform(shader, "f", "inEnvMapWidth", inEnvTexture.get().cubemap.width);
         }
         else
         {
@@ -538,7 +537,7 @@ function updateEnvTexture()
             shader.toggleDefine("TEX_FORMAT_EQUIRECT", !isSquare);
             shader.toggleDefine("ENVMAP_MATCAP", isSquare);
 
-            if (!inEnvMapIntensityUni)inEnvMapIntensityUni = new CGL.Uniform(shader, "f", "inEnvMapIntensity", inEnvMapIntensity);
+            if (!inEnvMapIntensityUni) inEnvMapIntensityUni = new CGL.Uniform(shader, "f", "inEnvMapIntensity", inEnvMapIntensity);
             if (!inEnvMapWidthUni) inEnvMapWidthUni = new CGL.Uniform(shader, "f", "inEnvMapWidth", inEnvTexture.get().width);
         }
     }
@@ -811,16 +810,17 @@ function createDefaultUniform()
     };
 }
 
-const DEFAULT_LIGHTSTACK = [{
-    "type": "point",
-    "position": [5, 5, 5],
-    "color": [1, 1, 1],
-    "specular": [1, 1, 1],
-    "intensity": 1,
-    "attenuation": 0,
-    "falloff": 0.5,
-    "radius": 80,
-    "castLight": 1,
+const DEFAULT_LIGHTSTACK = [
+    {
+        "type": "point",
+        "position": [5, 5, 5],
+        "color": [1, 1, 1],
+        "specular": [1, 1, 1],
+        "intensity": 1,
+        "attenuation": 0,
+        "falloff": 0.5,
+        "radius": 80,
+        "castLight": 1,
 }];
 
 const iViewMatrix = mat4.create();
@@ -903,12 +903,11 @@ inTrigger.onTriggered = function ()
         return;
     }
 
-    if (updateEnvTextureLater)updateEnvTexture();
-
-    cgl.pushShader(shader);
+    if (updateEnvTextureLater) updateEnvTexture();
 
     shader.popTextures();
 
+    // textures and light uniforms must be set before pushShader: with forced shader mods (e.g. RenderToTextures) pushShader binds a copy of the shader which copies the texture stack and uniform values
     if (inDiffuseTexture.get()) shader.pushTexture(diffuseTextureUniform, inDiffuseTexture.get());
     if (inSpecularTexture.get()) shader.pushTexture(specularTextureUniform, inSpecularTexture.get());
     if (inNormalTexture.get()) shader.pushTexture(normalTextureUniform, inNormalTexture.get());
@@ -928,6 +927,8 @@ inTrigger.onTriggered = function ()
     }
 
     updateLights();
+
+    cgl.pushShader(shader);
 
     outTrigger.trigger();
 

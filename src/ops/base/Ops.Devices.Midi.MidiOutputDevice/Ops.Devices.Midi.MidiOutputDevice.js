@@ -1,7 +1,7 @@
 const CC_STATUS_BYTE = 0xb;
 const NOTE_OFF = 0x8;
 
-const inDeviceSelect = op.inValueSelect("Device", ["none"]);
+const inDeviceSelect = op.inDropDown("Device", ["none"]);
 const inNote = op.inObject("Note");
 const inCC = op.inObject("CC");
 const inNRPN = op.inObject("NRPN");
@@ -123,12 +123,13 @@ function setDevice()
 
 function onMIDIFailure()
 {
-    op.uiAttr({ "warning": "No MIDI support in your browser." });
+    op.setUiError("nomidi", "No MIDI support in this browser, or MIDI access was denied", 1);
 }
 
 function onMIDISuccess(midiAccess)
 {
     midi = midiAccess;
+    op.setUiError("nomidi", null);
     const inputs = midi.inputs.values();
     const outputs = midi.outputs.values();
 

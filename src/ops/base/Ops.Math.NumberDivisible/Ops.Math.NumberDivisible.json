@@ -1,30 +1,38 @@
 {
     "authorName": "pandur",
-    "id": "4059e4ee-da93-490a-a00c-6fe0f0ee8efc",
     "created": 1515962918465,
+    "exampleProjectId": "-IqoJ5",
+    "id": "4059e4ee-da93-490a-a00c-6fe0f0ee8efc",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Divisor",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "is a number capable of being divided.",
-    "exampleProjectId": "-IqoJ5",
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "divisible",
+        "factor",
+        "modulo",
+        "multiple",
+        "test",
+        "bool"
+    ]
 }

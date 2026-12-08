@@ -1,61 +1,70 @@
 {
-    "id": "ca6f0677-b722-4285-bbba-20d4a007c7fe",
-    "created": 1771170832260,
-    "license": "MIT",
     "authorName": "bust",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "bust",
-            "date": 1771170832261
+            "date": 1771170832261,
+            "message": "op created",
+            "type": "new op"
         }
     ],
+    "created": 1771170832260,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "767gjb",
+    "id": "ca6f0677-b722-4285-bbba-20d4a007c7fe",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Glyph Paths"
+                "name": "Glyph Paths",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Glyph Positions"
+                "name": "Glyph Positions",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Property index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Values"
+                "name": "Values",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Default Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Glyph Paths Out"
+                "name": "Glyph Paths Out",
+                "type": 3
             },
             {
-                "type": 3,
-                "name": "Glyph Positions Out"
+                "name": "Glyph Positions Out",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Glyph Count",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "767gjb",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "Applies geometric transformations per glyph via an array of values. Purely geometric — does not need the font, only Glyph Paths + Glyph Positions.",
-    "isReleased": true
+    "tags": [
+        "text animation",
+        "per letter",
+        "glyph",
+        "typography",
+        "kinetic type",
+        "transform",
+        "letters"
+    ]
 }

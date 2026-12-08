@@ -1,61 +1,71 @@
 {
-    "id": "e15c0803-02bb-4783-9d75-e75abd70d910",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1643884089928
+            "date": 1643884089928,
+            "message": "created op"
         },
         {
-            "message": " added core lib: cgl_copytexture",
             "author": "pandur",
-            "date": 1643884133040
+            "date": 1643884133040,
+            "message": " added core lib: cgl_copytexture"
         },
         {
-            "message": "Ops.User.pandur.TexThief renamed to Ops.Gl.TextureEffects.ImageComposeSnapshot",
             "author": "pandur",
-            "date": 1643886255183
+            "date": 1643886255183,
+            "message": "Ops.User.pandur.TexThief renamed to Ops.Gl.TextureEffects.ImageComposeSnapshot"
         },
         {
+            "author": "pandur",
+            "date": 1701855144281,
             "message": "Ops.Gl.TextureEffects.ImageComposeSnapshot renamed to Ops.Gl.ImageCompose.ImageComposeSnapshot",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701855144281
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
-    "created": 1643884097104,
     "coreLibs": [
         "cgl_copytexture",
         "cgl"
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "capture the current state of an imageCompose branch by copying the texture",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
+    "created": 1643884097104,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Dc1a-W",
+    "id": "e15c0803-02bb-4783-9d75-e75abd70d910",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "capture the current state of an imageCompose branch by copying the texture",
+    "tags": [
+        "capture",
+        "freeze",
+        "copy",
+        "frame",
+        "screenshot",
+        "still",
+        "feedback",
+        "buffer"
+    ],
+    "youtubeids": []
 }

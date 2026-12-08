@@ -1,66 +1,6 @@
 {
-    "summary": "Returns `true` if one or more of the input booleans are `true`",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "bool 1",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 2",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 3",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 4",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 5",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 6",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 7",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 8",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 9",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "bool 10",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "boolean"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "created": 1520261823005,
     "docs": {
         "ports": [
             {
@@ -69,10 +9,79 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "b3b36238-4592-4e11-afe3-8361c4fd6be5",
-    "created": 1520261823005,
     "exampleProjectId": "1dAfW2",
+    "id": "b3b36238-4592-4e11-afe3-8361c4fd6be5",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "bool 1",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 2",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 3",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 4",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 5",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 6",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 7",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 8",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 9",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "bool 10",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Returns `true` if one or more of the input booleans are `true`",
+    "tags": [
+        "||",
+        "either",
+        "any",
+        "logic",
+        "logical or",
+        "disjunction",
+        "gate"
+    ]
 }

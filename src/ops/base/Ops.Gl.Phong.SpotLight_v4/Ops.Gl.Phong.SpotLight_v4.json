@@ -1,143 +1,21 @@
 {
     "authorName": "simod",
-    "id": "213f2e70-e763-4484-9439-4a9eb76f5367",
-    "created": 1569922400165,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "Trigger In"
-            },
-            {
-                "type": "0",
-                "name": "Intensity",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Radius",
-                "group": "Light Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Z",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Point At X",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Point At Y",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Point At Z",
-                "group": "Point At",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "R",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "G",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "B",
-                "group": "Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular R",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular G",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Specular B",
-                "group": "Specular Color",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Cone Angle",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Inner Cone Angle",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Spot Exponent",
-                "group": "Cone Attributes",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Falloff",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "Trigger Out"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.simod.SpotLight_v2 renamed to Ops.Admin.SpotLight_v2",
             "author": "simod",
-            "date": 1570629949280
+            "date": 1570629949280,
+            "message": "Ops.User.simod.SpotLight_v2 renamed to Ops.Admin.SpotLight_v2"
         },
         {
-            "message": "Ops.Admin.SpotLight_v2 renamed to Ops.Gl.Phong.SpotLight_v4",
             "author": "pandur",
-            "date": 1572941018274
+            "date": 1572941018274,
+            "message": "Ops.Admin.SpotLight_v2 renamed to Ops.Gl.Phong.SpotLight_v4"
         }
     ],
-    "summary": "spot light for phong shading",
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1569922400165,
     "docs": {
         "ports": [
             {
@@ -223,9 +101,141 @@
         ]
     },
     "exampleProjectId": "D5evXU",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "213f2e70-e763-4484-9439-4a9eb76f5367",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": "1"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Radius",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Point At",
+                "name": "Point At X",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Y",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Z",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Cone Angle",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Inner Cone Angle",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Spot Exponent",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Falloff",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a spotlight for Phong-shaded objects",
+    "tags": [
+        "flashlight",
+        "cone",
+        "beam",
+        "stage light",
+        "torch",
+        "lighting",
+        "projector",
+        "spotlight"
+    ],
+    "youtubeids": []
 }

@@ -1,21 +1,21 @@
 {
-    "id": "25386b3f-3c76-447d-b09b-c826bd1a9ec2",
-    "created": 1750170338191,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1750170338230
+            "date": 1750170338230,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Sasel renamed to Ops.Extension.WebGpu.SaselHund",
-            "type": "rename",
             "author": "pandur",
-            "date": 1750170371764
+            "date": 1750170371764,
+            "message": "Extension.WebGpu.Sasel renamed to Ops.Extension.WebGpu.SaselHund",
+            "type": "rename"
         }
     ],
-    "isReleased": true
+    "created": 1750170338191,
+    "id": "25386b3f-3c76-447d-b09b-c826bd1a9ec2",
+    "isReleased": true,
+    "license": "MIT"
 }

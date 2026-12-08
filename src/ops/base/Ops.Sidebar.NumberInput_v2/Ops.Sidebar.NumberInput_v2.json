@@ -1,40 +1,13 @@
 {
     "authorName": "tim",
-    "id": "c4f3f1d7-de07-4c06-921e-32baeef4fc68",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1643888112413,
+            "message": "react properly to disconnecting parent"
+        }
+    ],
     "created": 1591883272677,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Link"
-            },
-            {
-                "type": 5,
-                "name": "Text"
-            },
-            {
-                "type": 0,
-                "name": "Input",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Set Default"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Children"
-            },
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Enter a number in the sidebar",
     "docs": {
         "ports": [
             {
@@ -63,14 +36,50 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "react properly to disconnecting parent",
-            "author": "stephan",
-            "date": 1643888112413
-        }
-    ],
     "exampleProjectId": "aDgYX5",
+    "id": "c4f3f1d7-de07-4c06-921e-32baeef4fc68",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Link",
+                "type": 2
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Input",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Set Default",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Children",
+                "type": 2
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Enter a number in the sidebar",
+    "tags": [
+        "number field",
+        "value",
+        "input",
+        "type number",
+        "ui",
+        "gui",
+        "interface"
+    ]
 }

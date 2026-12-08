@@ -1,16 +1,16 @@
 const
-    inVal = op.inValue("Delta"),
+    inVal = op.inFloat("Delta"),
 
     snapVals = op.inArray("Snap at Values"),
-    snapDist = op.inValue("Snap Distance"),
-    snapDistRelease = op.inValue("Snap Distance Release"),
-    inSlow = op.inValue("Slowdown", 0.4),
-    inBlock = op.inValue("Block Input after snap"),
+    snapDist = op.inFloat("Snap Distance"),
+    snapDistRelease = op.inFloat("Snap Distance Release"),
+    inSlow = op.inFloat("Slowdown", 0.4),
+    inBlock = op.inFloat("Block Input after snap"),
     inReset = op.inTriggerButton("Reset"),
-    inMin = op.inValue("Min", 0),
-    inMax = op.inValue("Max", 0),
+    inMin = op.inFloat("Min", 0),
+    inMax = op.inFloat("Max", 0),
 
-    inMul = op.inValue("Value Mul", 1),
+    inMul = op.inFloat("Value Mul", 1),
     inEnabled = op.inBool("Enabled", true),
 
     outVal = op.outNumber("Result"),
@@ -30,6 +30,11 @@ let lastValue = -1;
 let snappedArr = [];
 
 snapVals.onChange = checkError;
+
+op.onDelete = () =>
+{
+    clearTimeout(timeout);
+};
 
 inReset.onTriggered = function ()
 {
@@ -56,7 +61,7 @@ function checkError()
     }
 
     snappedArr = [];
-    for (let i = 0; i < snapVals.length; i++)
+    for (let i = 0; i < snaps.length; i++)
     {
         snappedArr[i] = false;
     }
@@ -66,6 +71,7 @@ function update()
 {
     if (blocking) return;
     let snaps = snapVals.get();
+    if (!snaps) return;
 
     let d = 999999999;
     let snapvalue = 0;
@@ -157,8 +163,8 @@ function update()
 
     if (inMax.get() != inMin.get() != 0)
     {
-        if (val > inMax.get())val = inMax.get();
-        else if (val < inMin.get())val = inMin.get();
+        if (val > inMax.get()) val = inMax.get();
+        else if (val < inMin.get()) val = inMin.get();
     }
 
     outVal.set(val);

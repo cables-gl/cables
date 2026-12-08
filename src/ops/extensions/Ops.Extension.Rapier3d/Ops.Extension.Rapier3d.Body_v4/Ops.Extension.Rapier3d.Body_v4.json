@@ -1,0 +1,235 @@
+{
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1791662275772,
+    "docs": {},
+    "exampleProjectId": "NLFWxn",
+    "id": "1b61c443-1fd3-4904-9064-4d03bef86649",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Body Shape index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Type index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Render",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Translate",
+                "name": "Translate X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Translate",
+                "name": "Translate Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Translate",
+                "name": "Translate Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Translate",
+                "name": "Transform",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Size Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "group": "Properties",
+                "name": "Mass",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Density",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Friction",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Restitution",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Linear Damping",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Angular Damping",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Properties",
+                "name": "Sensor",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Collision Groups",
+                "name": "Collision Group",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Collision Groups",
+                "name": "Collides With",
+                "type": 5
+            },
+            {
+                "group": "Instances",
+                "name": "Positions",
+                "type": 3
+            },
+            {
+                "group": "Instances",
+                "name": "Scalings",
+                "type": 3
+            },
+            {
+                "group": "Instances",
+                "name": "Rotations",
+                "type": 3
+            },
+            {
+                "group": "Collision Events",
+                "name": "Events",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Collision Events",
+                "name": "Events Fixed-Fixed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Simulation",
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Simulation",
+                "name": "Update Translation",
+                "type": 1
+            },
+            {
+                "group": "Simulation",
+                "name": "Force Wakeup",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Sleeping",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Result Positions",
+                "type": 3
+            },
+            {
+                "name": "Result Size",
+                "type": 3
+            },
+            {
+                "name": "Result Rotations",
+                "type": 3
+            },
+            {
+                "name": "Collider",
+                "type": 3
+            },
+            {
+                "name": "Bodies",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create a physics body with adjustable shape, mass, and friction",
+    "tags": [
+        "rapier",
+        "physics",
+        "simulation",
+        "rigid body",
+        "collider",
+        "mass",
+        "shape",
+        "gravity",
+        "dynamic",
+        "static",
+        "box",
+        "sphere"
+    ]
+}

@@ -1,66 +1,22 @@
 {
-    "id": "7984c105-5b33-471a-833c-0fb310916e30",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1553685665389
+            "date": 1553685665389,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.TextureFromColorArray renamed to Ops.Gl.ArrayToTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685958910635
+            "date": 1685958910635,
+            "message": "Ops.Gl.TextureFromColorArray renamed to Ops.Gl.ArrayToTexture",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1553685673981,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 3,
-                "name": "array"
-            },
-            {
-                "type": 0,
-                "name": "width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "height",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Texture out",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "create a texture from an array of number values",
-    "youtubeid": "",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -90,9 +46,61 @@
         ]
     },
     "exampleProjectId": "cOlh_C",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "7984c105-5b33-471a-833c-0fb310916e30",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "array",
+                "type": 3
+            },
+            {
+                "name": "width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Texture out",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "create a texture from an array of number values",
+    "tags": [
+        "data texture",
+        "array to image",
+        "pixels",
+        "convert",
+        "values",
+        "float texture"
+    ],
+    "youtubeid": ""
 }

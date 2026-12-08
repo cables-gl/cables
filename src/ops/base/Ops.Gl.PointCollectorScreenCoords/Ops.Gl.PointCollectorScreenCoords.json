@@ -1,29 +1,39 @@
 {
     "authorName": "pandur",
-    "id": "ada03d29-07be-48f1-a428-7d0e8c52a163",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1519124229040,
+    "docs": {
+        "ports": []
+    },
+    "id": "ada03d29-07be-48f1-a428-7d0e8c52a163",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "collect screen pixel coordinates into an array",
-    "youtubeid": "",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "record",
+        "store",
+        "points",
+        "trail",
+        "path",
+        "gather",
+        "pixels",
+        "screen space"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeid": ""
 }

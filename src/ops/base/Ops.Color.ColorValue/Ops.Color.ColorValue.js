@@ -1,14 +1,14 @@
-const r = op.inValueSlider("r", Math.random());
-const g = op.inValueSlider("g", Math.random());
-const b = op.inValueSlider("b", Math.random());
+const r = op.inFloatSlider("r", Math.random());
+const g = op.inFloatSlider("g", Math.random());
+const b = op.inFloatSlider("b", Math.random());
 r.setUiAttribs({ "colorPick": true });
-const a = op.inValueSlider("a", 1);
+const a = op.inFloatSlider("a", 1);
 
 const outR = op.outNumber("outr");
 const outG = op.outNumber("outg");
 const outB = op.outNumber("outb");
 const outA = op.outNumber("outa");
-const outHex = op.outNumber("Hex", "000000");
+const outHex = op.outString("Hex", "000000");
 const arrOut = op.outArray("Array");
 
 r.onChange = g.onChange = b.onChange = a.onChange = exec;

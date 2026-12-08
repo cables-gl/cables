@@ -1,50 +1,18 @@
 {
     "authorName": "pandur",
-    "id": "e4d31a46-bf64-42a8-be34-4cbb2bbc2600",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1561108505721,
+            "message": "changed dropdown to switch"
+        },
+        {
+            "author": "andro",
+            "date": 1565014902549,
+            "message": "Now has array length output port"
+        }
+    ],
     "created": 1655191858020,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Mode select index",
-                "values": [
-                    "Number",
-                    "1,2,3,4",
-                    "0-1"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Default Value",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Reverse",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Array length out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Can generate 3 kinds of arrays: Number - 1,2,3,4 - Normalized - (ContinuousNumberArray)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -61,19 +29,61 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "changed dropdown to switch",
-            "author": "andro",
-            "date": 1561108505721
-        },
-        {
-            "message": "Now has array length output port",
-            "author": "andro",
-            "date": 1565014902549
-        }
-    ],
     "exampleProjectId": "P4qAz6",
+    "id": "e4d31a46-bf64-42a8-be34-4cbb2bbc2600",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array length",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Mode select index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Number",
+                    "1,2,3,4",
+                    "0-1"
+                ]
+            },
+            {
+                "name": "Default Value",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reverse",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Array length out",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Can generate 3 kinds of arrays: Number - 1,2,3,4 - Normalized - (ContinuousNumberArray)",
+    "tags": [
+        "create",
+        "generate",
+        "list",
+        "numbers",
+        "constant",
+        "fill",
+        "new array",
+        "vector"
+    ],
+    "youtubeids": []
 }

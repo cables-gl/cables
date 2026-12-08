@@ -1,41 +1,50 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "ab0c768e-e684-47ba-b11f-f95d86532df2",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559038994367,
+            "message": "code cleanup - ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1685950724698,
+            "message": "Ops.Gl.Geometry.DivideGeometry renamed to Ops.Graphics.Geometry.DivideGeometry",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511815465623,
+    "exampleProjectId": "sYIxm1",
+    "id": "ab0c768e-e684-47ba-b11f-f95d86532df2",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Result",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
+    "license": "MIT",
     "summary": "disconnect faces/polygons of a mesh ",
-    "changelog": [
-        {
-            "message": "code cleanup - ports",
-            "author": "andro",
-            "date": 1559038994367
-        },
-        {
-            "message": "Ops.Gl.Geometry.DivideGeometry renamed to Ops.Graphics.Geometry.DivideGeometry",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950724698
-        }
-    ],
-    "exampleProjectId": "sYIxm1",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "split",
+        "separate faces",
+        "detach",
+        "flat shading",
+        "disconnect",
+        "explode",
+        "faceted"
+    ]
 }

@@ -1,81 +1,89 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Blend Mode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "threshold",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "strength",
-                "subType": "number"
-            },
-            {
-                "type": 2,
-                "name": "Mask",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Mask Src index",
-                "values": [
-                    "R",
-                    "1-R"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "686ae373-2d2d-44cc-b45f-2ccb782dea26",
-    "created": 1650967311533,
-    "summary": "convert color to black and white patterns",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "exampleProjectId": "eECnT6",
     "changelog": [
         {
-            "message": "cloned op from Ops.Gl.TextureEffects.Dither",
             "author": "pandur",
             "date": 1650967311533,
+            "message": "cloned op from Ops.Gl.TextureEffects.Dither",
             "type": "new op"
         },
         {
-            "message": "Added mask texture input to control where dithering is applied and mask source paramter to select the colorchannel",
-            "type": "feature",
             "author": "pandur",
-            "date": 1708677528989
+            "date": 1708677528989,
+            "message": "Added mask texture input to control where dithering is applied and mask source paramter to select the colorchannel",
+            "type": "feature"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1650967311533,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "eECnT6",
+    "id": "686ae373-2d2d-44cc-b45f-2ccb782dea26",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Mask Src index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "R",
+                    "1-R"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "convert color to black and white patterns",
+    "tags": [
+        "halftone",
+        "bayer",
+        "retro",
+        "1-bit",
+        "black and white",
+        "pattern"
+    ],
+    "youtubeids": []
 }

@@ -1,62 +1,19 @@
 {
     "authorName": "pandur",
-    "id": "5ba30060-2e42-4441-8b15-49279dc3bb67",
-    "created": 1588934644794,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Remove index",
-                "values": [
-                    "Xth Item",
-                    "Random",
-                    "Duplicates"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Every xth Item",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Threshold",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Seed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result Array"
-            }
-        ]
-    },
     "changelog": [
         {
-            "message": "Ops.User.pandur.ReduceArray32 renamed to Ops.Array.ReduceArray3_v3",
             "author": "pandur",
-            "date": 1634661015906
+            "date": 1634661015906,
+            "message": "Ops.User.pandur.ReduceArray32 renamed to Ops.Array.ReduceArray3_v3"
         },
         {
-            "message": "add methods to remove random points by threshold and duplicate points",
-            "type": "feature",
             "author": "pandur",
-            "date": 1671034630588
+            "date": 1671034630588,
+            "message": "add methods to remove random points by threshold and duplicate points",
+            "type": "feature"
         }
     ],
-    "summary": "Remove points from an array, e.g. xth points, random, duplicates",
-    "issues": "",
-    "youtubeids": [],
+    "created": 1588934644794,
     "docs": {
         "ports": [
             {
@@ -74,6 +31,55 @@
         ]
     },
     "exampleProjectId": "vgRDeT",
+    "id": "5ba30060-2e42-4441-8b15-49279dc3bb67",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Remove index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Xth Item",
+                    "Random",
+                    "Duplicates"
+                ]
+            },
+            {
+                "name": "Every xth Item",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Seed",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result Array",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Reduce a 3D point array by removing every nth point, random points, or near-duplicates",
+    "tags": [
+        "decimate",
+        "thin",
+        "downsample",
+        "simplify",
+        "remove points",
+        "every nth"
+    ]
 }

@@ -1,64 +1,64 @@
 {
-    "summary": "Test if following meshes are picked by the picker",
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1643616851421,
+            "message": "now works with instanced meshes"
+        },
+        {
+            "author": "pandur",
+            "date": 1685950044522,
+            "message": "Ops.Gl.Shader.PickingMaterial renamed to Ops.Deprecated.Gl.Shader.PickingMaterial",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1507287134351,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "e0oLh8",
+    "id": "2b58daad-4dde-4edb-af22-03ac55ab06ab",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "billboard",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "cursor index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "is picked",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "On Picked"
+                "name": "On Picked",
+                "type": 1
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "2b58daad-4dde-4edb-af22-03ac55ab06ab",
-    "created": 1507287134351,
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "now works with instanced meshes",
-            "author": "pandur",
-            "date": 1643616851421
-        },
-        {
-            "message": "Ops.Gl.Shader.PickingMaterial renamed to Ops.Deprecated.Gl.Shader.PickingMaterial",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685950044522
-        }
-    ],
-    "exampleProjectId": "e0oLh8",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Test if following meshes are picked by the picker",
+    "youtubeids": []
 }

@@ -1,80 +1,88 @@
 {
-    "id": "61f40a94-66c8-4ed8-9be4-9b4dc62ead02",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1770208667127
+            "date": 1770208667127,
+            "message": "op created",
+            "type": "new op"
         },
         {
+            "author": "stephan",
+            "date": 1773069091830,
             "message": "Update op when changing height/width units",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1773069091830
+            "type": "bugfix"
         },
         {
-            "message": "Added vh and vw to size units",
-            "type": "improvement",
             "author": "stephan",
-            "date": 1776262540408
+            "date": 1776262540408,
+            "message": "Added vh and vw to size units",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1770208667126,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Os01yn",
+    "id": "61f40a94-66c8-4ed8-9be4-9b4dc62ead02",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Width",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Width Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%",
                     "vw"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Height",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Height Unit index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Off",
                     "px",
                     "%",
                     "vh"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "Passthrough",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "summary": "Set Size of a HTML element",
-    "isReleased": true,
-    "exampleProjectId": "Os01yn"
+    "summary": "Set the width and height of an HTML element",
+    "tags": [
+        "width",
+        "height",
+        "dimensions",
+        "css",
+        "resize",
+        "box"
+    ]
 }

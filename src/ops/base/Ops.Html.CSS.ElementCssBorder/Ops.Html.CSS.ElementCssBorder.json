@@ -1,91 +1,99 @@
 {
-    "id": "e1c84aec-667d-426f-8922-99fa8a175bad",
-    "created": 1723567532363,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1723567532363
+            "date": 1723567532363,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Ops.Html.ElementCssBorder renamed to Ops.Html.CSS.ElementCssBorder",
-            "type": "rename",
             "author": "pandur",
-            "date": 1730273915201
+            "date": 1730273915201,
+            "message": "Ops.Html.ElementCssBorder renamed to Ops.Html.CSS.ElementCssBorder",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Element"
-            },
-            {
-                "type": 0,
-                "name": "Thickness",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Radius",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Color R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Color G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Color B",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Color A",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Top",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Bottom",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Left",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Right",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "HTML Element",
-                "objType": "element"
-            }
-        ]
-    },
-    "summary": "Set CSS border properties of a HTML element",
+    "created": 1723567532363,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "KmnVEm",
-    "isReleased": true
+    "id": "e1c84aec-667d-426f-8922-99fa8a175bad",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "type": 2
+            },
+            {
+                "name": "Thickness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Color R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Color G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Color B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Color A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Top",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Bottom",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Right",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "HTML Element",
+                "objType": "element",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set CSS border properties of a HTML element",
+    "tags": [
+        "outline",
+        "frame",
+        "stroke",
+        "border radius",
+        "rounded",
+        "css"
+    ]
 }

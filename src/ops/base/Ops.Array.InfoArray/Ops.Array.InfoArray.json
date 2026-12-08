@@ -1,32 +1,12 @@
 {
-    "summary": "Min, Max and Average value from an array",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Min",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average",
-                "subType": "number"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "1db230c8-212f-4679-87d6-3531659363da",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560413658724,
+            "message": "Ops.Array.ArrayAnalyze renamed to Ops.Array.InfoArray"
+        }
+    ],
     "created": 1542698747467,
     "docs": {
         "ports": [
@@ -48,17 +28,47 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.ArrayAnalyze renamed to Ops.Array.InfoArray",
-            "author": "pandur",
-            "date": 1560413658724
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
-    "libs": [],
     "exampleProjectId": "qySZQx",
+    "id": "1db230c8-212f-4679-87d6-3531659363da",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Min",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "libs": [],
+    "license": "MIT",
+    "summary": "Min, Max and Average value from an array",
+    "tags": [
+        "statistics",
+        "min",
+        "max",
+        "average",
+        "mean",
+        "range",
+        "analyze",
+        "stats"
+    ],
+    "youtubeids": []
 }

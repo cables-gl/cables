@@ -1,71 +1,79 @@
 {
-    "id": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
-    "created": 1727786352874,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1727786023093
+            "date": 1727786023093,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "R",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "G",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "B",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Hue",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Saturation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Lightness",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Convert RGB color to HSL values",
-    "docs": {},
-    "exampleProjectId": "Du0rvs",
-    "isReleased": true,
+    "created": 1727786352874,
+    "credits": [
+        {
+            "author": "Gregor Aisch",
+            "date": 1790246950306,
+            "licence": "Apache-2.0",
+            "title": "chroma.js",
+            "url": "https://github.com/gka/chroma.js",
+            "username": "stephan",
+            "version": "2.4.2"
+        }
+    ],
     "dependencies": [
         {
             "src": "./chroma.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "chroma.js",
-            "author": "Gregor Aisch",
-            "url": "https://github.com/gka/chroma.js",
-            "licence": "Apache-2.0",
-            "version": "2.4.2",
-            "username": "stephan",
-            "date": 1790246950306
-        }
+    "docs": {},
+    "exampleProjectId": "Du0rvs",
+    "id": "dfaa03d8-dc03-4f36-bd0b-248a4eb2b722",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Hue",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Saturation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Lightness",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Convert RGB color to HSL values",
+    "tags": [
+        "hue",
+        "saturation",
+        "lightness",
+        "convert",
+        "color space",
+        "hsv"
     ]
 }

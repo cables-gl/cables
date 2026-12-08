@@ -1,35 +1,35 @@
 {
-    "updated": 1536675522418,
     "authorName": "pandur",
-    "id": "b52c31e1-b38e-4ddc-bbab-c4c3c51efc59",
-    "created": 1519245649512,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "expansion",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "next"
-            }
-        ]
-    },
-    "summary": "simulating an explosion by animating multiple objects",
-    "docs": {
-        "ports": []
-    },
     "changelog": [],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1519245649512,
+    "docs": {
+        "ports": []
+    },
+    "id": "b52c31e1-b38e-4ddc-bbab-c4c3c51efc59",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "expansion",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "next",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "simulating an explosion by animating multiple objects",
+    "updated": 1536675522418
 }

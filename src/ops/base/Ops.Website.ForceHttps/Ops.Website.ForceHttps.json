@@ -1,30 +1,39 @@
 {
-    "id": "63eb8aad-4700-4760-ac0b-ae712ac01fd7",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1585908071988
+            "date": 1585908071988,
+            "message": "created op"
         },
         {
-            "message": "do not change protocol when in editor, fix for standalone",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1764598004414
+            "date": 1764598004414,
+            "message": "do not change protocol when in editor, fix for standalone",
+            "type": "bugfix"
         }
     ],
-    "authorName": "pandur",
     "created": 1585908153315,
-    "summary": "will redirect to same URL using https protocol",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
+    "id": "63eb8aad-4700-4760-ac0b-ae712ac01fd7",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [],
         "portsOut": []
     },
     "license": "MIT",
-    "isReleased": true
+    "summary": "will redirect to same URL using https protocol",
+    "tags": [
+        "redirect",
+        "ssl",
+        "secure",
+        "https",
+        "protocol",
+        "tls",
+        "security"
+    ],
+    "youtubeids": []
 }

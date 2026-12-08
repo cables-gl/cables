@@ -1,30 +1,37 @@
 {
     "authorName": "pandur",
-    "id": "a16c565a-574d-48d2-a95e-1bdce96dc00f",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1535879032157,
+    "docs": {
+        "ports": []
+    },
+    "id": "a16c565a-574d-48d2-a95e-1bdce96dc00f",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "draw meshes using the cables error material shader",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "debug",
+        "error",
+        "pink",
+        "missing",
+        "placeholder"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

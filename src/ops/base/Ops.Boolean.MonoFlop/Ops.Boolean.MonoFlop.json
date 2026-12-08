@@ -1,51 +1,7 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "3a4b0a78-4172-41c7-8248-95cb0856ecc8",
     "created": 1511644281921,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Duration",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value True",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Value False",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Reset"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Activated"
-            },
-            {
-                "type": 1,
-                "name": "Ended"
-            },
-            {
-                "type": 0,
-                "name": "Result",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Sets output to `1` when triggered, turns back to `0` automatically after x seconds",
     "docs": {
         "ports": [
             {
@@ -71,6 +27,60 @@
         ]
     },
     "exampleProjectId": "F3r9L5",
+    "id": "3a4b0a78-4172-41c7-8248-95cb0856ecc8",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value True",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Value False",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Activated",
+                "type": 1
+            },
+            {
+                "name": "Ended",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Sets output to `1` when triggered, turns back to `0` automatically after x seconds",
+    "tags": [
+        "one shot",
+        "pulse",
+        "timed",
+        "auto off",
+        "timeout",
+        "flash",
+        "retrigger",
+        "delay off"
+    ]
 }

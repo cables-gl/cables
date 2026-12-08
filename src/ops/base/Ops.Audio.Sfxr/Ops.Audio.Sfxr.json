@@ -1,0 +1,262 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1791717343717,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1791717343706,
+    "credits": [
+        {
+            "author": "",
+            "date": 1791816172769,
+            "licence": "Unlicense",
+            "title": "SFXR",
+            "url": "https://github.com/chr15m/jsfxr#use",
+            "username": "pandur",
+            "version": "May 5 2026"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./riffwave.js",
+            "type": "commonjs"
+        },
+        {
+            "src": "./sfxr.js",
+            "type": "commonjs"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "qXMu7D",
+    "id": "c0e8c7f3-9af3-449f-b55f-5bdfc77dde49",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "group": "Generate",
+                "name": "Randomize Type index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Generate",
+                "name": "Randomize",
+                "type": 1
+            },
+            {
+                "group": "Generate",
+                "name": "Mutate",
+                "type": 1
+            },
+            {
+                "group": "Generate",
+                "name": "Play",
+                "type": 1
+            },
+            {
+                "group": "Frequency",
+                "name": "Wave index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Square",
+                    "Sawtooth",
+                    "Sine",
+                    "Noise"
+                ]
+            },
+            {
+                "group": "Envelope",
+                "name": "Attack Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Envelope",
+                "name": "Sustain Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Envelope",
+                "name": "Sustain Punch",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Envelope",
+                "name": "Decay Time",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frequency",
+                "name": "Start Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frequency",
+                "name": "Min Frequency",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frequency",
+                "name": "Slide",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Frequency",
+                "name": "Delta Slide",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Vibrato",
+                "name": "Vibrato Depth",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Vibrato",
+                "name": "Vibrato Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Arpeggio",
+                "name": "Change Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Arpeggio",
+                "name": "Change Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Duty Cycle",
+                "name": "Square Duty",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Duty Cycle",
+                "name": "Duty Sweep",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Retrigger",
+                "name": "Repeat Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Phaser",
+                "name": "Phaser Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Phaser",
+                "name": "Phaser Sweep",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filter",
+                "name": "Low Pass Cutoff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filter",
+                "name": "Low Pass Cutoff Sweep",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filter",
+                "name": "Low Pass Resonance",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filter",
+                "name": "High Pass Cutoff",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Filter",
+                "name": "High Pass Cutoff Sweep",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output",
+                "name": "Volume",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Output",
+                "name": "Sample Rate index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Output",
+                "name": "Sample Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "8",
+                    "16"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Data URL",
+                "type": 5
+            },
+            {
+                "name": "Sound",
+                "type": 2
+            },
+            {
+                "name": "Duration",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Clipping",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Oldschool sound effect generator",
+    "tags": [
+        "sound effects",
+        "8bit",
+        "chiptune",
+        "retro",
+        "game audio",
+        "bleep",
+        "jfxr",
+        "synth"
+    ]
+}

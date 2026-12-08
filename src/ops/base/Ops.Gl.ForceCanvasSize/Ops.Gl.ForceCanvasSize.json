@@ -1,110 +1,24 @@
 {
-    "id": "a8b3380e-cd4a-4000-9ee9-1c65a11027dd",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1579874058022
+            "date": 1579874058022,
+            "message": "created op",
+            "type": "new op"
         },
         {
-            "message": "Ops.User.pandur.ForceCanvasSize renamed to Ops.Gl.ForceCanvasSize",
             "author": "pandur",
-            "date": 1579877217407
+            "date": 1795092980706,
+            "message": "toggling active will correctly fill the container ",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/7508"
         }
     ],
-    "authorName": "pandur",
-    "summary": "Resize canvas element to a specific pixel size or aspect ratio",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1579874096606,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Force index",
-                "values": [
-                    "Resolution",
-                    "Aspect Ratio"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Center In Parent",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Scale to fit Parent",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Set Width",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Set Height",
-                "group": "Size",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Aspect Ratio index",
-                "group": "Proportions",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Ratio",
-                "group": "Proportions",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Fill Parent index",
-                "group": "Proportions",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Margin Left",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Margin Top",
-                "subType": "number"
-            }
-        ]
-    },
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -138,9 +52,107 @@
         ]
     },
     "exampleProjectId": "f9UbD-",
+    "id": "a8b3380e-cd4a-4000-9ee9-1c65a11027dd",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Force index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Resolution",
+                    "Aspect Ratio"
+                ]
+            },
+            {
+                "name": "Center In Parent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Scale to fit Parent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Set Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Set Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Proportions",
+                "name": "Aspect Ratio index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Proportions",
+                "name": "Ratio",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Proportions",
+                "name": "Fill Parent index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Margin Left",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Margin Top",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "Resize canvas element to a specific pixel size or aspect ratio",
+    "tags": [
+        "resize",
+        "set size",
+        "fixed size",
+        "resolution",
+        "pixels",
+        "aspect ratio",
+        "width height"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

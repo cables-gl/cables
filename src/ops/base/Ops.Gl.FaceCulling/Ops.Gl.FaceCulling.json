@@ -1,31 +1,23 @@
 {
-    "summary": "faces hidden from the viewer will not be rendered when enabled",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "1",
-                "name": "render"
-            },
-            {
-                "type": "0",
-                "name": "enable",
-                "subType": "boolean"
-            },
-            {
-                "type": "5",
-                "name": "facing"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "1",
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "a389f42c-7324-45c9-bb47-369e31d602f0",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1699428392054,
+            "message": "Ops.Gl.FaceCulling renamed to Ops.Graphics.FaceCulling",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1744373941954,
+            "message": "Graphics.FaceCulling renamed to Ops.Gl.FaceCulling",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1511341818648,
     "docs": {
         "ports": [
@@ -48,23 +40,40 @@
         ]
     },
     "exampleProjectId": "mPwnD-",
-    "changelog": [
-        {
-            "message": "Ops.Gl.FaceCulling renamed to Ops.Graphics.FaceCulling",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1699428392054
-        },
-        {
-            "message": "Graphics.FaceCulling renamed to Ops.Gl.FaceCulling",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1744373941954
-        }
-    ],
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "a389f42c-7324-45c9-bb47-369e31d602f0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": "1"
+            },
+            {
+                "name": "enable",
+                "subType": "boolean",
+                "type": "0"
+            },
+            {
+                "name": "facing",
+                "type": "5"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": "1"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "faces hidden from the viewer will not be rendered when enabled",
+    "tags": [
+        "backface",
+        "front face",
+        "hide faces",
+        "cull",
+        "two sided",
+        "single sided",
+        "double sided"
+    ]
 }

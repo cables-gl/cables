@@ -1,26 +1,19 @@
 {
-    "id": "d67e094b-0206-4ab6-b97f-98a1242b334c",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560413930149,
+            "message": "Ops.Array.SortArray3xByDistance renamed to Ops.Array.SortArray3ByDistance"
+        },
+        {
+            "author": "pandur",
+            "date": 1722850079168,
+            "message": "Ops.Array.SortArray3ByDistance renamed to Ops.Array.PointArray.SortArray3ByDistance",
+            "type": "rename"
+        }
+    ],
     "created": 1542753950596,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Result"
-            },
-            {
-                "type": 3,
-                "name": "Result Index"
-            }
-        ]
-    },
-    "summary": "Sort an array3, by the distance of each point to the previous point",
     "docs": {
         "ports": [
             {
@@ -33,22 +26,35 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.SortArray3xByDistance renamed to Ops.Array.SortArray3ByDistance",
-            "author": "pandur",
-            "date": 1560413930149
-        },
-        {
-            "message": "Ops.Array.SortArray3ByDistance renamed to Ops.Array.PointArray.SortArray3ByDistance",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1722850079168
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "7C6DlJ",
+    "id": "d67e094b-0206-4ab6-b97f-98a1242b334c",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Result Index",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Reorder 3D points by repeatedly choosing the nearest unused point",
+    "tags": [
+        "nearest neighbor",
+        "order",
+        "path",
+        "traveling salesman",
+        "tsp",
+        "connect"
+    ]
 }

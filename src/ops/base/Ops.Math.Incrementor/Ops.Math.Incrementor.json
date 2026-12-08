@@ -1,80 +1,88 @@
 {
-    "summary": "increment a number by triggering",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1769646661791,
+            "message": "Added step size input",
+            "type": "feature"
+        }
+    ],
+    "created": 1516875152747,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "OdcvGu",
+    "id": "45cc0011-ada8-4423-8f5b-39a3810b8389",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Increment"
+                "name": "Increment",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Decrement"
+                "name": "Decrement",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Limit",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Length",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Step",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Rewind",
                     "Stop at Max"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Default",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Reset"
+                "name": "Reset",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Changed"
+                "name": "Changed",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Restarted"
+                "name": "Restarted",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "45cc0011-ada8-4423-8f5b-39a3810b8389",
-    "created": 1516875152747,
-    "exampleProjectId": "OdcvGu",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "changelog": [
-        {
-            "message": "Added step size input",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1769646661791
-        }
-    ],
-    "isReleased": true
+    "summary": "increment a number by triggering",
+    "tags": [
+        "counter",
+        "count",
+        "add one",
+        "increment",
+        "step",
+        "+1"
+    ]
 }

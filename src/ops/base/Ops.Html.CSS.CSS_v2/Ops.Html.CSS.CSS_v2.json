@@ -1,49 +1,58 @@
 {
-    "id": "a56d3edd-06ad-44ed-9810-dbf714600c67",
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560335517152,
+            "message": "Ops.Html.CSS2 renamed to Ops.Html.CSS_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1708698463821,
+            "message": "Added option to activate/deactivate style",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1730274001735,
+            "message": "Ops.Html.CSS_v2 renamed to Ops.Html.CSS.CSS_v2",
+            "type": "rename"
+        }
+    ],
     "created": 1548415620859,
-    "summary": "Define a custom stylesheet",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "z_3M4y",
+    "id": "a56d3edd-06ad-44ed-9810-dbf714600c67",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "css code"
+                "name": "css code",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": []
     },
-    "changelog": [
-        {
-            "message": "Ops.Html.CSS2 renamed to Ops.Html.CSS_v2",
-            "author": "pandur",
-            "date": 1560335517152
-        },
-        {
-            "message": "Added option to activate/deactivate style",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1708698463821
-        },
-        {
-            "message": "Ops.Html.CSS_v2 renamed to Ops.Html.CSS.CSS_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1730274001735
-        }
+    "license": "MIT",
+    "summary": "Define a custom CSS stylesheet",
+    "tags": [
+        "stylesheet",
+        "style",
+        "style tag",
+        "custom css",
+        "code",
+        "styling",
+        "rules"
     ],
-    "issues": "",
     "youtubeids": [
         "CGs-O6STdbA"
-    ],
-    "exampleProjectId": "z_3M4y",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

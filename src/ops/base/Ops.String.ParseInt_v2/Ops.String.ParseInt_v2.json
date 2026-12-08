@@ -1,28 +1,35 @@
 {
     "authorName": "pandur",
-    "id": "6d208424-daf2-4a2b-874f-daac406c1f66",
     "created": 1541835302748,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "BEjHTy",
+    "id": "6d208424-daf2-4a2b-874f-daac406c1f66",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Number",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Parse a string to an integer number / string to number",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "youtubeids": [],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "convert",
+        "string to number",
+        "integer",
+        "cast",
+        "number",
+        "parse"
+    ]
 }

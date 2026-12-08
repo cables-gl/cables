@@ -1,52 +1,61 @@
 {
+    "authorName": "pandur",
+    "caniusequery": "",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1519245806225,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "T43V0D",
+    "id": "ad0e8831-9554-46b3-ac03-c5c166921eda",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Iterations",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Draw",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "next"
+                "name": "next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Geometry",
-                "objType": "geometry"
+                "objType": "geometry",
+                "type": 2
             }
         ]
     },
-    "summary": "A sphere mesh with uniform distributed vertices",
-    "docs": {
-        "ports": []
-    },
-    "authorName": "pandur",
-    "id": "ad0e8831-9554-46b3-ac03-c5c166921eda",
-    "created": 1519245806225,
-    "exampleProjectId": "T43V0D",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
+    "summary": "A sphere mesh with uniform distributed vertices",
+    "tags": [
+        "sphere",
+        "ball",
+        "globe",
+        "low poly",
+        "triangles",
+        "geodesic",
+        "orb"
     ],
-    "isReleased": true
+    "youtubeids": []
 }

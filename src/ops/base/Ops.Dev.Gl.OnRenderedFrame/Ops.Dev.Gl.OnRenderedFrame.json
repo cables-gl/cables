@@ -1,0 +1,33 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796211670582,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796647860206,
+            "message": "Gl.OnRenderedFrame renamed to Ops.Dev.Gl.OnRenderedFrame",
+            "type": "rename"
+        }
+    ],
+    "created": 1796211670569,
+    "docs": {
+        "ports": []
+    },
+    "id": "ab1e0bd4-20c8-46eb-8f88-ba57b4ad2fa2",
+    "isReleased": true,
+    "layout": {
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Trigger on rendered frame"
+}

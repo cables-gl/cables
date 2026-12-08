@@ -1,36 +1,46 @@
 {
-    "id": "c7608375-5b45-4bca-87ef-d0c5e970779a",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1593236765771,
+            "message": "created op",
             "type": "new"
         }
     ],
-    "authorName": "pandur",
-    "created": 1593236784303,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Value"
-            }
-        ],
-        "portsOut": []
-    },
     "coreLibs": [
         "vargetset"
     ],
-    "summary": "Set a variable object",
-    "issues": "",
-    "youtubeids": [
-        "sUR6b0zvuSY"
-    ],
+    "created": 1593236784303,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "0pVTp6",
+    "id": "c7608375-5b45-4bca-87ef-d0c5e970779a",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "type": 2
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "Set a variable object",
+    "tags": [
+        "write",
+        "variable",
+        "store",
+        "wireless",
+        "global",
+        "send",
+        "json",
+        "save"
+    ],
+    "youtubeids": [
+        "sUR6b0zvuSY"
+    ]
 }

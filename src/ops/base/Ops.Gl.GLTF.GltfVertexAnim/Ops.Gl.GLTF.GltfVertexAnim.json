@@ -1,68 +1,77 @@
 {
-    "id": "e64b035c-133e-43b0-9ff8-fcd03ee5f26e",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1654767782439
+            "date": 1654767782439,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.GltfVertexAnim renamed to Ops.Gl.GLTF.GltfVertexAnim",
             "author": "pandur",
-            "date": 1654780045809
+            "date": 1654780045809,
+            "message": "Ops.User.pandur.GltfVertexAnim renamed to Ops.Gl.GLTF.GltfVertexAnim"
         },
         {
-            "message": "fixed editor crash when entering unknow mesh name",
             "author": "stephan",
-            "date": 1657277099733
+            "date": 1657277099733,
+            "message": "fixed editor crash when entering unknow mesh name"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1654767808711,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "",
+    "id": "e64b035c-133e-43b0-9ff8-fcd03ee5f26e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Node Name"
+                "name": "Node Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Scene Time",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Found Node",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             }
         ]
     },
+    "license": "MIT",
     "summary": "play gltf vertex anim directly with its own timing",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "",
-    "docs": {
-        "ports": []
-    },
-    "coreLibs": [
-        "cgl"
+    "tags": [
+        "vertex animation",
+        "baked",
+        "alembic",
+        "cache",
+        "morph",
+        "playback",
+        "mesh animation"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

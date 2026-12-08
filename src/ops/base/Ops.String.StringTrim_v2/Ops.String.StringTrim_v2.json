@@ -1,26 +1,34 @@
 {
-    "id": "a9aed302-328a-4d33-bd3f-27e3e6690b9e",
     "authorName": "pandur",
     "created": 1543054004912,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Ddmsii",
+    "id": "a9aed302-328a-4d33-bd3f-27e3e6690b9e",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "5",
-                "name": "String"
+                "name": "String",
+                "type": "5"
             }
         ],
         "portsOut": [
             {
-                "type": "5",
-                "name": "Result"
+                "name": "Result",
+                "type": "5"
             }
         ]
     },
-    "summary": "Remove whitespace from both ends of a string",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "Ddmsii",
-    "isReleased": true
+    "summary": "Remove whitespace from both ends of a string",
+    "tags": [
+        "whitespace",
+        "strip",
+        "clean",
+        "spaces",
+        "cut",
+        "remove spaces"
+    ]
 }

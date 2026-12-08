@@ -1,34 +1,14 @@
 {
-    "summary": "outputs the remainder after division of one number by another",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "pingpong",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "number"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "ebc13b25-3705-4265-8f06-5f985b6a7bb1",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1793358425501,
+            "message": "Value was not updating after pingpong toggle",
+            "type": "bugfix"
+        }
+    ],
     "created": 1504983424434,
     "docs": {
         "ports": [
@@ -46,6 +26,43 @@
             }
         ]
     },
+    "exampleProjectId": "K45BTy",
+    "id": "ebc13b25-3705-4265-8f06-5f985b6a7bb1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "pingpong",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "outputs the remainder after division of one number by another",
+    "tags": [
+        "mod",
+        "remainder",
+        "wrap",
+        "%",
+        "loop",
+        "cycle"
+    ]
 }

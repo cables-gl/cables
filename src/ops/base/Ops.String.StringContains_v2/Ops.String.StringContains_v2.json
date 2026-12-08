@@ -1,37 +1,46 @@
 {
     "authorName": "pandur",
-    "id": "2ca3e5d7-e6b4-46a7-8381-3fe1ad8b6879",
     "created": 1541835918050,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "gDbHTy",
+    "id": "2ca3e5d7-e6b4-46a7-8381-3fe1ad8b6879",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "String"
+                "name": "String",
+                "type": 5
             },
             {
-                "type": 5,
-                "name": "SearchValue"
+                "name": "SearchValue",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Found",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "check if string contains another string (find,search,indexOf)",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "find",
+        "search",
+        "indexof",
+        "includes",
+        "has",
+        "test",
+        "substring",
+        "match"
+    ]
 }

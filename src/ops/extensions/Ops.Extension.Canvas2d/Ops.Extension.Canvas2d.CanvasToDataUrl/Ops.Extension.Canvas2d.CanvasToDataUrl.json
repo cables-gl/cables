@@ -1,0 +1,68 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792491286628,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "created": 1792491286619,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5wBgAy",
+    "id": "6f3d4a7c-4b06-40d2-a197-dffdb3bec9a6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Canvas",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Format index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "png",
+                    "jpeg",
+                    "webp"
+                ]
+            },
+            {
+                "name": "Quality",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Data URL",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Converts a canvas element into a png, jpeg or webp image data url",
+    "tags": [
+        "export",
+        "png",
+        "jpeg",
+        "webp",
+        "data url",
+        "base64",
+        "save image",
+        "screenshot"
+    ]
+}

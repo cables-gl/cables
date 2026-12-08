@@ -1,86 +1,96 @@
 {
     "authorName": "tim",
-    "id": "08c5d91e-32d2-4852-ac18-d4cae543dd37",
-    "created": 1520949138517,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Active",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Vertical Swipe",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Vertical Pan",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Press"
-            },
-            {
-                "type": 1,
-                "name": "Press Up"
-            },
-            {
-                "type": 1,
-                "name": "Pan Left"
-            },
-            {
-                "type": 1,
-                "name": "Pan Right"
-            },
-            {
-                "type": 1,
-                "name": "Swipe Left"
-            },
-            {
-                "type": 1,
-                "name": "Swipe Right"
-            },
-            {
-                "type": 1,
-                "name": "Swipe Up"
-            },
-            {
-                "type": 1,
-                "name": "Swipe Down"
-            },
-            {
-                "type": 2,
-                "name": "Event"
-            }
-        ]
-    },
-    "summary": "detect touch gestures like swipe and pan",
-    "docs": {},
     "coreLibs": [
         "cgl"
     ],
-    "isReleased": true,
+    "created": 1520949138517,
+    "credits": [
+        {
+            "author": "Jorik Tangelder (Eight Media)",
+            "date": 1790247500751,
+            "licence": "MIT",
+            "title": "hammer.js",
+            "url": "https://hammerjs.github.io/",
+            "username": "stephan",
+            "version": "2.0.8"
+        }
+    ],
     "dependencies": [
         {
             "src": "./hammer.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "hammer.js",
-            "author": "Jorik Tangelder (Eight Media)",
-            "url": "https://hammerjs.github.io/",
-            "licence": "MIT",
-            "version": "2.0.8",
-            "username": "stephan",
-            "date": 1790247500751
-        }
-    ],
-    "license": "MIT"
+    "docs": {},
+    "id": "08c5d91e-32d2-4852-ac18-d4cae543dd37",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Vertical Swipe",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Vertical Pan",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Press",
+                "type": 1
+            },
+            {
+                "name": "Press Up",
+                "type": 1
+            },
+            {
+                "name": "Pan Left",
+                "type": 1
+            },
+            {
+                "name": "Pan Right",
+                "type": 1
+            },
+            {
+                "name": "Swipe Left",
+                "type": 1
+            },
+            {
+                "name": "Swipe Right",
+                "type": 1
+            },
+            {
+                "name": "Swipe Up",
+                "type": 1
+            },
+            {
+                "name": "Swipe Down",
+                "type": 1
+            },
+            {
+                "name": "Event",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "detect touch gestures like swipe and pan",
+    "tags": [
+        "swipe",
+        "pan",
+        "touch",
+        "tap",
+        "gesture",
+        "multitouch",
+        "phone",
+        "flick"
+    ]
 }

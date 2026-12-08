@@ -1,57 +1,66 @@
 {
-    "summary": "orthogonal projection / objects in distance don't appear smaller (isometric)",
+    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1540976901749,
+    "exampleProjectId": "94Aycg",
+    "id": "6095c9fb-8080-4b08-835b-87b73ccd1b65",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
                 "name": "left",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "right",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "bottom",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "top",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "frustum near",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "frustum far",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "updated": 1541805244958,
-    "authorName": "pandur",
-    "id": "6095c9fb-8080-4b08-835b-87b73ccd1b65",
-    "created": 1540976901749,
-    "exampleProjectId": "94Aycg",
-    "coreLibs": [
-        "cgl"
+    "license": "MIT",
+    "summary": "orthogonal projection / objects in distance don't appear smaller (isometric)",
+    "tags": [
+        "orthographic",
+        "isometric",
+        "flat projection",
+        "2d",
+        "camera",
+        "no perspective",
+        "parallel"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1541805244958
 }

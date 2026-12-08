@@ -1,27 +1,36 @@
 {
-    "id": "f5c858a2-2654-4108-86fe-319efa70ecec",
     "authorName": "pandur",
     "created": 1547412698647,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "1tqLTy",
+    "id": "f5c858a2-2654-4108-86fe-319efa70ecec",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "positive numbers become negative and vice versa (negate)",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "negate",
+        "invert",
+        "minus",
+        "opposite",
+        "reverse sign",
+        "-1"
+    ]
 }

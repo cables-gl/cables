@@ -1,83 +1,28 @@
 {
-    "id": "70116802-623a-461b-8aad-59aaa3bd9d3c",
+    "authorName": "kikohs",
     "changelog": [
         {
-            "message": "created op",
             "author": "kikohs",
-            "date": 1614945678734
+            "date": 1614945678734,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.stephan.EChartsEvent renamed to Ops.Libs.EChartsEvent",
             "author": "stephan",
-            "date": 1614949335649
+            "date": 1614949335649,
+            "message": "Ops.User.stephan.EChartsEvent renamed to Ops.Libs.EChartsEvent"
         },
         {
-            "message": "Ops.Libs.EChartsEvent renamed to Ops.Libs.ECharts.EChartsEvent",
             "author": "stephan",
-            "date": 1614949376276
+            "date": 1614949376276,
+            "message": "Ops.Libs.EChartsEvent renamed to Ops.Libs.ECharts.EChartsEvent"
         },
         {
-            "message": "Ops.Libs.ECharts.EChartsEvent renamed to Ops.Extension.ECharts.EChartsEvent",
             "author": "stephan",
-            "date": 1671008782661
+            "date": 1671008782661,
+            "message": "Ops.Libs.ECharts.EChartsEvent renamed to Ops.Extension.ECharts.EChartsEvent"
         }
     ],
-    "authorName": "kikohs",
     "created": 1614945706574,
-    "libs": [
-        "echarts.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "ECharts instance"
-            },
-            {
-                "type": 5,
-                "name": "Event name"
-            },
-            {
-                "type": 5,
-                "name": "Query string"
-            },
-            {
-                "type": 2,
-                "name": "Query object"
-            },
-            {
-                "type": 1,
-                "name": "Refresh event binding"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Out Chart"
-            },
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 2,
-                "name": "Event params"
-            },
-            {
-                "type": 0,
-                "name": "Dirty (needs rebind)",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "capture echart-library-events",
-    "issues": "",
-    "relatedops": [
-        "Ops.Libs.ECharts.ECharts"
-    ],
-    "youtubeids": [
-        "moeK10BhmAw"
-    ],
     "docs": {
         "ports": [
             {
@@ -119,6 +64,70 @@
         ]
     },
     "exampleProjectId": "iY6lbI",
+    "id": "70116802-623a-461b-8aad-59aaa3bd9d3c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "ECharts instance",
+                "type": 2
+            },
+            {
+                "name": "Event name",
+                "type": 5
+            },
+            {
+                "name": "Query string",
+                "type": 5
+            },
+            {
+                "name": "Query object",
+                "type": 2
+            },
+            {
+                "name": "Refresh event binding",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Out Chart",
+                "type": 2
+            },
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Event params",
+                "type": 2
+            },
+            {
+                "name": "Dirty (needs rebind)",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "libs": [
+        "echarts.js"
+    ],
+    "license": "MIT",
+    "relatedops": [
+        "Ops.Libs.ECharts.ECharts"
+    ],
+    "summary": "capture echart-library-events",
+    "tags": [
+        "chart",
+        "click",
+        "hover",
+        "events",
+        "interaction",
+        "listener",
+        "echarts"
+    ],
+    "youtubeids": [
+        "moeK10BhmAw"
+    ]
 }

@@ -1,42 +1,51 @@
 {
-    "updated": 1537935102190,
     "authorName": "pandur",
-    "id": "7e3280de-314a-41ac-87f0-82bbbc4cb221",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1701852498566,
+            "message": "Ops.Value.FileInput renamed to Ops.Cables.FileInput",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1701853122062,
+            "message": "Ops.Cables.FileInput renamed to Ops.String.File.FileInput",
+            "type": "rename"
+        }
+    ],
     "created": 1537809182993,
-    "summary": "get URL of a file",
     "docs": {
         "ports": []
     },
+    "id": "7e3280de-314a-41ac-87f0-82bbbc4cb221",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "File",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "URL",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Value.FileInput renamed to Ops.Cables.FileInput",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701852498566
-        },
-        {
-            "message": "Ops.Cables.FileInput renamed to Ops.String.File.FileInput",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701853122062
-        }
+    "license": "MIT",
+    "summary": "get URL of a file",
+    "tags": [
+        "url",
+        "path",
+        "filepath",
+        "asset",
+        "upload",
+        "select file",
+        "source"
     ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1537935102190
 }

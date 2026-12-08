@@ -1,39 +1,39 @@
 {
-    "updated": 1519816858045,
     "authorName": "pandur",
-    "id": "c635e244-5508-4481-8634-400df6869b14",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1623913764294,
+            "message": "Ops.Admin.CableConnect.CableConnectTriggerEvent renamed to Ops.Deprecated.CableConnect.CableConnectTriggerEvent"
+        }
+    ],
     "created": 1519816858046,
+    "docs": {
+        "ports": []
+    },
+    "id": "c635e244-5508-4481-8634-400df6869b14",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "2",
-                "name": "Connection"
+                "name": "Connection",
+                "type": "2"
             },
             {
-                "type": "0",
-                "name": "Event"
+                "name": "Event",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "Trigger"
+                "name": "Trigger",
+                "type": "1"
             }
         ]
     },
+    "license": "MIT",
     "summary": "internal test op",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Admin.CableConnect.CableConnectTriggerEvent renamed to Ops.Deprecated.CableConnect.CableConnectTriggerEvent",
-            "author": "pandur",
-            "date": 1623913764294
-        }
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "updated": 1519816858045,
+    "youtubeid": ""
 }

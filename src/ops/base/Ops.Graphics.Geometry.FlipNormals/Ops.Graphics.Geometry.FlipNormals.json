@@ -1,47 +1,55 @@
 {
     "authorName": "pandur",
-    "id": "0055f588-dde6-4232-958b-4c19cdc67abd",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1694677429225,
+            "message": "Ops.Gl.Geometry.FlipNormals renamed to Ops.Graphics.Geometry.FlipNormals",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1534325913498,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "cTfoii",
+    "id": "0055f588-dde6-4232-958b-4c19cdc67abd",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Geometry"
+                "name": "Geometry",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Flip",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Normalize",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Result"
+                "name": "Result",
+                "type": 2
             }
         ]
     },
-    "summary": "flip all normals of a geometry",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Ops.Gl.Geometry.FlipNormals renamed to Ops.Graphics.Geometry.FlipNormals",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1694677429225
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "cTfoii",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "flip all normals of a geometry",
+    "tags": [
+        "invert normals",
+        "inside out",
+        "reverse",
+        "backfaces",
+        "shading",
+        "turn inside out"
+    ]
 }

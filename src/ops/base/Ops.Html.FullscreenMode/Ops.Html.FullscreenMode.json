@@ -1,69 +1,77 @@
 {
+    "authorName": "pandur",
+    "caniusequery": "Fullscreen API",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1564310959730,
+            "message": "Enhancement: Stop Requesting fullscreen mode without exiting it",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1723100723437,
+            "message": "Fix null pointer exception happening even if everything worked fine",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1757586955719,
+            "message": "Fix current state output and add \"Supported\" boolean output",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1558014424320,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "CCoJji",
+    "id": "fe933b35-696d-4738-be03-c0c011ed67a0",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Request Fullscreen"
+                "name": "Request Fullscreen",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Exit Fullscreen"
+                "name": "Exit Fullscreen",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Element index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Canvas",
                     "Document"
-                ],
-                "subType": "integer"
+                ]
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Is Fullscreen",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Supported",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
-    "summary": "Switch webgl to fullscreen",
-    "authorName": "pandur",
-    "id": "fe933b35-696d-4738-be03-c0c011ed67a0",
-    "created": 1558014424320,
-    "changelog": [
-        {
-            "message": "Enhancement: Stop Requesting fullscreen mode without exiting it",
-            "author": "pandur",
-            "date": 1564310959730,
-            "type": "improvement"
-        },
-        {
-            "message": "Fix null pointer exception happening even if everything worked fine",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1723100723437
-        },
-        {
-            "message": "Fix current state output and add \"Supported\" boolean output",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1757586955719
-        }
-    ],
     "license": "MIT",
-    "exampleProjectId": "CCoJji",
-    "docs": {
-        "ports": []
-    },
-    "caniusequery": "Fullscreen API",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Show a WebGL canvas or HTML element in fullscreen",
+    "tags": [
+        "full screen",
+        "maximize",
+        "kiosk",
+        "presentation",
+        "requestfullscreen",
+        "browser fullscreen"
+    ]
 }

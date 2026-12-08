@@ -1,7 +1,7 @@
 {
+    "description": "",
+    "license": "MIT",
     "name": "Ops.Extension.Changelog.",
     "summary": "Changelog",
-    "description": "",
-    "visibility": "unlisted",
-    "license": "MIT"
+    "visibility": "unlisted"
 }

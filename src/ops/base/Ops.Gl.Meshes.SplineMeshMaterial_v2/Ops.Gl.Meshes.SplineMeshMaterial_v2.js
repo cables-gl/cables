@@ -7,10 +7,10 @@ const
     inTexMap = op.inSwitch("Mapping", ["Full", "Face"], "Full"),
     inTexColorize = op.inBool("Colorize Texture", false),
     inTexOffset = op.inFloat("Offset", 0),
-    r = op.inValueSlider("r", Math.random()),
-    g = op.inValueSlider("g", Math.random()),
-    b = op.inValueSlider("b", Math.random()),
-    a = op.inValueSlider("a", 1),
+    r = op.inFloatSlider("r", Math.random()),
+    g = op.inFloatSlider("g", Math.random()),
+    b = op.inFloatSlider("b", Math.random()),
+    a = op.inFloatSlider("a", 1),
     trigger = op.outTrigger("Trigger"),
     shaderOut = op.outObject("Shader");
 
@@ -59,11 +59,12 @@ function doRender()
         shader.addUniformFrag("f", "aspect", aspect);
     }
 
-    cgl.pushShader(shader);
     shader.popTextures();
 
+    // textures must be pushed before pushShader: with forced shader mods (e.g. RenderToTextures) pushShader binds a copy of the shader which copies the texture stack
     if (uniTex && inTexture.get()) shader.pushTexture(uniTex, inTexture.get().tex);
     if (uniTexMask && inTextureMask.get()) shader.pushTexture(uniTexMask, inTextureMask.get().tex);
+    cgl.pushShader(shader);
 
     trigger.trigger();
 

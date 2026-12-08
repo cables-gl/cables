@@ -1,84 +1,21 @@
 {
     "author": "59db805b08bab26e1ab7a0f2",
     "authorName": "pandur",
-    "id": "e2ace702-eed6-4b40-86f6-cea716ba8579",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560413598551,
+            "message": "Ops.Array.Array3xAnalyze renamed to Ops.Array.InfoArray3",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1739212179348,
+            "message": "added center point output",
+            "type": "feature"
+        }
+    ],
     "created": 1513154928260,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Num Items",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Average Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Center Z",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Min, Max and Average values of an array3",
     "docs": {
         "ports": [
             {
@@ -123,23 +60,97 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Array.Array3xAnalyze renamed to Ops.Array.InfoArray3",
-            "author": "pandur",
-            "date": 1560413598551,
-            "type": "new"
-        },
-        {
-            "message": "added center point output",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1739212179348
-        }
-    ],
-    "issues": "",
-    "youtubeids": [],
     "exampleProjectId": "tg7cRx",
+    "id": "e2ace702-eed6-4b40-86f6-cea716ba8579",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Num Items",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Min X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Min Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Min Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Max Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Average Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Center X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Center Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Center Z",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Min, Max and Average values of an array3",
+    "tags": [
+        "statistics",
+        "min",
+        "max",
+        "average",
+        "mean",
+        "range",
+        "xyz",
+        "bounds",
+        "bounding box"
+    ],
+    "youtubeids": []
 }

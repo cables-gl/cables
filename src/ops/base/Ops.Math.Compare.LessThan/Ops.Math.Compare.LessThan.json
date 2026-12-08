@@ -1,26 +1,13 @@
 {
-    "summary": "Is n1 smaller than n2? (lesser, less)",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "number1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "number2",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "result",
-                "subType": "boolean"
-            }
-        ]
-    },
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1560413967801,
+            "message": "Ops.Math.Compare.Smaller renamed to Ops.Math.Compare.LessThan"
+        }
+    ],
+    "created": 1540919866860,
     "docs": {
         "ports": [
             {
@@ -37,17 +24,39 @@
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "04fd113f-ade1-43fb-99fa-f8825f8814c0",
-    "created": 1540919866860,
-    "changelog": [
-        {
-            "message": "Ops.Math.Compare.Smaller renamed to Ops.Math.Compare.LessThan",
-            "author": "pandur",
-            "date": 1560413967801
-        }
-    ],
     "exampleProjectId": "pixllg",
+    "id": "04fd113f-ade1-43fb-99fa-f8825f8814c0",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "number1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "number2",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is n1 smaller than n2? (lesser, less)",
+    "tags": [
+        "<",
+        "smaller",
+        "lower",
+        "fewer",
+        "test",
+        "condition",
+        "bool"
+    ]
 }

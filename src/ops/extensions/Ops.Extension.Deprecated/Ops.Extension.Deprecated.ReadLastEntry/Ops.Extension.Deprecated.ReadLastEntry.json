@@ -1,40 +1,14 @@
 {
     "author": "56cdab144f85abfb36c6c089",
     "authorName": "tim",
-    "id": "840011a8-812e-458e-973f-dbf5cb83eee5",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1666622238111,
+            "message": "Ops.Api.ThingSpeak.ReadLastEntry renamed to Ops.Deprecated.Api.ThingSpeak.ReadLastEntry"
+        }
+    ],
     "created": 1519664457720,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Read"
-            },
-            {
-                "type": 5,
-                "name": "Channel ID"
-            },
-            {
-                "type": 5,
-                "name": "Read API Key"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "When Finished"
-            },
-            {
-                "type": 2,
-                "name": "Last Entry"
-            },
-            {
-                "type": 0,
-                "name": "Success",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Reads the last entry from a channel from ThingSpeak",
     "docs": {
         "ports": [
             {
@@ -63,13 +37,39 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "Ops.Api.ThingSpeak.ReadLastEntry renamed to Ops.Deprecated.Api.ThingSpeak.ReadLastEntry",
-            "author": "pandur",
-            "date": 1666622238111
-        }
-    ],
+    "id": "840011a8-812e-458e-973f-dbf5cb83eee5",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Read",
+                "type": 1
+            },
+            {
+                "name": "Channel ID",
+                "type": 5
+            },
+            {
+                "name": "Read API Key",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "When Finished",
+                "type": 1
+            },
+            {
+                "name": "Last Entry",
+                "type": 2
+            },
+            {
+                "name": "Success",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Reads the last entry from a channel from ThingSpeak"
 }

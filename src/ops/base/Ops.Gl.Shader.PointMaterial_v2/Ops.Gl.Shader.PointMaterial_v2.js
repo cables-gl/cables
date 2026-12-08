@@ -2,14 +2,14 @@ const cgl = op.patch.cgl;
 
 const
     render = op.inTrigger("render"),
-    pointSize = op.inValueFloat("PointSize", 3),
-    randomSize = op.inValue("Random Size", 3),
+    pointSize = op.inFloat("PointSize", 3),
+    randomSize = op.inFloat("Random Size", 3),
     makeRound = op.inBool("Round", true),
     doScale = op.inBool("Scale by Distance", false),
-    r = op.inValueSlider("r", Math.random()),
-    g = op.inValueSlider("g", Math.random()),
-    b = op.inValueSlider("b", Math.random()),
-    a = op.inValueSlider("a", 1),
+    r = op.inFloatSlider("r", Math.random()),
+    g = op.inFloatSlider("g", Math.random()),
+    b = op.inFloatSlider("b", Math.random()),
+    a = op.inFloatSlider("a", 1),
     preMultipliedAlpha = op.inBool("preMultiplied alpha"),
     vertCols = op.inBool("Vertex Colors", false),
     texture = op.inTexture("texture"),
@@ -58,35 +58,32 @@ doScale.onChange =
     texMaskChan.onChange =
     vertCols.onChange = updateDefines;
 
-
 op.preRender = function ()
 {
-    if (shader)shader.bind();
+    if (shader) shader.bind();
     doRender();
 };
-
 
 function doRender()
 {
     uniWidth.setValue(cgl.canvasWidth);
     uniHeight.setValue(cgl.canvasHeight);
 
-    cgl.pushShader(shader);
     shader.popTextures();
+    // textures must be pushed before pushShader: with forced shader mods (e.g. RenderToTextures) pushShader binds a copy of the shader which copies the texture stack
     if (texture.get()) shader.pushTexture(textureUniform, texture.get().tex);
     if (textureMask.get()) shader.pushTexture(textureMaskUniform, textureMask.get().tex);
     if (textureColorize.get()) shader.pushTexture(textureColorizeUniform, textureColorize.get().tex);
+    cgl.pushShader(shader);
 
-
-    if (preMultipliedAlpha.get())cgl.gl.blendFunc(cgl.gl.ONE, cgl.gl.ONE_MINUS_SRC_ALPHA);
+    if (preMultipliedAlpha.get()) cgl.gl.blendFunc(cgl.gl.ONE, cgl.gl.ONE_MINUS_SRC_ALPHA);
 
     trigger.trigger();
 
-    if (preMultipliedAlpha.get())cgl.gl.blendFunc(cgl.gl.SRC_ALPHA, cgl.gl.ONE_MINUS_SRC_ALPHA);
+    if (preMultipliedAlpha.get()) cgl.gl.blendFunc(cgl.gl.SRC_ALPHA, cgl.gl.ONE_MINUS_SRC_ALPHA);
 
     cgl.popShader();
 }
-
 
 function updateDefines()
 {

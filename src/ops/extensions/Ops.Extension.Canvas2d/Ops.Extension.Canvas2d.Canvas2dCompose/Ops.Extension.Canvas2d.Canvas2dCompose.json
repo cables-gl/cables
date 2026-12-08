@@ -1,0 +1,149 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1708357159285,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "created": 1708357159224,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "nc4BAy",
+    "id": "820bc427-7330-4b90-8fa8-5cc06ebeb9da",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Canvas Copy",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "group": "Size",
+                "name": "Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Manual",
+                    "Maximize",
+                    "Contain"
+                ]
+            },
+            {
+                "group": "Size",
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Fixed Aspect Ratio",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "Aspect Ratio index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Pixel Density",
+                "name": "HDPI",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Pixel Density",
+                "name": "Max Pixel Density (DPR)",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Clear",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Add to DOM",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            },
+            {
+                "name": "Canvas Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Canvas Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Pixel Density",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Creates a 2d canvas, runs the canvas2d ops below it and outputs the canvas element, manual size, maximized or contained in its parent",
+    "tags": [
+        "canvas",
+        "2d context",
+        "start",
+        "root",
+        "create canvas",
+        "drawing",
+        "texture"
+    ]
+}

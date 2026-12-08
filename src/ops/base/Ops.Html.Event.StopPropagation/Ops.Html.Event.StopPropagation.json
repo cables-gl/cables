@@ -1,31 +1,6 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 2,
-                "name": "Event In"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Event Out"
-            }
-        ]
-    },
     "authorName": "tim",
-    "id": "8a0f1c05-3ed7-4d50-b8ec-e8298050988d",
     "created": 1517606255138,
-    "summary": "Stop a JavaScript event (bubbling / capturing)",
-    "youtubeid": "",
     "docs": {
         "ports": [
             {
@@ -46,6 +21,39 @@
             }
         ]
     },
+    "id": "8a0f1c05-3ed7-4d50-b8ec-e8298050988d",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Event In",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Event Out",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Stop a JavaScript event (bubbling / capturing)",
+    "tags": [
+        "bubbling",
+        "capturing",
+        "cancel event",
+        "stop",
+        "dom event",
+        "block"
+    ],
+    "youtubeid": ""
 }

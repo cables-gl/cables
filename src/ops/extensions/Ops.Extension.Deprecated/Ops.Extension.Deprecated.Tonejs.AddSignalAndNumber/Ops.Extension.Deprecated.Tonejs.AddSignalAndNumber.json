@@ -1,32 +1,32 @@
 {
-    "libs": [
-        "tone.js"
-    ],
-    "summary": "Sum of an audio signal and a number",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Signal 1"
-            },
-            {
-                "type": "0",
-                "name": "Value"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
-    "id": "28ae5ae8-72dd-4fd3-be8b-eb27d4e5cfac",
     "authorName": "pandur",
     "changelog": [],
     "coreLibs": [
         "webaudio"
     ],
+    "id": "28ae5ae8-72dd-4fd3-be8b-eb27d4e5cfac",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Signal 1",
+                "type": "2"
+            },
+            {
+                "name": "Value",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Sum of an audio signal and a number"
 }

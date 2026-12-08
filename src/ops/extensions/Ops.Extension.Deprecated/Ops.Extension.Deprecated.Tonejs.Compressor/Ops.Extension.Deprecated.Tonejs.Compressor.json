@@ -1,42 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Compression reduces the volume of loud sounds",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "2",
-                "name": "Audio In"
-            },
-            {
-                "type": "4",
-                "name": "Threshold"
-            },
-            {
-                "type": "4",
-                "name": "Attack"
-            },
-            {
-                "type": "4",
-                "name": "Release"
-            },
-            {
-                "type": "4",
-                "name": "Knee"
-            },
-            {
-                "type": "4",
-                "name": "Ratio"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -70,11 +37,44 @@
         ]
     },
     "id": "3ba499ed-9d4d-42e6-af79-4544d2d098c4",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Audio In",
+                "type": "2"
+            },
+            {
+                "name": "Threshold",
+                "type": "4"
+            },
+            {
+                "name": "Attack",
+                "type": "4"
+            },
+            {
+                "name": "Release",
+                "type": "4"
+            },
+            {
+                "name": "Knee",
+                "type": "4"
+            },
+            {
+                "name": "Ratio",
+                "type": "4"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Compression reduces the volume of loud sounds"
 }

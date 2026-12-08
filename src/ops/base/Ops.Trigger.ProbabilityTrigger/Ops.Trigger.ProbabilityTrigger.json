@@ -1,45 +1,18 @@
 {
-    "id": "69436c67-eab0-4829-b0dc-d7bfd863a116",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1613400343317
+            "date": 1613400343317,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.simod.ProbabilityTrigger renamed to Ops.Trigger.ProbabilityTrigger",
             "author": "simod",
-            "date": 1613401606569
+            "date": 1613401606569,
+            "message": "Ops.User.simod.ProbabilityTrigger renamed to Ops.Trigger.ProbabilityTrigger"
         }
     ],
-    "authorName": "simod",
     "created": 1613400346155,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger In"
-            },
-            {
-                "type": 0,
-                "name": "Probability",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger Output"
-            },
-            {
-                "type": 1,
-                "name": "Inverse Trigger Output"
-            }
-        ]
-    },
-    "summary": "trigger by chance",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -61,6 +34,42 @@
         ]
     },
     "exampleProjectId": "I61CCu",
+    "id": "69436c67-eab0-4829-b0dc-d7bfd863a116",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "name": "Probability",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Output",
+                "type": 1
+            },
+            {
+                "name": "Inverse Trigger Output",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "trigger by chance",
+    "tags": [
+        "random",
+        "chance",
+        "dice",
+        "percent",
+        "maybe",
+        "coin flip",
+        "likelihood"
+    ],
+    "youtubeids": []
 }

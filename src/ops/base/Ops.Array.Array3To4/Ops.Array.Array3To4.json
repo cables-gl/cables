@@ -1,56 +1,63 @@
 {
-    "id": "91fc24d6-ecba-4f35-8986-8d13087d2370",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1651571272967
+            "date": 1651571272967,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.Array3To4 renamed to Ops.Dev.Array3To4",
             "author": "pandur",
-            "date": 1651571420963
+            "date": 1651571420963,
+            "message": "Ops.User.pandur.Array3To4 renamed to Ops.Dev.Array3To4"
         },
         {
-            "message": "Ops.Dev.Array3To4 renamed to Ops.Array.Array3To4",
             "author": "pandur",
-            "date": 1651668059132
+            "date": 1651668059132,
+            "message": "Ops.Dev.Array3To4 renamed to Ops.Array.Array3To4"
         }
     ],
-    "authorName": "pandur",
     "created": 1651571325549,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "h_Dbm4",
+    "id": "91fc24d6-ecba-4f35-8986-8d13087d2370",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array3x"
+                "name": "Array3x",
+                "type": 3
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Array4x"
+                "name": "Array4x",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Total points",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "Convert an array3 to an array4 by filling it up with 1",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "h_Dbm4",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "convert",
+        "xyz to xyzw",
+        "add w",
+        "expand",
+        "stride"
+    ],
+    "youtubeids": []
 }

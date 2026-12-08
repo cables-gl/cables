@@ -1,24 +1,6 @@
 {
     "authorName": "pandur",
-    "id": "f118e251-e82b-42dd-ba7f-e7e23ced07be",
     "created": 1519743518627,
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Value",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Result",
-                "subType": "boolean"
-            }
-        ]
-    },
-    "summary": "parse boolean from string/number",
     "docs": {
         "ports": [
             {
@@ -31,6 +13,32 @@
             }
         ]
     },
+    "id": "f118e251-e82b-42dd-ba7f-e7e23ced07be",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Value",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "subType": "boolean",
+                "type": "0"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "parse boolean from string/number",
+    "tags": [
+        "convert",
+        "string to bool",
+        "cast",
+        "text",
+        "parse",
+        "true false"
+    ]
 }

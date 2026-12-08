@@ -1,54 +1,63 @@
 {
     "authorName": "pandur",
-    "id": "a004a6e9-a05f-42dc-91d3-69aa88e67a87",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1561119629301,
+            "message": "Ops.Array.Array3xInterpolateDistributed renamed to Ops.Array.Array3InterpolateDistributed"
+        }
+    ],
     "created": 1517242634176,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "2UuCa6",
+    "id": "a004a6e9-a05f-42dc-91d3-69aa88e67a87",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "Update"
+                "name": "Update",
+                "type": "1"
             },
             {
-                "type": "3",
-                "name": "Array 1"
+                "name": "Array 1",
+                "type": "3"
             },
             {
-                "type": "3",
-                "name": "Array 2"
+                "name": "Array 2",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "Progress",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "3",
-                "name": "Result"
+                "name": "Result",
+                "type": "3"
             },
             {
-                "type": "0",
                 "name": "Array length",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "Interpolate between two arrays",
-    "docs": {
-        "ports": []
-    },
-    "issues": "",
-    "youtubeids": [],
-    "changelog": [
-        {
-            "message": "Ops.Array.Array3xInterpolateDistributed renamed to Ops.Array.Array3InterpolateDistributed",
-            "author": "pandur",
-            "date": 1561119629301
-        }
+    "tags": [
+        "lerp",
+        "blend",
+        "morph",
+        "mix",
+        "transition",
+        "xyz",
+        "points"
     ],
-    "caniusequery": "",
-    "exampleProjectId": "2UuCa6",
-    "isReleased": true,
-    "license": "MIT"
+    "youtubeids": []
 }

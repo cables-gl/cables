@@ -3,7 +3,7 @@ const
     inName = op.inString("Name", ""),
     outValue = op.outObject("value");
 
-let uni = null;
+const unis = new Map();
 let uniformBuffer;
 const defaultName = "uTex" + CABLES.simpleId();
 
@@ -23,7 +23,7 @@ inName.onChange =
     {
         updateUi();
 
-        uni = null;
+        unis.clear();
         op.tempData.shaderNode.name = op.tempData.shaderNode.resultVarName = inName.get() || defaultName;
     };
 
@@ -42,7 +42,8 @@ function updateUi()
 function update(shader, bindings)
 {
     const name = inName.get() || defaultName;
-    if (!uni)
+    let uni = unis.get(shader);
+    if (!unis.size)
     {
 
         op.tempData.shaderNode.srcUni = "uniform " + "sampler2D" + " " + name + ";";
@@ -53,13 +54,15 @@ function update(shader, bindings)
     if (!uni && shader)
     {
         uni = new CGL.Uniform(shader, "t", name);
+        unis.set(shader, uni);
 
         if (shader && uni && inTexture.get())
         {
             shader.pushTexture(uni, inTexture.get().tex);
         }
 
-        op.tempData.shaderNode.updateGraph();
+        // updating the graph recompiles all modules using it, only needed once
+        if (unis.size == 1) op.tempData.shaderNode.updateGraph();
     }
     if (uni && inTexture.get()) shader.pushTexture(uni, inTexture.get().tex);
     else console.log("not possible to push texture");

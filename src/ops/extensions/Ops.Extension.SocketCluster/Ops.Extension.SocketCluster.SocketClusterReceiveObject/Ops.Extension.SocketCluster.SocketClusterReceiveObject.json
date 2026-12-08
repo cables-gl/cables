@@ -1,42 +1,25 @@
 {
     "authorName": "stephan",
-    "id": "0ac88fc4-3d8a-4dd4-a5ae-f196d0303580",
+    "changelog": [
+        {
+            "author": "stephan",
+            "date": 1671003604106,
+            "message": "Ops.Net.SocketCluster.SocketClusterRecieveObject renamed to Ops.Extension.SocketCluster.SocketClusterRecieveObject"
+        },
+        {
+            "author": "pandur",
+            "date": 1713181639578,
+            "message": "Add toggle to receive your own client data",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1779111960086,
+            "message": "Unsubscribe from channel on socket change",
+            "type": "bugfix"
+        }
+    ],
     "created": 1584698256342,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "socket",
-                "objType": "socketcluster"
-            },
-            {
-                "type": 5,
-                "name": "topic"
-            },
-            {
-                "type": 0,
-                "name": "Receive Own Data",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "client id"
-            },
-            {
-                "type": 2,
-                "name": "data"
-            },
-            {
-                "type": 1,
-                "name": "received"
-            }
-        ]
-    },
-    "summary": "Receives object from the socketcluster socket/topic",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -62,25 +45,52 @@
         ]
     },
     "exampleProjectId": "EJvr0a",
-    "changelog": [
-        {
-            "message": "Ops.Net.SocketCluster.SocketClusterRecieveObject renamed to Ops.Extension.SocketCluster.SocketClusterRecieveObject",
-            "author": "stephan",
-            "date": 1671003604106
-        },
-        {
-            "message": "Add toggle to receive your own client data",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1713181639578
-        },
-        {
-            "message": "Unsubscribe from channel on socket change",
-            "type": "bugfix",
-            "author": "stephan",
-            "date": 1779111960086
-        }
-    ],
+    "id": "0ac88fc4-3d8a-4dd4-a5ae-f196d0303580",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "socket",
+                "objType": "socketcluster",
+                "type": 2
+            },
+            {
+                "name": "topic",
+                "type": 5
+            },
+            {
+                "name": "Receive Own Data",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "client id",
+                "type": 5
+            },
+            {
+                "name": "data",
+                "type": 2
+            },
+            {
+                "name": "received",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Receives object from the socketcluster socket/topic",
+    "tags": [
+        "websocket",
+        "realtime",
+        "network",
+        "receive",
+        "listen",
+        "messaging",
+        "json",
+        "multiplayer"
+    ],
+    "youtubeids": []
 }

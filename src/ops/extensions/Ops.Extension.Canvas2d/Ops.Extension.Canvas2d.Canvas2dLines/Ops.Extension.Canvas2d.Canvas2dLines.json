@@ -1,0 +1,67 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1792412965155,
+            "message": "created op",
+            "type": "new"
+        }
+    ],
+    "created": 1792412965155,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "5qMQAy",
+    "id": "0f3c5e68-b998-45a0-b801-97d498877d38",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Exec",
+                "type": 1
+            },
+            {
+                "name": "Points",
+                "type": 3
+            },
+            {
+                "name": "Closed",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Fill",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Stroke",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws one or more lines from point arrays on a canvas2d, optionally smooth, closed or filled",
+    "tags": [
+        "line",
+        "polyline",
+        "path",
+        "stroke",
+        "points",
+        "connect",
+        "spline"
+    ]
+}

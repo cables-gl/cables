@@ -1,61 +1,36 @@
 {
-    "id": "d7260ecb-d862-496a-8a26-f8165ab49dd2",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1557471901737
+            "date": 1557471901737,
+            "message": "created op"
         },
         {
-            "message": "cloned op from Ops.Trigger.TriggerOnChangeArray",
             "author": "pandur",
-            "date": 1611658197625
+            "date": 1611658197625,
+            "message": "cloned op from Ops.Trigger.TriggerOnChangeArray"
         },
         {
-            "message": "Ops.User.pandur.TriggerOnChangeObject renamed to Ops.Trigger.TriggerOnChangeObject",
             "author": "pandur",
-            "date": 1611658315070
+            "date": 1611658315070,
+            "message": "Ops.User.pandur.TriggerOnChangeObject renamed to Ops.Trigger.TriggerOnChangeObject"
         },
         {
-            "message": "cloned op from Ops.Trigger.TriggerOnChangeObject",
             "author": "pandur",
-            "date": 1611658366832
+            "date": 1611658366832,
+            "message": "cloned op from Ops.Trigger.TriggerOnChangeObject"
         },
         {
-            "message": "Ops.User.pandur.TriggerOnChangeTexture renamed to Ops.Trigger.TriggerOnChangeTexture",
             "author": "pandur",
-            "date": 1611660271544
+            "date": 1611660271544,
+            "message": "Ops.User.pandur.TriggerOnChangeTexture renamed to Ops.Trigger.TriggerOnChangeTexture"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1611658366832,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Ignore empty/default Texture",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Changed"
-            },
-            {
-                "type": 2,
-                "name": "Result",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "triggers when texture has changed",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -68,11 +43,45 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "QGqQ7f",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "d7260ecb-d862-496a-8a26-f8165ab49dd2",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Ignore empty/default Texture",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Changed",
+                "type": 1
+            },
+            {
+                "name": "Result",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "triggers when texture has changed",
+    "tags": [
+        "change",
+        "detect",
+        "event",
+        "onchange",
+        "listener",
+        "update",
+        "image changed"
+    ],
+    "youtubeids": []
 }

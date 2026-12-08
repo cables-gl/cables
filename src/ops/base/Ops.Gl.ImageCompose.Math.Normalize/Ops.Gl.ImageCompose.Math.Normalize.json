@@ -1,49 +1,56 @@
 {
-    "summary": "normalize texture rgb values",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Render"
-            },
-            {
-                "type": 0,
-                "name": "Fade",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Size",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "0512c0c9-0273-4612-a29b-fffd8ccd863c",
-    "created": 1674127973847,
     "changelog": [
         {
-            "message": "op created",
             "author": "pandur",
             "date": 1674127973848,
+            "message": "op created",
             "type": "new op"
         }
     ],
-    "issues": "",
-    "youtubeids": [],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1674127973847,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "7c4jW2",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "0512c0c9-0273-4612-a29b-fffd8ccd863c",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Fade",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "normalize texture rgb values",
+    "tags": [
+        "normalise",
+        "scale",
+        "0-1",
+        "range",
+        "vector"
+    ],
+    "youtubeids": []
 }

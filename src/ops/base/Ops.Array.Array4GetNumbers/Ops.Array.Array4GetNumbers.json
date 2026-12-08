@@ -1,42 +1,13 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "W",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Get 4 values from an array",
     "authorName": "pandur",
-    "id": "95e5c82e-6cc2-4cd3-9f68-f94062e620fa",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1612281216856,
+            "message": "new op",
+            "type": "new"
+        }
+    ],
     "created": 1612281216856,
     "docs": {
         "ports": [
@@ -62,15 +33,53 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "new op",
-            "author": "pandur",
-            "date": 1612281216856,
-            "type": "new"
-        }
-    ],
-    "license": "MIT",
     "exampleProjectId": "tI0COg",
-    "isReleased": true
+    "id": "95e5c82e-6cc2-4cd3-9f68-f94062e620fa",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "W",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Get 4 values from an array",
+    "tags": [
+        "xyzw",
+        "rgba",
+        "get",
+        "read",
+        "vec4",
+        "element",
+        "split"
+    ]
 }

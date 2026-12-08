@@ -1,88 +1,99 @@
 {
-    "id": "adcf03e3-66ec-48d4-b339-5859900268cb",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1612449831580
+            "date": 1612449831580,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.DivElements renamed to Ops.Dev.DivElements",
             "author": "pandur",
-            "date": 1663058891936
+            "date": 1663058891936,
+            "message": "Ops.User.pandur.DivElements renamed to Ops.Dev.DivElements"
         },
         {
+            "author": "pandur",
+            "date": 1671291869494,
             "message": "Ops.Dev.DivElements renamed to Ops.Extension.RecklessHtml.DivElements",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1671291869494
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1612449871821,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "lYLMwk",
+    "id": "adcf03e3-66ec-48d4-b339-5859900268cb",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Class"
+                "name": "Class",
+                "type": 5
             },
             {
-                "type": 2,
                 "name": "Parent",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Num",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 3,
-                "name": "Text"
+                "name": "Text",
+                "type": 3
             },
             {
-                "type": 1,
-                "name": "Reset Hover"
+                "name": "Reset Hover",
+                "type": 1
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Elements"
+                "name": "Elements",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Index Clicked",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Element Clicked"
+                "name": "Element Clicked",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Pointer Up"
+                "name": "Pointer Up",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Index Hovered",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "exampleProjectId": "lYLMwk",
-    "docs": {
-        "ports": []
-    },
+    "license": "MIT",
     "summary": "create an array of div elements",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "html",
+        "dom",
+        "div",
+        "create many",
+        "list",
+        "grid",
+        "elements",
+        "array",
+        "layout"
+    ]
 }

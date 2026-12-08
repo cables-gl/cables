@@ -1,52 +1,30 @@
 {
-    "summary": "Draws a rectangle using the full WebGL canvas size / fullscreen",
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 0,
-                "name": "Scale index",
-                "values": [
-                    "Fit",
-                    "Cover",
-                    "Stretch"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Offset",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Flip Y",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Flip X",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "fb70721a-eac2-4ff5-a5a2-5c59e2393972",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1643616964751,
+            "message": "option to keep correct aspect ratio and make it fit into canvas area (letterbox)",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1791456028615,
+            "message": "New mode: \"cover\" image will be cropped to fill the whole recangle",
+            "type": "feature",
+            "url": "https://github.com/cables-gl/cables/issues/7621"
+        },
+        {
+            "author": "pandur",
+            "date": 1791456062411,
+            "message": "Slider to controll the offset or crop in \"cover\" mode or letterbox ratio in \"fit\" mode",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1687515551692,
     "docs": {
         "ports": [
@@ -60,31 +38,63 @@
             }
         ]
     },
-    "changelog": [
-        {
-            "message": "option to keep correct aspect ratio and make it fit into canvas area (letterbox)",
-            "author": "pandur",
-            "date": 1643616964751,
-            "type": "feature"
-        },
-        {
-            "message": "New mode: \"cover\" image will be cropped to fill the whole recangle",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1791456028615,
-            "url": "https://github.com/cables-gl/cables/issues/7621"
-        },
-        {
-            "message": "Slider to controll the offset or crop in \"cover\" mode or letterbox ratio in \"fit\" mode",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1791456062411
-        }
-    ],
     "exampleProjectId": "uKkIeG",
+    "id": "fb70721a-eac2-4ff5-a5a2-5c59e2393972",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Scale index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Fit",
+                    "Cover",
+                    "Stretch"
+                ]
+            },
+            {
+                "name": "Offset",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Flip X",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Draws a rectangle using the full WebGL canvas size / fullscreen",
+    "tags": [
+        "fullscreen quad",
+        "screen quad",
+        "full screen",
+        "background",
+        "post processing",
+        "effect",
+        "rectangle",
+        "plane"
+    ]
 }

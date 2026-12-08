@@ -1,91 +1,99 @@
 {
-    "id": "ec9d2ec6-a0f9-4035-aae5-7bbc438cd464",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1765793602063
+            "date": 1765793602063,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1765793602063,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "Kdvv9a",
+    "id": "ec9d2ec6-a0f9-4035-aae5-7bbc438cd464",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 0,
                 "name": "Boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "R True",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G True",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B True",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A True",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "R False",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G False",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B False",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A False",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "R",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "G",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "B",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "A",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Convert boolean to RGB color",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "Kdvv9a",
-    "isReleased": true
+    "summary": "Convert boolean to RGB color",
+    "tags": [
+        "convert",
+        "rgb",
+        "black white",
+        "color",
+        "cast",
+        "on off"
+    ]
 }

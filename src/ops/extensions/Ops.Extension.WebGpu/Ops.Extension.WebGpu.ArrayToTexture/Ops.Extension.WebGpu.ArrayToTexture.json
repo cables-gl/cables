@@ -1,76 +1,86 @@
 {
-    "id": "40391a3f-0102-4049-a6d9-86664db0aad6",
-    "created": 1733934334011,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1733934334012
+            "date": 1733934334012,
+            "message": "op created",
+            "type": "new op"
         },
         {
-            "message": "Extension.WebGpu.Dev.ArrayToTexture renamed to Ops.Extension.WebGpu.ArrayToTexture",
-            "type": "rename",
             "author": "pandur",
-            "date": 1744377045232
+            "date": 1744377045232,
+            "message": "Extension.WebGpu.Dev.ArrayToTexture renamed to Ops.Extension.WebGpu.ArrayToTexture",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Filter index",
-                "values": [
-                    "nearest",
-                    "linear"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Wrap index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            }
-        ]
-    },
-    "summary": "Convert an array of numbers to a webgpu texture",
+    "coreLibs": [
+        "cgp"
+    ],
+    "created": 1733934334011,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "hYt34I",
-    "coreLibs": [
-        "cgp"
-    ],
-    "isReleased": true
+    "id": "40391a3f-0102-4049-a6d9-86664db0aad6",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear"
+                ]
+            },
+            {
+                "name": "Wrap index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Convert an array of numbers to a webgpu texture",
+    "tags": [
+        "webgpu",
+        "gpu",
+        "data texture",
+        "array to image",
+        "pixels",
+        "convert",
+        "values",
+        "float texture"
+    ]
 }

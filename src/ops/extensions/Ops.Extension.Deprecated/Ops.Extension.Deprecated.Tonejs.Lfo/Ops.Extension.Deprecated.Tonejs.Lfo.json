@@ -1,50 +1,9 @@
 {
-    "libs": [
-        "tone.js"
+    "authorName": "pandur",
+    "changelog": [],
+    "coreLibs": [
+        "webaudio"
     ],
-    "summary": "Low frequency oscillator, can be connected to an audio parameter",
-    "layout": {
-        "portsIn": [
-            {
-                "type": "4",
-                "name": "Frequency"
-            },
-            {
-                "type": "4",
-                "name": "Amplitude"
-            },
-            {
-                "type": "0",
-                "name": "Min"
-            },
-            {
-                "type": "0",
-                "name": "Max"
-            },
-            {
-                "type": "0",
-                "name": "Type"
-            },
-            {
-                "type": "0",
-                "name": "Phase"
-            },
-            {
-                "type": "0",
-                "name": "Volume"
-            },
-            {
-                "type": "0",
-                "name": "Mute"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "2",
-                "name": "Audio Out"
-            }
-        ]
-    },
     "docs": {
         "ports": [
             {
@@ -86,11 +45,52 @@
         ]
     },
     "id": "6a9b0211-7f00-4399-a7be-af9167d6461b",
-    "authorName": "pandur",
-    "changelog": [],
-    "coreLibs": [
-        "webaudio"
-    ],
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Frequency",
+                "type": "4"
+            },
+            {
+                "name": "Amplitude",
+                "type": "4"
+            },
+            {
+                "name": "Min",
+                "type": "0"
+            },
+            {
+                "name": "Max",
+                "type": "0"
+            },
+            {
+                "name": "Type",
+                "type": "0"
+            },
+            {
+                "name": "Phase",
+                "type": "0"
+            },
+            {
+                "name": "Volume",
+                "type": "0"
+            },
+            {
+                "name": "Mute",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Audio Out",
+                "type": "2"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Low frequency oscillator, can be connected to an audio parameter"
 }

@@ -1,7 +1,7 @@
 {
+    "description": "",
+    "license": "MIT",
     "name": "Ops.Extension.Lottie.",
     "summary": "collection of ops to work with lottie files, an animated 2d vector file format",
-    "description": "",
-    "visibility": "public",
-    "license": "MIT"
+    "visibility": "public"
 }

@@ -56,13 +56,11 @@ exec.onTriggered = () =>
                 if (!navigator.canShare(shareData))
                 {
                     op.setUiError("noShare", "browser can't share files", 1);
-                    op.log("browser cant share files", shareData);
                     delete shareData.files;
                 }
                 if (!navigator.canShare(shareData))
                 {
                     op.setUiError("noShare", "browser can't share data", 1);
-                    op.log("browser cant share data", shareData);
                     outStatus.set("error");
                 }
                 else
@@ -86,8 +84,12 @@ function doShare(shareData)
         })
         .catch((error) =>
         {
+            if (error.name == "AbortError")
+            {
+                outStatus.set("cancelled");
+                return;
+            }
             outStatus.set("error");
-            op.setUiError("noShare", "Error sharing", error);
-            op.log("Error sharing", error);
+            op.setUiError("noShare", "Error sharing: " + (error.message || error), 1);
         });
 }

@@ -1,6 +1,6 @@
 {
-    "name": "Ops.Extension.Mediapipe.",
-    "summary": "camera hand facetracking body tracking with google mediapipe",
     "description": "",
-    "license": "MIT"
+    "license": "MIT",
+    "name": "Ops.Extension.Mediapipe.",
+    "summary": "camera hand facetracking body tracking with google mediapipe"
 }

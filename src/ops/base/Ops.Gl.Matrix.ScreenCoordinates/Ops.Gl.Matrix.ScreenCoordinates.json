@@ -1,45 +1,10 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "75cadc63-62bb-4ddd-b519-aa99568a1e6b",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1512497767130,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Execute"
-            },
-            {
-                "type": 0,
-                "name": "Pixel Unit index",
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Visible",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "screen/pixel coordinates of the current transform",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -65,9 +30,52 @@
         ]
     },
     "exampleProjectId": "-GNBD-",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "75cadc63-62bb-4ddd-b519-aa99568a1e6b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Execute",
+                "type": 1
+            },
+            {
+                "name": "Pixel Unit index",
+                "subType": "integer",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Visible",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "screen/pixel coordinates of the current transform",
+    "tags": [
+        "2d position",
+        "pixel",
+        "project",
+        "screen space",
+        "world to screen",
+        "pixels"
+    ],
+    "youtubeids": []
 }

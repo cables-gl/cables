@@ -1,34 +1,43 @@
 {
-    "summary": "list of midi devices",
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Num Devices",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Midi Support",
-                "subType": "boolean"
-            },
-            {
-                "type": 3,
-                "name": "Device Names"
-            }
-        ]
-    },
     "authorName": "pandur",
-    "id": "6e52048f-557d-4332-9d5e-2201f728cb23",
+    "caniusequery": "Web MIDI API",
     "created": 1541344437570,
     "docs": {
         "ports": []
     },
-    "issues": "",
-    "caniusequery": "Web MIDI API",
-    "youtubeids": [],
     "exampleProjectId": "EEHSl5",
+    "id": "6e52048f-557d-4332-9d5e-2201f728cb23",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Num Devices",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Midi Support",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Device Names",
+                "type": 3
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "list of midi devices",
+    "tags": [
+        "midi",
+        "controllers",
+        "devices",
+        "connected",
+        "ports",
+        "list",
+        "inputs outputs"
+    ],
+    "youtubeids": []
 }

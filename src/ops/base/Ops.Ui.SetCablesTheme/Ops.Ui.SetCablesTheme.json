@@ -1,39 +1,48 @@
 {
-    "id": "da1708f5-bbf3-4b67-9636-8cea18a714f1",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1698252845936
+            "date": 1698252845936,
+            "message": "created op"
         },
         {
-            "message": "Ops.Patch.P0Q3IDJ.SetCablesTheme renamed to Ops.Ui.SetCablesTheme",
-            "type": "rename",
             "author": "pandur",
-            "date": 1698336047849
+            "date": 1698336047849,
+            "message": "Ops.Patch.P0Q3IDJ.SetCablesTheme renamed to Ops.Ui.SetCablesTheme",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Theme"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Missing"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1698252867673,
-    "summary": "Set cables editor colors",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Kq8Pq1",
+    "id": "da1708f5-bbf3-4b67-9636-8cea18a714f1",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Theme",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Missing",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Set cables editor colors",
+    "tags": [
+        "colors",
+        "editor",
+        "palette",
+        "ui theme",
+        "customize",
+        "appearance",
+        "style"
+    ]
 }

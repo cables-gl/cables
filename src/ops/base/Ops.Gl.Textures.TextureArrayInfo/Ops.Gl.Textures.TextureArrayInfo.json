@@ -1,59 +1,68 @@
 {
-    "id": "afaa2e73-4f97-4e4a-bf23-c17e1dd1c0ad",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1686128968053
+            "date": 1686128968053,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1686132163340,
             "message": "Ops.Patch.P_xdU1v.TextureArrayInfo renamed to Ops.Gl.Textures.TextureArrayInfo",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686132163340
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1686146553112,
             "message": "Ops.Gl.Textures.TextureArrayInfo renamed to Ops.Dev.Gl.Textures.TextureArrayInfo",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1686146553112
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.Gl.Textures.TextureArrayInfo renamed to Ops.Gl.Textures.TextureArrayInfo",
-            "type": "rename",
             "author": "pandur",
-            "date": 1687170978745
+            "date": 1687170978745,
+            "message": "Ops.Dev.Gl.Textures.TextureArrayInfo renamed to Ops.Gl.Textures.TextureArrayInfo",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Texture Array"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "names"
-            },
-            {
-                "type": 3,
-                "name": "Widths"
-            },
-            {
-                "type": 3,
-                "name": "Heights"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1686129047736,
-    "summary": "Information about Textures in an array",
     "docs": {
         "ports": []
     },
     "exampleProjectId": "vS5fjz",
+    "id": "afaa2e73-4f97-4e4a-bf23-c17e1dd1c0ad",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Texture Array",
+                "type": 3
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "names",
+                "type": 3
+            },
+            {
+                "name": "Widths",
+                "type": 3
+            },
+            {
+                "name": "Heights",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Information about Textures in an array",
+    "tags": [
+        "size",
+        "width",
+        "height",
+        "list",
+        "statistics",
+        "debug",
+        "textures"
+    ]
 }

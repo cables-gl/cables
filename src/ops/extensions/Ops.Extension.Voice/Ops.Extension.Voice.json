@@ -1,7 +1,7 @@
 {
+    "description": "",
+    "license": "MIT",
     "name": "Ops.Extension.Voice.",
     "summary": "text to speech and speech recognition ops",
-    "description": "",
-    "visibility": "public",
-    "license": "MIT"
+    "visibility": "public"
 }

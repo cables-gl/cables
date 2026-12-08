@@ -1,137 +1,154 @@
 {
-    "id": "d09bc53e-9f52-4872-94c7-4ef777512222",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1647421046849,
+            "message": "created op",
             "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1671034940666,
             "message": "now shows if it can not stringify an object, has more alternative ways to show them",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1671034940666
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1671034952752,
             "message": "show class name in op extended title",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1671034952752
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1727423813482,
             "message": "Can now also visualize complex objects with functions etc.",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1727423813482
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1733417015433,
             "message": "Do nort sort object keys when it is an array ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1733417015433
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1770226343769,
             "message": "Show a warning if the connected port is not a valid object",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1770226343769
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1770915276849,
             "message": "Increase zoom distance when pausing drawing on patchfield",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1770915276849
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1771229940563,
             "message": "Use custom stringify (was called experimental before) for simple objects, JSON.stringify for class instances, because it isfaster",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1771229940563
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1773067954188,
             "message": "Show name of connected port for better readability",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773067954188
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1773769014255,
             "message": "Added functionality to string search the whole object",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1773769014255
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1773769034285,
             "message": "Added option to toggle auto hiding many items in arrays",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1773769034285
+            "type": "improvement"
         },
         {
-            "message": "Fixed object passtrough not being called on update",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1785497255358
+            "date": 1785497255358,
+            "message": "Fixed object passtrough not being called on update",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1793716363835,
+            "message": "Html Elements: show only attributes that are set on the elements, not the whole dom object",
+            "type": "improvement"
         }
     ],
-    "authorName": "pandur",
     "created": 1647421072154,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "PKAmq4",
+    "id": "d09bc53e-9f52-4872-94c7-4ef777512222",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "ZoomText",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Line Numbers",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Sort Keys",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Hide Array Data",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Font Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scroll",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Search"
+                "name": "Search",
+                "type": 5
             }
         ],
         "portsOut": [
             {
-                "type": 2,
-                "name": "Object Passthrough"
+                "name": "Object Passthrough",
+                "type": 2
             }
         ]
     },
-    "summary": "Show information about any object for patch debugging",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "PKAmq4",
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Show information about any object for patch debugging",
+    "tags": [
+        "json",
+        "inspect",
+        "debug",
+        "visualize",
+        "print",
+        "dump",
+        "properties",
+        "tree",
+        "console log"
+    ],
+    "youtubeids": []
 }

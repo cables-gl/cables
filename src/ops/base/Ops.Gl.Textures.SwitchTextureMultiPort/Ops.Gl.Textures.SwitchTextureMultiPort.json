@@ -1,55 +1,64 @@
 {
-    "id": "9da21e77-53a4-4a0a-ac5a-24c38c818770",
-    "created": 1716885476679,
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1716885476681
+            "date": 1716885476681,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Index",
-                "subType": "integer"
-            },
-            {
-                "type": 2,
-                "name": "Textures_0",
-                "group": "Textures"
-            },
-            {
-                "type": 2,
-                "name": "Textures_1",
-                "uititle": "add port",
-                "group": "Textures"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "Num Textures",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Switch between multiple textures",
-    "license": "MIT",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1716885476679,
     "docs": {
         "ports": []
     },
     "exampleProjectId": "pDGOrh",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "id": "9da21e77-53a4-4a0a-ac5a-24c38c818770",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Textures",
+                "name": "Textures_0",
+                "type": 2
+            },
+            {
+                "group": "Textures",
+                "name": "Textures_1",
+                "type": 2,
+                "uititle": "add port"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Num Textures",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Switch between multiple textures",
+    "tags": [
+        "select",
+        "choose",
+        "multiplexer",
+        "mux",
+        "pick",
+        "index",
+        "many inputs"
+    ]
 }

@@ -1,28 +1,7 @@
 {
-    "updated": 1520417551257,
     "authorName": "tim",
-    "id": "8f21729b-a37d-40d0-9d6e-b3c03d0d3f46",
+    "changelog": [],
     "created": 1520417180232,
-    "libs": [
-        "tone.js"
-    ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Decibels",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "0",
-                "name": "Gain",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Converts decibels [~-96..0] to gain [0..1]",
     "docs": {
         "ports": [
             {
@@ -35,7 +14,28 @@
             }
         ]
     },
-    "changelog": [],
+    "id": "8f21729b-a37d-40d0-9d6e-b3c03d0d3f46",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Decibels",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Gain",
+                "subType": "number",
+                "type": "0"
+            }
+        ]
+    },
+    "libs": [
+        "tone.js"
+    ],
+    "license": "MIT",
+    "summary": "Converts decibels [~-96..0] to gain [0..1]",
+    "updated": 1520417551257
 }

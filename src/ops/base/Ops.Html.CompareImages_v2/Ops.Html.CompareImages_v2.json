@@ -1,87 +1,95 @@
 {
-    "id": "dea4e0a3-75e2-4470-9883-2d2e13918515",
-    "created": 1716307154631,
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1710763211794,
             "message": "created op",
-            "type": "new",
-            "author": "pandur",
-            "date": 1710763211794
+            "type": "new"
         },
         {
+            "author": "pandur",
+            "date": 1716310355994,
             "message": "Trigger to start comparing images",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1716310355994
+            "type": "feature"
         },
         {
-            "message": "Output mismatch 100, when the resemble library returns undefined instead of a number",
-            "type": "bugfix",
             "author": "pandur",
-            "date": 1788014229074
+            "date": 1788014229074,
+            "message": "Output mismatch 100, when the resemble library returns undefined instead of a number",
+            "type": "bugfix"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 5,
-                "name": "Image 1"
-            },
-            {
-                "type": 5,
-                "name": "Image 2"
-            },
-            {
-                "type": 1,
-                "name": "Start"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Difference Image"
-            },
-            {
-                "type": 0,
-                "name": "Mismatch Percentage",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Same Dimensions",
-                "subType": "boolean"
-            },
-            {
-                "type": 2,
-                "name": "Resemble Data"
-            },
-            {
-                "type": 1,
-                "name": "Finished"
-            }
-        ]
-    },
-    "summary": "compares two images and shows the difference as a pink color",
-    "license": "MIT",
-    "docs": {},
-    "exampleProjectId": "1xkRN8",
-    "isReleased": true,
+    "created": 1716307154631,
+    "credits": [
+        {
+            "author": "Huddle",
+            "date": 1790182120725,
+            "licence": "MIT",
+            "title": "Resemble.js",
+            "url": "https://github.com/Huddle/Resemble.js/",
+            "username": "stephan",
+            "version": "v4.1.0"
+        }
+    ],
     "dependencies": [
         {
             "src": "./resemble.js",
             "type": "commonjs"
         }
     ],
-    "credits": [
-        {
-            "title": "Resemble.js",
-            "author": "Huddle",
-            "url": "https://github.com/Huddle/Resemble.js/",
-            "licence": "MIT",
-            "version": "v4.1.0",
-            "username": "stephan",
-            "date": 1790182120725
-        }
+    "docs": {},
+    "exampleProjectId": "1xkRN8",
+    "id": "dea4e0a3-75e2-4470-9883-2d2e13918515",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Image 1",
+                "type": 5
+            },
+            {
+                "name": "Image 2",
+                "type": 5
+            },
+            {
+                "name": "Start",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Difference Image",
+                "type": 5
+            },
+            {
+                "name": "Mismatch Percentage",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Same Dimensions",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Resemble Data",
+                "type": 2
+            },
+            {
+                "name": "Finished",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "compares two images and shows the difference as a pink color",
+    "tags": [
+        "diff",
+        "difference",
+        "visual regression",
+        "compare",
+        "test",
+        "pixel diff"
     ]
 }

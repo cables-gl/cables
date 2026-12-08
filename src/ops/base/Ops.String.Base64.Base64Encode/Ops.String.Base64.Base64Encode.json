@@ -1,25 +1,32 @@
 {
-    "updated": 1541835596510,
     "authorName": "pandur",
-    "id": "45ce8bbd-1db8-4b71-993c-5e3401475021",
     "created": 1516815684003,
+    "id": "45ce8bbd-1db8-4b71-993c-5e3401475021",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
                 "name": "String",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             }
         ],
         "portsOut": [
             {
-                "type": "0",
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             }
         ]
     },
+    "license": "MIT",
     "summary": "encode a string to base64",
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "encode",
+        "base64",
+        "btoa",
+        "convert",
+        "binary"
+    ],
+    "updated": 1541835596510
 }

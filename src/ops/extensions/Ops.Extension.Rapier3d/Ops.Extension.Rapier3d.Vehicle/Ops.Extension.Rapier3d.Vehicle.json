@@ -1,0 +1,213 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1794488369376,
+            "message": "op created",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1794488369363,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "YXVrlB",
+    "id": "146b997f-47ff-413e-9068-0bc658f6407a",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Chassis Body",
+                "type": 3
+            },
+            {
+                "group": "Controls",
+                "name": "Steering",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Throttle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Brake",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Max Steering Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Engine Force",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Brake Force",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Controls",
+                "name": "Drive index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Front",
+                    "Rear",
+                    "All"
+                ]
+            },
+            {
+                "group": "Wheels",
+                "name": "Half Track Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Wheels",
+                "name": "Front Axle Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Wheels",
+                "name": "Rear Axle Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Wheels",
+                "name": "Wheel Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Wheels",
+                "name": "Wheel Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Wheels",
+                "name": "Wheel Width",
+                "subType": "number",
+                "type": 0,
+                "uititle": "Wheel Width (visual only)"
+            },
+            {
+                "group": "Suspension",
+                "name": "Suspension Rest Length",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Max Suspension Travel",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Suspension Stiffness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Suspension Compression",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Suspension Relaxation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Friction Slip",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Suspension",
+                "name": "Side Friction Stiffness",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Speed",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Heading",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Wheels On Ground",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Wheel Positions",
+                "type": 3
+            },
+            {
+                "name": "Wheel Rotations",
+                "type": 3
+            },
+            {
+                "name": "Wheel Scalings",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Physics car/vehicle simulation"
+}

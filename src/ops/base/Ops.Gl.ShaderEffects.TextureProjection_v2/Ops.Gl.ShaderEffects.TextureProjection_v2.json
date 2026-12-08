@@ -1,135 +1,33 @@
 {
     "authorName": "pandur",
-    "id": "9be647c2-7afd-40ed-b669-9826ea6a50ca",
-    "created": 1661780124355,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "render"
-            },
-            {
-                "type": 2,
-                "name": "Texture",
-                "objType": "texture"
-            },
-            {
-                "type": 0,
-                "name": "blendMode index",
-                "group": "Blending",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Target index",
-                "values": [
-                    "Color",
-                    "Pointsize",
-                    "Alpha"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Scale",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Use Texture Alpha",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Pos X",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Pos Y",
-                "group": "Position",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot X",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot Y",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Rot Z",
-                "group": "Rotation",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Mapping index",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Discard",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "WorldSpace",
-                "subType": "boolean"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "trigger"
-            }
-        ]
-    },
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "Ops.User.pandur.MapTextureLayer renamed to Ops.Gl.ShaderEffects.TextureProjection",
             "author": "pandur",
-            "date": 1595755811366
+            "date": 1595755811366,
+            "message": "Ops.User.pandur.MapTextureLayer renamed to Ops.Gl.ShaderEffects.TextureProjection"
         },
         {
-            "message": " added core lib: cgl_shadermodifier",
             "author": "pandur",
-            "date": 1595755878412
+            "date": 1595755878412,
+            "message": " added core lib: cgl_shadermodifier"
         },
         {
-            "message": "cloned op from Ops.Gl.ShaderEffects.TextureProjection",
             "author": "pandur",
-            "date": 1661780124356
+            "date": 1661780124356,
+            "message": "cloned op from Ops.Gl.ShaderEffects.TextureProjection"
         },
         {
-            "message": "Ops.User.pandur.TextureProjection2 renamed to Ops.Gl.ShaderEffects.TextureProjection_v2",
             "author": "pandur",
-            "date": 1661945948745
+            "date": 1661945948745,
+            "message": "Ops.User.pandur.TextureProjection2 renamed to Ops.Gl.ShaderEffects.TextureProjection_v2"
         }
     ],
     "coreLibs": [
         "cgl_shadermodifier",
         "cgl"
     ],
-    "summary": "texture projection on meshes",
-    "issues": "",
-    "youtubeids": [
-        "0Xgj7wKl7Ko",
-        "DW9U5tv1GHM"
-    ],
+    "created": 1661780124355,
     "docs": {
         "ports": [
             {
@@ -166,8 +64,118 @@
             }
         ]
     },
-    "caniusequery": "",
     "exampleProjectId": "fJHt0e",
+    "id": "9be647c2-7afd-40ed-b669-9826ea6a50ca",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Blending",
+                "name": "blendMode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Target index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Color",
+                    "Pointsize",
+                    "Alpha"
+                ]
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Use Texture Alpha",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Pos Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Rotation",
+                "name": "Rot Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mapping index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Discard",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "texture projection on meshes",
+    "tags": [
+        "projector",
+        "decal",
+        "project image",
+        "mapping",
+        "gobo",
+        "projection mapping"
+    ],
+    "youtubeids": [
+        "0Xgj7wKl7Ko",
+        "DW9U5tv1GHM"
+    ]
 }

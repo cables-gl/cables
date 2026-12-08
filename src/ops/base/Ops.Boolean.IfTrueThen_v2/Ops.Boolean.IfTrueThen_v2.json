@@ -1,46 +1,56 @@
 {
     "authorName": "pandur",
-    "id": "9549e2ed-a544-4d33-a672-05c7854ccf5d",
-    "created": 1587451965997,
     "changelog": [
         {
-            "message": "Ops.User.pandur.Iftruethen2 renamed to Ops.Boolean.IfTrueThen_v2",
             "author": "pandur",
-            "date": 1587452042688
+            "date": 1587452042688,
+            "message": "Ops.User.pandur.Iftruethen2 renamed to Ops.Boolean.IfTrueThen_v2"
         }
     ],
-    "summary": "Switch, trigger one or the other trigger port based on the input value",
-    "issues": "",
-    "youtubeids": [
-        "3dYztfuw4lA"
-    ],
+    "created": 1587451965997,
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "F9tjX8",
+    "id": "9549e2ed-a544-4d33-a672-05c7854ccf5d",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "exe"
+                "name": "exe",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "boolean",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "then"
+                "name": "then",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "else"
+                "name": "else",
+                "type": 1
             }
         ]
     },
-    "exampleProjectId": "F9tjX8",
     "license": "MIT",
-    "isReleased": true
+    "summary": "Switch, trigger one or the other trigger port based on the input value",
+    "tags": [
+        "condition",
+        "branch",
+        "if",
+        "else",
+        "when true",
+        "trigger",
+        "switch",
+        "ternary"
+    ],
+    "youtubeids": [
+        "3dYztfuw4lA"
+    ]
 }

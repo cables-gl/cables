@@ -1,30 +1,39 @@
 {
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "1595f823-59cd-4ca7-9450-041474a9eb71",
-    "created": 1513971956730,
-    "layout": {},
-    "summary": "little ui for controlling the timeline",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "GbEqL-",
     "changelog": [
         {
-            "message": "Ops.TimeLine.TimeLineUI renamed to Ops.Html.PlayerControlPanel_v1",
             "author": "pandur",
-            "date": 1665557071344
+            "date": 1665557071344,
+            "message": "Ops.TimeLine.TimeLineUI renamed to Ops.Html.PlayerControlPanel_v1"
         },
         {
-            "message": "Html.PlayerControlPanel_v1 renamed to Ops.Html.Utils.PlayerControlPanel_v1",
-            "type": "rename",
             "author": "pandur",
-            "date": 1734353083933
+            "date": 1734353083933,
+            "message": "Html.PlayerControlPanel_v1 renamed to Ops.Html.Utils.PlayerControlPanel_v1",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "cgl"
     ],
+    "created": 1513971956730,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GbEqL-",
+    "id": "1595f823-59cd-4ca7-9450-041474a9eb71",
     "isReleased": true,
-    "license": "MIT"
+    "layout": {},
+    "license": "MIT",
+    "summary": "little ui for controlling the timeline",
+    "tags": [
+        "transport",
+        "timeline ui",
+        "media controls",
+        "play pause",
+        "seek bar",
+        "scrubber",
+        "video controls"
+    ]
 }

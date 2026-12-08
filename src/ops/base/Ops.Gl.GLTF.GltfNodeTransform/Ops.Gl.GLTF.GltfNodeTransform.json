@@ -1,51 +1,60 @@
 {
-    "id": "3c855eb9-2533-4e6a-a622-847c4d9e0db8",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1592717115260
+            "date": 1592717115260,
+            "message": "created op"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1592717159646,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Update"
-            },
-            {
-                "type": 5,
-                "name": "Node Name"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            },
-            {
-                "type": 0,
-                "name": "Found",
-                "subType": "boolean"
-            },
-            {
-                "type": 3,
-                "name": "Matrix"
-            }
-        ]
-    },
-    "summary": "get current transformation of a gltf node",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "yrOJve",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "3c855eb9-2533-4e6a-a622-847c4d9e0db8",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Update",
+                "type": 1
+            },
+            {
+                "name": "Node Name",
+                "type": 5
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Matrix",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "get current transformation of a gltf node",
+    "tags": [
+        "position",
+        "rotation",
+        "scale",
+        "read transform",
+        "matrix",
+        "node",
+        "get"
+    ],
+    "youtubeids": []
 }

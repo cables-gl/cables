@@ -1,20 +1,20 @@
 {
+    "authorName": "pandur",
+    "changelog": [],
+    "id": "aa19a477-da3e-4b84-9919-22a73fd78647",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "0",
-                "name": "patchId"
+                "name": "patchId",
+                "type": "0"
             },
             {
-                "type": "4",
-                "name": "dyn"
+                "name": "dyn",
+                "type": "4"
             }
         ]
     },
-    "summary": "Creates a sub patch",
-    "id": "aa19a477-da3e-4b84-9919-22a73fd78647",
-    "authorName": "pandur",
-    "changelog": [],
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Creates a sub patch"
 }

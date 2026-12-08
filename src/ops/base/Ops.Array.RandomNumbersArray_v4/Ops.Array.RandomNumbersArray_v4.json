@@ -1,125 +1,24 @@
 {
-    "id": "8a9fa2c6-c229-49a9-9dc8-247001539217",
+    "authorName": "simod",
     "changelog": [
         {
-            "message": "created op",
             "author": "simod",
-            "date": 1574160191807
+            "date": 1574160191807,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.cables.RandomArraysXX renamed to Ops.Array.RandomArrays",
             "author": "simod",
-            "date": 1574160284263
+            "date": 1574160284263,
+            "message": "Ops.User.cables.RandomArraysXX renamed to Ops.Array.RandomArrays"
         },
         {
-            "message": "Ops.Array.RandomArrays renamed to Ops.Array.RandomNumbersArray_v4",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685958985605
+            "date": 1685958985605,
+            "message": "Ops.Array.RandomArrays renamed to Ops.Array.RandomNumbersArray_v4",
+            "type": "rename"
         }
     ],
-    "authorName": "simod",
     "created": 1574160241045,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Num Values",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Mode index",
-                "values": [
-                    "A",
-                    "AB",
-                    "ABC",
-                    "ABCD"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Random Seed ",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Integer",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Last == First",
-                "subType": "boolean"
-            },
-            {
-                "type": 0,
-                "name": "Min A",
-                "group": "Value Range A",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max A",
-                "group": "Value Range A",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min B",
-                "group": "Value Range B",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max B",
-                "group": "Value Range B",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min C",
-                "group": "Value Range C",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max C",
-                "group": "Value Range C",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Min D",
-                "group": "Value Range D",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Max D",
-                "group": "Value Range D",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array Out"
-            },
-            {
-                "type": 0,
-                "name": "Chunks Amount",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Array length",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Create a random array of 1 to 4 dimensions",
     "docs": {
         "ports": [
             {
@@ -181,6 +80,116 @@
         ]
     },
     "exampleProjectId": "jmm7N-",
+    "id": "8a9fa2c6-c229-49a9-9dc8-247001539217",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Num Values",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Mode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "A",
+                    "AB",
+                    "ABC",
+                    "ABCD"
+                ]
+            },
+            {
+                "name": "Random Seed ",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Integer",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Last == First",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Value Range A",
+                "name": "Min A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range A",
+                "name": "Max A",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range B",
+                "name": "Min B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range B",
+                "name": "Max B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range C",
+                "name": "Min C",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range C",
+                "name": "Max C",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range D",
+                "name": "Min D",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Value Range D",
+                "name": "Max D",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array Out",
+                "type": 3
+            },
+            {
+                "name": "Chunks Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Array length",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "Generate seeded random numbers in one to four dimensions",
+    "tags": [
+        "random",
+        "rand",
+        "noise",
+        "seed",
+        "dice",
+        "generate",
+        "white noise"
+    ]
 }

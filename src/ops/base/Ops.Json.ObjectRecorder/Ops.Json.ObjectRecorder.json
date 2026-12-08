@@ -1,44 +1,54 @@
 {
     "authorName": "pandur",
-    "id": "5a6c7435-34ee-4897-9fda-548db54aff02",
     "created": 1515776236771,
+    "docs": {
+        "ports": []
+    },
+    "id": "5a6c7435-34ee-4897-9fda-548db54aff02",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Exec"
+                "name": "Exec",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "reset"
+                "name": "reset",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "download"
+                "name": "download",
+                "type": 1
             },
             {
-                "type": 2,
-                "name": "Object"
+                "name": "Object",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 3,
-                "name": "Result"
+                "name": "Result",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Num Objects",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "record objects and download as json file",
-    "youtubeid": "",
-    "issues": "",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "record",
+        "log",
+        "save",
+        "download",
+        "history",
+        "capture",
+        "json",
+        "data logging"
+    ],
+    "youtubeid": ""
 }

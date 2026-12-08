@@ -1,40 +1,47 @@
 {
-    "layout": {
-        "portsIn": [
-            {
-                "type": "0",
-                "name": "Num",
-                "subType": "integer"
-            },
-            {
-                "type": "0",
-                "name": "Deviation",
-                "subType": "number"
-            },
-            {
-                "type": "0",
-                "name": "Random Seed",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": "3",
-                "name": "Array"
-            }
-        ]
-    },
-    "summary": "random numbers fitting a Gaussian, or normal, distribution",
     "author": "55d744634cdc152216eb9aad",
     "authorName": "pandur",
-    "id": "1a8c3535-6fce-4cba-8601-ddb7a5dd7656",
     "created": 1504997489272,
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "i14QNS",
+    "id": "1a8c3535-6fce-4cba-8601-ddb7a5dd7656",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Num",
+                "subType": "integer",
+                "type": "0"
+            },
+            {
+                "name": "Deviation",
+                "subType": "number",
+                "type": "0"
+            },
+            {
+                "name": "Random Seed",
+                "subType": "number",
+                "type": "0"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array",
+                "type": "3"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "random numbers fitting a Gaussian, or normal, distribution",
+    "tags": [
+        "random",
+        "normal distribution",
+        "bell curve",
+        "gauss",
+        "noise"
+    ],
+    "youtubeids": []
 }

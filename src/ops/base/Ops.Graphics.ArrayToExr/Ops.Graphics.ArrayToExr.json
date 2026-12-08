@@ -1,66 +1,76 @@
 {
-    "id": "b9989c26-9dc3-48af-ac8b-bc562bebbdef",
-    "created": 1737726100205,
-    "license": "MIT",
     "authorName": "pandur",
-    "credits": [
-        {
-            "title": "three.js .exr exporter",
-            "author": "mr doob",
-            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/exporters/EXRExporter.js",
-            "licence": "MIT"
-        }
-    ],
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1737726100238
+            "date": 1737726100238,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array"
-            },
-            {
-                "type": 0,
-                "name": "Width",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Height",
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "ZIP compression",
-                "subType": "boolean"
-            },
-            {
-                "type": 5,
-                "name": "Filename"
-            },
-            {
-                "type": 1,
-                "name": "Download"
-            }
-        ]
-    },
+    "created": 1737726100205,
+    "credits": [
+        {
+            "author": "mr doob",
+            "licence": "MIT",
+            "title": "three.js .exr exporter",
+            "url": "https://github.com/mrdoob/three.js/blob/master/examples/jsm/exporters/EXRExporter.js"
+        }
+    ],
     "dependencies": [
         {
+            "export": "fflate",
             "src": "./lib_fflate.module.js",
-            "type": "module",
-            "export": "fflate"
+            "type": "module"
         }
     ],
-    "exampleProjectId": "PoAXNA",
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "PoAXNA",
+    "id": "b9989c26-9dc3-48af-ac8b-bc562bebbdef",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array",
+                "type": 3
+            },
+            {
+                "name": "Width",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Height",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "ZIP compression",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            },
+            {
+                "name": "Download",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
     "summary": "convert and download an array of numbers as an .exr image file",
-    "isReleased": true
+    "tags": [
+        "export",
+        "openexr",
+        "hdr",
+        "float image",
+        "download",
+        "save",
+        "data",
+        "convert"
+    ]
 }

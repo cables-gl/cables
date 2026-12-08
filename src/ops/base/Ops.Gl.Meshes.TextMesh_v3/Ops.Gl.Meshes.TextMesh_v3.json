@@ -1,0 +1,230 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1714382385952,
+            "message": "Removed confusing texture output ",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1721395559864,
+            "message": "Text scale parameter: scale the whole text",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1791988250054,
+            "message": "New version v3: fix output width",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/7536"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1791988250054,
+    "docs": {
+        "ports": [
+            {
+                "name": "Render",
+                "text": "Trigger in"
+            },
+            {
+                "name": "Text",
+                "text": "String to display"
+            },
+            {
+                "name": "Scale",
+                "text": "Scale of text"
+            },
+            {
+                "name": "Font",
+                "text": "Font to use"
+            },
+            {
+                "name": "Line Height",
+                "text": "Height of each line"
+            },
+            {
+                "name": "Letter Spacing",
+                "text": "Space between each letter"
+            },
+            {
+                "name": "Texture Mask",
+                "text": "Texture to mask out text"
+            },
+            {
+                "name": "r",
+                "text": "Red amount"
+            },
+            {
+                "name": "g",
+                "text": "Green amount"
+            },
+            {
+                "name": "b",
+                "text": "Blue amount"
+            },
+            {
+                "name": "a",
+                "text": "Alpha amount"
+            },
+            {
+                "name": "Next",
+                "text": "Trigger out"
+            },
+            {
+                "name": "Font Available",
+                "text": "Reports if font is available with a zero or one"
+            }
+        ]
+    },
+    "exampleProjectId": "LzDnH-",
+    "id": "8a70bbac-21d6-4ab4-80d6-8fcab05d9072",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Text",
+                "type": 5
+            },
+            {
+                "name": "Scale Text",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Display",
+                "name": "Scale",
+                "subType": "number",
+                "type": 0,
+                "uititle": "Line Scale"
+            },
+            {
+                "group": "Display",
+                "name": "Font",
+                "type": 5
+            },
+            {
+                "group": "Alignment",
+                "name": "align index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Alignment",
+                "name": "vertical align index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Line Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Letter Spacing",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "filter index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "nearest",
+                    "linear",
+                    "mipmap"
+                ]
+            },
+            {
+                "name": "Anisotropic index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "0",
+                    "1",
+                    "2",
+                    "4",
+                    "8",
+                    "16"
+                ]
+            },
+            {
+                "group": "Masking",
+                "name": "Texture Color",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Masking",
+                "name": "Texture Mask",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "a",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Total Lines",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Font Available",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Draws text in 3d space using one of the font ops",
+    "tags": [
+        "text",
+        "font",
+        "letters",
+        "typography",
+        "3d text",
+        "type",
+        "string",
+        "label"
+    ]
+}

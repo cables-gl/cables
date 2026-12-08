@@ -1,53 +1,61 @@
 {
-    "id": "0d9eb214-c1a2-4ef5-8bcb-79b89fcfba57",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1635325031907
+            "date": 1635325031907,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ArrayRotations renamed to Ops.Array.AnglesBetweenPoints",
             "author": "pandur",
-            "date": 1635339726861
+            "date": 1635339726861,
+            "message": "Ops.User.pandur.ArrayRotations renamed to Ops.Array.AnglesBetweenPoints"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1635325061543,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Points"
-            },
-            {
-                "type": 0,
-                "name": "Theta",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Phi",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Rotations"
-            }
-        ]
-    },
-    "summary": "Outputs the angle between points in 3D space (degree)",
-    "issues": "",
-    "youtubeids": [],
     "docs": {
         "ports": []
     },
     "exampleProjectId": "Y2_BIR",
-    "coreLibs": [
-        "cgl"
-    ],
+    "id": "0d9eb214-c1a2-4ef5-8bcb-79b89fcfba57",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Points",
+                "type": 3
+            },
+            {
+                "name": "Theta",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Phi",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Rotations",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Outputs the angle between points in 3D space (degree)",
+    "tags": [
+        "angle",
+        "direction",
+        "points",
+        "degrees",
+        "path",
+        "3d"
+    ],
+    "youtubeids": []
 }

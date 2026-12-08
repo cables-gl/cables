@@ -1,37 +1,46 @@
 {
-    "id": "c4e4e933-136e-479e-8de8-0b35b75d9217",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1678290937881
+            "date": 1678290937881,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1678290956529,
             "message": "Ops.User.pandur.patchinput2 renamed to Ops.Dev.Ui.PatchInput",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678290956529
+            "type": "rename"
         },
         {
-            "message": "Ops.Dev.Ui.PatchInput renamed to Ops.Ui.SubPatchInput",
-            "type": "rename",
             "author": "pandur",
-            "date": 1702029916865
+            "date": 1702029916865,
+            "message": "Ops.Dev.Ui.PatchInput renamed to Ops.Ui.SubPatchInput",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1678290941769,
+    "id": "c4e4e933-136e-479e-8de8-0b35b75d9217",
+    "isReleased": true,
     "layout": {
         "portsIn": [],
         "portsOut": [
             {
-                "type": "0",
                 "name": "a1jf8yr1w",
-                "uititle": "Filter index",
-                "subType": "number"
+                "subType": "number",
+                "type": "0",
+                "uititle": "Filter index"
             }
         ]
     },
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Input of a subpatch, passes a value in from the parent patch",
+    "tags": [
+        "subpatch",
+        "input",
+        "parameter",
+        "port",
+        "argument",
+        "interface"
+    ]
 }

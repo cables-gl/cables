@@ -1,164 +1,176 @@
 {
-    "summary": "Simple Audio Player, using HTML5 Audio, does not need WebAudio",
+    "authorName": "pandur",
+    "caniusequery": "",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1734352723387,
+            "message": "Html.AudioMediaElement renamed to Ops.Html.Elements.AudioMediaElement",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1769442324448,
+            "message": "Added simple play trigger input button",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1772548747691,
+            "message": "Clamp volume between 0-1 ",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1772548765960,
+            "message": "Added output for duration of audio file",
+            "type": "feature"
+        },
+        {
+            "author": "stephan",
+            "date": 1773760980368,
+            "message": "Add time input port for scrubbing",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1773760989516,
+            "message": "Add current time output port",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1776245864243,
+            "message": "Added active toggle, will unload audio when not checked",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1777361943224,
+            "message": "Html.Elements.AudioMediaElement renamed to Ops.Audio.AudioPlayer",
+            "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1781875475511,
+            "message": "Added toggle for creating a loading task when loading a file",
+            "type": "improvement"
+        },
+        {
+            "author": "stephan",
+            "date": 1782993522077,
+            "message": "Added better errorhandling, show ui error instead of console output for network and decoding errors",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1786348698442,
+            "message": "Remove element on op deletion",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1558014685535,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "ftHtx3",
+    "id": "82c14cd9-e2e7-4944-a04e-cca1bf3ed63e",
+    "isReleased": true,
+    "issues": "",
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "file"
+                "name": "file",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Play",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Volume",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Offset",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loop",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Rewind on play",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Loading Task",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Play Trigger"
+                "name": "Play Trigger",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Pause"
+                "name": "Pause",
+                "type": 1
             },
             {
-                "type": 1,
-                "name": "Rewind"
+                "name": "Rewind",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Active",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Playing",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Duration",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Current Time",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 1,
-                "name": "Has Ended"
+                "name": "Has Ended",
+                "type": 1
             }
         ]
     },
-    "authorName": "pandur",
-    "id": "82c14cd9-e2e7-4944-a04e-cca1bf3ed63e",
-    "created": 1558014685535,
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
-    "exampleProjectId": "ftHtx3",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "Html.AudioMediaElement renamed to Ops.Html.Elements.AudioMediaElement",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734352723387
-        },
-        {
-            "message": "Added simple play trigger input button",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1769442324448
-        },
-        {
-            "message": "Clamp volume between 0-1 ",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1772548747691
-        },
-        {
-            "message": "Added output for duration of audio file",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1772548765960
-        },
-        {
-            "message": "Add time input port for scrubbing",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773760980368
-        },
-        {
-            "message": "Add current time output port",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1773760989516
-        },
-        {
-            "message": "Added active toggle, will unload audio when not checked",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1776245864243
-        },
-        {
-            "message": "Html.Elements.AudioMediaElement renamed to Ops.Audio.AudioPlayer",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1777361943224
-        },
-        {
-            "message": "Added toggle for creating a loading task when loading a file",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1781875475511
-        },
-        {
-            "message": "Added better errorhandling, show ui error instead of console output for network and decoding errors",
-            "type": "improvement",
-            "author": "stephan",
-            "date": 1782993522077
-        },
-        {
-            "message": "Remove element on op deletion",
-            "type": "bugfix",
-            "author": "pandur",
-            "date": 1786348698442
-        }
-    ],
     "license": "MIT",
-    "isReleased": true
+    "summary": "Simple Audio Player, using HTML5 Audio, does not need WebAudio",
+    "tags": [
+        "music",
+        "sound",
+        "mp3",
+        "play",
+        "html5 audio",
+        "sample",
+        "playback",
+        "song",
+        "wav",
+        "background music"
+    ],
+    "youtubeids": []
 }

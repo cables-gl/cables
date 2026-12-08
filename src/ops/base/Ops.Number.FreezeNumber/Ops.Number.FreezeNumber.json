@@ -1,70 +1,46 @@
 {
-    "id": "97dea923-f00f-44cf-bef9-808a2556105b",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1643831572318
+            "date": 1643831572318,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.FreezeString renamed to Ops.Dev.FreezeString",
             "author": "pandur",
-            "date": 1644069266522
+            "date": 1644069266522,
+            "message": "Ops.User.pandur.FreezeString renamed to Ops.Dev.FreezeString"
         },
         {
-            "message": "cloned op from Ops.Dev.FreezeString",
             "author": "pandur",
-            "date": 1644069298775
+            "date": 1644069298775,
+            "message": "cloned op from Ops.Dev.FreezeString"
         },
         {
-            "message": "Ops.User.pandur.Ops.Dev.FreezeNumber renamed to Ops.Dev.FreezeNumber",
             "author": "pandur",
-            "date": 1644069354548
+            "date": 1644069354548,
+            "message": "Ops.User.pandur.Ops.Dev.FreezeNumber renamed to Ops.Dev.FreezeNumber"
         },
         {
-            "message": "Ops.Dev.FreezeNumber renamed to Ops.Values.FreezeNumber",
             "author": "pandur",
-            "date": 1644228541865
+            "date": 1644228541865,
+            "message": "Ops.Dev.FreezeNumber renamed to Ops.Values.FreezeNumber"
         },
         {
+            "author": "pandur",
+            "date": 1685949471780,
             "message": "Ops.Values.FreezeNumber renamed to Ops.Value.FreezeNumber",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1685949471780
+            "type": "rename"
         },
         {
-            "message": "Ops.Value.FreezeNumber renamed to Ops.Number.FreezeNumber",
-            "type": "rename",
             "author": "pandur",
-            "date": 1701852538920
+            "date": 1701852538920,
+            "message": "Ops.Value.FreezeNumber renamed to Ops.Number.FreezeNumber",
+            "type": "rename"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 0,
-                "name": "Number",
-                "subType": "number"
-            },
-            {
-                "type": 1,
-                "name": "Button"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 0,
-                "name": "Frozen Number",
-                "subType": "number"
-            }
-        ]
-    },
-    "authorName": "pandur",
     "created": 1644069298775,
-    "summary": "capture the current input and copy it to the output, even after a reload",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -78,6 +54,39 @@
         ]
     },
     "exampleProjectId": "MuPepX",
+    "id": "97dea923-f00f-44cf-bef9-808a2556105b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Number",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Button",
+                "type": 1
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Frozen Number",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "capture the current input and copy it to the output, even after a reload",
+    "tags": [
+        "hold",
+        "lock",
+        "keep",
+        "store",
+        "capture",
+        "snapshot",
+        "pause"
+    ],
+    "youtubeids": []
 }

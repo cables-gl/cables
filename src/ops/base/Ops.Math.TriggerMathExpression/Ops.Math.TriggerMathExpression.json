@@ -1,102 +1,110 @@
 {
-    "id": "7ba04c59-5b31-44f9-bd15-865a6db67c81",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
             "date": 1659271130262,
+            "message": "created op",
             "type": "new op"
         }
     ],
-    "authorName": "pandur",
     "created": 1659271134423,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6K7A5f",
+    "id": "7ba04c59-5b31-44f9-bd15-865a6db67c81",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Calculate"
+                "name": "Calculate",
+                "type": 1
             },
             {
-                "type": 5,
-                "name": "Expression"
+                "name": "Expression",
+                "type": 5
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "X",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "Y",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "Z",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "W",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "A",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "B",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "C",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Parameters",
                 "name": "D",
-                "group": "Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
-                "name": "I",
                 "group": "Parameters",
-                "subType": "number"
+                "name": "I",
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Result",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Expression Valid",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ]
     },
+    "license": "MIT",
     "summary": "calculates a user defined mathematical expression",
-    "exampleProjectId": "6K7A5f",
-    "docs": {
-        "ports": []
-    },
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "formula",
+        "equation",
+        "expression",
+        "calculate",
+        "parser",
+        "on trigger"
+    ]
 }

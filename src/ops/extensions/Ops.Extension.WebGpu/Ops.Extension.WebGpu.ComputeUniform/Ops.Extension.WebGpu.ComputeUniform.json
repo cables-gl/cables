@@ -1,61 +1,71 @@
 {
-    "id": "b00c2816-0c93-483c-8904-dc3d575c92e2",
-    "created": 1743584055535,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
-            "message": "op created",
-            "type": "new op",
             "author": "pandur",
-            "date": 1743584055536
+            "date": 1743584055536,
+            "message": "op created",
+            "type": "new op"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Trigger"
-            },
-            {
-                "type": 5,
-                "name": "Name"
-            },
-            {
-                "type": 0,
-                "name": "X",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Z",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "W",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 1,
-                "name": "Next"
-            }
-        ]
-    },
     "coreLibs": [
         "cgp_webgpuop",
         "cgp"
     ],
-    "summary": "Add a uniform input to a compute shader composition",
+    "created": 1743584055535,
     "docs": {
         "ports": []
     },
-    "isReleased": true
+    "id": "b00c2816-0c93-483c-8904-dc3d575c92e2",
+    "isReleased": true,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "W",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Add a uniform input to a compute shader composition",
+    "tags": [
+        "webgpu",
+        "gpu",
+        "compute shader",
+        "wgsl",
+        "uniform",
+        "parameter",
+        "input",
+        "gpgpu"
+    ]
 }

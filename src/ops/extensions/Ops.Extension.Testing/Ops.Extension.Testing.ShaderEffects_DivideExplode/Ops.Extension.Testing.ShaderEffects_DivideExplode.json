@@ -1,40 +1,40 @@
 {
-    "id": "0e5e2a99-112a-4f11-bc27-7e3e301955aa",
-    "created": 1723128116625,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1723128116668,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1723128116668
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1740560643236,
             "message": "Patch.PbNT81d.SubPatch6 renamed to Ops.Patch.PAh3NTD.SubPatch62",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1740560643236
+            "type": "rename"
         },
         {
-            "message": "Patch.PAh3NTD.SubPatch62 renamed to Ops.Extension.Testing.ShaderEffects_DivideExplode",
-            "type": "rename",
             "author": "pandur",
-            "date": 1740732876424
+            "date": 1740732876424,
+            "message": "Patch.PAh3NTD.SubPatch62 renamed to Ops.Extension.Testing.ShaderEffects_DivideExplode",
+            "type": "rename"
         }
     ],
     "coreLibs": [
         "subpatchop"
     ],
+    "created": 1723128116625,
+    "id": "0e5e2a99-112a-4f11-bc27-7e3e301955aa",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
                 "name": "03ppcwk5o",
+                "type": 1,
                 "uititle": "Trigger In"
             }
         ],
         "portsOut": []
     },
-    "isReleased": true
+    "license": "MIT"
 }

@@ -1,47 +1,51 @@
 {
-    "id": "69faf293-140d-4a2c-ab2e-7e5577ab113d",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1612134585608
+            "date": 1612134585608,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.ArrayIndexBetween renamed to Ops.Array.ArrayIndexBetween",
             "author": "pandur",
-            "date": 1613487312645
+            "date": 1613487312645,
+            "message": "Ops.User.pandur.ArrayIndexBetween renamed to Ops.Array.ArrayIndexBetween"
         }
     ],
-    "authorName": "pandur",
     "created": 1612134620395,
+    "docs": {},
+    "exampleProjectId": "kH4xLu",
+    "id": "69faf293-140d-4a2c-ab2e-7e5577ab113d",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 3,
-                "name": "Array"
+                "name": "Array",
+                "type": 3
             },
             {
-                "type": 0,
                 "name": "Value",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 0,
                 "name": "Index",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             }
         ]
     },
-    "summary": "Output index where value is greater than number and smaller then next number ",
-    "issues": "",
-    "youtubeids": [],
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "kH4xLu",
-    "caniusequery": "",
-    "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "Find the index of the interval containing a value in an array",
+    "tags": [
+        "find",
+        "range",
+        "interval",
+        "lookup",
+        "bin",
+        "bracket",
+        "search"
+    ]
 }

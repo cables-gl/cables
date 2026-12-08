@@ -1,0 +1,76 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796204533948,
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796204859646,
+            "message": "Extension.ShaderGraph.Glsl.Checkerboard renamed to Ops.Extension.ShaderGraph.Glsl.Shapes.Checkerboard",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "shadergraph"
+    ],
+    "created": 1796204533948,
+    "dependencies": [
+        {
+            "src": "shadergraph",
+            "type": "corelib"
+        }
+    ],
+    "docs": {
+        "ports": []
+    },
+    "id": "db059aa7-c47c-461b-8a38-94e56866f726",
+    "isReleased": false,
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Square",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "uv",
+                "objType": "sg_vec2",
+                "type": 2
+            },
+            {
+                "name": "num",
+                "objType": "sg_float",
+                "type": 2
+            },
+            {
+                "name": "num y",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "result",
+                "objType": "sg_float",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "2D checkerboard pattern",
+    "tags": [
+        "shader graph",
+        "node",
+        "glsl",
+        "visual shader",
+        "checker",
+        "chess",
+        "grid",
+        "pattern",
+        "2d shape"
+    ]
+}

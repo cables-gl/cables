@@ -1,7 +1,7 @@
 {
+    "description": "",
+    "license": "MIT",
     "name": "Ops.Extension.OpenScad.",
     "summary": "",
-    "description": "",
-    "visibility": "private",
-    "license": "MIT"
+    "visibility": "private"
 }

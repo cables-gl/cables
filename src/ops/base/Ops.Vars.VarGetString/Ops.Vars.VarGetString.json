@@ -1,30 +1,21 @@
 {
-    "id": "3ad08cfc-bce6-4175-9746-fef2817a3b12",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1556107965050
+            "date": 1556107965050,
+            "message": "created op"
         },
         {
-            "message": "Ops.Vars.VariableString renamed to Ops.Vars.VarGetString",
             "author": "pandur",
-            "date": 1560418748216
+            "date": 1560418748216,
+            "message": "Ops.Vars.VariableString renamed to Ops.Vars.VarGetString"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "vargetset"
+    ],
     "created": 1556107994879,
-    "layout": {
-        "portsIn": [],
-        "portsOut": [
-            {
-                "type": 5,
-                "name": "Value"
-            }
-        ]
-    },
-    "summary": "String variable getter",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -37,13 +28,31 @@
             }
         ]
     },
-    "coreLibs": [
-        "vargetset"
+    "exampleProjectId": "W14clJ",
+    "id": "3ad08cfc-bce6-4175-9746-fef2817a3b12",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [],
+        "portsOut": [
+            {
+                "name": "Value",
+                "type": 5
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "String variable getter",
+    "tags": [
+        "read",
+        "variable",
+        "get",
+        "wireless",
+        "global",
+        "receive",
+        "text"
     ],
     "youtubeids": [
         "sUR6b0zvuSY"
-    ],
-    "exampleProjectId": "W14clJ",
-    "isReleased": true,
-    "license": "MIT"
+    ]
 }

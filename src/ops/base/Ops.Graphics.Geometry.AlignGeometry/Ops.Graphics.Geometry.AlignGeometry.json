@@ -1,69 +1,19 @@
 {
-    "id": "955c1a40-17ca-4944-8cf6-07e14212be2d",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1551781112451
+            "date": 1551781112451,
+            "message": "created op"
         },
         {
-            "message": "Ops.Gl.Geometry.AlignGeometry renamed to Ops.Graphics.Geometry.AlignGeometry",
-            "type": "rename",
             "author": "pandur",
-            "date": 1685950700738
+            "date": 1685950700738,
+            "message": "Ops.Gl.Geometry.AlignGeometry renamed to Ops.Graphics.Geometry.AlignGeometry",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
     "created": 1551781134371,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 2,
-                "name": "Geometry"
-            },
-            {
-                "type": 0,
-                "name": "X index",
-                "values": [
-                    "Ignore",
-                    "Center",
-                    "Max",
-                    "Min"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Y index",
-                "values": [
-                    "Ignore",
-                    "Center",
-                    "Max",
-                    "Min"
-                ],
-                "subType": "integer"
-            },
-            {
-                "type": 0,
-                "name": "Z index",
-                "values": [
-                    "Ignore",
-                    "Center",
-                    "Max",
-                    "Min"
-                ],
-                "subType": "integer"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 2,
-                "name": "Result"
-            }
-        ]
-    },
-    "summary": "align a geometry / change its pivot / center / origin point",
-    "issues": "",
     "docs": {
         "ports": [
             {
@@ -88,8 +38,67 @@
             }
         ]
     },
-    "youtubeids": [],
     "exampleProjectId": "FbXQ-G",
+    "id": "955c1a40-17ca-4944-8cf6-07e14212be2d",
+    "isReleased": true,
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Geometry",
+                "type": 2
+            },
+            {
+                "name": "X index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Ignore",
+                    "Center",
+                    "Max",
+                    "Min"
+                ]
+            },
+            {
+                "name": "Y index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Ignore",
+                    "Center",
+                    "Max",
+                    "Min"
+                ]
+            },
+            {
+                "name": "Z index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Ignore",
+                    "Center",
+                    "Max",
+                    "Min"
+                ]
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 2
+            }
+        ]
+    },
     "license": "MIT",
-    "isReleased": true
+    "summary": "align a geometry / change its pivot / center / origin point",
+    "tags": [
+        "pivot",
+        "origin",
+        "center",
+        "anchor",
+        "offset",
+        "move to origin",
+        "recenter"
+    ],
+    "youtubeids": []
 }

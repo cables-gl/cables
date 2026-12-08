@@ -1,53 +1,31 @@
 {
-    "id": "ed55556e-f319-47cc-bce6-ea015b45650b",
+    "authorName": "andro",
     "changelog": [
         {
-            "message": "created op",
             "author": "andro",
-            "date": 1562316068523
+            "date": 1562316068523,
+            "message": "created op",
+            "type": "new op"
         }
     ],
-    "authorName": "andro",
     "created": 1562316087824,
-    "layout": {
-        "portsIn": [
-            {
-                "type": 3,
-                "name": "Array in X"
-            },
-            {
-                "type": 3,
-                "name": "Array time"
-            },
-            {
-                "type": 0,
-                "name": "Time in Y",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Seed 0-1",
-                "subType": "number"
-            },
-            {
-                "type": 0,
-                "name": "Frequency",
-                "subType": "number"
-            }
-        ],
-        "portsOut": [
-            {
-                "type": 3,
-                "name": "Array out"
-            },
-            {
-                "type": 0,
-                "name": "Array length out",
-                "subType": "number"
-            }
-        ]
-    },
-    "summary": "Create an array filled with Perlin noise values",
+    "credits": [
+        {
+            "author": "Stefan Gustavson / josephg",
+            "date": 1790244339237,
+            "licence": "Public Domain",
+            "title": "Perlin Noise Library",
+            "url": "https://github.com/josephg/noisejs",
+            "username": "stephan",
+            "version": "2012-03-09"
+        }
+    ],
+    "dependencies": [
+        {
+            "src": "./perlin.js",
+            "type": "commonjs"
+        }
+    ],
     "docs": {
         "ports": [
             {
@@ -81,23 +59,54 @@
         ]
     },
     "exampleProjectId": "Vm8fhL",
+    "id": "ed55556e-f319-47cc-bce6-ea015b45650b",
     "isReleased": true,
-    "dependencies": [
-        {
-            "src": "b1a19b32-4ccd-4bce-a37d-e386e53dfc1c",
-            "type": "op"
-        }
-    ],
-    "credits": [
-        {
-            "title": "Perlin Noise Library",
-            "author": "Stefan Gustavson / josephg",
-            "url": "https://github.com/josephg/noisejs",
-            "licence": "Public Domain",
-            "version": "2012-03-09",
-            "username": "stephan",
-            "date": 1790244339237
-        }
-    ],
-    "license": "MIT"
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Array in X",
+                "type": 3
+            },
+            {
+                "name": "Array time",
+                "type": 3
+            },
+            {
+                "name": "Time in Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Seed 0-1",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Frequency",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Array out",
+                "type": 3
+            },
+            {
+                "name": "Array length out",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Create an array filled with Perlin noise values",
+    "tags": [
+        "noise",
+        "random",
+        "organic",
+        "smooth",
+        "procedural",
+        "wiggle"
+    ]
 }

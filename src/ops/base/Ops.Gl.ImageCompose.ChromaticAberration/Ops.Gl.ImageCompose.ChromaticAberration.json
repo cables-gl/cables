@@ -1,74 +1,82 @@
 {
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344111327,
+            "message": "added : Blend modes"
+        },
+        {
+            "author": "pandur",
+            "date": 1701856059975,
+            "message": "Ops.Gl.TextureEffects.ChromaticAberration renamed to Ops.Gl.ImageCompose.ChromaticAberration",
+            "type": "rename"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1508766086675,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "X0WkT6",
+    "id": "38ac43a1-1757-48f4-9450-29f07ac0d376",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": "1",
-                "name": "render"
+                "name": "render",
+                "type": "1"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Blend Mode",
-                "group": "Blending",
-                "subType": "string"
+                "subType": "string",
+                "type": "0"
             },
             {
-                "type": "0",
+                "group": "Blending",
                 "name": "Amount",
-                "group": "Blending",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Pixel",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Lens Distort",
-                "subType": "number"
+                "subType": "number",
+                "type": "0"
             },
             {
-                "type": "0",
                 "name": "Smooth",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": "0"
             },
             {
-                "type": "2",
-                "name": "Mask"
+                "name": "Mask",
+                "type": "2"
             }
         ],
         "portsOut": [
             {
-                "type": "1",
-                "name": "trigger"
+                "name": "trigger",
+                "type": "1"
             }
         ]
     },
-    "author": "55d744634cdc152216eb9aad",
-    "authorName": "pandur",
-    "id": "38ac43a1-1757-48f4-9450-29f07ac0d376",
-    "created": 1508766086675,
+    "license": "MIT",
     "summary": "simulating lens effect by shifting rgb channels",
-    "docs": {
-        "ports": []
-    },
-    "changelog": [
-        {
-            "message": "added : Blend modes",
-            "author": "andro",
-            "date": 1548344111327
-        },
-        {
-            "message": "Ops.Gl.TextureEffects.ChromaticAberration renamed to Ops.Gl.ImageCompose.ChromaticAberration",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1701856059975
-        }
-    ],
-    "exampleProjectId": "X0WkT6",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true,
-    "license": "MIT"
+    "tags": [
+        "color fringing",
+        "rgb split",
+        "lens",
+        "glitch",
+        "dispersion",
+        "rgb shift"
+    ]
 }

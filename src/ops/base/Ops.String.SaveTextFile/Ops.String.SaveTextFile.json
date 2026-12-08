@@ -1,40 +1,19 @@
 {
-    "id": "ef5929f0-8163-460b-9042-6f20f4f7150b",
+    "authorName": "pandur",
+    "caniusequery": "",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1640421976804
+            "date": 1640421976804,
+            "message": "created op"
         },
         {
-            "message": "Ops.User.pandur.SaveTextFile renamed to Ops.String.SaveTextFile",
             "author": "pandur",
-            "date": 1640422155075
+            "date": 1640422155075,
+            "message": "Ops.User.pandur.SaveTextFile renamed to Ops.String.SaveTextFile"
         }
     ],
-    "layout": {
-        "portsIn": [
-            {
-                "type": 1,
-                "name": "Download"
-            },
-            {
-                "type": 5,
-                "name": "Filename"
-            },
-            {
-                "type": 5,
-                "name": "Content String"
-            }
-        ],
-        "portsOut": []
-    },
-    "authorName": "pandur",
     "created": 1640422030685,
-    "summary": "download a textfile containing the input string",
-    "issues": "",
-    "caniusequery": "",
-    "youtubeids": [],
     "docs": {
         "ports": [
             {
@@ -52,6 +31,36 @@
         ]
     },
     "exampleProjectId": "mxybpX",
+    "id": "ef5929f0-8163-460b-9042-6f20f4f7150b",
     "isReleased": true,
-    "license": "MIT"
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Download",
+                "type": 1
+            },
+            {
+                "name": "Content String",
+                "type": 5
+            },
+            {
+                "name": "Filename",
+                "type": 5
+            }
+        ],
+        "portsOut": []
+    },
+    "license": "MIT",
+    "summary": "download a textfile containing the input string",
+    "tags": [
+        "download",
+        "export",
+        "write",
+        "txt",
+        "file",
+        "save",
+        "text"
+    ],
+    "youtubeids": []
 }

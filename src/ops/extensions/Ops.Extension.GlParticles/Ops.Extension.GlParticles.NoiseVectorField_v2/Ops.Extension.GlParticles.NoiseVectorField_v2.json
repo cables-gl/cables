@@ -1,188 +1,197 @@
 {
-    "id": "06c5f065-bc67-4cb8-ba74-c6b083107463",
+    "authorName": "pandur",
     "changelog": [
         {
-            "message": "created op",
             "author": "pandur",
-            "date": 1675001723497
+            "date": 1675001723497,
+            "message": "created op"
         },
         {
+            "author": "pandur",
+            "date": 1675089991071,
             "message": "Ops.User.pandur.ParticleSystemVelocityArea renamed to Ops.Dev.ParticleSystem.VelocityArea",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1675089991071
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1678366891284,
             "message": "Ops.Dev.ParticleSystem.VelocityArea renamed to Ops.Team.Particles.VelocityArea",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678366891284
+            "type": "rename"
         },
         {
-            "message": "cloned op from Ops.Team.Particles.VelocityArea",
             "author": "pandur",
-            "date": 1678369449893
+            "date": 1678369449893,
+            "message": "cloned op from Ops.Team.Particles.VelocityArea"
         },
         {
+            "author": "pandur",
+            "date": 1678369471048,
             "message": "Ops.User.pandur.NoiseField renamed to Ops.Team.Particles.NoiseVectorField",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1678369471048
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1704978953951,
             "message": "Added \"Everywhere\" Area",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1704978953951
+            "type": "feature"
         },
         {
-            "message": "cloned op from Ops.Team.Particles.NoiseVectorField",
             "author": "pandur",
-            "date": 1705575117897
+            "date": 1705575117897,
+            "message": "cloned op from Ops.Team.Particles.NoiseVectorField"
         },
         {
+            "author": "pandur",
+            "date": 1705591331545,
             "message": "Ops.Team.Particles.NoiseVectorField2 renamed to Ops.Team.Particles.NoiseVectorField_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1705591331545
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1729509863722,
             "message": "Ops.Extension.GlParticles.NoiseVectorField_v2 renamed to Ops.Extension.GlParticles.Dev.NoiseVectorField_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1729509863722
+            "type": "rename"
         },
         {
-            "message": "Extension.GlParticles.Dev.NoiseVectorField_v2 renamed to Ops.Extension.GlParticles.NoiseVectorField_v2",
-            "type": "rename",
             "author": "pandur",
-            "date": 1791379932214
+            "date": 1791379932214,
+            "message": "Extension.GlParticles.Dev.NoiseVectorField_v2 renamed to Ops.Extension.GlParticles.NoiseVectorField_v2",
+            "type": "rename"
         }
     ],
-    "authorName": "pandur",
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1705575117897,
+    "docs": {},
+    "exampleProjectId": "tmQeE9",
+    "id": "06c5f065-bc67-4cb8-ba74-c6b083107463",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "Render"
+                "name": "Render",
+                "type": 1
             },
             {
-                "type": 0,
                 "name": "Area index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Invert Area",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Strength",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Scale",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Falloff",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "x",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "y",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Position",
                 "name": "z",
-                "group": "Position",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Noise Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Z",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size X",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size Y",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Size",
                 "name": "Size Z",
-                "group": "Size",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
                 "name": "Multiply",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "trigger"
+                "name": "trigger",
+                "type": 1
             }
         ]
     },
-    "docs": {
-        "ports": []
-    },
     "license": "MIT",
-    "exampleProjectId": "tmQeE9",
-    "coreLibs": [
-        "cgl"
-    ],
-    "isReleased": true
+    "summary": "Apply a procedural noise vector field to particle velocities.",
+    "tags": [
+        "particles",
+        "flow field",
+        "turbulence",
+        "curl noise",
+        "force",
+        "wind",
+        "gpu particles",
+        "swirl"
+    ]
 }
