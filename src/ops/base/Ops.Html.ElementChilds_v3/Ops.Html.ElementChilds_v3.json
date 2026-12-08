@@ -66,12 +66,9 @@
         ]
     },
     "license": "MIT",
-    "summary": "add child elements to another HTML Element""docs": {
-        "ports": []
-    },
     "summary": "add child elements to another HTML Element",
     "exampleProjectId": "zC9iWh",
-    "isReleased": true
+    "isReleased": true,
     "tags": [
         "children",
         "append",
