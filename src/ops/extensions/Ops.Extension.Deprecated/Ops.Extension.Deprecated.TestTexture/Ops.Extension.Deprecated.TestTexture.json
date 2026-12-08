@@ -1,0 +1,51 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1711032535402,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1711032535934,
+            "message": " updated core libs: subpatchop",
+            "type": ""
+        },
+        {
+            "author": "pandur",
+            "date": 1796733246688,
+            "message": "op Team.Cables.TestTexture was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "coreLibs": [
+        "subpatchop"
+    ],
+    "created": 1711032535364,
+    "id": "1e53bc63-ec5f-41cc-9431-5bf6fd5d156e",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "9k87dkc02",
+                "type": 2,
+                "uititle": "Texture 1"
+            },
+            {
+                "name": "s3jcqnm3k",
+                "subType": "number",
+                "type": 0,
+                "uititle": "threshold"
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "vn9955vei",
+                "subType": "boolean",
+                "type": 0,
+                "uititle": "Success"
+            }
+        ]
+    }
+}

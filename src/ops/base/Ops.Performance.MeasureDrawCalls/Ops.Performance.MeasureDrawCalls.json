@@ -8,6 +8,9 @@
             "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1790856095132,
     "docs": {},
     "exampleProjectId": "phTYCu",

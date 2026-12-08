@@ -8,6 +8,9 @@
             "type": "new op"
         }
     ],
+    "coreLibs": [
+        "cgl"
+    ],
     "created": 1790748084248,
     "docs": {
         "ports": []
