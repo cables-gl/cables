@@ -827,14 +827,9 @@ const iViewMatrix = mat4.create();
 
 function updateLights()
 {
-    if (cgl.tempData.lightStack)
-    {
-        if (cgl.tempData.lightStack.length === 0)
-        {
-            op.setUiError("deflight", "Default light is enabled. Please add lights to your patch to make this warning disappear.", 1);
-        }
-        else op.setUiError("deflight", null);
-    }
+    if (!cgl.tempData.lightStack || cgl.tempData.lightStack.length === 0)
+        op.setUiError("deflight", "Default light is enabled. Please add lights to your patch to make this warning disappear.", 0);
+    else op.setUiError("deflight", null);
 
     if ((!cgl.tempData.lightStack || !cgl.tempData.lightStack.length))
     {

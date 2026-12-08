@@ -107,17 +107,17 @@ const createLightFragmentHead = (n) => { return lightFragmentHead.replace("{{LIG
 const createLightFragmentBody = (n, type) => { return (lightFragmentBodies[type] || "").replace(LIGHT_INDEX_REGEX, n); };
 let currentLightCount = -1;
 const defaultLightStack = [
-{
-    "type": "point",
-    "position": [5, 5, 5],
-    "color": [1, 1, 1],
-    "specular": [1, 1, 1],
-    "intensity": 120,
-    "attenuation": 0,
-    "falloff": 0.5,
-    "radius": 60,
-    "castLight": 1,
-    "nearFar": [0.01, 100],
+    {
+        "type": "point",
+        "position": [5, 5, 5],
+        "color": [1, 1, 1],
+        "specular": [1, 1, 1],
+        "intensity": 120,
+        "attenuation": 0,
+        "falloff": 0.5,
+        "radius": 60,
+        "castLight": 1,
+        "nearFar": [0.01, 100],
 
 }];
 
@@ -436,7 +436,7 @@ function doRender()
     if ((!cgl.tempData.pbrEnvStack || cgl.tempData.pbrEnvStack.length == 0) && !inLightmap.isLinked() && numLights == 0)
     {
         useDefaultLight = true;
-        op.setUiError("deflight", "Default light is enabled. Please add lights or PBREnvironmentLights to your patch to make this warning disappear.", 1);
+        op.setUiError("deflight", "Default light is enabled. Please add lights or PBREnvironmentLights to your patch to make this warning disappear.", 0);
     }
     else op.setUiError("deflight", null);
 
