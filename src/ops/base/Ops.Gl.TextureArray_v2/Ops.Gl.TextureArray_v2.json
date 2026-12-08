@@ -15,7 +15,8 @@
         }
     ],
     "coreLibs": [
-        "cgl_shadergraph"
+        "cgl_shadergraph",
+        "cgl"
     ],
     "created": 1774369978125,
     "docs": {

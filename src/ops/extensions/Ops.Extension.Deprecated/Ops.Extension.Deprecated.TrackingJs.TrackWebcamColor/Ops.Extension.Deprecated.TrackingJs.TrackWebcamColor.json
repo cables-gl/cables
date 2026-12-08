@@ -26,6 +26,12 @@
             "date": 1686915193573,
             "message": "Ops.Libs.Trackingjs.TrackWebcamColor renamed to Ops.Extension.Trackingjs.TrackWebcamColor",
             "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1796733106913,
+            "message": "op Extension.Trackingjs.TrackWebcamColor was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1640086074317,

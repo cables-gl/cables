@@ -24,9 +24,9 @@ let which = 1;
 
 inButton.onChange = () =>
 {
-    if (inButton.get() == "Left")which = 1;
-    if (inButton.get() == "Middle")which = 2;
-    if (inButton.get() == "Right")which = 3;
+    if (inButton.get() == "Left") which = 1;
+    if (inButton.get() == "Middle") which = 2;
+    if (inButton.get() == "Right") which = 3;
 };
 
 function onMouseDown(e)
@@ -62,10 +62,10 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement)removeListeners();
+    if (listenerElement) removeListeners();
 
     listenerElement = cgl.canvas;
-    if (inEle.get())listenerElement = inEle.get();
+    if (inEle.get()) listenerElement = inEle.get();
 
     listenerElement.addEventListener("pointerdown", onMouseDown);
     listenerElement.addEventListener("pointerup", onMouseUp);

@@ -94,7 +94,7 @@ inUpdate.onTriggered = () =>
     {
         pose.send({ "image": el }).then(() => {}).catch((e) =>
         {
-            console.log("mp error", e);
+            op.logError("mp error", e);
         });
     }
 };

@@ -3,5 +3,5 @@
     "license": "MIT",
     "name": "Ops.Extension.HtmlElementArray.",
     "summary": "",
-    "visibility": "public"
+    "visibility": "unlisted"
 }

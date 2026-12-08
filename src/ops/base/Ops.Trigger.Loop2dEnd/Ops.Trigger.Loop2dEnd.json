@@ -14,5 +14,6 @@
     },
     "id": "3b3541f8-0277-4c76-8a87-cbb487fd5808",
     "isReleased": true,
-    "license": "MIT"
+    "license": "MIT",
+    "summary": "auto op for loop"
 }

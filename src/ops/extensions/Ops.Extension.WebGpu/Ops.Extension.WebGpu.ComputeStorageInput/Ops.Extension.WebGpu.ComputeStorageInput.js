@@ -12,9 +12,7 @@ let cgp;
 
 inPosBuff.onChange=()=>
 {
-    if(!storage)console.log("no storage");
-    else if(storage && !storage.cgpbuffer)console.log("no storage buff");
-    else
+    if (storage && storage.cgpbuffer)
     {
         if(inPosBuff.get())
         {
