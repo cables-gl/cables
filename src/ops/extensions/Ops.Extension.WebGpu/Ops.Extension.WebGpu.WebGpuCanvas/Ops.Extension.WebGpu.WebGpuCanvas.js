@@ -82,7 +82,7 @@ let sizeHeight = 0;
 let sampleCount = 1;
 
 cgp.setCanvas(canvas);
-if (op.patch.cgCanvas)console.log("patch cgcanvas already exists..."); // todo add/manage child canvase
+if (op.patch.cgCanvas)op.logWarn("patch cgcanvas already exists..."); // todo add/manage child canvase
 op.patch.cgCanvas = new CABLES.CG.CgCanvas(
     {
         "canvasEle": canvas,
@@ -192,7 +192,6 @@ if (navigator.gpu)
 
                     if (inStopErrs.get())
                     {
-                        console.log("stopping patch on error.....");
                         op.patch.aborted = true;
                         op.patch.pause();
                     }
@@ -201,7 +200,7 @@ if (navigator.gpu)
                 context = canvas.getContext("webgpu");
                 if (!context)
                 {
-                    console.log("no context", canvas, context);
+                    op.logError("no webgpu context");
                 }
                 cgp.context = context;
 
@@ -266,7 +265,7 @@ function createTargets(cgp)
     }
     catch (exc)
     {
-        console.log(exc);
+        op.logError(exc);
     }
     needCreateTargets = false;
 }

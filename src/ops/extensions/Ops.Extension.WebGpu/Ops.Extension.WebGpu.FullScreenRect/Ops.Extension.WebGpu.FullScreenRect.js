@@ -76,10 +76,7 @@ function doRender()
     cgp.viewPort[2] = 3;
     cgp.viewPort[3] = 3;
 
-    if (!cgp)
-    {
-        return console.log("no cgp");
-    }
+    if (!cgp) return;
 
     if (!shader)
     {
@@ -133,8 +130,6 @@ function doRender()
     if (useShader)
     {
         // if (inTexture.get()) cgp.setTexture(0, inTexture.get().tex);???????????????????????????????/**/
-        // console.log(shader)
-        // console.log("xx",cgp.getShader())
         if (mesh)
         {
             mesh.render(shader);
@@ -146,8 +141,6 @@ function doRender()
     }
 
     // cgp.gl.clear(cgp.gl.DEPTH_BUFFER_BIT);
-
-    if (!mesh)console.log("no");
 
     cgp.popPMatrix();
     cgp.popModelMatrix();
@@ -165,10 +158,9 @@ function rebuildFlip()
 
 function rebuild()
 {
-    if (!cgp)
-        return console.log("no cgp2");
+    if (!cgp) return;
 
-    if (cgp.viewPort[2] == w && cgp.viewPort[3] == h && mesh) return console.log("same same");
+    if (cgp.viewPort[2] == w && cgp.viewPort[3] == h && mesh) return;
 
     let xx = 0, xy = 0;
 

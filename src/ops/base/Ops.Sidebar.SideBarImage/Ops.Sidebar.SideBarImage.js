@@ -28,7 +28,6 @@ function onFilenameChanged()
     if (!fileUrl)
     {
         label.innerHTML = "";
-        console.log("no fileurl");
         return;
     }
 
