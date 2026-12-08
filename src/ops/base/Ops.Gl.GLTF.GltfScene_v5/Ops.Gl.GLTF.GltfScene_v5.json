@@ -218,6 +218,11 @@
             "message": "Correctly load emissive material settings from gltf",
             "type": "feature",
             "url": "https://github.com/cables-gl/cables/issues/8290"
+            },{
+            "author": "pandur",
+            "date": 1796746651821,
+            "message": "Fix broken tangents when bad uv mapping",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [

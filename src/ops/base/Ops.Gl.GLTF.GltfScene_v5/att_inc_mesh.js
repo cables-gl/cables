@@ -356,12 +356,18 @@ let gltfMesh = class
                     for (let i = 0; i < tangents.length; i += 4)
                     {
                         const idx = i / 4 * 3;
+                        const norm = [geom.vertexNormals[idx], geom.vertexNormals[idx + 1], geom.vertexNormals[idx + 2]];
 
-                        vec3.cross(
-                            bitan,
-                            [geom.vertexNormals[idx], geom.vertexNormals[idx + 1], geom.vertexNormals[idx + 2]],
-                            [tangents[i], tangents[i + 1], tangents[i + 2]]
-                        );
+                        vec3.set(tan, tangents[i], tangents[i + 1], tangents[i + 2]);
+                        vec3.cross(bitan, norm, tan);
+
+                        // exporters write tangents parallel to the normal for faces with collapsed uvs (palette textures), the zero bitangent becomes NaN in the shader
+                        if (vec3.length(bitan) < 0.0001)
+                        {
+                            vec3.cross(tan, norm, Math.abs(norm[0]) < 0.9 ? [1, 0, 0] : [0, 1, 0]);
+                            vec3.normalize(tan, tan);
+                            vec3.cross(bitan, norm, tan);
+                        }
 
                         vec3.div(bitan, bitan, [tangents[i + 3], tangents[i + 3], tangents[i + 3]]);
                         vec3.normalize(bitan, bitan);
@@ -370,9 +376,9 @@ let gltfMesh = class
                         geom.biTangents[idx + 1] = bitan[1];
                         geom.biTangents[idx + 2] = bitan[2];
 
-                        geom.tangents[idx + 0] = tangents[i + 0];
-                        geom.tangents[idx + 1] = tangents[i + 1];
-                        geom.tangents[idx + 2] = tangents[i + 2];
+                        geom.tangents[idx + 0] = tan[0];
+                        geom.tangents[idx + 1] = tan[1];
+                        geom.tangents[idx + 2] = tan[2];
                     }
                 }
 
