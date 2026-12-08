@@ -93,9 +93,8 @@ UNI float tonemappingExposure;
     UNI vec3 _PCboxMin;
     UNI vec3 _PCboxMax;
 #endif
-#ifdef USE_EMISSION
-    UNI float _EmissionIntensity;
-#endif
+UNI vec3 _EmissiveColor;
+UNI float _EmissiveStrength;
 IN vec2 texCoord;
 IN vec2 texCoordTransformed;
 
@@ -625,12 +624,17 @@ void main()
             #endif
         #endif
     #endif
-    #ifdef USE_EMISSION
-    col.rgb += texture(_EmissionMap, UV0).rgb * _EmissionIntensity;
-    #endif
-
-
     col.rgb=mix(col.rgb,albedo.rgb,_Unlit);
+
+    vec3 emissive = _EmissiveColor * _EmissiveStrength;
+    #ifdef USE_EMISSION
+        #ifndef EMISSION_SRGB
+            emissive *= pow(texture(_EmissionMap, UV0).rgb, vec3(2.2));
+        #else
+            emissive *= texture(_EmissionMap, UV0).rgb;
+        #endif
+    #endif
+    col.rgb += emissive;
     col.a   = 1.0;
 
     #ifdef ALPHA_BLEND

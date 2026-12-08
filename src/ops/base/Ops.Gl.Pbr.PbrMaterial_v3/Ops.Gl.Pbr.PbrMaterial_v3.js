@@ -31,7 +31,12 @@ const inTFThicknessTexMax = op.inFloat("Thickness Tex Max", 600.0);
 const inTonemapping = op.inSwitch("Tonemapping", ["None", "sRGB", "HejiDawson", "Photographic"], "sRGB");
 const inTonemappingExposure = op.inFloat("Exposure", 1.0);
 
-const inEmissionIntensity = op.inFloat("Emission Intensity", 1.0);
+const inEmissiveR = op.inFloatSlider("Emissive R", 0);
+const inEmissiveG = op.inFloatSlider("Emissive G", 0);
+const inEmissiveB = op.inFloatSlider("Emissive B", 0);
+const inEmissiveStrength = op.inFloat("Emissive Strength", 1.0);
+const inTexEmission = op.inTexture("Emission");
+
 const inToggleGR = op.inBool("Disable geometric roughness", false);
 const inToggleNMGR = op.inBool("Use roughness from normal map", false);
 const inUseVertexColours = op.inBool("Use Vertex Colours", false);
@@ -50,7 +55,6 @@ const inTexAlbedo = op.inTexture("Albedo");
 const inTexAO = op.inTexture("Occlusion");
 const inTexRM = op.inTexture("Roughness/Metallic");
 const inTexNormal = op.inTexture("Normal map");
-const inTexEmission = op.inTexture("Emission");
 const inTexHeight = op.inTexture("Height");
 const inLightmap = op.inTexture("Lightmap");
 const inTexThinFilm = op.inTexture("Thin Film");
@@ -81,9 +85,11 @@ op.toWorkPortsNeedToBeLinked(inTrigger);
 op.toWorkShouldNotBeChild("Ops.Gl.TextureEffects.ImageCompose", CABLES.Port.TYPE_FUNCTION);
 
 inDiffuseR.setUiAttribs({ "colorPick": true });
+inEmissiveR.setUiAttribs({ "colorPick": true });
 op.setPortGroup("Shader Parameters", [inRoughness, inMetalness, inAlphaMode]);
-op.setPortGroup("Advanced Shader Parameters", [inEmissionIntensity, inToggleGR, inToggleNMGR, inUseVertexColours, inVertexColourMode, inHeightDepth, inUseOptimizedHeight, inDoubleSided]);
-op.setPortGroup("Textures", [inTexAlbedo, inTexRM, inTexAO, inTexNormal, inTexEmission, inTexHeight, inLightmap, inTexThinFilm]);
+op.setPortGroup("Emission", [inEmissiveR, inEmissiveG, inEmissiveB, inEmissiveStrength, inTexEmission]);
+op.setPortGroup("Advanced Shader Parameters", [inToggleGR, inToggleNMGR, inUseVertexColours, inVertexColourMode, inHeightDepth, inUseOptimizedHeight, inDoubleSided]);
+op.setPortGroup("Textures", [inTexAlbedo, inTexRM, inTexAO, inTexNormal, inTexHeight, inLightmap, inTexThinFilm]);
 op.setPortGroup("Lighting", [inDiffuseIntensity, inSpecularIntensity, inLightmapIntensity, inLightmapRGBE, inLightmapAO, inTexIBLLUT, inTexIrradiance, inTexPrefiltered, inMipLevels]);
 op.setPortGroup("Tonemapping", [inTonemapping, inTonemappingExposure]);
 op.setPortGroup("Clear Coat", [inUseClearCoat, inClearCoatIntensity, inClearCoatRoughness, inUseNormalMapForCC, inTexClearCoatNormal]);
@@ -175,7 +181,8 @@ const inMetalnessUniform = new CGL.Uniform(PBRShader, "f", "_Metalness", inMetal
 const inHeightDepthUniform = new CGL.Uniform(PBRShader, "f", "_HeightDepth", inHeightDepth);
 const inClearCoatIntensityUniform = new CGL.Uniform(PBRShader, "f", "_ClearCoatIntensity", inClearCoatIntensity);
 const inClearCoatRoughnessUniform = new CGL.Uniform(PBRShader, "f", "_ClearCoatRoughness", inClearCoatRoughness);
-const inEmissionIntensityUniform = new CGL.Uniform(PBRShader, "f", "_EmissionIntensity", inEmissionIntensity);
+const inEmissiveColorUniform = new CGL.Uniform(PBRShader, "3f", "_EmissiveColor", inEmissiveR, inEmissiveG, inEmissiveB);
+const inEmissiveStrengthUniform = new CGL.Uniform(PBRShader, "f", "_EmissiveStrength", inEmissiveStrength);
 
 const inThinFilmIntensityUniform = new CGL.Uniform(PBRShader, "f", "_ThinFilmIntensity", inThinFilmIntensity);
 const inThinFilmIORUniform = new CGL.Uniform(PBRShader, "f", "_ThinFilmIOR", inThinFilmIOR);
@@ -184,8 +191,6 @@ const inThinFilmThicknessUniform = new CGL.Uniform(PBRShader, "f", "_ThinFilmThi
 const inTFThicknessTexMinUniform = new CGL.Uniform(PBRShader, "f", "_TFThicknessTexMin", inTFThicknessTexMin);
 const inTFThicknessTexMaxUniform = new CGL.Uniform(PBRShader, "f", "_TFThicknessTexMax", inTFThicknessTexMax);
 const inUnlitUniform = new CGL.Uniform(PBRShader, "f", "_Unlit", 0);
-
-// const inEmissiveColorUniform = new CGL.Uniform(PBRShader, "3f", "_EmissionColor", [0, 0, 0]);
 
 const inPCOrigin = new CGL.Uniform(PBRShader, "3f", "_PCOrigin", [0, 0, 0]);
 const inPCboxMin = new CGL.Uniform(PBRShader, "3f", "_PCboxMin", [-1, -1, -1]);
@@ -197,7 +202,9 @@ PBRShader.materialPropUniforms = {
     "normalTexture": inNormalUniform,
     "metalRoughnessTexture": inRMUniform,
     "lightmapTexture": inLightmapUniform,
-    "emissionTexture": inTexEmission,
+    "emissionTexture": inEmissionUniform,
+    "emissiveColor": inEmissiveColorUniform,
+    "emissiveStrength": inEmissiveStrengthUniform,
     "occlusionTexture": inAOUniform,
     "diffuseColor": inDiffuseColor,
     "pbrMetalness": inMetalnessUniform,
@@ -260,6 +267,7 @@ function updateDefines()
     PBRShader.toggleDefine("DONT_USE_GR", inToggleGR.get());
     PBRShader.toggleDefine("USE_THIN_FILM", inUseThinFilm.get());
     PBRShader.toggleDefine("USE_EMISSION", inTexEmission.get());
+    PBRShader.toggleDefine("EMISSION_SRGB", inTexEmission.get() && inTexEmission.get().pixelFormat == "SRGBA 8bit ubyte");
     PBRShader.toggleDefine("USE_THIN_FILM_MAP", inTexThinFilm.get());
     PBRShader.toggleDefine("FLIP_TEX", inTexFlip.get());
 
