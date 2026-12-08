@@ -1,0 +1,28 @@
+{
+    "ports": [
+        {
+            "id": "9k87dkc02",
+            "title": "Texture 1",
+            "dir": 0,
+            "type": 2,
+            "order": 0
+        },
+        {
+            "id": "s3jcqnm3k",
+            "title": "threshold",
+            "dir": 0,
+            "type": 0,
+            "value": 3,
+            "order": 1
+        },
+        {
+            "id": "vn9955vei",
+            "title": "Success",
+            "dir": 1,
+            "type": 0,
+            "value": 0,
+            "uiDisplay": "bool",
+            "order": 1002
+        }
+    ]
+}

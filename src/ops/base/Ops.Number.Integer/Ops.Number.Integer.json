@@ -4,13 +4,8 @@
         {
             "author": "andro",
             "date": 1582563572717,
-            "message": "created op"
-        },
-        {
-            "author": "pandur",
-            "date": 1701852580577,
-            "message": "Ops.Value.Integer renamed to Ops.Number.Integer",
-            "type": "rename"
+            "message": "created op",
+            "type": "new op"
         }
     ],
     "created": 1582563660326,

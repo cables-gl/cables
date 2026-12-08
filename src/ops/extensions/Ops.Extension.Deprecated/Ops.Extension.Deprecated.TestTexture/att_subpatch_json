@@ -1,0 +1,2208 @@
+{
+  "ops": [
+    {
+      "opId": "c4e4e933-136e-479e-8de8-0b35b75d9217",
+      "id": "4ysf4nx7z",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 429.5599744260361,
+          "y": -644.3756625777349
+        },
+        "blueprintSubpatch2": true,
+        "tempSubOldOpId": null
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "innerOut_9k87dkc02",
+          "title": "Texture 1",
+          "links": [
+            {
+              "portIn": "Texture",
+              "portOut": "innerOut_9k87dkc02",
+              "objIn": "7wqs0kglu",
+              "objOut": "4ysf4nx7z"
+            }
+          ]
+        },
+        {
+          "name": "innerOut_s3jcqnm3k",
+          "title": "threshold",
+          "links": [
+            {
+              "portIn": "number1",
+              "portOut": "innerOut_s3jcqnm3k",
+              "objIn": "53alp32n1",
+              "objOut": "4ysf4nx7z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "02d45073-7936-4830-81ad-59a162febf1f",
+      "id": "sw4j9pnvd",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1432.7161078753077,
+          "y": 1180.23789423089
+        },
+        "blueprintSubpatch2": true,
+        "tempSubOldOpId": null
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "innerIn_vn9955vei",
+          "title": "Success"
+        }
+      ]
+    },
+    {
+      "opId": "790f3702-9833-464e-8e37-6f0f813f7e16",
+      "id": "2iub0bnkn",
+      "uiAttribs": {
+        "translate": {
+          "x": 443.8659955147932,
+          "y": 611.5771661070401
+        },
+        "loading": false,
+        "subPatch": "df8y540bp",
+        "extendTitle": "data:image/png;base64",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "File",
+          "display": "file"
+        },
+        {
+          "name": "Filter index",
+          "value": 0
+        },
+        {
+          "name": "Filter",
+          "value": "mipmap"
+        },
+        {
+          "name": "Wrap index",
+          "value": 2
+        },
+        {
+          "name": "Wrap",
+          "value": "repeat"
+        },
+        {
+          "name": "Anisotropic index",
+          "value": 0
+        },
+        {
+          "name": "Anisotropic",
+          "value": "0"
+        },
+        {
+          "name": "Data Format index",
+          "value": 3
+        },
+        {
+          "name": "Data Format",
+          "value": "RGBA"
+        },
+        {
+          "name": "Flip",
+          "value": false
+        },
+        {
+          "name": "Pre Multiplied Alpha",
+          "value": false
+        },
+        {
+          "name": "Active",
+          "value": true
+        },
+        {
+          "name": "Save Memory",
+          "value": true
+        },
+        {
+          "name": "Add Cachebuster",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Texture",
+          "links": [
+            {
+              "portIn": "Texture In",
+              "portOut": "Texture",
+              "objIn": "qh4r79cz3",
+              "objOut": "2iub0bnkn"
+            }
+          ]
+        },
+        {
+          "name": "Width",
+          "value": 1024
+        },
+        {
+          "name": "Height",
+          "value": 1024
+        },
+        {
+          "name": "Aspect Ratio",
+          "value": 1
+        },
+        {
+          "name": "Loaded",
+          "value": 1
+        },
+        {
+          "name": "Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "920090d2-63b2-4aae-8ca7-0b0aacf6bc93",
+      "id": "4hijqj22z",
+      "uiAttribs": {
+        "translate": {
+          "x": 624.7469247314182,
+          "y": -111.51561565323797
+        },
+        "subPatch": "df8y540bp",
+        "blueprintSubpatch2": true,
+        "error": null
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Format index",
+          "value": 0
+        },
+        {
+          "name": "Format",
+          "value": "PNG"
+        },
+        {
+          "name": "Quality",
+          "value": 0.9
+        },
+        {
+          "name": "Output dataUrl",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Base64 string",
+          "links": [
+            {
+              "portIn": "Image 1",
+              "portOut": "Base64 string",
+              "objIn": "1woc7rlsx",
+              "objOut": "4hijqj22z"
+            },
+            {
+              "portIn": "File",
+              "portOut": "Base64 string",
+              "objIn": "tmk2d9gt6",
+              "objOut": "4hijqj22z"
+            },
+            {
+              "portIn": "Value",
+              "portOut": "Base64 string",
+              "objIn": "u6m88f4o6",
+              "objOut": "4hijqj22z"
+            },
+            {
+              "portIn": "Value",
+              "portOut": "Base64 string",
+              "objIn": "ercaaii3g",
+              "objOut": "4hijqj22z"
+            }
+          ]
+        },
+        {
+          "name": "Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "4ea2d7b0-ca74-45db-962b-4d1965ac20c0",
+      "id": "qh4r79cz3",
+      "uiAttribs": {
+        "height": 150,
+        "resizable": true,
+        "translate": {
+          "x": 443.8659955147932,
+          "y": 677.4011823959073
+        },
+        "comment": "",
+        "subPatch": "df8y540bp",
+        "extendTitle": "Texture",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Show Info",
+          "value": false
+        },
+        {
+          "name": "Visualize outside 0-1 index",
+          "value": 1
+        },
+        {
+          "name": "Visualize outside 0-1",
+          "value": "Anim"
+        },
+        {
+          "name": "Alpha index",
+          "value": 0
+        },
+        {
+          "name": "Alpha",
+          "value": "A"
+        },
+        {
+          "name": "Show Color",
+          "value": false
+        },
+        {
+          "name": "X",
+          "value": 0.5
+        },
+        {
+          "name": "Y",
+          "value": 0.5
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Info",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "opId": "920090d2-63b2-4aae-8ca7-0b0aacf6bc93",
+      "id": "7wqs0kglu",
+      "uiAttribs": {
+        "translate": {
+          "x": 449.331358911725,
+          "y": -117.20524290610172
+        },
+        "subPatch": "df8y540bp",
+        "blueprintSubpatch2": true,
+        "error": null
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Format index",
+          "value": 0
+        },
+        {
+          "name": "Format",
+          "value": "PNG"
+        },
+        {
+          "name": "Quality",
+          "value": 0.9
+        },
+        {
+          "name": "Output dataUrl",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Base64 string",
+          "links": [
+            {
+              "portIn": "Image 2",
+              "portOut": "Base64 string",
+              "objIn": "1woc7rlsx",
+              "objOut": "7wqs0kglu"
+            },
+            {
+              "portIn": "File",
+              "portOut": "Base64 string",
+              "objIn": "uqrjiqb57",
+              "objOut": "7wqs0kglu"
+            },
+            {
+              "portIn": "Base64 String",
+              "portOut": "Base64 string",
+              "objIn": "xe8pfatuj",
+              "objOut": "7wqs0kglu"
+            }
+          ]
+        },
+        {
+          "name": "Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "2b60d12d-2884-4ad0-bda4-0caeb6882f5c",
+      "id": "zlzd5x9n0",
+      "uiAttribs": {
+        "widthOnlyGrow": true,
+        "extendTitle": " 0",
+        "translate": {
+          "x": 591.0809351568525,
+          "y": 493.01734609706335
+        },
+        "subPatch": "df8y540bp",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "number2",
+              "portOut": "Result",
+              "objIn": "53alp32n1",
+              "objOut": "zlzd5x9n0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "6d455fb3-e01d-4c40-8e92-f19879fe7aba",
+      "id": "1woc7rlsx",
+      "uiAttribs": {
+        "translate": {
+          "x": 579.0809351568525,
+          "y": 362.3173576838044
+        },
+        "subPatch": "df8y540bp",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Image 1",
+          "display": "file"
+        },
+        {
+          "name": "Image 2",
+          "display": "file"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Difference Image",
+          "links": [
+            {
+              "portIn": "File",
+              "portOut": "Difference Image",
+              "objIn": "2iub0bnkn",
+              "objOut": "1woc7rlsx"
+            },
+            {
+              "portIn": "File",
+              "portOut": "Difference Image",
+              "objIn": "olewper5p",
+              "objOut": "1woc7rlsx"
+            },
+            {
+              "portIn": "Value",
+              "portOut": "Difference Image",
+              "objIn": "4ulo377mv",
+              "objOut": "1woc7rlsx"
+            }
+          ]
+        },
+        {
+          "name": "Mismatch Percentage",
+          "links": [
+            {
+              "portIn": "Number",
+              "portOut": "Mismatch Percentage",
+              "objIn": "zlzd5x9n0",
+              "objOut": "1woc7rlsx"
+            },
+            {
+              "portIn": "number",
+              "portOut": "Mismatch Percentage",
+              "objIn": "dz2l6ay35",
+              "objOut": "1woc7rlsx"
+            }
+          ]
+        },
+        {
+          "name": "Same Dimensions",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "opId": "22a734aa-8b08-4db7-929b-393d4704e1d6",
+      "id": "upns6e20r",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1266.290568939613,
+          "y": -169.4561764057425
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "True",
+          "value": "passed"
+        },
+        {
+          "name": "False",
+          "value": "failed"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "String",
+          "links": [
+            {
+              "portIn": "string 0",
+              "portOut": "String",
+              "objIn": "qr9u1i68f",
+              "objOut": "upns6e20r"
+            },
+            {
+              "portIn": "Value",
+              "portOut": "String",
+              "objIn": "vu9mjugx0",
+              "objOut": "upns6e20r"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "6d123c9f-7485-4fd9-a5c2-76e59dcbeb34",
+      "id": "8jf224tdt",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1408.1693455071684,
+          "y": 345.41083011052143
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "innerIn_vn9955vei",
+              "portOut": "Result",
+              "objIn": "sw4j9pnvd",
+              "objOut": "8jf224tdt"
+            },
+            {
+              "portIn": "Boolean",
+              "portOut": "Result",
+              "objIn": "upns6e20r",
+              "objOut": "8jf224tdt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "04fd113f-ade1-43fb-99fa-f8825f8814c0",
+      "id": "53alp32n1",
+      "uiAttribs": {
+        "mathTitle": true,
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1342.4665350726743,
+          "y": 315.5273939619666
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "result",
+          "links": [
+            {
+              "portIn": "Boolean",
+              "portOut": "result",
+              "objIn": "8jf224tdt",
+              "objOut": "53alp32n1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "bc110e48-812d-489d-b1b3-b09c644c6982",
+      "id": "qr9u1i68f",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1266.290568939613,
+          "y": -53.50325255975132
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "string 1",
+          "value": " - "
+        },
+        {
+          "name": "string 2",
+          "value": "mismatch: "
+        },
+        {
+          "name": "string 4",
+          "value": "%"
+        },
+        {
+          "name": "string 5",
+          "value": ""
+        },
+        {
+          "name": "string 6",
+          "value": ""
+        },
+        {
+          "name": "string 7",
+          "value": ""
+        },
+        {
+          "name": "add spaces",
+          "value": false
+        },
+        {
+          "name": "new lines",
+          "value": false
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "concat string",
+          "links": [
+            {
+              "portIn": "Text",
+              "portOut": "concat string",
+              "objIn": "n2bdowhid",
+              "objOut": "qr9u1i68f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "5c6d375a-82db-4366-8013-93f56b4061a9",
+      "id": "mvdunou2p",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1302.290568939613,
+          "y": -111.23590185124601
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "string 3",
+              "portOut": "Result",
+              "objIn": "qr9u1i68f",
+              "objOut": "mvdunou2p"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "1a1ef636-6d02-42ba-ae1e-627b917d0d2b",
+      "id": "dz2l6ay35",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1302.290568939613,
+          "y": -349.2855567718228
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Decimal Places",
+          "value": 0
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "result",
+          "links": [
+            {
+              "portIn": "Number",
+              "portOut": "result",
+              "objIn": "mvdunou2p",
+              "objOut": "dz2l6ay35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "5a681c35-78ce-4cb3-9858-bc79c34c6819",
+      "id": "glr77juog",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1503.4975515972258,
+          "y": -341.1635306856295
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Visible",
+          "value": true
+        },
+        {
+          "name": "Opacity",
+          "value": 1
+        },
+        {
+          "name": "Default Minimized",
+          "value": false
+        },
+        {
+          "name": "Minimized Opacity",
+          "value": 0.5
+        },
+        {
+          "name": "Show undo button",
+          "value": false
+        },
+        {
+          "name": "Show Minimize",
+          "value": false
+        },
+        {
+          "name": "Title",
+          "value": ""
+        },
+        {
+          "name": "Side",
+          "value": true
+        },
+        {
+          "name": "Default CSS",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "title": "Children",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "n2bdowhid",
+              "objOut": "glr77juog"
+            }
+          ]
+        },
+        {
+          "name": "Opfened",
+          "value": true,
+          "title": "Opened"
+        }
+      ]
+    },
+    {
+      "opId": "cc591cc3-ff23-4817-907c-e5be7d5c059d",
+      "id": "n2bdowhid",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1503.4975515972258,
+          "y": -263.8064025732236
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Id",
+          "value": ""
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "1ck0erlm5",
+              "objOut": "n2bdowhid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "5ab7b4b8-ae22-4694-9bbd-9c8bffcc98c4",
+      "id": "olewper5p",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1524,
+          "y": 165.87573633376255
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "File",
+          "display": "file"
+        }
+      ]
+    },
+    {
+      "opId": "5ab7b4b8-ae22-4694-9bbd-9c8bffcc98c4",
+      "id": "uqrjiqb57",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1524,
+          "y": 360.8760094702289
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "File",
+          "display": "file"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "o8xiwchkr",
+              "objOut": "uqrjiqb57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "5ab7b4b8-ae22-4694-9bbd-9c8bffcc98c4",
+      "id": "tmk2d9gt6",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1524,
+          "y": 624.3878918243586
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "File",
+          "display": "file"
+        }
+      ]
+    },
+    {
+      "opId": "86ea2333-b51c-48ed-94c2-8b7b6e9ff34c",
+      "id": "iha6r8r15",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1512,
+          "y": 100
+        },
+        "extendTitle": "Comparison",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "Comparison"
+        },
+        {
+          "name": "Show Title",
+          "value": true
+        },
+        {
+          "name": "Default Minimized",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "next",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "next",
+              "objIn": "lvdj3rbos",
+              "objOut": "iha6r8r15"
+            }
+          ]
+        },
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "olewper5p",
+              "objOut": "iha6r8r15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "86ea2333-b51c-48ed-94c2-8b7b6e9ff34c",
+      "id": "lvdj3rbos",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1512,
+          "y": 254.23063471845362
+        },
+        "extendTitle": "Result",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "Result"
+        },
+        {
+          "name": "Show Title",
+          "value": true
+        },
+        {
+          "name": "Default Minimized",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "next",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "next",
+              "objIn": "u2y3g8ow8",
+              "objOut": "lvdj3rbos"
+            }
+          ]
+        },
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "uqrjiqb57",
+              "objOut": "lvdj3rbos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "86ea2333-b51c-48ed-94c2-8b7b6e9ff34c",
+      "id": "u2y3g8ow8",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1512,
+          "y": 522.3228870723949
+        },
+        "extendTitle": "Goal",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "Goal"
+        },
+        {
+          "name": "Show Title",
+          "value": true
+        },
+        {
+          "name": "Default Minimized",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "tmk2d9gt6",
+              "objOut": "u2y3g8ow8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "5e9c6933-0605-4bf7-8671-a016d917f327",
+      "id": "o8xiwchkr",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1607.5235080101904,
+          "y": 449.71115529524945
+        },
+        "extendTitle": "Upload as new goal",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "Upload as new goal"
+        },
+        {
+          "name": "Grey Out",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Pressed Trigger",
+          "links": [
+            {
+              "portIn": "Upload",
+              "portOut": "Pressed Trigger",
+              "objIn": "xe8pfatuj",
+              "objOut": "o8xiwchkr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "ba2131a6-782d-40fe-9710-57a8e57051bb",
+      "id": "3xooapu9o",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 906.2699880674168,
+          "y": 1100.23789423089
+        },
+        "loading": false,
+        "extendTitle": "65f82c9310b88620c1df3acd",
+        "blueprintSubpatch2": true,
+        "error": null
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "file",
+          "display": "file",
+          "title": "URL"
+        },
+        {
+          "name": "HTTP Method index",
+          "value": 0
+        },
+        {
+          "name": "HTTP Method",
+          "value": "PUT"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "Content index",
+          "value": 0
+        },
+        {
+          "name": "Content",
+          "value": "String"
+        },
+        {
+          "name": "Auto request",
+          "value": false
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Response Json Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Response Json Object",
+              "objIn": "pntrks4i2",
+              "objOut": "3xooapu9o"
+            }
+          ]
+        },
+        {
+          "name": "Response String",
+          "links": [
+            {
+              "portIn": "String",
+              "portOut": "Response String",
+              "objIn": "ykm4k1hpf",
+              "objOut": "3xooapu9o"
+            }
+          ]
+        },
+        {
+          "name": "Response Data Url",
+          "value": ""
+        },
+        {
+          "name": "Duration MS",
+          "value": 167
+        },
+        {
+          "name": "Status Code",
+          "value": 200
+        },
+        {
+          "name": "Is Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "bc110e48-812d-489d-b1b3-b09c644c6982",
+      "id": "ciu9gznkb",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 906.2699880674168,
+          "y": 749.6222881034647
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "string 0",
+          "value": "https://dev.cables.gl"
+        },
+        {
+          "name": "string 1",
+          "value": "/api/test/save/"
+        },
+        {
+          "name": "string 3",
+          "value": ""
+        },
+        {
+          "name": "string 4",
+          "value": ""
+        },
+        {
+          "name": "string 5",
+          "value": ""
+        },
+        {
+          "name": "string 6",
+          "value": ""
+        },
+        {
+          "name": "string 7",
+          "value": ""
+        },
+        {
+          "name": "add spaces",
+          "value": false
+        },
+        {
+          "name": "new lines",
+          "value": false
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "concat string",
+          "links": [
+            {
+              "portIn": "file",
+              "portOut": "concat string",
+              "objIn": "3xooapu9o",
+              "objOut": "ciu9gznkb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "7187c2f2-67a9-479e-92c4-0e415443f504",
+      "id": "79t5q0fyr",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 906.2699880674168,
+          "y": 629.6222881034647
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Name",
+          "value": ""
+        },
+        {
+          "name": "Patch Id",
+          "links": [
+            {
+              "portIn": "string 2",
+              "portOut": "Patch Id",
+              "objIn": "ciu9gznkb",
+              "objOut": "79t5q0fyr"
+            }
+          ]
+        },
+        {
+          "name": "Namespace",
+          "value": ""
+        },
+        {
+          "name": "Last Saved",
+          "value": 1711033011788
+        },
+        {
+          "name": "Last Exported",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "1b98cb80-8487-47d8-9a50-40a645c4e2b4",
+      "id": "f4hza1dhl",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 455.07969618449397
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result",
+              "objIn": "vu9mjugx0",
+              "objOut": "f4hza1dhl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+      "id": "vu9mjugx0",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 583.7317670287989
+        },
+        "extendTitle": "status",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "status"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "u6m88f4o6",
+              "objOut": "vu9mjugx0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "b4c93fde-85c6-4c7e-9962-a6463a84838b",
+      "id": "ykm4k1hpf",
+      "uiAttribs": {
+        "height": 256.0008115184037,
+        "width": 614.2281067892623,
+        "resizable": true,
+        "vizLayerMaxZoom": 2500,
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 881.402075111859,
+          "y": 1341.7637859403828
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "ZoomText",
+          "value": false
+        },
+        {
+          "name": "Line Numbers",
+          "value": true
+        },
+        {
+          "name": "Syntax index",
+          "value": 0
+        },
+        {
+          "name": "Syntax",
+          "value": "text"
+        },
+        {
+          "name": "Font Size",
+          "value": 10
+        },
+        {
+          "name": "Scroll",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "d09bc53e-9f52-4872-94c7-4ef777512222",
+      "id": "pntrks4i2",
+      "uiAttribs": {
+        "height": 200,
+        "width": 400,
+        "resizable": true,
+        "vizLayerMaxZoom": 2500,
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 438.7409160025038,
+          "y": 1337.6143891523027
+        },
+        "extendTitle": null,
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "ZoomText",
+          "value": false
+        },
+        {
+          "name": "Line Numbers",
+          "value": true
+        },
+        {
+          "name": "Font Size",
+          "value": 10
+        },
+        {
+          "name": "Scroll",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+      "id": "u6m88f4o6",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 662.6714210634642
+        },
+        "extendTitle": "renderImage",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "renderImage"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "4ulo377mv",
+              "objOut": "u6m88f4o6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "20f7bcab-ed71-45d1-9fae-d89aacf3961b",
+      "id": "6dv0vfdzu",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1140.0182219086055,
+          "y": 819.4860330208419
+        },
+        "extendTitle": "resultThreshold",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "resultThreshold"
+        },
+        {
+          "name": "Number",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "5e9c6933-0605-4bf7-8671-a016d917f327",
+      "id": "7hjqztgzm",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1512,
+          "y": 20
+        },
+        "extendTitle": "Save Result",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "Save Result"
+        },
+        {
+          "name": "Grey Out",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "iha6r8r15",
+              "objOut": "7hjqztgzm"
+            }
+          ]
+        },
+        {
+          "name": "Pressed Trigger",
+          "links": [
+            {
+              "portIn": "reload",
+              "portOut": "Pressed Trigger",
+              "objIn": "3xooapu9o",
+              "objOut": "7hjqztgzm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "ba2131a6-782d-40fe-9710-57a8e57051bb",
+      "id": "lyq14mdyj",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": -87.44703584503591,
+          "y": 329.5662802894883
+        },
+        "loading": false,
+        "extendTitle": "65f82c9310b88620c1df3acd",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "file",
+          "value": 0,
+          "display": "file",
+          "title": "URL"
+        },
+        {
+          "name": "HTTP Method index",
+          "value": 0
+        },
+        {
+          "name": "HTTP Method",
+          "value": "PUT"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "Content index",
+          "value": 0
+        },
+        {
+          "name": "Content",
+          "value": "String"
+        },
+        {
+          "name": "Auto request",
+          "value": false
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Response Data Url",
+          "value": ""
+        },
+        {
+          "name": "Duration MS",
+          "value": 23
+        },
+        {
+          "name": "Status Code",
+          "value": 0
+        },
+        {
+          "name": "Is Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "1b98cb80-8487-47d8-9a50-40a645c4e2b4",
+      "id": "v9qts83b1",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": -63.44703584503591,
+          "y": 12.84774008952374
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result",
+              "objIn": "ercaaii3g",
+              "objOut": "v9qts83b1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+      "id": "ercaaii3g",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": -63.44703584503591,
+          "y": 112.84774008952374
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": ""
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "r41biwu1f",
+              "objOut": "ercaaii3g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "89fc70ea-2350-4a0e-9a24-4efca10cced6",
+      "id": "r41biwu1f",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": -63.44703584503591,
+          "y": 201.67251584470938
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Beautify",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "body",
+              "portOut": "Result",
+              "objIn": "lyq14mdyj",
+              "objOut": "r41biwu1f"
+            }
+          ]
+        },
+        {
+          "name": "Error",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "89fc70ea-2350-4a0e-9a24-4efca10cced6",
+      "id": "q71g1t7wk",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 1025.3274839862179
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Beautify",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result",
+          "links": [
+            {
+              "portIn": "body",
+              "portOut": "Result",
+              "objIn": "3xooapu9o",
+              "objOut": "q71g1t7wk"
+            }
+          ]
+        },
+        {
+          "name": "Error",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+      "id": "4ulo377mv",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 743.7317670287989
+        },
+        "extendTitle": "comparisonImage",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "comparisonImage"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "e4g47sl28",
+              "objOut": "4ulo377mv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "790f3702-9833-464e-8e37-6f0f813f7e16",
+      "id": "qsywu32hx",
+      "uiAttribs": {
+        "translate": {
+          "x": 640.1491448480575,
+          "y": -456.0266542838001
+        },
+        "loading": false,
+        "subPatch": "df8y540bp",
+        "extendTitle": "testresult",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "File",
+          "display": "file"
+        },
+        {
+          "name": "Filter index",
+          "value": 0
+        },
+        {
+          "name": "Filter",
+          "value": "mipmap"
+        },
+        {
+          "name": "Wrap index",
+          "value": 2
+        },
+        {
+          "name": "Wrap",
+          "value": "repeat"
+        },
+        {
+          "name": "Anisotropic index",
+          "value": 0
+        },
+        {
+          "name": "Anisotropic",
+          "value": "0"
+        },
+        {
+          "name": "Data Format index",
+          "value": 3
+        },
+        {
+          "name": "Data Format",
+          "value": "RGBA"
+        },
+        {
+          "name": "Flip",
+          "value": false
+        },
+        {
+          "name": "Pre Multiplied Alpha",
+          "value": false
+        },
+        {
+          "name": "Active",
+          "value": true
+        },
+        {
+          "name": "Save Memory",
+          "value": true
+        },
+        {
+          "name": "Add Cachebuster",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Texture",
+          "links": [
+            {
+              "portIn": "Texture",
+              "portOut": "Texture",
+              "objIn": "4hijqj22z",
+              "objOut": "qsywu32hx"
+            }
+          ]
+        },
+        {
+          "name": "Width",
+          "value": 1024
+        },
+        {
+          "name": "Height",
+          "value": 1024
+        },
+        {
+          "name": "Aspect Ratio",
+          "value": 1
+        },
+        {
+          "name": "Loaded",
+          "value": 1
+        },
+        {
+          "name": "Loading",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "e502ae39-c87e-4516-9e78-cb71333bcfff",
+      "id": "eh4t9o3yz",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 640.1491448480575,
+          "y": -564.3756625777349
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Filename",
+          "value": "testresult.png"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Path",
+          "links": [
+            {
+              "portIn": "File",
+              "portOut": "Path",
+              "objIn": "qsywu32hx",
+              "objOut": "eh4t9o3yz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "97d1b76e-6fbd-44c6-a1bb-e88e823c7916",
+      "id": "xe8pfatuj",
+      "uiAttribs": {
+        "translate": {
+          "x": 903.2394451967086,
+          "y": -384.0142429404415
+        },
+        "subPatch": "df8y540bp",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Filename",
+          "value": "testresult.png"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result",
+          "value": ""
+        },
+        {
+          "name": "Error",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "5e9c6933-0605-4bf7-8671-a016d917f327",
+      "id": "1ck0erlm5",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1512,
+          "y": -60
+        },
+        "extendTitle": "open test page",
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Text",
+          "value": "open test page"
+        },
+        {
+          "name": "Grey Out",
+          "value": false
+        },
+        {
+          "name": "Visible",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "childs",
+          "links": [
+            {
+              "portIn": "link",
+              "portOut": "childs",
+              "objIn": "7hjqztgzm",
+              "objOut": "1ck0erlm5"
+            }
+          ]
+        },
+        {
+          "name": "Pressed Trigger",
+          "links": [
+            {
+              "portIn": "Open",
+              "portOut": "Pressed Trigger",
+              "objIn": "wzchh3kn1",
+              "objOut": "1ck0erlm5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "a52722aa-0ca9-402c-a844-b7e98a6c6e60",
+      "id": "lhbx6cwh3",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1632,
+          "y": -180
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "string1",
+          "value": "https://dev.cables.gl/tests/"
+        },
+        {
+          "name": "New Line",
+          "value": false
+        },
+        {
+          "name": "Active",
+          "value": true
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "result",
+          "links": [
+            {
+              "portIn": "URL",
+              "portOut": "result",
+              "objIn": "wzchh3kn1",
+              "objOut": "lhbx6cwh3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opId": "7187c2f2-67a9-479e-92c4-0e415443f504",
+      "id": "lrcmiu8rx",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1632,
+          "y": -240
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsOut": [
+        {
+          "name": "Name",
+          "value": ""
+        },
+        {
+          "name": "Patch Id",
+          "links": [
+            {
+              "portIn": "string2",
+              "portOut": "Patch Id",
+              "objIn": "lhbx6cwh3",
+              "objOut": "lrcmiu8rx"
+            }
+          ]
+        },
+        {
+          "name": "Namespace",
+          "value": ""
+        },
+        {
+          "name": "Last Saved",
+          "value": 1711118876921
+        },
+        {
+          "name": "Last Exported",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "opId": "a669d4f7-1e35-463c-bf8b-08c9f1b68e04",
+      "id": "wzchh3kn1",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1776,
+          "y": 20
+        },
+        "blueprintSubpatch2": true
+      },
+      "storage": {},
+      "portsIn": [
+        {
+          "name": "Target Name",
+          "value": "_blank"
+        },
+        {
+          "name": "Specs",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "opId": "1ed8f375-c3d7-4662-88c7-1afbc3dc6129",
+      "id": "e4g47sl28",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 891.5867520735045
+        },
+        "extendTitle": "resultText"
+      },
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "resultText"
+        },
+        {
+          "name": "Value",
+          "value": ""
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "i2x11u885",
+              "objOut": "e4g47sl28"
+            }
+          ]
+        }
+      ],
+      "storage": {
+        "ref": "e4g47sl28"
+      }
+    },
+    {
+      "opId": "ec3e0121-b2c2-4c31-bbda-a6982080f73f",
+      "id": "8ama52d57",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1620,
+          "y": 820
+        }
+      },
+      "portsOut": [
+        {
+          "name": "Is Mobile",
+          "value": 0
+        },
+        {
+          "name": "Is Touchscreen",
+          "value": 0
+        },
+        {
+          "name": "Is IE",
+          "value": 0
+        },
+        {
+          "name": "Is Edge",
+          "value": 0
+        },
+        {
+          "name": "Is Chrome",
+          "value": 1
+        },
+        {
+          "name": "Is Firefox",
+          "value": 0
+        },
+        {
+          "name": "Is Opera",
+          "value": 0
+        },
+        {
+          "name": "Is Safari",
+          "value": 0
+        },
+        {
+          "name": "Is Windows",
+          "value": 0
+        },
+        {
+          "name": "Is Linux",
+          "value": 0
+        },
+        {
+          "name": "Is Mac",
+          "value": 1
+        },
+        {
+          "name": "Is iOS",
+          "value": 0
+        },
+        {
+          "name": "Is Android",
+          "value": 0
+        },
+        {
+          "name": "Is Electron",
+          "value": 0
+        },
+        {
+          "name": "Operating System",
+          "value": "OS X 10.15.7 64-bit"
+        },
+        {
+          "name": "Browser Name",
+          "value": "Chrome"
+        },
+        {
+          "name": "OS Version",
+          "value": "10.15.7"
+        },
+        {
+          "name": "Language",
+          "value": "en-GB"
+        },
+        {
+          "name": "User Agent",
+          "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        },
+        {
+          "name": "Platform Object",
+          "links": [
+            {
+              "portIn": "Object Value",
+              "portOut": "Platform Object",
+              "objIn": "i2x11u885",
+              "objOut": "8ama52d57"
+            }
+          ]
+        }
+      ],
+      "storage": {
+        "ref": "8ama52d57"
+      }
+    },
+    {
+      "opId": "84283526-5687-4bdc-92aa-22c81972a3a7",
+      "id": "i2x11u885",
+      "uiAttribs": {
+        "subPatch": "df8y540bp",
+        "translate": {
+          "x": 1093.607453175796,
+          "y": 976.2077183234146
+        },
+        "extendTitle": "platform"
+      },
+      "portsIn": [
+        {
+          "name": "Key",
+          "value": "platform"
+        }
+      ],
+      "portsOut": [
+        {
+          "name": "Result Object",
+          "links": [
+            {
+              "portIn": "Object",
+              "portOut": "Result Object",
+              "objIn": "q71g1t7wk",
+              "objOut": "i2x11u885"
+            }
+          ]
+        }
+      ],
+      "storage": {
+        "ref": "i2x11u885"
+      }
+    }
+  ]
+}

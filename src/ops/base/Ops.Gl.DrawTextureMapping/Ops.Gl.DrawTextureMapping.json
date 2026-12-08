@@ -5,6 +5,9 @@
         "cgl"
     ],
     "created": 1511946146997,
+    "docs": {
+        "ports": []
+    },
     "exampleProjectId": "Nu7dJ5",
     "id": "f61e47de-9156-4243-9a83-79002aeaf7be",
     "isReleased": true,
@@ -33,7 +36,7 @@
         ]
     },
     "license": "MIT",
-    "summary": "draw texture mapping coordinates",
+    "summary": "Draw flat texture mapping coordinates / uv/texcoords/map",
     "tags": [
         "uv",
         "uv map",
