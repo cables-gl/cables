@@ -8,6 +8,7 @@
             "type": "new op"
         },
         {
+            "author": "pandur",
             "date": 1765553569663,
             "message": "Added buttons to insert or delete a line",
             "type": "feature"

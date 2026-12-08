@@ -6,6 +6,12 @@
             "date": 1792916311377,
             "message": "op created",
             "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796729679510,
+            "message": "op Trigger.TriggerOnPatchStart was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1792916311376,

@@ -31,10 +31,8 @@
             }
         ]
     },
-    "exampleProjectId": "lj31ZO",
     "id": "f05f45fe-f3d2-4d99-b1b7-dfae7005382a",
     "isReleased": true,
-    "issues": "",
     "layout": {
         "portsIn": [
             {
@@ -85,6 +83,5 @@
         "threshold",
         "map",
         "tone"
-    ],
-    "youtubeids": []
+    ]
 }
