@@ -46,8 +46,9 @@
         {
             "author": "pandur",
             "date": 1796742654413,
-            "message": "created as a new version of Ops.Gl.Pbr.PbrMaterial_v2",
-            "type": "new op"
+            "message": "New version v3: Emissive settings compatible with GLTF extension / color and strength",
+            "type": "feature",
+            "url": "https://github.com/cables-gl/cables/issues/8290"
         }
     ],
     "coreLibs": [
@@ -193,192 +194,194 @@
     "layout": {
         "portsIn": [
             {
-                "type": 1,
-                "name": "render"
+                "name": "render",
+                "type": 1
             },
             {
-                "type": 0,
+                "group": "Diffuse Color",
                 "name": "R",
-                "group": "Diffuse Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Diffuse Color",
                 "name": "G",
-                "group": "Diffuse Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Diffuse Color",
                 "name": "B",
-                "group": "Diffuse Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Diffuse Color",
                 "name": "A",
-                "group": "Diffuse Color",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Shader Parameters",
                 "name": "Roughness",
-                "group": "Shader Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Shader Parameters",
                 "name": "Metalness",
-                "group": "Shader Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Shader Parameters",
                 "name": "Alpha Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Opaque",
                     "Masked",
                     "Dithered",
                     "Blend"
-                ],
-                "group": "Shader Parameters",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Clear Coat",
                 "name": "Use Clear Coat",
-                "group": "Clear Coat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Clear Coat",
                 "name": "Clear Coat Intensity",
-                "group": "Clear Coat",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Clear Coat",
                 "name": "Clear Coat Roughness",
-                "group": "Clear Coat",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Clear Coat",
                 "name": "Use Normal map for Clear Coat",
-                "group": "Clear Coat",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Clear Coat",
                 "name": "Clear Coat Normal map",
-                "group": "Clear Coat",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Use Thin Film",
-                "group": "Thin Film Iridescence",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Thin Film Intensity",
-                "group": "Thin Film Iridescence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Thin Film IOR",
-                "group": "Thin Film Iridescence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Thin Film Thickness (nm)",
-                "group": "Thin Film Iridescence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Thickness Tex Min",
-                "group": "Thin Film Iridescence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Thin Film Iridescence",
                 "name": "Thickness Tex Max",
-                "group": "Thin Film Iridescence",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Tonemapping",
                 "name": "Tonemapping index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "None",
                     "sRGB",
                     "HejiDawson",
                     "Photographic"
-                ],
-                "group": "Tonemapping",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Tonemapping",
                 "name": "Exposure",
-                "group": "Tonemapping",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Emission",
                 "name": "Emissive R",
-                "group": "Emission",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Emission",
                 "name": "Emissive G",
-                "group": "Emission",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Emission",
                 "name": "Emissive B",
-                "group": "Emission",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Emission",
                 "name": "Emissive Strength",
-                "group": "Emission",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Emission",
                 "name": "Emission",
-                "group": "Emission",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Disable geometric roughness",
-                "group": "Advanced Shader Parameters",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Use roughness from normal map",
-                "group": "Advanced Shader Parameters",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Use Vertex Colours",
-                "group": "Advanced Shader Parameters",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Vertex Colour Mode index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "colour",
                     "AORM",
@@ -386,164 +389,162 @@
                     "R",
                     "M",
                     "lightmap"
-                ],
-                "group": "Advanced Shader Parameters",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Height Intensity",
-                "group": "Advanced Shader Parameters",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Faster heightmapping",
-                "group": "Advanced Shader Parameters",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Advanced Shader Parameters",
                 "name": "Double Sided",
-                "group": "Advanced Shader Parameters",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Lighting",
                 "name": "IBL LUT",
-                "group": "Lighting",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Lighting",
                 "name": "Diffuse Irradiance",
-                "group": "Lighting",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Lighting",
                 "name": "Pre-filtered envmap",
-                "group": "Lighting",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Num mip levels",
-                "group": "Lighting",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Albedo",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Occlusion",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Roughness/Metallic",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Normal map",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Height",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Lightmap",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 2,
+                "group": "Textures",
                 "name": "Thin Film",
-                "group": "Textures",
-                "objType": "texture"
+                "objType": "texture",
+                "type": 2
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Diffuse Intensity",
-                "group": "Lighting",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Specular Intensity",
-                "group": "Lighting",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Lightmap is RGBE",
-                "group": "Lighting",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Lightmap AO only",
-                "group": "Lighting",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Lighting",
                 "name": "Lightmap Intensity",
-                "group": "Lighting",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture RepeatX",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture RepeatY",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture Offset X",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Texture Offset Y",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Multiply Texture Color",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Flip Textures",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 1,
-                "name": "Next"
+                "name": "Next",
+                "type": 1
             },
             {
-                "type": 2,
                 "name": "Shader",
-                "objType": "shader"
+                "objType": "shader",
+                "type": 2
             }
         ]
     },

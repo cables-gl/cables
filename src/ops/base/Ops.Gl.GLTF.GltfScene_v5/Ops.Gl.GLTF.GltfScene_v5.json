@@ -211,6 +211,13 @@
             "message": "Correcly load colors in UINT8 format",
             "type": "bugfix",
             "url": "https://github.com/cables-gl/cables/pull/8716"
+        },
+        {
+            "author": "pandur",
+            "date": 1796744413866,
+            "message": "Correctly load emissive material settings from gltf",
+            "type": "feature",
+            "url": "https://github.com/cables-gl/cables/issues/8290"
         }
     ],
     "coreLibs": [
