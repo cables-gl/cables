@@ -1,181 +1,181 @@
 {
-    "id": "a0d2cc80-0b2f-4422-ba2d-c903ac9ca297",
-    "created": 1725443366749,
-    "license": "MIT",
     "authorName": "pandur",
     "changelog": [
         {
+            "author": "pandur",
+            "date": 1723564156100,
             "message": "op created",
-            "type": "new op",
-            "author": "pandur",
-            "date": 1723564156100
+            "type": "new op"
         },
         {
+            "author": "pandur",
+            "date": 1725443788815,
             "message": "v2: Interactivity is now a switch between True,False or pointer-events:none",
-            "type": "improvement",
-            "author": "pandur",
-            "date": 1725443788815
+            "type": "improvement"
         },
         {
+            "author": "pandur",
+            "date": 1734352676786,
             "message": "Html.Element_v2 renamed to Ops.Html.Elements.Element_v2",
-            "type": "rename",
-            "author": "pandur",
-            "date": 1734352676786
+            "type": "rename"
         },
         {
+            "author": "pandur",
+            "date": 1736509340912,
             "message": "Interactive elements are not always keyboard focussable (tabindex) and clickable by keyboard space and enter keys",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1736509340912
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1739455623071,
             "message": "size can now be chosen to be in different units like % or vh,vw etc",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1739455623071
+            "type": "feature"
         },
         {
+            "author": "pandur",
+            "date": 1754494952995,
             "message": "Added option \"Add to DOM\" - the element will be completly remove from DOM if false",
-            "type": "feature",
-            "author": "pandur",
-            "date": 1754494952995
+            "type": "feature"
         },
         {
-            "message": "Fixed an error when changing css class when element is not active",
-            "type": "bugfix",
             "author": "stephan",
-            "date": 1783500909596
+            "date": 1783500909596,
+            "message": "Fixed an error when changing css class when element is not active",
+            "type": "bugfix"
         }
     ],
+    "created": 1725443366749,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "KmnVEm",
+    "id": "a0d2cc80-0b2f-4422-ba2d-c903ac9ca297",
+    "isReleased": true,
     "layout": {
         "portsIn": [
             {
-                "type": 5,
-                "name": "Text"
+                "name": "Text",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Position index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Absolute",
                     "Static",
                     "Relative",
                     "Fixed"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
                 "name": "Interactive index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "True",
                     "False",
                     "No Pointer Events"
-                ],
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Set Size",
-                "group": "Area",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Width",
-                "group": "Area",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Height",
-                "group": "Area",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Size  Units index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "px",
                     "%",
                     "vwh"
-                ],
-                "group": "Area",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 0,
+                "group": "Area",
                 "name": "Overflow index",
+                "subType": "integer",
+                "type": 0,
                 "values": [
                     "Visible",
                     "Hidden",
                     "Scroll",
                     "Auto"
-                ],
-                "group": "Area",
-                "subType": "integer"
+                ]
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "Inline Style",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "CSS Class",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 5,
+                "group": "CSS",
                 "name": "Disable CSS Props",
-                "group": "CSS"
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Display index",
-                "subType": "integer"
+                "subType": "integer",
+                "type": 0
             },
             {
-                "type": 5,
-                "name": "Tag Name"
+                "name": "Tag Name",
+                "type": 5
             },
             {
-                "type": 0,
                 "name": "Opacity",
-                "subType": "number"
+                "subType": "number",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Propagate Click-Events",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 0,
                 "name": "Add to DOM",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [
             {
-                "type": 2,
                 "name": "DOM Element",
-                "objType": "element"
+                "objType": "element",
+                "type": 2
             },
             {
-                "type": 0,
                 "name": "Hovering",
-                "subType": "boolean"
+                "subType": "boolean",
+                "type": 0
             },
             {
-                "type": 1,
-                "name": "Clicked"
+                "name": "Clicked",
+                "type": 1
             }
         ]
     },
-    "summary": "A more convenient version of div element op, that can be used for creating html without writing much css code",
-    "docs": {
-        "ports": []
-    },
-    "exampleProjectId": "KmnVEm",
-    "isReleased": true
+    "license": "MIT",
+    "summary": "A more convenient version of div element op, that can be used for creating html without writing much css code"
 }
