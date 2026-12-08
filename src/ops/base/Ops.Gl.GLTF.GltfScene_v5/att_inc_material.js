@@ -31,6 +31,8 @@ let GltfMaterial = class
     _matTexOcclusion = null;
     _matTexMetalRough = null;
     _matTexEmissive = null;
+    _matEmissive = [0, 0, 0];
+    _matEmissiveStrength = 1;
     texTransform = [1, 1, 0, 0];
     doubleSided = false;
     whichFace = 0;
@@ -51,8 +53,9 @@ let GltfMaterial = class
 
         if (this.json.extensions && this.json.extensions.hasOwnProperty("KHR_materials_unlit")) this._matUnlit = 1;
 
-        // if (this.json.extensions && this.json.extensions.hasOwnProperty("KHR_materials_emissive_strength"))
-        // console.log("todo: emissive strength", this.json.extensions.KHR_materials_emissive_strength.emissiveStrength);
+        if (this.json.emissiveFactor) this._matEmissive = this.json.emissiveFactor;
+        if (this.json.extensions && this.json.extensions.KHR_materials_emissive_strength && this.json.extensions.KHR_materials_emissive_strength.hasOwnProperty("emissiveStrength"))
+            this._matEmissiveStrength = this.json.extensions.KHR_materials_emissive_strength.emissiveStrength;
 
         // if (this.json.extensions && this.json.extensions.hasOwnProperty("KHR_materials_ior"))
         // console.log("todo: ior", this.json.extensions.KHR_materials_ior.ior);
@@ -149,6 +152,21 @@ let GltfMaterial = class
         const uniTexNormal = currentShader.materialPropUniforms.normalTexture;
         const uniUnlit = currentShader.materialPropUniforms.unlit;
         const uniTexTrans = currentShader.materialPropUniforms.texTransform;
+        const uniEmissive = currentShader.materialPropUniforms.emissiveColor;
+        const uniEmissiveStrength = currentShader.materialPropUniforms.emissiveStrength;
+        const uniTexEmissive = currentShader.materialPropUniforms.emissionTexture;
+
+        if (uniEmissive)
+        {
+            const v = uniEmissive.getValue();
+            this._matEmissiveOrig = [v[0], v[1], v[2]];
+            uniEmissive.setValue(this._matEmissive);
+        }
+        if (uniEmissiveStrength)
+        {
+            this._matEmissiveStrengthOrig = uniEmissiveStrength.getValue();
+            uniEmissiveStrength.setValue(this._matEmissiveStrength);
+        }
 
         if (uniUnlit)
         {
@@ -230,6 +248,10 @@ let GltfMaterial = class
             if (uniTexLight && uniTexLight.isValidLoc())
                 currentShader.setUniformTexture(currentShader.materialPropUniforms.lightmapTexture, (this._matTexLightmap || whiteTex).tex, cgl.gl.TEXTURE_2D);
 
+            // PbrMaterial_v2 stores a port in emissionTexture, only v3 (which has emissiveColor) stores the uniform
+            if (uniEmissive && uniTexEmissive && uniTexEmissive.isValidLoc())
+                currentShader.setUniformTexture(uniTexEmissive, (this._matTexEmissive || whiteTex).tex, cgl.gl.TEXTURE_2D);
+
             if (uniTexNormal && uniTexNormal.isValidLoc())
             {
                 if (this._matTexNormal)
@@ -258,6 +280,11 @@ let GltfMaterial = class
         if (uniDiff && this._matDiffuseColor) uniDiff.setValue(this._matDiffuseColorOrig);
         if (uniPbrMetalness && this._matPbrMetalnessOrig != undefined) uniPbrMetalness.setValue(this._matPbrMetalnessOrig);
         if (uniPbrRoughness && this._matPbrRoughnessOrig != undefined) uniPbrRoughness.setValue(this._matPbrRoughnessOrig);
+
+        const uniEmissive = currentShader.materialPropUniforms.emissiveColor;
+        if (uniEmissive && this._matEmissiveOrig) uniEmissive.setValue(this._matEmissiveOrig);
+        const uniEmissiveStrength = currentShader.materialPropUniforms.emissiveStrength;
+        if (uniEmissiveStrength && this._matEmissiveStrengthOrig != undefined) uniEmissiveStrength.setValue(this._matEmissiveStrengthOrig);
 
         const uniTexNormal = currentShader.materialPropUniforms.normalTexture;
         if (uniTexNormal) currentShader.setUniformTexture(currentShader.materialPropUniforms.normalTexture, neutralNormalTex.tex, cgl.gl.TEXTURE_2D);
