@@ -16,6 +16,12 @@ const
     inSetUnlit = op.inBool("Set Unlit", false),
     inUnlit = op.inBool("Unlit", false),
 
+    inSetEmissive = op.inBool("Set Emission", false),
+    er = op.inFloatSlider("Emissive R", 0),
+    eg = op.inFloatSlider("Emissive G", 0),
+    eb = op.inFloatSlider("Emissive B", 0),
+    inEmissiveStrength = op.inFloat("Emissive Strength", 1),
+
     inSetTexTrans = op.inBool("Set Tex Transform", false),
     inRepeatX = op.inFloat("Repeat X", 1),
     inRepeatY = op.inFloat("Repeat Y", 1),
@@ -33,9 +39,11 @@ const
     outSupported = op.outString("Supported Properties");
 
 r.setUiAttribs({ "colorPick": true });
+er.setUiAttribs({ "colorPick": true });
 
 op.setPortGroup("Color", [inSetColor, r, g, b, a]);
 op.setPortGroup("PBR", [inSetRoughness, inRoughness, inSetMetalness, inMetalness, inSetUnlit, inUnlit]);
+op.setPortGroup("Emission", [inSetEmissive, er, eg, eb, inEmissiveStrength]);
 op.setPortGroup("Texture Transform", [inSetTexTrans, inRepeatX, inRepeatY, inOffsetX, inOffsetY]);
 op.setPortGroup("Textures", [inTexDiffuse, inTexNormal, inTexMetalRough, inTexOcclusion, inTexLightmap, inTexEmission]);
 
@@ -45,6 +53,8 @@ const valueProps = {
     "pbrRoughness": [inSetRoughness, inRoughness],
     "pbrMetalness": [inSetMetalness, inMetalness],
     "unlit": [inSetUnlit, inUnlit],
+    "emissiveColor": [inSetEmissive, er, eg, eb],
+    "emissiveStrength": [inSetEmissive, inEmissiveStrength],
     "texTransform": [inSetTexTrans, inRepeatX, inRepeatY, inOffsetX, inOffsetY]
 };
 
@@ -162,6 +172,11 @@ exec.onTriggered = () =>
     if (inSetRoughness.get()) setValue("pbrRoughness", inRoughness.get());
     if (inSetMetalness.get()) setValue("pbrMetalness", inMetalness.get());
     if (inSetUnlit.get()) setValue("unlit", inUnlit.get() ? 1 : 0);
+    if (inSetEmissive.get())
+    {
+        setValue("emissiveColor", [er.get(), eg.get(), eb.get()]);
+        setValue("emissiveStrength", inEmissiveStrength.get());
+    }
     if (inSetTexTrans.get()) setValue("texTransform", [inRepeatX.get(), inRepeatY.get(), inOffsetX.get(), inOffsetY.get()]);
 
     for (const prop in texProps)
