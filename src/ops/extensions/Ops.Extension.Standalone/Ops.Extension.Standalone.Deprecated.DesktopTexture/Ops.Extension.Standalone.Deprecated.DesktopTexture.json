@@ -6,6 +6,12 @@
             "date": 1771498594000,
             "message": "op created",
             "type": "new op"
+        },
+        {
+            "author": "stephan",
+            "date": 1796729343548,
+            "message": "op Extension.Standalone.DesktopTexture was deprecated",
+            "type": "deprecation"
         }
     ],
     "coreLibs": [

@@ -299,8 +299,10 @@ function startCapture()
 
     const constraints = {
         "audio": false,
-        "video": {
-            "mandatory": {
+        "video":
+        {
+            "mandatory":
+            {
                 "chromeMediaSource": "desktop",
                 "chromeMediaSourceId": source.id,
                 "maxFrameRate": fps.get()
