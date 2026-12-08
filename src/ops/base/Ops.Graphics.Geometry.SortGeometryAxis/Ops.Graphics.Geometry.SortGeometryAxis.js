@@ -5,7 +5,7 @@ const
     SORT_Z = "Z Axis",
     SORT_NONE = "None",
 
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     sorting = op.inDropDown("Sort", [SORT_RANDOM, SORT_X, SORT_Y, SORT_Z, SORT_NONE], SORT_X),
     reverse = op.inBool("Reverse", false),
     outGeom = op.outObject("Result");

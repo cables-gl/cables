@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     transX = op.inFloat("Translate X"),
     transY = op.inFloat("Translate Y"),
     transZ = op.inFloat("Translate Z"),

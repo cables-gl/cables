@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     ax = op.inSwitch("Axis 1", ["NONE", "XY", "YZ", "ZX"], "NONE"),
     inFlipX = op.inBool("Flip X", false),
     inFlipY = op.inBool("Flip Y", false),

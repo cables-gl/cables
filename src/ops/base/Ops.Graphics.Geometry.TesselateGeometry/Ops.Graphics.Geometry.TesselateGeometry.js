@@ -1,5 +1,5 @@
 const
-    inGeom = op.inObject("Geometry"),
+    inGeom = op.inObject("Geometry", null, "geometry"),
     inTimes = op.inInt("Iterations", 1),
     outGeom = op.outObject("Result", null, "geometry"),
     outVertices = op.outNumber("Num Vertices");

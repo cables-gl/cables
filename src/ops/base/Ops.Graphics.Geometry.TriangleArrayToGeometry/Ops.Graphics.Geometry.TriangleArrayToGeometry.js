@@ -1,7 +1,7 @@
 let render = op.inTrigger("Render");
 let inArr = op.inArray("Points");
 let next = op.outTrigger("Next");
-let geomOut = op.outObject("Geometry");
+let geomOut = op.outObject("Geometry", null, "geometry");
 
 let geom = new CGL.Geometry("triangle array");
 
@@ -23,6 +23,6 @@ inArr.onChange = function ()
 
 render.onTriggered = function ()
 {
-    if (mesh)mesh.render(cgl.getShader());
+    if (mesh) mesh.render(cgl.getShader());
     next.trigger();
 };

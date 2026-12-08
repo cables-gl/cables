@@ -12,7 +12,7 @@ const
     inDraw = op.inBool("Active", true),
 
     trigger = op.outTrigger("Next"),
-    geomOut = op.outObject("Geometry");
+    geomOut = op.outObject("Geometry", null, "geometry");
 
 const cgl = op.patch.cgl;
 let geom = null;
@@ -30,14 +30,14 @@ showLeft.onChange =
 
 render.onTriggered = function ()
 {
-    if (!mesh)buildMesh();
+    if (!mesh) buildMesh();
     if (inDraw.get() && mesh) mesh.render();
     trigger.trigger();
 };
 
 function buildMesh()
 {
-    if (!geom)geom = new CGL.Geometry("crossmesh");
+    if (!geom) geom = new CGL.Geometry("crossmesh");
     geom.clear();
 
     let ext = size.get() / 2.0;
@@ -150,13 +150,13 @@ function buildMesh()
         // draws a crosshair
         geom.verticesIndices = [];
         // left
-        if (showLeft.get())geom.verticesIndices.push(4, 5, 6, 4, 6, 7);
+        if (showLeft.get()) geom.verticesIndices.push(4, 5, 6, 4, 6, 7);
         // right
-        if (showRight.get())geom.verticesIndices.push(8, 9, 10, 8, 10, 11);
+        if (showRight.get()) geom.verticesIndices.push(8, 9, 10, 8, 10, 11);
         // top
-        if (showTop.get())geom.verticesIndices.push(12, 13, 14, 12, 14, 15);
+        if (showTop.get()) geom.verticesIndices.push(12, 13, 14, 12, 14, 15);
         // bottom
-        if (showBottom.get())geom.verticesIndices.push(16, 17, 18, 16, 18, 19);
+        if (showBottom.get()) geom.verticesIndices.push(16, 17, 18, 16, 18, 19);
     }
     else
     {
@@ -165,16 +165,16 @@ function buildMesh()
             // center
             2, 1, 0, 3, 2, 0];
         // left
-        if (showLeft.get())geom.verticesIndices.push(6, 5, 4, 7, 6, 4);
+        if (showLeft.get()) geom.verticesIndices.push(6, 5, 4, 7, 6, 4);
         // right
-        if (showRight.get())geom.verticesIndices.push(10, 9, 8, 11, 10, 8);
+        if (showRight.get()) geom.verticesIndices.push(10, 9, 8, 11, 10, 8);
         // top
-        if (showTop.get())geom.verticesIndices.push(14, 13, 12, 15, 14, 12);
+        if (showTop.get()) geom.verticesIndices.push(14, 13, 12, 15, 14, 12);
         // bottom
-        if (showBottom.get())geom.verticesIndices.push(18, 17, 16, 19, 18, 16);
+        if (showBottom.get()) geom.verticesIndices.push(18, 17, 16, 19, 18, 16);
     }
 
-    if (geom.verticesIndices.length === 0)geom.verticesIndices.push(0, 0, 0);
+    if (geom.verticesIndices.length === 0) geom.verticesIndices.push(0, 0, 0);
 
     // mesh = new CGL.Mesh(cgl, geom);
     mesh = op.patch.cg.createMesh(geom, { "opId": op.id });
@@ -183,6 +183,6 @@ function buildMesh()
 
 function buildMeshLater()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     mesh = null;
 }

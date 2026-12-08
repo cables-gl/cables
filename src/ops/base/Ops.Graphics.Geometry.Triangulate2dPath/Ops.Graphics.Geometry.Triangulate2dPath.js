@@ -5,7 +5,7 @@ const
     inPath2 = op.inArray("Path 2"),
     inPath3 = op.inArray("Path 3"),
     next = op.outTrigger("Next"),
-    outGeom = op.outObject("Geometry");
+    outGeom = op.outObject("Geometry", null, "geometry");
 
 inExec.onTriggered = tess;
 let geom = null;
@@ -79,13 +79,13 @@ function tess()
     {
         // Tesselate
         res = Tess2.tesselate(
-            {
-                "contours": contours,
-                "windingRule": winding,
-                "elementType": Tess2.POLYGONS,
-                "polySize": 3,
-                "vertexSize": 2
-            });
+        {
+            "contours": contours,
+            "windingRule": winding,
+            "elementType": Tess2.POLYGONS,
+            "polySize": 3,
+            "vertexSize": 2
+        });
     }
     catch (e) {}
 

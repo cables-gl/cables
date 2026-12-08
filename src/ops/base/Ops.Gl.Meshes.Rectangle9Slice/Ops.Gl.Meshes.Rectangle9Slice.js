@@ -13,7 +13,7 @@ const
     pivotY = op.inDropDown("pivot y", ["center", "top", "bottom"]),
 
     trigger = op.outTrigger("trigger"),
-    geomOut = op.outObject("Geometry");
+    geomOut = op.outObject("Geometry", null, "geometry");
 
 op.setPortGroup("Size", [width, height]);
 op.setPortGroup("Align", [pivotX, pivotY]);
@@ -36,13 +36,13 @@ width.onChange =
     inScaleY.onChange =
     inScaleX.onChange =
     inUVScalar.onChange =
-        () => { mesh = null; };
+    () => { mesh = null; };
 
 inDraw.onChange = () => { op.setUiAttrib({ "extendTitle": inDraw.get() ? "" : "x" }); };
 
 render.onTriggered = function ()
 {
-    if (!mesh)create();
+    if (!mesh) create();
     if (inDraw.get()) mesh.render(cgl.getShader());
     trigger.trigger();
 };

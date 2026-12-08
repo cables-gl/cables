@@ -7,7 +7,7 @@ const
     inTexCoords = op.inArray("TexCoords Array"),
     inVertCols = op.inArray("Vertex Colors"),
     next = op.outTrigger("Next"),
-    outGeom = op.outObject("Geometry");
+    outGeom = op.outObject("Geometry", null, "geometry");
 
 const cgl = op.patch.cgl;
 const geom = new CGL.Geometry("simplespline");
@@ -23,15 +23,15 @@ let attr;
 let currentTexCoords = "";
 
 inVertCols.onChange =
-inTexCoords.onChange =
-texCoords.onChange =
+    inTexCoords.onChange =
+    texCoords.onChange =
     numPoints.onChange =
     inPoints.onChange =
     function () { needsRebuild = true; };
 
 op.toWorkPortsNeedToBeLinked(inPoints);
 
-op.onDelete = function () { if (mesh)mesh.dispose(); };
+op.onDelete = function () { if (mesh) mesh.dispose(); };
 
 function rebuild()
 {
@@ -138,7 +138,7 @@ render.onTriggered = function ()
 {
     if (!inPoints.get()) return;
 
-    if (needsRebuild)rebuild();
+    if (needsRebuild) rebuild();
     const shader = cgl.getShader();
     if (!shader) return;
 
@@ -147,7 +147,7 @@ render.onTriggered = function ()
     else shader.glPrimitive = cgl.gl.LINES;
 
     if (attr)
-        if (numPoints.get() <= 0)attr.numItems = buff.length / 3;
+        if (numPoints.get() <= 0) attr.numItems = buff.length / 3;
         else attr.numItems = Math.min(numPoints.get(), buff.length / 3);
 
     if (mesh && buff.length !== 0) mesh.render(shader);

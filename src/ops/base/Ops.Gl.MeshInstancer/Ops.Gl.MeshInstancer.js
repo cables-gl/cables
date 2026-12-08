@@ -1,6 +1,6 @@
 const
     exe = op.inTrigger("exe"),
-    geom = op.inObject("geom"),
+    geom = op.inObject("geom", null, "geometry"),
     inScale = op.inFloat("Scale", 1),
 
     doLimit = op.inBool("Limit Instances", false),
@@ -56,7 +56,7 @@ let srcBodyVert = ""
 
 geom.onChange = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     if (!geom.get())
     {
         mesh = null;
@@ -86,7 +86,7 @@ function setupArray()
     if (!mesh) return;
 
     let transforms = inTranslates.get();
-    if (!transforms)transforms = [0, 0, 0];
+    if (!transforms) transforms = [0, 0, 0];
 
     num = Math.floor(transforms.length / 3);
     let scales = inScales.get();
@@ -133,7 +133,7 @@ function updateLimit()
 function doRender()
 {
     if (!mesh) return;
-    if (recalc)setupArray();
+    if (recalc) setupArray();
     if (recalc) return;
     if (matrixArray.length <= 1) return;
 
@@ -145,13 +145,13 @@ function doRender()
         if (!shader.hasDefine("INSTANCING"))
         {
             mod = shader.addModule(
-                {
-                    "name": "MODULE_VERTEX_POSITION",
-                    "title": op.objName,
-                    "priority": -2,
-                    "srcHeadVert": srcHeadVert,
-                    "srcBodyVert": srcBodyVert
-                });
+            {
+                "name": "MODULE_VERTEX_POSITION",
+                "title": op.objName,
+                "priority": -2,
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
             shader.define("INSTANCING");
             inScale.uniform = new CGL.Uniform(shader, "f", mod.prefix + "scale", inScale);
@@ -162,7 +162,6 @@ function doRender()
     else mesh.numInstances = num;
 
     outNum.set(mesh.numInstances);
-
 
     if (mesh.numInstances > 0) mesh.render(shader);
 }

@@ -1,6 +1,6 @@
 const
-    inGeom = op.inObject("Geometry"),
-    inGeom2 = op.inObject("Geometry 2"),
+    inGeom = op.inObject("Geometry", null, "geometry"),
+    inGeom2 = op.inObject("Geometry 2", null, "geometry"),
     inMerge = op.inTriggerButton("Merge"),
     inReset = op.inTriggerButton("Reset"),
     outGeom = op.outObject("Geometry Result", null, "geometry");

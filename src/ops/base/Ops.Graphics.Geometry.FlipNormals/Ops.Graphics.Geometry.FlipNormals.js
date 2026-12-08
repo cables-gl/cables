@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     outGeom = op.outObject("Result"),
     doFlip = op.inBool("Flip", true),
     doNormalize = op.inBool("Normalize", true);

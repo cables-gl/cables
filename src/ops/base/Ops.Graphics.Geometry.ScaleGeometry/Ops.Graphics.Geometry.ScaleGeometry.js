@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     inMeth = op.inSwitch("Method", ["Factor", "Target Size X", "Target Size Y", "Target Size Z"], "Factor"),
     scale = op.inFloat("Scale", 1),
 

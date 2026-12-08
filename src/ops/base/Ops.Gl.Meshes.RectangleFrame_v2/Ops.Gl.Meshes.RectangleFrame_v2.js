@@ -7,7 +7,7 @@ const
     pivotY = op.inSwitch("pivot y", ["center", "top", "bottom"], "center"),
 
     trigger = op.outTrigger("trigger"),
-    geomOut = op.outObject("Geometry"),
+    geomOut = op.outObject("Geometry", null, "geometry"),
 
     drawTop = op.inBool("Draw Top", true),
     drawBottom = op.inBool("Draw Bottom", true),
@@ -54,7 +54,7 @@ function create()
     const h = height.get();
     let x = -w / 2;
     let y = -h / 2;
-    const th = thickness.get();//* Math.min(height.get(),width.get())*-0.5;
+    const th = thickness.get(); //* Math.min(height.get(),width.get())*-0.5;
 
     if (pivotX.get() == "right") x = -w;
     else if (pivotX.get() == "left") x = 0;
@@ -78,7 +78,7 @@ function create()
     if (geom.tangents.length === 0) geom.tangents = [1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0];
     if (geom.biTangents.length === 0) geom.biTangents = [0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0];
 
-    if (geom.verticesIndices)geom.verticesIndices.length = 0;
+    if (geom.verticesIndices) geom.verticesIndices.length = 0;
     else geom.verticesIndices = [];
 
     const vertInd = [];

@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     outFaces = op.outArray("Faces", 3),
     outVertices = op.outArray("Vertices", 3),
     outNormals = op.outArray("Normals", 3),

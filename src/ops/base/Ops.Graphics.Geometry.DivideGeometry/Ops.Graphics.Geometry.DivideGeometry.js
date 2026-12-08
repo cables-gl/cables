@@ -1,4 +1,4 @@
-let geometry = op.inObject("Geometry");
+let geometry = op.inObject("Geometry", null, "geometry");
 let outGeom = op.outObject("Result", null, "geometry");
 
 geometry.onChange = update;

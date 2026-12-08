@@ -1,6 +1,6 @@
 const notation = op.inValueString("Receipt", "djmeD");
 
-const outGeom = op.outObject("Geometry");
+const outGeom = op.outObject("Geometry", null, "geometry");
 
 let obj = {};
 

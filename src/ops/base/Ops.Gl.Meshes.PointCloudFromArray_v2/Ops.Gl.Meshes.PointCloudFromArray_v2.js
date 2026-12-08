@@ -3,7 +3,7 @@ const
     arr = op.inArray("Array", 3),
     numPoints = op.inInt("Num Points"),
     outTrigger = op.outTrigger("Trigger out"),
-    outGeom = op.outObject("Geometry"),
+    outGeom = op.outObject("Geometry", null, "geometry"),
     pTexCoordRand = op.inBool("Scramble Texcoords", true),
     seed = op.inFloat("Seed", 1),
     inCoords = op.inArray("Coordinates", 2),
@@ -59,7 +59,7 @@ function reset()
 {
     deactivated = arr.get() == null;
 
-    if (!deactivated)needsRebuild = true;
+    if (!deactivated) needsRebuild = true;
     else needsRebuild = false;
 }
 
@@ -88,7 +88,7 @@ function updatePointSizes()
 
     if (!geom.getAttribute("attrPointSize")) reset();
 
-    if (mesh)mesh.setAttribute("attrPointSize", inPointSizes.get(), 1);
+    if (mesh) mesh.setAttribute("attrPointSize", inPointSizes.get(), 1);
 }
 
 function updateVertCols()
@@ -101,13 +101,13 @@ function updateNumVerts()
     if (mesh)
     {
         mesh.setNumIndices(Math.min(geom.vertices.length / 3, numPoints.get()));
-        if (numPoints.get() == 0)mesh.setNumIndices(geom.vertices.length / 3);
+        if (numPoints.get() == 0) mesh.setNumIndices(geom.vertices.length / 3);
     }
 }
 
 function disposeMesh()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     mesh = null;
 }
 
@@ -211,7 +211,7 @@ function rebuild()
     geom.setPointVertices(verts);
     geom.setTexCoords(texCoords);
 
-    if (!mesh)mesh = new CGL.Mesh(cgl, geom, { "glPrimitive": cgl.gl.POINTS });
+    if (!mesh) mesh = new CGL.Mesh(cgl, geom, { "glPrimitive": cgl.gl.POINTS });
 
     mesh.addVertexNumbers = true;
     mesh.setGeom(geom);

@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     outGeom = op.outObject("Result"),
     doFlip = op.inBool("Flip", true);
 
@@ -18,7 +18,7 @@ function flip()
 
     let geom = oldGeom.copy();
 
-    if (doFlip.get())geom.flipVertDir();
+    if (doFlip.get()) geom.flipVertDir();
 
     outGeom.set(null);
     outGeom.set(geom);

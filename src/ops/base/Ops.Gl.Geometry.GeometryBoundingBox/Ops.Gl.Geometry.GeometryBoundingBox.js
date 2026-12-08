@@ -1,4 +1,4 @@
-const inGeom = op.inObject("Geometry"),
+const inGeom = op.inObject("Geometry", null, "geometry"),
     outBB = op.outObject("Boundings"),
     outMinX = op.outNumber("Min X"),
     outMinY = op.outNumber("Min Y"),

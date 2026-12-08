@@ -2,7 +2,7 @@ const
     render = op.inTrigger("Render"),
     inDraw = op.inBool("draw", true),
     inNum = op.inInt("Num", 100),
-    inGeomSurface = op.inObject("Geom Surface"),
+    inGeomSurface = op.inObject("Geom Surface", null, "geometry"),
     // inGeom = op.inObject("Geometry"),
     inDistribution = op.inDropDown("Distribution", ["Vertex", "Triangle Center", "Triangle Side", "Random Triangle Point"], "Vertex"),
     inVariety = op.inDropDown("Selection", ["Random", "Sequential"], "Random"),

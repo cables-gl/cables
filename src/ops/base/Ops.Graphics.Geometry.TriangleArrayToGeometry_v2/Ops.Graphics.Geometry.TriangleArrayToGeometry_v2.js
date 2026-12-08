@@ -6,7 +6,7 @@ const
     inFlat = op.inBool("Flat", false),
     inRenderMesh = op.inBool("Render Mesh", true),
     next = op.outTrigger("Next"),
-    geomOut = op.outObject("Geometry");
+    geomOut = op.outObject("Geometry", null, "geometry");
 
 let geom = new CGL.Geometry("triangle array");
 
@@ -18,11 +18,11 @@ const cgl = op.patch.cgl;
 op.toWorkPortsNeedToBeLinked(inArr, render);
 
 inArr.onChange =
-inVertCols.onChange =
-inTexCoords.onChange = () =>
-{
-    needsUpdate = true;
-};
+    inVertCols.onChange =
+    inTexCoords.onChange = () =>
+    {
+        needsUpdate = true;
+    };
 inFlat.onChange = () =>
 {
     geom = new CGL.Geometry("triangle array");
@@ -92,7 +92,7 @@ function update()
 
 render.onTriggered = function ()
 {
-    if (needsUpdate)update();
+    if (needsUpdate) update();
     if (mesh && verts && inRenderMesh.get()) mesh.render(cgl.getShader());
     next.trigger();
 };

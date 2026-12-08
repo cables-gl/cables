@@ -1,5 +1,5 @@
 const
-    inGeom = op.inObject("Geometry"),
+    inGeom = op.inObject("Geometry", null, "geometry"),
     outArr = op.outArray("Array", null, 3);
 
 inGeom.onChange = function ()

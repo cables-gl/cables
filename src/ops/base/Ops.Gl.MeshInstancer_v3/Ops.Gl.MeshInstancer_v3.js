@@ -1,6 +1,6 @@
 const
     exe = op.inTrigger("exe"),
-    geom = op.inObject("geom"),
+    geom = op.inObject("geom", null, "geometry"),
     inScale = op.inFloat("Scale", 1),
 
     doLimit = op.inBool("Limit Instances", false),
@@ -50,7 +50,6 @@ const m = mat4.create();
 
 updateLimit();
 
-
 let
     arrayChangedColor = true,
     arrayChangedTrans = true;
@@ -58,11 +57,11 @@ let
 inRot.onChange =
     inScales.onChange =
     inTranslates.onChange =
-        function ()
-        {
-            arrayChangedTrans = true;
-            recalc = true;
-        };
+    function ()
+    {
+        arrayChangedTrans = true;
+        recalc = true;
+    };
 
 inColor.onChange = function ()
 {
@@ -75,10 +74,9 @@ inColor.onChange = function ()
 function reset()
 {
     arrayChangedColor = true,
-    arrayChangedTrans = true;
+        arrayChangedTrans = true;
     recalc = true;
 }
-
 
 inBlendMode.onChange = setBlendMode;
 
@@ -92,7 +90,7 @@ function setBlendMode()
 
 geom.onChange = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     if (!geom.get())
     {
         mesh = null;
@@ -113,17 +111,15 @@ function removeModule()
     }
 }
 
-
 function setupArray()
 {
     if (!mesh) return;
     if (!shader) return;
 
     let transforms = inTranslates.get();
-    if (!transforms)transforms = [0, 0, 0];
+    if (!transforms) transforms = [0, 0, 0];
 
     num = Math.floor(transforms.length / 3);
-
 
     const colArr = inColor.get();
     const scales = inScales.get();
@@ -136,7 +132,6 @@ function setupArray()
         arrayChangedColor = true;
         instColorArray = new Float32Array(num * 4);
     }
-
 
     const rotArr = inRot.get();
 
@@ -208,15 +203,16 @@ function doRender()
         if (!shader.hasDefine("INSTANCING"))
         {
             mod = shader.addModule(
-                {
-                    "name": "MODULE_VERTEX_POSITION",
-                    "title": op.objName,
-                    "priority": -2,
-                    "srcHeadVert": srcHeadVert,
-                    "srcBodyVert": srcBodyVert
-                });
+            {
+                "name": "MODULE_VERTEX_POSITION",
+                "title": op.objName,
+                "priority": -2,
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
-            fragMod = shader.addModule({
+            fragMod = shader.addModule(
+            {
                 "name": "MODULE_COLOR",
                 "priority": -2,
                 "title": op.objName,
@@ -232,7 +228,6 @@ function doRender()
 
         shader.toggleDefine("COLORIZE_INSTANCES", inColor.get());
     }
-
 
     if (doLimit.get()) mesh.numInstances = Math.min(num, inLimit.get());
     else mesh.numInstances = num;

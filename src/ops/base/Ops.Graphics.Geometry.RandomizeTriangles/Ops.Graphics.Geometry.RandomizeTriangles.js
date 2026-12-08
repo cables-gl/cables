@@ -1,5 +1,5 @@
 const
-    inGeom = op.inObject("Geometry"),
+    inGeom = op.inObject("Geometry", null, "geometry"),
     outGeom = op.outObject("Result"),
     inSeed = op.inFloat("Seed", 1);
 

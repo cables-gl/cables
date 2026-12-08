@@ -8,7 +8,7 @@ const
     pivotY = op.inDropDown("pivot y", ["center", "top", "bottom"]),
 
     trigger = op.outTrigger("trigger"),
-    geomOut = op.outObject("Geometry");
+    geomOut = op.outObject("Geometry", null, "geometry");
 
 op.setPortGroup("Size", [width, height]);
 op.setPortGroup("Align", [pivotX, pivotY]);
@@ -30,11 +30,11 @@ width.onChange =
     height.onChange =
     thickness.onChange = () => { mesh = null; };
 
-op.onDelete = function () { if (mesh)mesh.dispose(); };
+op.onDelete = function () { if (mesh) mesh.dispose(); };
 
 render.onTriggered = function ()
 {
-    if (!mesh)create();
+    if (!mesh) create();
     if (dodraw.get()) mesh.render();
     trigger.trigger();
 };

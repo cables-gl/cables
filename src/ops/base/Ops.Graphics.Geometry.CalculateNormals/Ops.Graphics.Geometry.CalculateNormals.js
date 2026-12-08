@@ -1,5 +1,5 @@
 const
-    geometry = op.inObject("Geometry"),
+    geometry = op.inObject("Geometry", null, "geometry"),
     smoothNormals = op.inBool("Smooth"),
     forceZUp = op.inBool("Force Z Up"),
     geomOut = op.outObject("Geometry Out", null, "geometry");
@@ -23,9 +23,9 @@ function calc()
     if (!smoothNormals.get()) geom.unIndex();
 
     geom.calculateNormals(
-        {
-            "forceZUp": forceZUp.get()
-        });
+    {
+        "forceZUp": forceZUp.get()
+    });
 
     geomOut.setRef(geom);
 }

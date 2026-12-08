@@ -3,7 +3,7 @@ const
     inPoints = op.inArray("Points"),
     numPoints = op.inInt("Num Points"),
     strip = op.inBool("Line Strip", true),
-    outGeom = op.outObject("Geometry"),
+    outGeom = op.outObject("Geometry", null, "geometry"),
     // a=op.inSwitch("Mode",["Line Strip","Line Loop","Lines"]), // next version!
     texCoords = op.inSwitch("TexCoords", ["0", "0-1", "Random", "Fill"], "0"),
     inTexCoords = op.inArray("TexCoords Array"),
@@ -24,8 +24,8 @@ let attr;
 let currentTexCoords = "";
 
 inVertCols.onChange =
-inTexCoords.onChange =
-texCoords.onChange =
+    inTexCoords.onChange =
+    texCoords.onChange =
     numPoints.onChange =
     inPoints.onChange =
     function () { needsRebuild = true; };
@@ -137,7 +137,7 @@ render.onTriggered = function ()
 {
     if (!inPoints.get()) return;
 
-    if (needsRebuild)rebuild();
+    if (needsRebuild) rebuild();
     const shader = cgl.getShader();
     if (!shader) return;
 
@@ -146,7 +146,7 @@ render.onTriggered = function ()
     else shader.glPrimitive = cgl.gl.LINES;
 
     if (attr)
-        if (numPoints.get() <= 0)attr.numItems = buff.length / 3;
+        if (numPoints.get() <= 0) attr.numItems = buff.length / 3;
         else attr.numItems = Math.min(numPoints.get(), buff.length / 3);
 
     if (mesh && buff.length !== 0) mesh.render(shader);

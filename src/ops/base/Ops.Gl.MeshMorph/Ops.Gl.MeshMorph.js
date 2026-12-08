@@ -40,7 +40,8 @@ const srcBodyVert = ""
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.addUniform("f", "MOD_fade", 1);
 mod.addUniform("f", "MOD_doMorph", 1);
-mod.addModule({
+mod.addModule(
+{
     "title": op.objName,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
@@ -56,7 +57,7 @@ updateUi();
 
 for (let i = 0; i < NUMGEOMS; i++)
 {
-    const inGeom = op.inObject("Geometry " + (i));
+    const inGeom = op.inObject("Geometry " + (i), null, "geometry");
     inGeom.onChange = updateMeshes;
     inGeoms.push(inGeom);
 }
