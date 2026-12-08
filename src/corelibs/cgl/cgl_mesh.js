@@ -529,7 +529,7 @@ class Mesh extends CgMesh
     {
 
         /* minimalcore:start */
-        this.memItem.setSizeGpu(geom.updateMemoryUsage());
+        if (geom && geom.updateMemoryUsage) this.memItem.setSizeGpu(geom.updateMemoryUsage());
 
         /* minimalcore:end */
         this.#geom = geom;
