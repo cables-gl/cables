@@ -7,10 +7,8 @@ const
     inSpecs = op.inString("Win Specs", ""),
     inRel = op.inString("rel Attribute", "");
 
-let targetStr = "";
-
 inMeth.onChange =
-inTarget.onChange = updateUi;
+    inTarget.onChange = updateUi;
 
 updateUi();
 
@@ -20,18 +18,18 @@ function updateUi()
     inTarget.setUiAttribs({ "greyout": inMeth.get() == "document.location" });
     inSpecs.setUiAttribs({ "greyout": inMeth.get() != "window.open" });
     inRel.setUiAttribs({ "greyout": inMeth.get() != "anchor" });
-
-    targetStr = inTarget.get();
-    if (targetStr == "frame name")targetStr = inTargetString.get();
 }
 
 exec.onTriggered = function ()
 {
+    let target = inTarget.get();
+    if (target == "frame name") target = inTargetString.get();
+
     if (inMeth.get() == "anchor")
     {
         const link = document.createElement("a");
         link.href = inUrl.get();
-        link.target = inTarget.get();
+        link.target = target;
         link.rel = inRel.get();
 
         link.click();
@@ -42,6 +40,6 @@ exec.onTriggered = function ()
     }
     else
     {
-        window.open(inUrl.get(), inTarget.get(), inSpecs.get());
+        window.open(inUrl.get(), target, inSpecs.get());
     }
 };
