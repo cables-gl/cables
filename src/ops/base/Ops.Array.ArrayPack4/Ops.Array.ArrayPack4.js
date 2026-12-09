@@ -15,6 +15,7 @@ let needsCalc = true;
 exe.onTriggered = update;
 
 inArr1.onChange = inArr2.onChange = inArr3.onChange = inArr4.onChange = calcLater;
+
 function calcLater()
 {
     needsCalc = true;
@@ -22,7 +23,6 @@ function calcLater()
 
 function update()
 {
-    outTrigger.trigger();
     let array1 = inArr1.get();
     let array2 = inArr2.get();
     let array3 = inArr3.get();
@@ -48,14 +48,14 @@ function update()
             if (emptyArray.length != arrlen)
                 for (let i = 0; i < arrlen; i++) emptyArray[i] = 0;
 
-            if (!array1)array1 = emptyArray;
-            if (!array2)array2 = emptyArray;
-            if (!array3)array3 = emptyArray;
-            if (!array4)array4 = emptyArray;
+            if (!array1) array1 = emptyArray;
+            if (!array2) array2 = emptyArray;
+            if (!array3) array3 = emptyArray;
+            if (!array4) array4 = emptyArray;
         }
 
-        if ((array1.length !== array2.length) || (array2.length !== array3.length)
-                || (array3.length !== array4.length))
+        if ((array1.length !== array2.length) || (array2.length !== array3.length) ||
+            (array3.length !== array4.length))
         {
             if (!showingError)
             {
@@ -85,4 +85,6 @@ function update()
         outArr.setRef(arr);
         outArrayLength.set(arr.length);
     }
+
+    outTrigger.trigger();
 }
