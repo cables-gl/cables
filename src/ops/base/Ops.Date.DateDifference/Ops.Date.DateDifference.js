@@ -20,14 +20,14 @@ function update()
     outDiff.set(d.getTime());
     if (stopAtZero.get())
     {
-        if (d.getTime() < 0)d = new Date(0);
+        if (d.getTime() < 0) d = new Date(0);
     }
 
-    outMilliSeconds.set(d.getMilliseconds());
-    outSeconds.set(d.getSeconds());
-    outMinutes.set(d.getMinutes());
-    outHours.set(d.getHours() - 1);
-    outDay.set(d.getDate() - 1);
-    outMonth.set(d.getMonth());
-    outYear.set(d.getFullYear() - 1970);
+    outMilliSeconds.set(d.getUTCMilliseconds());
+    outSeconds.set(d.getUTCSeconds());
+    outMinutes.set(d.getUTCMinutes());
+    outHours.set(d.getUTCHours());
+    outDay.set(d.getUTCDate() - 1);
+    outMonth.set(d.getUTCMonth());
+    outYear.set(d.getUTCFullYear() - 1970);
 }
