@@ -9,6 +9,7 @@ inVal.onChange = setValue;
 inEle.onChange = setValue;
 
 let oldEle = null;
+let lastMethod = "";
 
 function getCSSFilterString()
 {
@@ -20,7 +21,7 @@ inEle.onLinkChanged = function ()
     // remove style when deleting op
     if (inEle.isLinked()) return;
 
-    const ele = oldEle;// inEle.get();
+    const ele = oldEle; // inEle.get();
 
     if (ele && ele.style)
     {
@@ -64,12 +65,16 @@ function setValue()
                     foundMyFilter = true;
                     parts[i] = getCSSFilterString();
                 }
+                else if (lastMethod && parts[i].indexOf(lastMethod) == 0)
+                    parts[i] = "";
             }
 
             str = parts.join(" ");
         }
+        lastMethod = inMethod.get();
 
-        if (!foundMyFilter)
+        // "-(x)" is invalid css, the browser would reject the whole filter string
+        if (!foundMyFilter && inMethod.get() != "-")
             str += " " + getCSSFilterString();
 
         ele.style.filter = str;
