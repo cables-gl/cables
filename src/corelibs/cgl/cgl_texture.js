@@ -642,7 +642,7 @@ export class Texture extends CgTexture
 
         if (!settings.imgBitmap)
         {
-            console.warn("old texture loader");
+            if (CABLES.UI && CABLES.UI.showDevInfos) console.warn("old texture loader");
 
             const measure = cgl.profileData.start("old texture load");
 
