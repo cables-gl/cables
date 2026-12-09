@@ -14,7 +14,7 @@ inUserSelect.onChange =
     offX.onChange = offY.onChange =
     type.onChange = filename.onChange =
     inEle.onChange = cursorPort.onChange =
-        update;
+    update;
 
 op.onDelete = remove;
 
@@ -42,7 +42,7 @@ function update()
         if (type.get() == "Predefined") ele.style.cursor = cursorPort.get();
         else
         {
-            const str = "url(" + op.patch.getFilePath(String(filename.get())) + ") " + offX.get() + " " + offX.get() + ", auto";
+            const str = "url(" + op.patch.getFilePath(String(filename.get())) + ") " + offX.get() + " " + offY.get() + ", auto";
             ele.style.cursor = str;
         }
     }
