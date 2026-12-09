@@ -314,12 +314,6 @@ function finishLoading()
                 gltf.nodes[i].render(cgl, false, true, true, false, true, 0);
             }
         }
-
-        for (let i = 0; i < gltf.nodes.length; i++)
-        {
-            const node = gltf.nodes[i];
-            node.children = CABLES.uniqueArray(node.children); // stupid fix why are there too many children ?!
-        }
     }
 
     updateCenter();
@@ -635,10 +629,10 @@ function setNewOpPosition(newOp, num)
     num = num || 1;
 
     newOp.setUiAttrib(
-        {
-            "subPatch": op.uiAttribs.subPatch,
-            "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
-        });
+    {
+        "subPatch": op.uiAttribs.subPatch,
+        "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
+    });
 }
 
 op.exposeNode = function (name, type, options)

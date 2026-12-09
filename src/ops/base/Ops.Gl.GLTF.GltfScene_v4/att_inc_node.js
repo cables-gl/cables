@@ -10,10 +10,10 @@ const gltfNode = class
             {
                 this.name = "unnamed";
             }
-            else
-            {
-                this.name = "unnamed node " + CABLES.simpleId();
-            }
+        else
+        {
+            this.name = "unnamed node " + CABLES.simpleId();
+        }
 
         if (node.hasOwnProperty("camera")) this.camera = node.camera;
         this.hidden = false;
@@ -25,7 +25,7 @@ const gltfNode = class
         this._tempQuat = quat.create();
         this._tempRotmat = mat4.create();
         this.mesh = null;
-        this.children = [];
+        this.children = node.children ? node.children.slice() : [];
         this._node = node;
         this._gltf = gltf;
         this.absMat = mat4.create();
@@ -94,16 +94,6 @@ const gltfNode = class
         if (this._node.hasOwnProperty("mesh"))
         {
             this.mesh = this._gltf.meshes[this._node.mesh];
-        }
-
-        if (this._node.children)
-        {
-            for (let i = 0; i < this._node.children.length; i++)
-            {
-                this._gltf.json.nodes[i].isChild = true;
-                if (this._gltf.nodes[this._node.children[i]]) this._gltf.nodes[this._node.children[i]].isChild = true;
-                this.children.push(this._node.children[i]);
-            }
         }
     }
 
@@ -197,7 +187,7 @@ const gltfNode = class
 
     transform(cgl, _time)
     {
-        if (!_time && _time != 0)_time = time;
+        if (!_time && _time != 0) _time = time;
 
         this._lastTimeTrans = _time;
 
@@ -291,9 +281,7 @@ const gltfNode = class
 
         if (!dontTransform || this.skinRenderer) this.transform(cgl, _time);
 
-        if (this.hidden && !drawHidden)
-        {
-        }
+        if (this.hidden && !drawHidden) {}
         else
         {
             if (this.skinRenderer)
@@ -314,6 +302,6 @@ const gltfNode = class
                 if (gltf.nodes[this.children[i]])
                     gltf.nodes[this.children[i]].render(cgl, dontTransform, dontDrawMesh, ignoreMaterial, ignoreChilds, drawHidden, _time);
 
-        if (!dontTransform)cgl.popModelMatrix();
+        if (!dontTransform) cgl.popModelMatrix();
     }
 };
