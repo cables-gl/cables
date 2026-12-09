@@ -14,14 +14,14 @@ const
 let ele = null;
 
 inContrast.onChange =
-inBrightness.onChange =
-inHue.onChange =
-inInvert.onChange =
-inSaturate.onChange =
-inSepia.onChange =
-inEle.onChange =
-inEle.onLinkChanged =
-inBlur.onChange =
+    inBrightness.onChange =
+    inHue.onChange =
+    inInvert.onChange =
+    inSaturate.onChange =
+    inSepia.onChange =
+    inEle.onChange =
+    inEle.onLinkChanged =
+    inBlur.onChange =
     update;
 
 op.onDelete = remove;
@@ -51,10 +51,6 @@ function update()
         if (inSepia.get() != 0) str += "sepia(" + inSepia.get() * 100 + "%) ";
 
         ele.style["backdrop-filter"] = str;
-    }
-    else
-    {
-        setTimeout(update, 50);
     }
 
     outEle.setRef(inEle.get());

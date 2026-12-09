@@ -9,13 +9,13 @@ const
     outEle = op.outObject("HTML Element");
 
 op.onLoadedValueSet =
-op.onLoaded =
-inPosition.onChange =
-inSize.onChange =
-inEle.onChange =
-inRepeat.onChange =
-active.onChange =
-filename.onChange = update;
+    op.onLoaded =
+    inPosition.onChange =
+    inSize.onChange =
+    inEle.onChange =
+    inRepeat.onChange =
+    active.onChange =
+    filename.onChange = update;
 
 let ele = null;
 
@@ -35,11 +35,6 @@ function update()
             ele.style["background-position"] = inPosition.get();
             ele.style["background-repeat"] = inRepeat.get();
         }
-    }
-    else
-    {
-        // really needed ?
-        setTimeout(update, 100);
     }
 
     outEle.set(inEle.get());

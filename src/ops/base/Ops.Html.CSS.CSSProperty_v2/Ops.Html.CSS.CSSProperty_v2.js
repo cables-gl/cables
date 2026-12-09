@@ -45,10 +45,6 @@ function update()
             op.setUiError("css", "could not set the css property: " + e.message, 1);
         }
     }
-    else
-    {
-        setTimeout(update, 50);
-    }
 
     outEle.setRef(inEle.get());
 }

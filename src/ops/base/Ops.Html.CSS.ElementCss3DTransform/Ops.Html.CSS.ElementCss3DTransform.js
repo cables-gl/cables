@@ -54,10 +54,6 @@ function update()
         ele.style.transform = tr;
         ele.style["backface-visibility"] = backface.get() ? "visible" : "hidden";
     }
-    else
-    {
-        setTimeout(update, 50);
-    }
 
     if (outEle != inEle.get())
         outEle.setRef(inEle.get());

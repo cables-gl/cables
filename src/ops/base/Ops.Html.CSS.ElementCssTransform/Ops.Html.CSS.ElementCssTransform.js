@@ -35,7 +35,6 @@ inTransUnit.onChange =
     inRot.onChange = update;
 
 let ele = null;
-let timeoutUpd = null;
 
 inDoTranslate.onChange =
     inDoOrigin.onChange =
@@ -102,10 +101,5 @@ function update()
         {
             op.logError(e);
         }
-    }
-    else
-    {
-        clearTimeout(timeoutUpd);
-        timeoutUpd = setTimeout(update, 150);
     }
 }

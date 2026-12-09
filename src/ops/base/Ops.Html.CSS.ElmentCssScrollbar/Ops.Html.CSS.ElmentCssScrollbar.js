@@ -24,7 +24,7 @@ inEle.onChange =
     bgr.onChange = bgg.onChange = bgb.onChange = bga.onChange =
     inEle.onLinkChanged =
     inThin.onChange =
-        update;
+    update;
 
 op.onDelete = remove;
 
@@ -42,7 +42,7 @@ function update()
 
     if (ele && ele.style)
     {
-        if (inThin.get())ele.style["scrollbar-width"] = "thin";
+        if (inThin.get()) ele.style["scrollbar-width"] = "thin";
 
         if (inSetCol.get())
         {
@@ -53,10 +53,6 @@ function update()
 
             ele.style["scrollbar-color"] = v;
         }
-    }
-    else
-    {
-        setTimeout(update, 50);
     }
 
     outEle.setRef(inEle.get());

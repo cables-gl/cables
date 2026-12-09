@@ -14,7 +14,7 @@ inEle.onChange =
     inPadBottom.onChange =
     inPadRight.onChange =
     inPadLeft.onChange =
-         update;
+    update;
 
 op.onDelete = remove;
 
@@ -38,10 +38,6 @@ function update()
         ele.style["padding-bottom"] = inPadBottom.get() + "px";
         ele.style["padding-left"] = inPadLeft.get() + "px";
         ele.style["padding-right"] = inPadRight.get() + "px";
-    }
-    else
-    {
-        setTimeout(update, 50);
     }
 
     outEle.setRef(inEle.get());

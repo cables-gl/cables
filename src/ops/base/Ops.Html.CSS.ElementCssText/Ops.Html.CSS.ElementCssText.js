@@ -62,10 +62,6 @@ function update()
 
         if (inUserSelectNone.get()) ele.style["user-select"] = "none";
     }
-    else
-    {
-        setTimeout(update, 50);
-    }
 
     if (outEle != inEle.get())
         outEle.setRef(inEle.get());

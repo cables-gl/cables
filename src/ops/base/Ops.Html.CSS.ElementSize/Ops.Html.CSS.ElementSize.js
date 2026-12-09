@@ -9,12 +9,11 @@ const
     outEle = op.outObject("Passthrough", null, "element");
 
 inHeight.onChange =
-inWidth.onChange =
-inHeightU.onChange =
-inWidthU.onChange = update;
+    inWidth.onChange =
+    inHeightU.onChange =
+    inWidthU.onChange = update;
 
 let ele = null;
-let timeoutUpd = null;
 
 updateUi();
 
@@ -46,10 +45,5 @@ function update()
         else ele.style.height = "";
 
         outEle.setRef(ele);
-    }
-    else
-    {
-        clearTimeout(timeoutUpd);
-        timeoutUpd = setTimeout(update, 150);
     }
 }

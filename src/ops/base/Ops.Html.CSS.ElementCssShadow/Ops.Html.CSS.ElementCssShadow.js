@@ -15,7 +15,7 @@ r.setUiAttribs({ "colorPick": true });
 let ele = null;
 
 inEle.onChange = inEle.onLinkChanged =
-inType.onChange =
+    inType.onChange =
     r.onChange =
     g.onChange =
     b.onChange =
@@ -42,10 +42,6 @@ function update()
 
         if (inType.get() == "drop filter") ele.style.filter = "drop-shadow(" + str + ")";
         else ele.style[inType.get() + "-shadow"] = str;
-    }
-    else
-    {
-        setTimeout(update, 50);
     }
 
     if (outEle != inEle.get())

@@ -32,10 +32,6 @@ function update()
     {
         ele.style["z-index"] = Math.floor(inZ.get());
     }
-    else
-    {
-        setTimeout(update, 50);
-    }
 
     outEle.setRef(ele);
 }

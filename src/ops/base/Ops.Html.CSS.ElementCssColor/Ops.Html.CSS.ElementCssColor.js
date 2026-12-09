@@ -35,7 +35,6 @@ function remove()
     }
 }
 
-let to = null;
 let oldBg = null;
 let oldCol = null;
 
@@ -72,11 +71,6 @@ function update()
             delete ele.style["background-color"];
             oldBg = null;
         }
-    }
-    else
-    {
-        clearTimeout(to);
-        to = setTimeout(update, 50);
     }
 
     outEle.setRef(inEle.get());

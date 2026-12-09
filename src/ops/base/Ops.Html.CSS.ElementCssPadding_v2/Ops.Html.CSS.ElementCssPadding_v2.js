@@ -9,15 +9,13 @@ const
 
 let ele = null;
 inPadding.onChange =
-inEle.onChange =
+    inEle.onChange =
     inEle.onLinkChanged =
     inPadTop.onChange =
     inPadBottom.onChange =
     inPadRight.onChange =
     inPadLeft.onChange =
-        update;
-
-let to = null;
+    update;
 
 op.onDelete = remove;
 
@@ -41,11 +39,6 @@ function update()
         ele.style["padding-bottom"] = inPadding.get() + inPadBottom.get() + "px";
         ele.style["padding-left"] = inPadding.get() + inPadLeft.get() + "px";
         ele.style["padding-right"] = inPadding.get() + inPadRight.get() + "px";
-    }
-    else
-    {
-        clearTimeout(to);
-        to = setTimeout(update, 50);
     }
 
     outEle.setRef(ele);

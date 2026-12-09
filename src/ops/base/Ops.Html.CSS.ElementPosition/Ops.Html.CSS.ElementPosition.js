@@ -32,7 +32,6 @@ inOriginX.onChange =
     inTransYB.onChange = update;
 
 let ele = null;
-let timeoutUpd = null;
 
 inTransXU.onChange =
     inTransXRU.onChange =
@@ -128,10 +127,5 @@ function update()
         }
 
         outEle.setRef(ele);
-    }
-    else
-    {
-        clearTimeout(timeoutUpd);
-        timeoutUpd = setTimeout(update, 150);
     }
 }

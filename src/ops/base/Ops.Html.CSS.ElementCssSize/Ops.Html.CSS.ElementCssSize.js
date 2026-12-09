@@ -46,10 +46,6 @@ function update()
         if (inMethod.get() == "Absolute") ele.style.height = inHeight.get() + inUnit.get();
         else ele.style["aspect-ratio"] = inAspect.get();
     }
-    else
-    {
-        setTimeout(update, 50);
-    }
 
     outEle.setRef(inEle.get());
 }
