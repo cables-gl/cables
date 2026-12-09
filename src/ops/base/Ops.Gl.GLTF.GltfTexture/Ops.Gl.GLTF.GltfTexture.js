@@ -108,15 +108,13 @@ inExec.onTriggered = function ()
         }
 
         outTex.setRef(tex);
-    },
-    {
+    }, {
         "anisotropic": cgl_aniso,
         "wrap": cgl_wrap,
         "flip": flip.get(),
         "unpackAlpha": unpackAlpha.get(),
         "filter": cgl_filter
     });
-    console.log("111");
 
 };
 
