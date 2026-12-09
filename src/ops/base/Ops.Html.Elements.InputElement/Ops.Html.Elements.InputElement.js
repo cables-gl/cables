@@ -234,8 +234,19 @@ function removeListeners()
     {
         listenerElement.removeEventListener("pointerleave", onMouseLeave);
         listenerElement.removeEventListener("pointerenter", onMouseEnter);
+        listenerElement.removeEventListener("keydown", onKeyDown);
         listenerElement = null;
     }
+}
+
+function onKeyDown(event)
+{
+    if (event.key === "Enter")
+    {
+        if (inEnterPrev.get()) event.preventDefault();
+        outKeyEnter.trigger();
+    }
+    if (event.key === "Escape") outKeyEsc.trigger();
 }
 
 function addListeners()
@@ -249,15 +260,7 @@ function addListeners()
         listenerElement.addEventListener("pointerleave", onMouseLeave);
         listenerElement.addEventListener("pointerenter", onMouseEnter);
 
-        listenerElement.addEventListener("keydown", function (event)
-        {
-            if (event.key === "Enter")
-            {
-                if (inEnterPrev.get()) event.preventDefault();
-                outKeyEnter.trigger();
-            }
-            if (event.key === "Escape") outKeyEsc.trigger();
-        });
+        listenerElement.addEventListener("keydown", onKeyDown);
     }
 }
 
