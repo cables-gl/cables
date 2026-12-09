@@ -149,7 +149,7 @@ const gltfNode = class
         {
             for (let i = 0; i < this._node.children.length; i++)
             {
-                this._gltf.json.nodes[i].isChild = true;
+                this._gltf.json.nodes[this._node.children[i]].isChild = true;
                 if (this._gltf.nodes[this._node.children[i]]) this._gltf.nodes[this._node.children[i]].isChild = true;
                 this.children.push(this._node.children[i]);
             }
