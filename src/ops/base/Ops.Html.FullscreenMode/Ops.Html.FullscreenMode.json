@@ -19,6 +19,13 @@
             "date": 1757586955719,
             "message": "Fix current state output and add \"Supported\" boolean output",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1796808614916,
+            "message": "Fix canvas/document selection not working",
+            "type": "bugfix",
+            "url": "https://github.com/cables-gl/cables/issues/9058"
         }
     ],
     "coreLibs": [

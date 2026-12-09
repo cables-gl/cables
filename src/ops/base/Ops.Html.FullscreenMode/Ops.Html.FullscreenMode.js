@@ -8,13 +8,14 @@ const
 doExit.onTriggered = exitFs;
 doRequest.onTriggered = startFs;
 
-let countStarts = 0; let to = null;
+let countStarts = 0;
+let to = null;
 
 function setState()
 {
     isFullscreen.set(!!document.fullscreenElement);
     clearTimeout(to);
-    if (isFullscreen.get())to = setTimeout(setState, 500);
+    if (isFullscreen.get()) to = setTimeout(setState, 500);
 }
 
 function reqErr(e)
@@ -33,16 +34,16 @@ function startFs()
     }
 
     let elem = null;
-    if (inEle == "Canvas") elem = op.patch.cgl.canvas.parentElement;
+    if (inEle.get() == "Canvas") elem = op.patch.cgl.canvas.parentElement;
     else elem = op.patch.getDocument().documentElement;
 
     let prom = null;
     if (elem.requestFullScreen) prom = elem.requestFullScreen();
     else if (elem.mozRequestFullScreen) prom = elem.mozRequestFullScreen();
-    else if (elem.webkitRequestFullScreen)prom = elem.webkitRequestFullScreen();
-    else if (elem.msRequestFullScreen)prom = elem.msRequestFullScreen();
+    else if (elem.webkitRequestFullScreen) prom = elem.webkitRequestFullScreen();
+    else if (elem.msRequestFullScreen) prom = elem.msRequestFullScreen();
 
-    if (prom && prom.catch)prom.catch(reqErr);
+    if (prom && prom.catch) prom.catch(reqErr);
 
     setTimeout(setState, 100);
     setTimeout(setState, 500);
@@ -56,7 +57,7 @@ function exitFs()
     if (op.patch.getDocument().exitFullscreen) op.patch.getDocument().exitFullscreen().catch(reqErr);
     else if (op.patch.getDocument().mozCancelFullScreen) op.patch.getDocument().mozCancelFullScreen().catch(reqErr);
     else if (op.patch.getDocument().webkitExitFullscreen) op.patch.getDocument().webkitExitFullscreen().catch(reqErr);
-    else if (op.patch.getDocument().msExitFullscreen)op.patch.getDocument().msExitFullscreen().catch(reqErr);
+    else if (op.patch.getDocument().msExitFullscreen) op.patch.getDocument().msExitFullscreen().catch(reqErr);
 
     setTimeout(setState, 100);
     setTimeout(setState, 500);
