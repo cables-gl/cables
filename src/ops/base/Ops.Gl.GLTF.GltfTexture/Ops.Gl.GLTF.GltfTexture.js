@@ -19,6 +19,7 @@ let cgl_wrap = 0;
 let cgl_aniso = 0;
 
 let oldScene = null;
+let loading = false;
 aniso.onChange = tfilter.onChange = onFilterChange;
 wrap.onChange = onWrapChange;
 imgName.onChange = flip.onChange = unpackAlpha.onChange = function () { reloadSoon(); };
@@ -32,7 +33,7 @@ inExec.onTriggered = function ()
 {
 
     if (cgl.tempData.currentScene != oldScene) tex = null;
-    if (tex) return console.log("has tex...");
+    if (tex || loading) return;
 
     if (!cgl.tempData.currentScene || !cgl.tempData.currentScene.json || !cgl.tempData.currentScene.chunks) return console.log("no chunks1");
 
@@ -86,9 +87,13 @@ inExec.onTriggered = function ()
 
     const loadingId = cgl.patch.loading.start("gltfTextureOp", CABLES.uuid(), op);
 
-    CGL.Texture.load(cgl, sourceURI, function (err, tex)
+    loading = true;
+    CGL.Texture.load(cgl, sourceURI, function (err, newTex)
     {
+        loading = false;
+        URL.revokeObjectURL(sourceURI);
         cgl.patch.loading.finished(loadingId);
+        tex = newTex;
         if (!tex)
         {
             console.log("no texxxxxxx");
@@ -108,7 +113,8 @@ inExec.onTriggered = function ()
         }
 
         outTex.setRef(tex);
-    }, {
+    },
+    {
         "anisotropic": cgl_aniso,
         "wrap": cgl_wrap,
         "flip": flip.get(),
