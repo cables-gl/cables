@@ -55,42 +55,42 @@
                 "group": "Parameters",
                 "name": "A",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Parameters",
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Parameters",
                 "name": "C",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Parameters",
                 "name": "D",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Expression",
                 "name": "Expression",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Expression Valid",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

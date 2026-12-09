@@ -76,65 +76,65 @@
         "portsIn": [
             {
                 "name": "Update State",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Text",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Say",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Voice",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pitch",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rate",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Say on Text Change",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pause",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Resume",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Cancel",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Speaking",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pending",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Paused",
-                "type": "0"
+                "type": 0
             }
         ]
     },

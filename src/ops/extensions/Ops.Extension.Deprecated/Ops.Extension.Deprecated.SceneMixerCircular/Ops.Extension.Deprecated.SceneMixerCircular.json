@@ -24,59 +24,59 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Select",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Overlap",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger 0",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 1",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 2",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 3",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 4",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 5",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 6",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 7",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 8",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 9",
-                "type": "1"
+                "type": 1
             }
         ]
     },

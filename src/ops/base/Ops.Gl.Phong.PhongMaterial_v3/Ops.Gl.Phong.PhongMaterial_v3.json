@@ -19,122 +19,122 @@
         "portsIn": [
             {
                 "name": "execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fesnel",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Specular Shininess",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Specular Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Colorize Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Double Sided",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Diffuse Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Normal Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Specular Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "AO Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Emissive Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Toggle Light Shading",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Diffuse Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Normal Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Ao Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Falloff",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Emissive",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Specular",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Toggle Fresnel",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

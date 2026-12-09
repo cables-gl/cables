@@ -20,17 +20,17 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "amount",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

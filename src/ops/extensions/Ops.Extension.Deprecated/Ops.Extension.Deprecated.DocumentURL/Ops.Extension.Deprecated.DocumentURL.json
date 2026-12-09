@@ -18,27 +18,27 @@
         "portsOut": [
             {
                 "name": "URL",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Host",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hash",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pathname",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Protocol",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Port",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -23,37 +23,37 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "note",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Channel",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "learn",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Light",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Event Output",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "pressed",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -38,36 +38,36 @@
             {
                 "name": "text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Restart",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Speed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Speed Variation",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Changed",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Finished",
-                "type": "1"
+                "type": 1
             }
         ]
     },

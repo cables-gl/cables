@@ -28,13 +28,13 @@
         "portsIn": [
             {
                 "name": "Array In",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             }
         ]
     },

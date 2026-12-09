@@ -22,55 +22,55 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "RGB",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

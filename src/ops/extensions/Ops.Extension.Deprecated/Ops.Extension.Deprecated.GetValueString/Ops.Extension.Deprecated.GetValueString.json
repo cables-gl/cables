@@ -8,19 +8,19 @@
         "portsIn": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "String",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

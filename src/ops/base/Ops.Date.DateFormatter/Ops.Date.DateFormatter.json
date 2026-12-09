@@ -39,21 +39,21 @@
             {
                 "name": "Timestamp",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Date",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Format",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "StringDate",
-                "type": "5"
+                "type": 5
             }
         ]
     },

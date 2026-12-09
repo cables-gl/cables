@@ -43,26 +43,26 @@
         "portsIn": [
             {
                 "name": "socket",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "topic",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "client id",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "data",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "received",
-                "type": "1"
+                "type": 1
             }
         ]
     },

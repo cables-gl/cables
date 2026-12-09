@@ -39,22 +39,22 @@
         "portsIn": [
             {
                 "name": "refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "FFT Array",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "texture_out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "position",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

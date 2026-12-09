@@ -33,28 +33,28 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "hue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mask",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Offset",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

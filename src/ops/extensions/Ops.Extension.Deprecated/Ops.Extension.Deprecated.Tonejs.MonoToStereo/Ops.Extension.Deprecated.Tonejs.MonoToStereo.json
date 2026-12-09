@@ -10,17 +10,17 @@
         "portsIn": [
             {
                 "name": "Left",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Right",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Stereo",
-                "type": "2"
+                "type": 2
             }
         ]
     },

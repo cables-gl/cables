@@ -36,23 +36,23 @@
         "portsIn": [
             {
                 "name": "Input Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Begin Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "End Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Output Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

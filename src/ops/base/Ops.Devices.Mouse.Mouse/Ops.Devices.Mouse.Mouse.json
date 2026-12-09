@@ -56,91 +56,91 @@
             {
                 "name": "relative",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "normalize",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "smoothSpeed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Area index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Area",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "flip y",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "right click prevent default",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "button down",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "click",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Button Up",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "click right",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "mouseOver",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "button",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

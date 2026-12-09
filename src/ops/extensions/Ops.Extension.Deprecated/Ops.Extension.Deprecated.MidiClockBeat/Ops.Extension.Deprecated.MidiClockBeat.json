@@ -19,36 +19,36 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Beat",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Sub Tick",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Sub Beat",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "BPM",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Tick Duration",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

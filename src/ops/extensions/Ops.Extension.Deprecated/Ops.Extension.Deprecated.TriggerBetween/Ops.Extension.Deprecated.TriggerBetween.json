@@ -17,33 +17,33 @@
         "portsIn": [
             {
                 "name": "Exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number 1",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number 2",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Fract",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

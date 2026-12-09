@@ -12,21 +12,21 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

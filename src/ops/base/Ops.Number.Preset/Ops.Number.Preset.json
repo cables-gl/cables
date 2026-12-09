@@ -88,99 +88,99 @@
         "portsIn": [
             {
                 "name": "data",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "sets",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "presetid",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Interpolation index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Interpolation",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Preset A",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Preset B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fade",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Preset index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Manage Presets",
                 "name": "Preset",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Manage Presets",
                 "name": "Create new",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Manage Presets",
                 "name": "Update",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Manage Presets",
                 "name": "move",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Manage Presets",
                 "name": "Delete",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Manage Presets",
                 "name": "Rename",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Create Variable",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Num Presets",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "current Preset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "dbg_data",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "dbg_sets",
-                "type": "3"
+                "type": 3
             }
         ]
     },

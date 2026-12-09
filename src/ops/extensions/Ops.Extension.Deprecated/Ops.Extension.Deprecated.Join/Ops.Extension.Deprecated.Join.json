@@ -15,21 +15,21 @@
         "portsIn": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Seperator",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "New Line",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

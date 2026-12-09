@@ -33,39 +33,39 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Cast Shadow",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Receive Shadow",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Algorithm index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Samples index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Shadow Settings",
                 "name": "Sample Spread",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Out",
-                "type": "1"
+                "type": 1
             }
         ]
     },

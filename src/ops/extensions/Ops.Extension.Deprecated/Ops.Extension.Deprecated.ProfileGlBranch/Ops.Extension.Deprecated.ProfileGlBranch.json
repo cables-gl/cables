@@ -27,17 +27,17 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Branch Name",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

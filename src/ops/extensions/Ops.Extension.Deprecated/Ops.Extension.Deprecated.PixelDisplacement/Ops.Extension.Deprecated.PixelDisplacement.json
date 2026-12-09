@@ -15,27 +15,27 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "amountX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "amountY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "displaceTex",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

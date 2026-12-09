@@ -26,13 +26,13 @@
         "portsIn": [
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Lines",
-                "type": "3"
+                "type": 3
             }
         ]
     },

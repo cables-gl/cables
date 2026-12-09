@@ -34,23 +34,23 @@
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "family",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Loaded",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loaded Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

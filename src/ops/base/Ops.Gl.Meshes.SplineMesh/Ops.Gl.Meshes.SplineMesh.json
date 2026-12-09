@@ -12,51 +12,51 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Thickness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Calculate Normals",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line Strip",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Num Points",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

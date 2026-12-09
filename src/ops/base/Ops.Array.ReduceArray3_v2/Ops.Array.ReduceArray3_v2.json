@@ -40,23 +40,23 @@
         "portsIn": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Every xth Item",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -19,13 +19,13 @@
         "portsIn": [
             {
                 "name": "Generate",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Id",
-                "type": "5"
+                "type": 5
             }
         ]
     },

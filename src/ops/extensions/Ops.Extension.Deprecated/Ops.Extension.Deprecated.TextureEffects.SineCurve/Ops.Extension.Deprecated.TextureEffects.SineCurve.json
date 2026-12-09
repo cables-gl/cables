@@ -15,53 +15,53 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fill",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "frequency",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "amplitude",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Thickness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Flip",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -11,25 +11,25 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Amount",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spline",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

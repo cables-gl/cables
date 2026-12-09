@@ -15,40 +15,40 @@
         "portsIn": [
             {
                 "name": "refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "FFT size index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Data index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "average volume",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fft",
-                "type": "3"
+                "type": 3
             }
         ]
     },

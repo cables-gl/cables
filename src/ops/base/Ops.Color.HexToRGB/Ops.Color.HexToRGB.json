@@ -33,29 +33,29 @@
             {
                 "name": "Hex",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Bytes",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

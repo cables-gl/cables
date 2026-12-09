@@ -34,17 +34,17 @@
         "portsIn": [
             {
                 "name": "Use Custom Selector",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Selectors",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Is Ready",
-                "type": "0"
+                "type": 0
             }
         ]
     },

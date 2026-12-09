@@ -8,12 +8,12 @@
         "portsIn": [
             {
                 "name": "open",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "URL",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

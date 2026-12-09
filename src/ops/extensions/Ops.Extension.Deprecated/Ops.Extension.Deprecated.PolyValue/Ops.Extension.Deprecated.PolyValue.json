@@ -8,45 +8,45 @@
         "portsIn": [
             {
                 "name": "default",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "min",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "max",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "name",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "title",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "description",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "tab",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "order",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "display",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "value",
-                "type": "0"
+                "type": 0
             }
         ]
     },

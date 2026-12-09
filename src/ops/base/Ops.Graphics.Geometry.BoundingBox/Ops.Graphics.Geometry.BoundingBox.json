@@ -20,23 +20,23 @@
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Depth",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "2"
+                "type": 2
             }
         ]
     },

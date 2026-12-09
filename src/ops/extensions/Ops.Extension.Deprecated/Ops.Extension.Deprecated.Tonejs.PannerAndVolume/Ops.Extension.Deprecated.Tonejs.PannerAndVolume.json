@@ -30,21 +30,21 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Panning",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

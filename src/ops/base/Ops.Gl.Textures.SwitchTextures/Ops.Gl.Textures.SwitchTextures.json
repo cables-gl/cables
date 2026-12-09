@@ -39,87 +39,87 @@
         "portsIn": [
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default Texture Transparent",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture0",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture2",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture3",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture4",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture5",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture6",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture7",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture8",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture9",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture10",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture11",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture12",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture13",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture14",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture15",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             }
         ]
     },

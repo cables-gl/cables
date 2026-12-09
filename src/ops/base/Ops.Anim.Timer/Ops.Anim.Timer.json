@@ -10,23 +10,23 @@
             {
                 "name": "Play",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Speed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

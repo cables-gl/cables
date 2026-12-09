@@ -9,23 +9,23 @@
         "portsIn": [
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Num Subdivs",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "3"
+                "type": 3
             }
         ]
     },

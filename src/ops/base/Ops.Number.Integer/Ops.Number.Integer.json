@@ -29,14 +29,14 @@
             {
                 "name": "Integer",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Number out",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

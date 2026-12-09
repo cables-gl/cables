@@ -50,37 +50,37 @@
             {
                 "name": "MIDI Channel index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "NRPN",
                 "name": "NRPN Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "NRPN",
                 "name": "NRPN Value",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Min In Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Max In Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "MIDI Event Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

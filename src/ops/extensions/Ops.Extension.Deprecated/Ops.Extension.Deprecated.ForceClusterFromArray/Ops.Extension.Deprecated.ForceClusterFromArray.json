@@ -17,41 +17,41 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Positions",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Range Radius",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "attraction",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Angle",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Show",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Num Points",
-                "type": "0"
+                "type": 0
             }
         ]
     },

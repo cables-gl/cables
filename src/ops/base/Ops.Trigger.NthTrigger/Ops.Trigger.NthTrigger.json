@@ -7,18 +7,18 @@
         "portsIn": [
             {
                 "name": "Exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Nth",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

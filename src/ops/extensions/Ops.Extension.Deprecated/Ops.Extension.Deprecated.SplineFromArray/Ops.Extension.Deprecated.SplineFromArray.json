@@ -12,25 +12,25 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Dimensions",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

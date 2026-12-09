@@ -34,21 +34,21 @@
         "portsIn": [
             {
                 "name": "Parent",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Child",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Parent Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Child Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

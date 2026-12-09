@@ -11,71 +11,71 @@
         "portsIn": [
             {
                 "name": "link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Range",
                 "name": "Min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Range",
                 "name": "Max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Range",
                 "name": "Step",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Visibility",
                 "name": "Grey Out",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Visibility",
                 "name": "Visible",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Default",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Default",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "childs",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

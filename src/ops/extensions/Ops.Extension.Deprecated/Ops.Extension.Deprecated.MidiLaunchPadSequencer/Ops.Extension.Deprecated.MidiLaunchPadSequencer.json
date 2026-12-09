@@ -17,26 +17,26 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Beat Position",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Seq",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Seq Out",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -22,32 +22,32 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mask",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

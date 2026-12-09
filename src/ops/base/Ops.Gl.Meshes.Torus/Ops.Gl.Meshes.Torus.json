@@ -16,42 +16,42 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "sides",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "rings",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "innerRadius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "outerRadius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

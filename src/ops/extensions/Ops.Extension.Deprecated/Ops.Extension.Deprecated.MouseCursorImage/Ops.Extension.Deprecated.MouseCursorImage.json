@@ -20,21 +20,21 @@
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Cursor",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Offset X",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ]
     },

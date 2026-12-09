@@ -16,24 +16,24 @@
             {
                 "name": "Duration",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "FPS",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Average FPS",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

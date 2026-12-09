@@ -23,37 +23,37 @@
         "portsIn": [
             {
                 "name": "update",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Controller",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Valid",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

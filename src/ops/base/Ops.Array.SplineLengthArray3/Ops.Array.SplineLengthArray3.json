@@ -33,18 +33,18 @@
         "portsIn": [
             {
                 "name": "Array3x",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Calculate",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

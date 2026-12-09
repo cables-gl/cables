@@ -22,103 +22,103 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Color",
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color Texture",
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Color Texture",
                 "name": "colorizeTexture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Opacity",
                 "name": "textureOpacity",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Alpha Mask Source index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Opacity",
                 "name": "Opacity TexCoords Transform",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Opacity",
                 "name": "Discard Transparent Pixels",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transform",
                 "name": "diffuseRepeatX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transform",
                 "name": "diffuseRepeatY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transform",
                 "name": "Tex Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transform",
                 "name": "Tex Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "billboard",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

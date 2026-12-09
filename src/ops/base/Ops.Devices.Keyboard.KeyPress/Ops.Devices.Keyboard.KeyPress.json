@@ -25,15 +25,15 @@
         "portsOut": [
             {
                 "name": "on press",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "key code",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Char",
-                "type": "0"
+                "type": 0
             }
         ]
     },

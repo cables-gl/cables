@@ -82,81 +82,81 @@
         "portsIn": [
             {
                 "name": "Update State Ports",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Interval",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Iterations",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Playback Rate",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Humanize",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Humanize Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Probability",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Auto Start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stop Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stop",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Cancel Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Cancel",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Mute",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Started",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Progress",
-                "type": "0"
+                "type": 0
             }
         ]
     },

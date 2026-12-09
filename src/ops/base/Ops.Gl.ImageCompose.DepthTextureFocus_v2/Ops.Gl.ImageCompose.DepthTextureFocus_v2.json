@@ -54,47 +54,47 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Depth Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Focus Settings",
                 "name": "Focus",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Focus Settings",
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Focus Settings",
                 "name": "Invert",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Frustum",
                 "name": "nearplane",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Frustum",
                 "name": "farplane",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

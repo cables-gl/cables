@@ -63,46 +63,46 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Node Name",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Transformation",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Mesh",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Childs",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ignore Material",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Found",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

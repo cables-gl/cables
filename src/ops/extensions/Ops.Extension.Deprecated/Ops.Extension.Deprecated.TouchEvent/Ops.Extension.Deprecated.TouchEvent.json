@@ -8,25 +8,25 @@
         "portsIn": [
             {
                 "name": "Event",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Finger 1 X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Finger 1 Y",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Finger 2 X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Finger 2 Y",
-                "type": "0"
+                "type": 0
             }
         ]
     },

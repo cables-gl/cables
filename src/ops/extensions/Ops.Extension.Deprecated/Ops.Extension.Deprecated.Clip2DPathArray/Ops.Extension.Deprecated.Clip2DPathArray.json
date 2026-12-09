@@ -8,27 +8,27 @@
         "portsIn": [
             {
                 "name": "Array2x",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Left",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Right",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Top",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Bottom",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result Array2x",
-                "type": "3"
+                "type": 3
             }
         ]
     },

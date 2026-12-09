@@ -59,44 +59,44 @@
             {
                 "name": "Volume",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "File",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Play",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pause",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Rewind",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Seek Position (Seconds)",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Jump To Seek Position",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Duration",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

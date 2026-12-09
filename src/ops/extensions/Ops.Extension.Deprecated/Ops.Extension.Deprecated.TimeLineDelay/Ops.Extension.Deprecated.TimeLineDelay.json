@@ -8,21 +8,21 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "delay",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

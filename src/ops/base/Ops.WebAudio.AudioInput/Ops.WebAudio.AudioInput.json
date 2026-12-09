@@ -30,18 +30,18 @@
         "portsIn": [
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Listening",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

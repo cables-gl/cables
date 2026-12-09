@@ -144,184 +144,184 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Diffuse Color",
                 "name": "R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Diffuse Color",
                 "name": "G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Diffuse Color",
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Diffuse Color",
                 "name": "A",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Oren-Nayar Diffuse",
                 "name": "Albedo",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Oren-Nayar Diffuse",
                 "name": "Roughness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel Exponent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Fresnel",
                 "name": "Fresnel B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular",
                 "name": "Shininess",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular",
                 "name": "Specular Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Textures",
                 "name": "Diffuse Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Specular Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Normal Map",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "AO Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Emissive Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Opacity Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture Transforms",
                 "name": "Diffuse Repeat X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Diffuse Repeat Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Texture Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Texture Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Specular Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Normal Map Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "AO Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Emissive Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Alpha Mask Source index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

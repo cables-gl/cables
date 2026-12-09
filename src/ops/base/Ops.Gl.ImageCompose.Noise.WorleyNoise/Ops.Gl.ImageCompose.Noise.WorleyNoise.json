@@ -31,65 +31,65 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Invert",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "RangeA",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "RangeB",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Tileable",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

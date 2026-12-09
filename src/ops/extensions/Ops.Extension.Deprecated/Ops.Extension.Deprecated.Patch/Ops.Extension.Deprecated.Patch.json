@@ -7,11 +7,11 @@
         "portsIn": [
             {
                 "name": "patchId",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "dyn",
-                "type": "4"
+                "type": 4
             }
         ]
     },

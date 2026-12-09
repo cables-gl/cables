@@ -20,40 +20,40 @@
             {
                 "name": "visible",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "focus",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "blur",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "text",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "cursorPos",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "focussed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "escape pressed",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Element",
-                "type": "2"
+                "type": 2
             }
         ]
     },

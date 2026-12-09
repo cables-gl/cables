@@ -10,33 +10,33 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "width",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "height",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "length",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "center",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

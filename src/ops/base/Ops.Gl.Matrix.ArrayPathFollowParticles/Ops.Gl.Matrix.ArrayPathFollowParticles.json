@@ -16,41 +16,41 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Num Particles",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Length",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spread",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Distance",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "RandomSpeed",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

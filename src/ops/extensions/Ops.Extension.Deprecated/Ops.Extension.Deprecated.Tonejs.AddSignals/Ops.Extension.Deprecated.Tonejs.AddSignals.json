@@ -10,17 +10,17 @@
         "portsIn": [
             {
                 "name": "Signal 1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Signal 2",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

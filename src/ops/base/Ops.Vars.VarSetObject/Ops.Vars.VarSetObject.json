@@ -20,7 +20,7 @@
         "portsIn": [
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -22,42 +22,42 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "image",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "farplane",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "nearplane",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Invert",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -74,65 +74,65 @@
         "portsIn": [
             {
                 "name": "Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Detune",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Harmonicity",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Modulation Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Phase",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Sync Frequency",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Start Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stop",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Stop Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Auto Start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Mute",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

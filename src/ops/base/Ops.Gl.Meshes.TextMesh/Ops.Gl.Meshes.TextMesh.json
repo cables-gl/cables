@@ -15,77 +15,77 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Font",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "align",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "vertical align",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line Height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Letter Spacing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Font Available",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

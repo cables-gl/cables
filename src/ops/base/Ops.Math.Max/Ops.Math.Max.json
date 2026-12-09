@@ -25,19 +25,19 @@
             {
                 "name": "value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Maximum",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -23,65 +23,65 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Square Look",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Threshold",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Radius Low",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Radius High",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

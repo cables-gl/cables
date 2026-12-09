@@ -22,82 +22,82 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Transform index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Transform",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Input index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Axis index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Axis",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Method index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Method",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Normalize",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smoothstep",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Colorize",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Color Mul",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Position Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

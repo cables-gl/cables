@@ -25,92 +25,92 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "movement x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "movement y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "movement z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "lifetime",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Lifetime Minimum",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "lifeTimePercent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random 1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random 2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random 3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -19,41 +19,41 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Event Output",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Key Pressed",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Key Released",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Note",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Channel",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Device",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

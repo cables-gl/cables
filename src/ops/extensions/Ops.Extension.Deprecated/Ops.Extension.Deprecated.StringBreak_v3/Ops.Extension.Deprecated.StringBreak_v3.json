@@ -23,18 +23,18 @@
         "portsIn": [
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Max chars per line",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

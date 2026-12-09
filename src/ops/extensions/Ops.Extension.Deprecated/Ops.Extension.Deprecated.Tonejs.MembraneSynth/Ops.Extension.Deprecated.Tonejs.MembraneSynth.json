@@ -10,29 +10,29 @@
         "portsIn": [
             {
                 "name": "Oscillator Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Envelope",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Octaves",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pitch Decay",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -47,49 +47,49 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Node Name",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Steps",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Timing",
                 "name": "Full Animation",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Timing",
                 "name": "Start",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Timing",
                 "name": "Length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Found",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Positions",
-                "type": "3"
+                "type": 3
             }
         ]
     },

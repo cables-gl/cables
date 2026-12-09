@@ -27,21 +27,21 @@
         "portsIn": [
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Relative To Now",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Tone Time",
-                "type": "0"
+                "type": 0
             }
         ]
     },

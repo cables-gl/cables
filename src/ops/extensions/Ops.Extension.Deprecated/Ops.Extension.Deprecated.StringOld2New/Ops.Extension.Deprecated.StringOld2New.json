@@ -33,13 +33,13 @@
             {
                 "name": "String",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

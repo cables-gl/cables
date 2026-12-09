@@ -12,25 +12,25 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "0 to x / -x to x ",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "max",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random seed",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

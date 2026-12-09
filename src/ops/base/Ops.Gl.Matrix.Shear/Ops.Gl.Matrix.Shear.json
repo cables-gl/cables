@@ -14,23 +14,23 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shearX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "shearY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -22,28 +22,28 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Radius Inner",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Radius Outer",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Crop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

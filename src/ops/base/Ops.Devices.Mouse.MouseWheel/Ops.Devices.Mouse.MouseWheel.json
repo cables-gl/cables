@@ -22,68 +22,68 @@
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "delay",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "prevent scroll",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Flip Direction",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Area index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "absolute value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "delta",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

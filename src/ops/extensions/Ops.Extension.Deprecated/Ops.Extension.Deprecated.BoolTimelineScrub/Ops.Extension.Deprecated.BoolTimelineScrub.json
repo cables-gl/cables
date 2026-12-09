@@ -8,29 +8,29 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "state",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "anim value",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Percentage",
-                "type": "0"
+                "type": 0
             }
         ]
     },

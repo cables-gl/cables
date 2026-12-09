@@ -24,17 +24,17 @@
         "portsIn": [
             {
                 "name": "Source Array",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Source Array Out",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Array Copy",
-                "type": "3"
+                "type": 3
             }
         ]
     },

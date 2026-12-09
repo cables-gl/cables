@@ -56,47 +56,47 @@
             {
                 "name": "Client Name",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Broker URL",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Username",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Password",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Port",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Use SSL",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reconnect",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "MQTT Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Connected",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

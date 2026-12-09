@@ -8,13 +8,13 @@
         "portsIn": [
             {
                 "name": "Array2x",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Array3x",
-                "type": "3"
+                "type": 3
             }
         ]
     },

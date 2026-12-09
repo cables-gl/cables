@@ -11,41 +11,41 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "depth texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "nearplane",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "farplane",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "depth start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "depth end",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "iterations",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "direction",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

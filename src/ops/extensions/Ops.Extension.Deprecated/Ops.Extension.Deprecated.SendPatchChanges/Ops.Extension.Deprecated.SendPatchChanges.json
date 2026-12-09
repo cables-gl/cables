@@ -18,15 +18,15 @@
         "portsIn": [
             {
                 "name": "Connection",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reload listeners on Save",
-                "type": "0"
+                "type": 0
             }
         ]
     },

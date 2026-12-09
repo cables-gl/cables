@@ -20,35 +20,35 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "center",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Render",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Vertex Colors",
-                "type": "3"
+                "type": 3
             }
         ]
     },

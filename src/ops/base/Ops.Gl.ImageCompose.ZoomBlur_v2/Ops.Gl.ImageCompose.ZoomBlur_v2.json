@@ -30,51 +30,51 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Samples",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Strengh Map",
                 "name": "Strength Map",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Strengh Map",
                 "name": "Source Strength Map index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Strengh Map",
                 "name": "Invert Strength Map",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

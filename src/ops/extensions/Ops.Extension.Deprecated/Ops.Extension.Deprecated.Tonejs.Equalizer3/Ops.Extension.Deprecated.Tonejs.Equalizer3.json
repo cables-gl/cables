@@ -10,37 +10,37 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Low",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Mid",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "High",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Q",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Low Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "High Frequency",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

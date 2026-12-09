@@ -59,32 +59,32 @@
         "portsIn": [
             {
                 "name": "text",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "separator",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Numbers",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Parsed",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

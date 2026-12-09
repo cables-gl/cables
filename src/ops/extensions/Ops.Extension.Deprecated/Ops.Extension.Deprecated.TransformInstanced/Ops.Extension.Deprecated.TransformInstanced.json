@@ -25,83 +25,83 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ending",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Transition Distance",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rot X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rot Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rot Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

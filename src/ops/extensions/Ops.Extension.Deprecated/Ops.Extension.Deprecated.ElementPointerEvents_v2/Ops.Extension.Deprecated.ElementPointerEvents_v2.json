@@ -25,49 +25,49 @@
         "portsIn": [
             {
                 "name": "Dom Element",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Event Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Pointer Down",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Enter",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Up",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Move",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Over",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Leave",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Pointer Cancel",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Event Name",
-                "type": "5"
+                "type": 5
             }
         ]
     },

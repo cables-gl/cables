@@ -24,13 +24,13 @@
         "portsIn": [
             {
                 "name": "Frequency",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Note",
-                "type": "0"
+                "type": 0
             }
         ]
     },

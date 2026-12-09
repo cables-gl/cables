@@ -11,77 +11,77 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "diffuse",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "normal",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "normalScale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "specular",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "specular matcap",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "diffuseRepeatX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuseRepeatY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Opacity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "calc normal tangents",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "projectCoords",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "normalRepeatX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "normalRepeatY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

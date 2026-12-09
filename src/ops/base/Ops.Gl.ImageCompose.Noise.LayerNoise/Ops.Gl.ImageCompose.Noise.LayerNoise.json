@@ -28,85 +28,85 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "RGBA",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "layers",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "factor",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "exponent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scrollX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scrollY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scrollZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Tileable",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -73,45 +73,45 @@
         "portsIn": [
             {
                 "name": "Message in",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Osc Address",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Learn",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Message through",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Received",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Number 0",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number 1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number 2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number 3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

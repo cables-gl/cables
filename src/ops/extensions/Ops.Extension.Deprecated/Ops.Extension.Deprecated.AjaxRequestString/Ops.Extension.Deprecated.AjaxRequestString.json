@@ -19,28 +19,28 @@
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "reload",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "JsonP",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Is Loading",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

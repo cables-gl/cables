@@ -14,31 +14,31 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Letter Spacing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "align index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "align",
-                "type": "5"
+                "type": 5
             }
         ]
     },

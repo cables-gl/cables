@@ -21,157 +21,157 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Area index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Invert Area",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Method index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Falloff",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Collision",
                 "name": "Boncyness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Collision",
                 "name": "Dir Randomness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Collision",
                 "name": "inForceOutwards",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Positions",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Absolute Velocity",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Lifetime",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Multiply",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Age Activation",
                 "name": "Timing Internal",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Age Activation",
                 "name": "Age Start",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Age Activation",
                 "name": "Age End",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Age Activation",
                 "name": "Age Fade Duration",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Visual Helper",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

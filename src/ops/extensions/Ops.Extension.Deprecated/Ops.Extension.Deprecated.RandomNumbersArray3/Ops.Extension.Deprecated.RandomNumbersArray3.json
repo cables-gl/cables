@@ -69,50 +69,50 @@
             {
                 "name": "numValues",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Last == First",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Integer",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "values",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Total points",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

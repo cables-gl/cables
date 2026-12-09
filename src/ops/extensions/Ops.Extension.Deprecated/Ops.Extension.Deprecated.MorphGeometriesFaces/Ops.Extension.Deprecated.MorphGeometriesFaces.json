@@ -22,33 +22,33 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Geometry 1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Geometry 2",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Fade",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "End",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

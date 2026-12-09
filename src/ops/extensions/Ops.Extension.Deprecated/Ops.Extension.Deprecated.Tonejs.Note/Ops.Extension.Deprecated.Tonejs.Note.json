@@ -7,21 +7,21 @@
         "portsIn": [
             {
                 "name": "Tone",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Append Octave",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Octave",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Note Out",
-                "type": "0"
+                "type": 0
             }
         ]
     },

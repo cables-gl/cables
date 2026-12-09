@@ -23,23 +23,23 @@
         "portsIn": [
             {
                 "name": "link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Id",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "childs",
-                "type": "2"
+                "type": 2
             }
         ]
     },

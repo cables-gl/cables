@@ -17,36 +17,36 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Diagram",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Extrude Cell Center",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ignore Border Cells",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Calc Normals",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

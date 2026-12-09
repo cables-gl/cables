@@ -47,38 +47,38 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

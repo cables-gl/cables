@@ -10,58 +10,58 @@
         "portsIn": [
             {
                 "name": "link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Add Preset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Update current Preset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Preset 0",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 2",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 3",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 4",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 5",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 6",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Preset 7",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Children",
-                "type": "2"
+                "type": 2
             }
         ]
     },

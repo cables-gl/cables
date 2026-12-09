@@ -42,33 +42,33 @@
         "portsIn": [
             {
                 "name": "Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Vibrato Amount",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Vibrato Rate",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Harmonicity",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Portamento",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

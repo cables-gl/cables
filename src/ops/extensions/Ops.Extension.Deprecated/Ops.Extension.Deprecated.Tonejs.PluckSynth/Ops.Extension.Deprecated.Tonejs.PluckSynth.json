@@ -10,25 +10,25 @@
         "portsIn": [
             {
                 "name": "Attack Noise",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Resonance",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Dampening",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

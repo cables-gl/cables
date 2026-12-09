@@ -11,53 +11,53 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "id",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Point",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "show",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Title",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Text",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ignore Mouse",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Hovering",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hover Index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clicked",
-                "type": "1"
+                "type": 1
             }
         ]
     },

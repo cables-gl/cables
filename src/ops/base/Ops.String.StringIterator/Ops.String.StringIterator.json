@@ -8,29 +8,29 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "String",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Character",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Length",
-                "type": "0"
+                "type": 0
             }
         ]
     },

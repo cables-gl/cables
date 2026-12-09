@@ -22,42 +22,42 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mapping index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Gamma Correct",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Gamma",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Selected Mapping",
-                "type": "5"
+                "type": 5
             }
         ]
     },

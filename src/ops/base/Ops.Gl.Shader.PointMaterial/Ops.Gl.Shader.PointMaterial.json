@@ -84,99 +84,99 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Size",
                 "name": "PointSize",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Random Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Round",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Scale by Distance",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "preMultiplied alpha",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "Vertex Colors",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture",
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture",
                 "name": "Texture Mask",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture",
                 "name": "colorizeTexture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture",
                 "name": "texture Lookup",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

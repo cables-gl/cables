@@ -42,37 +42,37 @@
         "portsIn": [
             {
                 "name": "audio in",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "IR Options",
                 "name": "impulse response",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "IR Options",
                 "name": "IR Gain",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "IR Options",
                 "name": "normalize",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Output",
                 "name": "Output Gain",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

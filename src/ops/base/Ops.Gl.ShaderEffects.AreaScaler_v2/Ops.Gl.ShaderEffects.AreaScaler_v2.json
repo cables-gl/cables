@@ -85,79 +85,79 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Area size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Source index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Influence",
                 "name": "Source",
-                "type": "5"
+                "type": 5
             },
             {
                 "group": "Influence",
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Influence",
                 "name": "Smoothstep",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Influence",
                 "name": "Min Size Original",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clamp size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clamp min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clamp max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Pos Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

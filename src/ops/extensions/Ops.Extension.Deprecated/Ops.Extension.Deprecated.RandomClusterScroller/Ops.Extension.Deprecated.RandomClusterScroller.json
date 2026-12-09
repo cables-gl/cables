@@ -12,41 +12,41 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "num",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "blur",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min Size",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Size",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Opacity",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Primitive",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

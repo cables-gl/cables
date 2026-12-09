@@ -15,58 +15,58 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "posX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "rotX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "rotY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "isLocked",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

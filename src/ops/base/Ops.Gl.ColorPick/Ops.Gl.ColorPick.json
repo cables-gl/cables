@@ -44,39 +44,39 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

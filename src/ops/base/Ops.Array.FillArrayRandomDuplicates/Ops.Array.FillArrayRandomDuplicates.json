@@ -37,32 +37,32 @@
         "portsIn": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Num Elements",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Calculate",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shuffle all",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -38,23 +38,23 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

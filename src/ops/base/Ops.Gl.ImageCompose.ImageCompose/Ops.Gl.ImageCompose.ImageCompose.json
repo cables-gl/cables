@@ -29,72 +29,72 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Texture Size",
                 "name": "use viewport size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Size",
                 "name": "width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Size",
                 "name": "height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "filter index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Settings",
                 "name": "filter",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "wrap index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Settings",
                 "name": "wrap",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Settings",
                 "name": "HDR",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Background Alpha",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture_out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Aspect Ratio",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

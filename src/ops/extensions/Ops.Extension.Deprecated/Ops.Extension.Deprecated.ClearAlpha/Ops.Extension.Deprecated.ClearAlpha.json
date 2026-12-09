@@ -8,13 +8,13 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

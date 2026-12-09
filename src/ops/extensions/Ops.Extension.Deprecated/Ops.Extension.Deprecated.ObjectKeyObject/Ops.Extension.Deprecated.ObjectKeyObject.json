@@ -27,22 +27,22 @@
         "portsIn": [
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Key",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Object Value",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Result Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -17,33 +17,33 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Num",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Index",
-                "type": "0"
+                "type": 0
             }
         ]
     },

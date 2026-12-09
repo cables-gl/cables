@@ -32,62 +32,62 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "use viewport size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "filter index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "filter",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "wrap index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "wrap",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "HDR",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clear",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture_out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

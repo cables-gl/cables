@@ -20,11 +20,11 @@
             {
                 "name": "Number",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             }
         ]
     },

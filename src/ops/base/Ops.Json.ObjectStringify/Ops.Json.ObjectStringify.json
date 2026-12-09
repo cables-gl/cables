@@ -13,17 +13,17 @@
         "portsIn": [
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "beautify",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

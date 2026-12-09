@@ -36,21 +36,21 @@
         "portsIn": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

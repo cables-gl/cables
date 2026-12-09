@@ -25,14 +25,14 @@
             {
                 "name": "File",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "URL",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

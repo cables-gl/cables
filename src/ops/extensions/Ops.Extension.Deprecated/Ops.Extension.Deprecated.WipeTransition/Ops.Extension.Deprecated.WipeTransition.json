@@ -21,25 +21,25 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "fade",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fadeWidth",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "image",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

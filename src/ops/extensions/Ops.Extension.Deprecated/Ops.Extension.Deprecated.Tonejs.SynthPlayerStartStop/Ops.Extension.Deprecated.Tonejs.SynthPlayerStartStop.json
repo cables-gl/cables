@@ -11,36 +11,36 @@
         "portsIn": [
             {
                 "name": "Synth",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Start Play",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Stop Play",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Note",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

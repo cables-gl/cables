@@ -17,52 +17,52 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Attribute index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

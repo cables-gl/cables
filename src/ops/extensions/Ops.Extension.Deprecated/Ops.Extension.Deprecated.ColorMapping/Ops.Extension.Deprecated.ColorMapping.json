@@ -10,25 +10,25 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "image",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Axis",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Position",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -24,19 +24,19 @@
             {
                 "name": "parameter",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -11,33 +11,33 @@
         "portsIn": [
             {
                 "name": "Element Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Id",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Class",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Text",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Inline Style",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Visible",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "DOM Element",
-                "type": "2"
+                "type": 2
             }
         ]
     },

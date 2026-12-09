@@ -17,17 +17,17 @@
         "portsIn": [
             {
                 "name": "Value",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default Value",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

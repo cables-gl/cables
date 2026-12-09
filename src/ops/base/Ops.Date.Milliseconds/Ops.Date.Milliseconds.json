@@ -30,14 +30,14 @@
         "portsIn": [
             {
                 "name": "update",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

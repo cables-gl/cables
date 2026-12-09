@@ -18,13 +18,13 @@
         "portsIn": [
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -45,43 +45,43 @@
             {
                 "name": "Formula index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "A",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "B",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "C",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "D",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Total points",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

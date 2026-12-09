@@ -17,28 +17,28 @@
         "portsIn": [
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Attraction",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Range",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -42,21 +42,21 @@
             {
                 "name": "Boolean",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "True",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "False",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

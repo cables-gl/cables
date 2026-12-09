@@ -8,7 +8,7 @@
         "portsIn": [
             {
                 "name": "Frame",
-                "type": "0"
+                "type": 0
             }
         ]
     },

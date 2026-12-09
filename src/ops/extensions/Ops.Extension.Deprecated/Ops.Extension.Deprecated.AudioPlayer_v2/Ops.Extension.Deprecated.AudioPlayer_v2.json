@@ -60,47 +60,47 @@
         "portsIn": [
             {
                 "name": "File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Play",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Autoplay",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Synchronized Player",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Playing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ended",
-                "type": "1"
+                "type": 1
             }
         ]
     },

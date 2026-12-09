@@ -29,93 +29,93 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Inner",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Stretch",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Style",
                 "name": "fallOff",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Style",
                 "name": "fade Out",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Style",
                 "name": "warn overflow",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

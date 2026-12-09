@@ -12,26 +12,26 @@
             {
                 "name": "URL",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Connected",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Connection",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Received Data",
-                "type": "1"
+                "type": 1
             }
         ]
     },

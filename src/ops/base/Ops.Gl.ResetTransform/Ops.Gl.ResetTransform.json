@@ -31,28 +31,28 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reset Model Transform",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reset View Transform",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default View",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

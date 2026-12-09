@@ -8,29 +8,29 @@
         "portsIn": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "BPM",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "beat num",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "percent",
-                "type": "0"
+                "type": 0
             }
         ]
     },

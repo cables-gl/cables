@@ -12,35 +12,35 @@
         "portsIn": [
             {
                 "name": "refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Data",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "average volume",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fft",
-                "type": "3"
+                "type": 3
             }
         ]
     },

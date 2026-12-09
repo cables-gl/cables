@@ -12,7 +12,7 @@
         "portsIn": [
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             }
         ]
     },

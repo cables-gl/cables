@@ -11,29 +11,29 @@
         "portsIn": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Values",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Type",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Index",
-                "type": "0"
+                "type": 0
             }
         ]
     },

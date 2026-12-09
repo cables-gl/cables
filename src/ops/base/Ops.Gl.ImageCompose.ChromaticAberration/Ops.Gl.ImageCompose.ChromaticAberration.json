@@ -28,44 +28,44 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pixel",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Lens Distort",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mask",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

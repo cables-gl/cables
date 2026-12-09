@@ -30,43 +30,43 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "span index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "reduceMin",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "reduceMul",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "use viewport size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

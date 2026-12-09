@@ -22,132 +22,132 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "MatCap",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "Diffuse",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "Normal",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "Specular",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "Specular MatCap",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "AO Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture maps",
                 "name": "Opacity Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Color",
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "Opacity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "AO Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "calc normal tangents",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "projectCoords index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Screen Space Normals",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Alpha Mask Source index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Opacity",
                 "name": "Opacity TexCoords Transform",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Opacity",
                 "name": "Discard Transparent Pixels",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

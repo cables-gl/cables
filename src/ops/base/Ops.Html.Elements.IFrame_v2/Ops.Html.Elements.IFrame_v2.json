@@ -43,34 +43,34 @@
                 "group": "Size",
                 "name": "width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Attributes",
                 "name": "URL",
-                "type": "5"
+                "type": 5
             },
             {
                 "group": "Attributes",
                 "name": "ID",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Show Border",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Element",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -45,28 +45,28 @@
             {
                 "name": "Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

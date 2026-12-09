@@ -25,24 +25,24 @@
             {
                 "name": "string1",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "string2",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "New Line",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

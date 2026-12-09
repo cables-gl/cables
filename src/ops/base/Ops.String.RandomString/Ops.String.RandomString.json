@@ -8,21 +8,21 @@
         "portsIn": [
             {
                 "name": "chars",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Length",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Generate",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

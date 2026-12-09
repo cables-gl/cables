@@ -11,43 +11,43 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "left",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "right",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "bottom",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "top",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "frustum near",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "frustum far",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

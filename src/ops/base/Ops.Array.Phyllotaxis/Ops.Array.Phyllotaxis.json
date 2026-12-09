@@ -18,28 +18,28 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Param",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Coordinates",
-                "type": "3"
+                "type": 3
             }
         ]
     },

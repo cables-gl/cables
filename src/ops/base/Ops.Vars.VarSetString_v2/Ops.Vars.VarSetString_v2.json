@@ -46,7 +46,7 @@
         "portsIn": [
             {
                 "name": "Value",
-                "type": "5"
+                "type": 5
             }
         ]
     },

@@ -40,27 +40,27 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "callback name",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "value 1",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "value 2",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "value 3",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

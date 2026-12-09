@@ -18,13 +18,13 @@
         "portsIn": [
             {
                 "name": "Connection",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Message",
-                "type": "0"
+                "type": 0
             }
         ]
     },

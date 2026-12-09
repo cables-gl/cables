@@ -25,33 +25,33 @@
         "portsIn": [
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Max Distance",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Triangles Per Point",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line Probability",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hole Probability",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Triangles",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Lines",
-                "type": "3"
+                "type": 3
             }
         ]
     },

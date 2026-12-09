@@ -11,25 +11,25 @@
         "portsIn": [
             {
                 "name": "Interval",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Duration",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Event Time",
-                "type": "0"
+                "type": 0
             }
         ]
     },

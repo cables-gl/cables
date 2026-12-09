@@ -10,49 +10,49 @@
         "portsIn": [
             {
                 "name": "Play",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Sample (AudioBuffer)",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Detune",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Drift",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Playback Rate",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Overlap",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Grain Size",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop Start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop End",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

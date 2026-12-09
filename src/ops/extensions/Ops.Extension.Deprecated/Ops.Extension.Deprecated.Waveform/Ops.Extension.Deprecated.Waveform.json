@@ -62,50 +62,50 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Audio Buffer",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Samples Per Pixel",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Show bottom half",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center Origin",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Render Active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Spline Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -20,65 +20,65 @@
         "portsIn": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuseRepeatX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuseRepeatY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texOffsetX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texOffsetY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texDiffuse",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

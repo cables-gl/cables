@@ -55,61 +55,61 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Area Position",
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Area Position",
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Area Position",
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Multiply x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Multiply y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Multiply z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

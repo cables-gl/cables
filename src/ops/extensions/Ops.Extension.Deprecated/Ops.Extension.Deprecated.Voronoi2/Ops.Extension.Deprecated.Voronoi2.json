@@ -17,75 +17,75 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Site Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Render",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Invert",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ignore Border Cells",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fill",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Extrude Cell Center",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Out Size Start",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Out Size End",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Calc Normals",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Center Points",
-                "type": "3"
+                "type": 3
             }
         ]
     },
