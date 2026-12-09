@@ -49,50 +49,50 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geom",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Limit Number of Instances",
                 "name": "Limit Instances",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Limit Number of Instances",
                 "name": "Limit",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Parameters",
                 "name": "positions",
-                "type": "3"
+                "type": 3
             },
             {
                 "group": "Parameters",
                 "name": "Scale Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "group": "Parameters",
                 "name": "Rotations",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

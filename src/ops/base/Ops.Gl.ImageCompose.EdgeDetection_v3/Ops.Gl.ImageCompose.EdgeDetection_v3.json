@@ -61,40 +61,40 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mul Color",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

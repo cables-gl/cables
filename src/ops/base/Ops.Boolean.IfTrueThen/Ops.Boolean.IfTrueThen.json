@@ -29,22 +29,22 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "boolean",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "then",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "else",
-                "type": "1"
+                "type": 1
             }
         ]
     },

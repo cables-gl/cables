@@ -22,96 +22,96 @@
         "portsIn": [
             {
                 "name": "Trigger 0",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 0",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 1",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 2",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 3",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 4",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 4",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 5",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 5",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 6",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 6",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger 7",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value 7",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default Value",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Last Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Triggered",
-                "type": "1"
+                "type": 1
             }
         ]
     },

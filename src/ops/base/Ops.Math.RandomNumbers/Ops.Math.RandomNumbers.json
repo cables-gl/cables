@@ -12,46 +12,46 @@
             {
                 "name": "index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Value Range",
                 "name": "Max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Integer",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

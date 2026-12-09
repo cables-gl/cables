@@ -15,42 +15,42 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "slices",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "stacks",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start Slice",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -24,19 +24,19 @@
         "portsIn": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "separator",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "string",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -20,37 +20,37 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scaleX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scaleY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scaleZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -29,17 +29,17 @@
         "portsIn": [
             {
                 "name": "Input String",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Separator",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "3"
+                "type": 3
             }
         ]
     },

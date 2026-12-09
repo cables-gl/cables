@@ -73,65 +73,65 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Zoom",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Iterations",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Seed",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spot edge",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Gamma",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -40,61 +40,61 @@
         "portsIn": [
             {
                 "name": "Link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input Red",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input Green",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input Blue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Default",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Default",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Children",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Red",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Green",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Blue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hex",
-                "type": "5"
+                "type": 5
             }
         ]
     },

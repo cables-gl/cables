@@ -30,16 +30,16 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

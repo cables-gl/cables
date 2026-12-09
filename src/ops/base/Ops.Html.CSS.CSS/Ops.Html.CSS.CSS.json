@@ -19,7 +19,7 @@
         "portsIn": [
             {
                 "name": "css code",
-                "type": "0"
+                "type": 0
             }
         ]
     },

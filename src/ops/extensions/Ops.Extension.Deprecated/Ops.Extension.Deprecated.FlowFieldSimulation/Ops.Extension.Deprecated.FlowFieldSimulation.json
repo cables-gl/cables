@@ -11,53 +11,53 @@
         "portsIn": [
             {
                 "name": "exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Respawn all",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Damping",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Speed",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "color",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "force",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "offset",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Die Slow",
-                "type": "0"
+                "type": 0
             }
         ]
     },

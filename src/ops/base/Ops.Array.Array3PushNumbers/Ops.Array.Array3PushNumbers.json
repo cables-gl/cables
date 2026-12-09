@@ -18,36 +18,36 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Value 1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Value 2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Value 3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

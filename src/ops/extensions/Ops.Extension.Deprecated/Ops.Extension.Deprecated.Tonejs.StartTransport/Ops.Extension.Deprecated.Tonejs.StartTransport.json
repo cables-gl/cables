@@ -10,15 +10,15 @@
         "portsIn": [
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset",
-                "type": "0"
+                "type": 0
             }
         ]
     },

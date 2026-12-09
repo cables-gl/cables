@@ -51,47 +51,47 @@
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "play",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Autoplay",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "volume",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Synchronized Player",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "playing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "ended",
-                "type": "1"
+                "type": 1
             }
         ]
     },

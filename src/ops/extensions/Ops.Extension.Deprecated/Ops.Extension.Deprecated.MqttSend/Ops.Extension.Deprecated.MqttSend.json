@@ -39,27 +39,27 @@
         "portsIn": [
             {
                 "name": "MQTT Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Message",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Channel",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Send",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "MQTT Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

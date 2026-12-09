@@ -50,28 +50,28 @@
         "portsIn": [
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Divisor",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -117,111 +117,111 @@
         "portsIn": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Axiom / seed",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Constant 1",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rule 1",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Constant 2",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rule 2",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Constant 3",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rule 3",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Constant 4",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rule 4",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Iterations",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Step length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Step scale multiplier",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Default angle",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotation multiplier",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "random strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Out trigger geometry",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Line/point trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points out",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Max Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Final generated string",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

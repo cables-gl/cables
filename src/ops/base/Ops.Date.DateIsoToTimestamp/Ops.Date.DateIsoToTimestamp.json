@@ -21,14 +21,14 @@
         "portsIn": [
             {
                 "name": "datetime",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "timestamp",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

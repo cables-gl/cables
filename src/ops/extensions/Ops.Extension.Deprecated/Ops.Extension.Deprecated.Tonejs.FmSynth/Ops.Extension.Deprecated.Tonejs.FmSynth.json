@@ -11,49 +11,49 @@
         "portsIn": [
             {
                 "name": "Oscillator Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Envelope",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Modulation Oscillator Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Modulation Index",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Modulation Envelope",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Detune",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Harmonicity",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Partamento",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -18,23 +18,23 @@
         "portsIn": [
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Html Id",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Perspective",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -28,65 +28,65 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Sharp",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Aspect",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -14,26 +14,26 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "ShaderToy ID",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Result",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

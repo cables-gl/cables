@@ -22,17 +22,17 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Texture",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -14,32 +14,32 @@
         "portsIn": [
             {
                 "name": "geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Sort index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Min Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Values",
-                "type": "3"
+                "type": 3
             }
         ]
     },

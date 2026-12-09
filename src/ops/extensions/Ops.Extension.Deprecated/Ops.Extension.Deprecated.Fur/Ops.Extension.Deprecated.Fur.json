@@ -22,45 +22,45 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Layer",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num Layers",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Tex Structure",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Tex Color",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Tex Length",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

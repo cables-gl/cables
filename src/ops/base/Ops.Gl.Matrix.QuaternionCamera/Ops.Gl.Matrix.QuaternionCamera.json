@@ -26,63 +26,63 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "eyeX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "eyeY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "eyeZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "quatX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "quatY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "quatZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "quatW",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "upX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "upY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "upZ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -28,27 +28,27 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Supported",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Is Locked",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

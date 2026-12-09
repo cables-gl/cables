@@ -28,23 +28,23 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clear",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

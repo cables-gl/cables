@@ -12,33 +12,33 @@
         "portsIn": [
             {
                 "name": "Screenshot",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Filename",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Use Canvas Size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Finished",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -46,49 +46,49 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Attack",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Decay",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Sustain",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Release",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Attack Curve",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Release Curve",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Exponent",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

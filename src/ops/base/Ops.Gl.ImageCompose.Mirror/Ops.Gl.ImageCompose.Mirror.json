@@ -23,33 +23,33 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "axis index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "flip",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

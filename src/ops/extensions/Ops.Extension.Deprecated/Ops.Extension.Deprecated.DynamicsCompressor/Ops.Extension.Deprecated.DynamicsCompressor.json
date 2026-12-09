@@ -55,47 +55,47 @@
         "portsIn": [
             {
                 "name": "audio in",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "threshold",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "knee",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "ratio",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "attack",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "release",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "reduction",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

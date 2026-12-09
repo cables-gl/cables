@@ -8,29 +8,29 @@
         "portsIn": [
             {
                 "name": "Latitude",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Longitude",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "MapWidth",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "MapHeight",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
-                "type": "0"
+                "type": 0
             }
         ]
     },

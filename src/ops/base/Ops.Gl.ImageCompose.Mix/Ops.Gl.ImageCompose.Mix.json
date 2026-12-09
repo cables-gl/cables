@@ -16,28 +16,28 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Texture 1",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Fade",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Texture 2",
                 "objType": "texture",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

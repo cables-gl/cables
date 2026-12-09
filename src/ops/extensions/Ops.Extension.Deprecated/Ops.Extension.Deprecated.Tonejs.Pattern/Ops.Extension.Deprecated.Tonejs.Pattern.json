@@ -11,61 +11,61 @@
         "portsIn": [
             {
                 "name": "Interval",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Note Values",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Pattern Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Start Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stop",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Stop Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Humanize",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Humanize Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mute",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Probability",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Event Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Note",
-                "type": "0"
+                "type": 0
             }
         ]
     },

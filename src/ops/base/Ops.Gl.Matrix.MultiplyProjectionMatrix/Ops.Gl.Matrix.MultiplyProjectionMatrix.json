@@ -22,17 +22,17 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Matrix",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

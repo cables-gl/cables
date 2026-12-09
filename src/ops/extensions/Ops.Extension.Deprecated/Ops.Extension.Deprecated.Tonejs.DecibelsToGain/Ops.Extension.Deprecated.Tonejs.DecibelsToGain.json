@@ -21,14 +21,14 @@
             {
                 "name": "Decibels",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Gain",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

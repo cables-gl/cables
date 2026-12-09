@@ -15,29 +15,29 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Amount",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "lensRadius1",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "lensRadius2",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ratio",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

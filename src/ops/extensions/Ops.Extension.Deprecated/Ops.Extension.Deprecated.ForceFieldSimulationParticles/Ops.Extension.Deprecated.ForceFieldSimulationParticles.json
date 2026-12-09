@@ -19,70 +19,70 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Size Area X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Area Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Area Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Particles",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Speed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Lifetime",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fade Birth Death",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Show",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spawn Positions",
-                "type": "3"
+                "type": 3
             }
         ]
     },

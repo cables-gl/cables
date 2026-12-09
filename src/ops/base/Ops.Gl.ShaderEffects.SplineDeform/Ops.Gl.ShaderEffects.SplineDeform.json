@@ -26,27 +26,27 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -39,135 +39,135 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "blendMode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "blendMode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "image",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "removeAlphaSrc",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Mask",
                 "name": "imageAlpha",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "alphaSrc index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Mask",
                 "name": "alphaSrc",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Mask",
                 "name": "invert alpha channel",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Aspect Ratio",
                 "name": "Aspect Ratio",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stretch Axis index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Aspect Ratio",
                 "name": "Stretch Axis",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Aspect Ratio",
                 "name": "Position",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Aspect Ratio",
                 "name": "Crop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "flip x",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "flip y",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Transform",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Position X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Position Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotation",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clip Repeat",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

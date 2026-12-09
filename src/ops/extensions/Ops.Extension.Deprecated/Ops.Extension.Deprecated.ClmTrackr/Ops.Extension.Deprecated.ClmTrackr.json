@@ -17,71 +17,71 @@
         "portsIn": [
             {
                 "name": "Press me",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Face Outline",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Right Eyebrow",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Left Eyebrow",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Left Eye",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Left Pupil",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Right Eye",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Right Pupil",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Nose Line",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Nose Shape",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Lips Outer",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Lips Inner",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Positions 2D",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Score",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -11,28 +11,28 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Threshold",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Attack",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Release",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

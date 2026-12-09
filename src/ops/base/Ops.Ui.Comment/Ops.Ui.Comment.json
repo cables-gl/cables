@@ -21,11 +21,11 @@
         "portsIn": [
             {
                 "name": "title",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "text",
-                "type": "5"
+                "type": 5
             }
         ]
     },

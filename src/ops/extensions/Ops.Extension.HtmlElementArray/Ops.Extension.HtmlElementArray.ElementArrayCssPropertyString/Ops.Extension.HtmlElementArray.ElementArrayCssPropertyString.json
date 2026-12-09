@@ -24,32 +24,32 @@
             {
                 "group": "Element",
                 "name": "Element",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Attributes",
                 "name": "Property",
-                "type": "5"
+                "type": 5
             },
             {
                 "group": "Attributes",
                 "name": "Value",
-                "type": "5"
+                "type": 5
             },
             {
                 "group": "Attributes",
                 "name": "Value Suffix",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "HTML Element",
-                "type": "2"
+                "type": 2
             }
         ]
     },

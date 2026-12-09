@@ -8,29 +8,29 @@
         "portsIn": [
             {
                 "name": "update",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Duration",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Value True",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Value False",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -22,13 +22,13 @@
         "portsIn": [
             {
                 "name": "Reset",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

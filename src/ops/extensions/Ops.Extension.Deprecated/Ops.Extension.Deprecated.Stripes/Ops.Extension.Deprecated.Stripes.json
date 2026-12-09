@@ -15,49 +15,49 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "num",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "width",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "axis",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "offset",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Gradients",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -12,19 +12,19 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry 0",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "geometry 1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "fade",
-                "type": "0"
+                "type": 0
             }
         ]
     },

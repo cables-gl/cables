@@ -22,72 +22,72 @@
             {
                 "name": "text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fontSize",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Maximize Size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "align",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "vertical align",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "font",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "line distance",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "border",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reuse Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Ratio",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -11,83 +11,83 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "screen space",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "direction",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a1",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "a3",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -18,7 +18,7 @@
         "portsIn": [
             {
                 "name": "Close",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -22,18 +22,18 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Joint index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -18,18 +18,18 @@
             {
                 "name": "type",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "frequency",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

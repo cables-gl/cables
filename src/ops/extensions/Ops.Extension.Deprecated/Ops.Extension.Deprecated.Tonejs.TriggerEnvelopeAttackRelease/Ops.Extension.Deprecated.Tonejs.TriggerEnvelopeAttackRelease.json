@@ -11,23 +11,23 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Duration",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger Attack Release",
-                "type": "1"
+                "type": 1
             }
         ]
     },

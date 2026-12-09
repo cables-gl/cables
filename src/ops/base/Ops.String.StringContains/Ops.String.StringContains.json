@@ -8,24 +8,24 @@
             {
                 "name": "String",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "SearchValue",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Found",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

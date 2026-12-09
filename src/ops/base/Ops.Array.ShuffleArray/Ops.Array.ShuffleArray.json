@@ -45,25 +45,25 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shuffle array",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "array",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "shuffled array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

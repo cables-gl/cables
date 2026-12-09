@@ -104,107 +104,107 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Enable 0",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 1",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 2",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 3",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 4",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 5",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 6",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 7",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 8",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Enable 9",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Before",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 0",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 1",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 2",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 3",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 4",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 5",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 6",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 7",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 8",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger 9",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Trigger After",
-                "type": "1"
+                "type": 1
             }
         ]
     },

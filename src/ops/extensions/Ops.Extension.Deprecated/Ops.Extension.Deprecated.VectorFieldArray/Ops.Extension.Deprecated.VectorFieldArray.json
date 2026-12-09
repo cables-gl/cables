@@ -20,55 +20,55 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geom",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Columns",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rows",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spacing Columns",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spacing Rows",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotate",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Translate Z",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -17,25 +17,25 @@
         "portsIn": [
             {
                 "name": "SoundCloud URL",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Stream URL",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Artwork URL",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Title",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -17,37 +17,37 @@
         "portsIn": [
             {
                 "name": "refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "FFT Array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Blur Amount",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mirror",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mirror width",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mirror offset",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mirror flip",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "texture_out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

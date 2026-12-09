@@ -31,47 +31,47 @@
         "portsIn": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "reset",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Show Min/Max",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Color Random Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Texture Width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Texture Height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Texture",
-                "type": "2"
+                "type": 2
             }
         ]
     },

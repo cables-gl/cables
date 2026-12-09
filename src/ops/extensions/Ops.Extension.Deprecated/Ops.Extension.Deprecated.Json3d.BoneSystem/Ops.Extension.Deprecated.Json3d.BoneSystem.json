@@ -22,46 +22,46 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Mesh Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fade Times",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time2",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Num Bones",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spline",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Joint Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

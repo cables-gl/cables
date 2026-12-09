@@ -39,20 +39,20 @@
         "portsIn": [
             {
                 "name": "send",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "socket",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "topic",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "data",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

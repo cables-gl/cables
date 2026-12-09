@@ -16,66 +16,66 @@
             {
                 "name": "Facing index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Facing",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "flip",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fps",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Ratio",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Available",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Element Id",
-                "type": "5"
+                "type": 5
             }
         ]
     },

@@ -58,28 +58,28 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Filter Meshes",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Mass kg",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size Multiply",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Meshes",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

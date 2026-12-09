@@ -27,85 +27,85 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Direction",
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Direction",
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Direction",
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular Color",
                 "name": "Specular R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular Color",
                 "name": "Specular G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular Color",
                 "name": "Specular B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Attributes",
                 "name": "Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Attributes",
                 "name": "Radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Attributes",
                 "name": "Falloff",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Out",
-                "type": "1"
+                "type": 1
             }
         ]
     },

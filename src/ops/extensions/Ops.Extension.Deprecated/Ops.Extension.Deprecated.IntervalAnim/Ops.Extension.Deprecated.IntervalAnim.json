@@ -9,28 +9,28 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Interval",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Delay",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "percent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

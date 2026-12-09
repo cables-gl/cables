@@ -79,64 +79,64 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "WorldSpace",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

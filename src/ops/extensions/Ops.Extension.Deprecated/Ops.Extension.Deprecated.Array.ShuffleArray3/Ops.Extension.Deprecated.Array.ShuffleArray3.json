@@ -44,18 +44,18 @@
         "portsIn": [
             {
                 "name": "Array3",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "3"
+                "type": 3
             }
         ]
     },

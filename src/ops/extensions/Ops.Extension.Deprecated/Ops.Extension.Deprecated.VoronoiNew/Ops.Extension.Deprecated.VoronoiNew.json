@@ -22,29 +22,29 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Site Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Width",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Voronoi",
-                "type": "2"
+                "type": 2
             }
         ]
     },

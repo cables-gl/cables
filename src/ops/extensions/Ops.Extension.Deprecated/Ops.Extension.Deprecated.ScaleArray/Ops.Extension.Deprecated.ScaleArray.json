@@ -15,33 +15,33 @@
             {
                 "name": "Base Tone",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scale Type",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Append Octave",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Octave",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Include High Base Tone",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Scale Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

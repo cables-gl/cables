@@ -9,13 +9,13 @@
         "portsIn": [
             {
                 "name": "numValues",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "values",
-                "type": "3"
+                "type": 3
             }
         ]
     },

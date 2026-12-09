@@ -20,14 +20,14 @@
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -88,74 +88,74 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "draw",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Geom Surface",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Distribution index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Selection index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Distribution",
                 "name": "Random Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Limit",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Limit Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random Rotate",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Positions",
-                "type": "3"
+                "type": 3
             }
         ]
     },

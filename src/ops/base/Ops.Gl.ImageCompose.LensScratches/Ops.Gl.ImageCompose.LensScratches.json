@@ -77,65 +77,65 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Wavyness",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Layers",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "AA iterations",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Frequency",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Frequency step size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

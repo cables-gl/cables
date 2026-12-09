@@ -21,48 +21,48 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Expansion",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotation X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotation Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotation Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Direction X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Direction Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Direction Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

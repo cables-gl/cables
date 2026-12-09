@@ -12,14 +12,14 @@
             {
                 "name": "Number in ",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Value out",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

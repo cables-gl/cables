@@ -8,15 +8,15 @@
         "portsIn": [
             {
                 "name": "Synth",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Trigger Arrack",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             }
         ]
     },

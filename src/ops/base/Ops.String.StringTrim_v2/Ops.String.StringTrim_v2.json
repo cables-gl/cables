@@ -11,13 +11,13 @@
         "portsIn": [
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

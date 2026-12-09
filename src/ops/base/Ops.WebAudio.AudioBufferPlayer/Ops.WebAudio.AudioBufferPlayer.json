@@ -56,62 +56,62 @@
         "portsIn": [
             {
                 "name": "Audio Buffer",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Start / Stop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Start Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Stop Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Autoplay",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Loop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Detune",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Restart",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Playback Rate",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Finished",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

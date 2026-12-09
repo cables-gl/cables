@@ -22,7 +22,7 @@
         "portsOut": [
             {
                 "name": "Value",
-                "type": "3"
+                "type": 3
             }
         ]
     },

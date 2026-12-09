@@ -46,38 +46,38 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "beat",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "startValue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "endValue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "bpm",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "easing index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "bang",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -18,15 +18,15 @@
         "portsIn": [
             {
                 "name": "Connection",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Message",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

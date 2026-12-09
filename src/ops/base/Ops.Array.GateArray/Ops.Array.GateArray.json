@@ -26,17 +26,17 @@
             {
                 "name": "Pass Through",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array in",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Array Out",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -45,42 +45,42 @@
         "portsIn": [
             {
                 "name": "link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Label",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "stepsize",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Values",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "childs",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

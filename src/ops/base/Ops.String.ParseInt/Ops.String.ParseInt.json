@@ -8,13 +8,13 @@
         "portsIn": [
             {
                 "name": "String",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

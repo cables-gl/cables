@@ -19,7 +19,7 @@
             {
                 "name": "Play",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

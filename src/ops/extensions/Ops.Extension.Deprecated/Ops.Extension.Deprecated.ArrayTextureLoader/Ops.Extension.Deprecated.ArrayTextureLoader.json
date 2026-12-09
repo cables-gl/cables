@@ -11,13 +11,13 @@
         "portsIn": [
             {
                 "name": "URLs",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Textures",
-                "type": "3"
+                "type": 3
             }
         ]
     },

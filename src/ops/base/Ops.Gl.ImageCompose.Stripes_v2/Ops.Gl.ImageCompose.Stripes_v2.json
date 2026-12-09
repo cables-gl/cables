@@ -28,70 +28,70 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Rotate",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Gradients",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Circular",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

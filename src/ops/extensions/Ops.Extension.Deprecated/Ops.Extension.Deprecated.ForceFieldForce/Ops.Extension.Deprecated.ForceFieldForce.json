@@ -18,48 +18,48 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Range Radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "attraction",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Angle",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Show",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Pos Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

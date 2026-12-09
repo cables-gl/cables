@@ -84,87 +84,87 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "LineThickness",
                 "name": "Line thickness X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "LineThickness",
                 "name": "Line thickness Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Cells",
                 "name": "Cells X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Cells",
                 "name": "Cells Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Rotate",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Invert color",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line red",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line green",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Line Blue",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

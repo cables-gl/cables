@@ -8,33 +8,33 @@
         "portsIn": [
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Frame Start",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Frame End",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Active",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result Time",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Result Frame",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Finished",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -30,21 +30,21 @@
         "portsIn": [
             {
                 "name": "Audio In 1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Audio In 2",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Fade",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

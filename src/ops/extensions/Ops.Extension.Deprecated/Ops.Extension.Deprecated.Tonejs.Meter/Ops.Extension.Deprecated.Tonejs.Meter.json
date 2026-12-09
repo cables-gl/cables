@@ -43,36 +43,36 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Update Value",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Update Decibels",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Smoothing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Decibels",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -13,38 +13,38 @@
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "texture height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "wrap index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "filter index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Loaded",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

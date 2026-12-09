@@ -18,12 +18,12 @@
         "portsIn": [
             {
                 "name": "Remove",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Classname",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

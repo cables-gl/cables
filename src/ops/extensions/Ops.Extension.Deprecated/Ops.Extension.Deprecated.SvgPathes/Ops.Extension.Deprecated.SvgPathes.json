@@ -20,25 +20,25 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "thickness",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Each",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             }
         ]
     },

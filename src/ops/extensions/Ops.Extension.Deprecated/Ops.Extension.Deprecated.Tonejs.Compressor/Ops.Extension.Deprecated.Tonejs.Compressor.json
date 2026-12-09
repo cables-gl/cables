@@ -42,33 +42,33 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Threshold",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Attack",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Release",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Knee",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Ratio",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

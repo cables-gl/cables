@@ -35,18 +35,18 @@
             {
                 "name": "Show Overlay",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Resume",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Current State",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

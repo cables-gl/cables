@@ -21,21 +21,21 @@
         "portsIn": [
             {
                 "name": "normalize",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "device",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reset Lights",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Event",
-                "type": "2"
+                "type": 2
             }
         ]
     },

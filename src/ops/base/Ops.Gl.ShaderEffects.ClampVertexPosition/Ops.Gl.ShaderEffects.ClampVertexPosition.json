@@ -16,33 +16,33 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Axis index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Update Normals",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

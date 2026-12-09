@@ -20,18 +20,18 @@
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             }
         ]
     },

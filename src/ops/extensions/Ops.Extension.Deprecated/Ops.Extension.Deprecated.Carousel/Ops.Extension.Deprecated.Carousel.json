@@ -8,49 +8,49 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Scroll Position",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Number of Elements",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Item Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Position",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Norm Position",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Front Index",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Front Percentage",
-                "type": "0"
+                "type": 0
             }
         ]
     },

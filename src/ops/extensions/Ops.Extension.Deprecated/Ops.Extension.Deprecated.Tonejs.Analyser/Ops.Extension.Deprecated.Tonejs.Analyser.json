@@ -56,51 +56,51 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Refresh",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Size",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Type",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smoothing",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Decibels",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min Decibels",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Return Type",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Analyser Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -18,13 +18,13 @@
         "portsIn": [
             {
                 "name": "value",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "0"
+                "type": 0
             }
         ]
     },

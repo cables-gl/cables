@@ -39,42 +39,42 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Node Name",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Transformation",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Ignore Material",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Found",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Current Index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

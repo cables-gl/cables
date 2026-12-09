@@ -23,42 +23,42 @@
         "portsIn": [
             {
                 "name": "execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "diffuse r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuse g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuse b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "diffuse a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Double Sided",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

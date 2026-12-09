@@ -33,132 +33,132 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Color",
                 "name": "R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "A",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular",
                 "name": "Shininess",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Specular",
                 "name": "Specular Coefficient",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Options",
                 "name": "Blinn Reflection Model",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Options",
                 "name": "Energy Conservation",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Light Options",
                 "name": "Double Sided Material",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Textures",
                 "name": "Diffuse Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Specular Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "Normal Map",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Textures",
                 "name": "AO Texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "group": "Texture Transforms",
                 "name": "Colorize Texture",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Diffuse Repeat X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Diffuse Repeat Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Texture Offset X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Texture Offset Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Texture Transforms",
                 "name": "Normal Map Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "NUM_LIGHTS",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

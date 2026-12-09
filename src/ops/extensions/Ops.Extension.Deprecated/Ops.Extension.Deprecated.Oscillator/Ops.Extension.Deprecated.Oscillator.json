@@ -26,17 +26,17 @@
         "portsIn": [
             {
                 "name": "type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "frequency",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "audio out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

@@ -23,12 +23,12 @@
             {
                 "name": "Value",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Variable",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

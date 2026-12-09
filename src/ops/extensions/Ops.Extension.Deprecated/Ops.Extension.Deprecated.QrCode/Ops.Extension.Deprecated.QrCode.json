@@ -20,13 +20,13 @@
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             }
         ]
     },

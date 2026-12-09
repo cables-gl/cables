@@ -14,50 +14,50 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Geom Surface",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Distribution",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Selection",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size min",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size max",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random Rotate",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

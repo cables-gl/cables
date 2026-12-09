@@ -18,23 +18,23 @@
         "portsIn": [
             {
                 "name": "In Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Milliseconds",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Out Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Progress",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

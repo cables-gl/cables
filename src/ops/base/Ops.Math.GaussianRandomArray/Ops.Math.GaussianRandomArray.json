@@ -14,23 +14,23 @@
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Deviation",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Random Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Array",
-                "type": "3"
+                "type": 3
             }
         ]
     },

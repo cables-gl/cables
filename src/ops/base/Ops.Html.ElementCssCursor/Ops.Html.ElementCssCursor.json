@@ -13,11 +13,11 @@
             {
                 "name": "cursor index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Cursor",
-                "type": "1"
+                "type": 1
             }
         ]
     },

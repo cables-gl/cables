@@ -8,15 +8,15 @@
         "portsIn": [
             {
                 "name": "Synth",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Note",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
-                "type": "0"
+                "type": 0
             }
         ]
     },

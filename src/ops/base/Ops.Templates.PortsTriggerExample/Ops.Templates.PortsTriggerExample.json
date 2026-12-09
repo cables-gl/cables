@@ -11,17 +11,17 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Press me",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger out",
-                "type": "1"
+                "type": 1
             }
         ]
     },

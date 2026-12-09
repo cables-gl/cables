@@ -55,53 +55,53 @@
                 "group": "Dimensions",
                 "name": "Rows",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Dimensions",
                 "name": "Colums",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hex facing index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Orientation",
                 "name": "Hex facing",
-                "type": "5"
+                "type": 5
             },
             {
                 "group": "Orientation",
                 "name": "Flip corners",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Spacing",
                 "name": "Tile X offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Spacing",
                 "name": "Tile Y offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Spacing",
                 "name": "Multiplier",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Array out",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -12,29 +12,29 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "clear depth",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "enable depth testing",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "write to depth buffer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "ratio",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

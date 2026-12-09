@@ -8,14 +8,14 @@
             {
                 "name": "String",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

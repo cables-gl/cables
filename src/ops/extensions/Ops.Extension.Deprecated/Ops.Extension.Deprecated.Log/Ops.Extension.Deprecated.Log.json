@@ -43,24 +43,24 @@
         "portsIn": [
             {
                 "name": "Execute",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Function Input",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Value Input",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array Input",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Object Input",
-                "type": "2"
+                "type": 2
             }
         ]
     },

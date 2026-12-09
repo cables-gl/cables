@@ -11,15 +11,15 @@
         "portsIn": [
             {
                 "name": "download",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Filename",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

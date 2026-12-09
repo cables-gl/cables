@@ -8,39 +8,39 @@
         "portsIn": [
             {
                 "name": "highlight r",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "highlight g",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "highlight b",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "price",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "author",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "authorid",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "descr",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "features",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "customizable",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -15,29 +15,29 @@
         "portsIn": [
             {
                 "name": "Exec",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Max LinePoints",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Each",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Num Points",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Canceled lines",
-                "type": "0"
+                "type": 0
             }
         ]
     },

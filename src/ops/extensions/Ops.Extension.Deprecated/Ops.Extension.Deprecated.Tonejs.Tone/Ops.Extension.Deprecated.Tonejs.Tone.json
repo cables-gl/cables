@@ -8,17 +8,17 @@
         "portsIn": [
             {
                 "name": "Note",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Octave",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Note String",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -60,69 +60,69 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Draw",
                 "subType": "boolean",
-                "type": "0",
+                "type": 0,
                 "uititle": "Render mesh"
             },
             {
                 "group": "Size",
                 "name": "radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "innerRadius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "segments",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Display",
                 "name": "percent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Display",
                 "name": "steps",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Display",
                 "name": "invertSteps",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mapping index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Spline",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geometry",
                 "objType": "geometry",
-                "type": "2"
+                "type": 2
             }
         ]
     },

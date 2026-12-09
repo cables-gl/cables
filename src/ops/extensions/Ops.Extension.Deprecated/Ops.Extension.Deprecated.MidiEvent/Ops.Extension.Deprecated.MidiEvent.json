@@ -19,41 +19,41 @@
         "portsIn": [
             {
                 "name": "Event Input",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "Event Output",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Device",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Note",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Velocity",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Channel",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Cmd",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Event Received",
-                "type": "1"
+                "type": 1
             }
         ]
     },

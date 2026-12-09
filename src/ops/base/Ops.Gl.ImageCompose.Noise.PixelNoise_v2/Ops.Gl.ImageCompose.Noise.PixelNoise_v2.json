@@ -76,94 +76,94 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Look",
                 "name": "Loop",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Look",
                 "name": "RGB",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Look",
                 "name": "Minimum value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Look",
                 "name": "Maximum value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Scaling",
                 "name": "Num X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Scaling",
                 "name": "Num Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Centered",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

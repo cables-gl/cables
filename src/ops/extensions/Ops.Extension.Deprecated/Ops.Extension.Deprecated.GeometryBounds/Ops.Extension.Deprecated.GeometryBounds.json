@@ -23,82 +23,82 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Draw",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Min X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Min Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Max Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Center Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

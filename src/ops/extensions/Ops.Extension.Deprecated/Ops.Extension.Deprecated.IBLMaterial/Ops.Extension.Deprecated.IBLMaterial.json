@@ -11,70 +11,70 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Cubemap",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Reflection Cubemap",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Flip Y",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Flip X",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Roughness",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Roughness Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reflection",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Reflection Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Normal",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Diffuse",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "AO",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "SampleRotation",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Shader",
-                "type": "2"
+                "type": 2
             }
         ]
     },

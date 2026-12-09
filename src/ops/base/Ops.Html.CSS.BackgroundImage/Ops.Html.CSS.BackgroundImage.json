@@ -25,38 +25,38 @@
         "portsIn": [
             {
                 "name": "Element",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "active",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "image file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Position",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "HTML Element",
-                "type": "2"
+                "type": 2
             }
         ]
     },

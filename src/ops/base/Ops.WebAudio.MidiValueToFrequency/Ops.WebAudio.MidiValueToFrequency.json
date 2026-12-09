@@ -7,17 +7,17 @@
         "portsIn": [
             {
                 "name": "MIDI Value",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Tuning",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Frequency",
-                "type": "0"
+                "type": 0
             }
         ]
     },

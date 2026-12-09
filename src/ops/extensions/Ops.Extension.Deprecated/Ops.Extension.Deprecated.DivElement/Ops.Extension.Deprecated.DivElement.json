@@ -26,47 +26,47 @@
             {
                 "name": "Id",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Class",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Style",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Interactive",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Visible",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "DOM Element",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Hover",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Clicked",
-                "type": "1"
+                "type": 1
             }
         ]
     },

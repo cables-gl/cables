@@ -20,15 +20,15 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "geom",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "transformations",
-                "type": "0"
+                "type": 0
             }
         ]
     },

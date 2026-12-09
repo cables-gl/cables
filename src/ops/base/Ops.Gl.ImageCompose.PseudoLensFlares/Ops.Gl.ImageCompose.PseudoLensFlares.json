@@ -56,42 +56,42 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Ghosts",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num Ghosts",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Dispersal",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Halo",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Halo Width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Color Lookup",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

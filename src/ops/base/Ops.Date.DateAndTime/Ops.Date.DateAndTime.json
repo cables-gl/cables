@@ -45,44 +45,44 @@
             {
                 "name": "Update Rate",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Year",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Month",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Day",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Hours",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Minutes",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Seconds",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Timestamp",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

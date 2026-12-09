@@ -71,29 +71,29 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Initialize",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Model URL",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Initialized",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "classifier",
-                "type": "3"
+                "type": 3
             }
         ]
     },

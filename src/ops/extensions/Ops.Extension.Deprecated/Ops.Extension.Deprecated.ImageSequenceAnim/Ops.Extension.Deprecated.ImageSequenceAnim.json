@@ -9,53 +9,53 @@
         "portsIn": [
             {
                 "name": "Exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "FPS",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Row Offset Y",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num Frames",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num Y",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Play",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Repeat X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat Y",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset X",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
-                "type": "0"
+                "type": 0
             }
         ]
     },

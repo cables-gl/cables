@@ -22,63 +22,63 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "segments",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "radius",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mulX",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "mulY",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "percent",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "offset",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "speed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "index",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

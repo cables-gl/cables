@@ -12,24 +12,24 @@
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Char",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "String",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

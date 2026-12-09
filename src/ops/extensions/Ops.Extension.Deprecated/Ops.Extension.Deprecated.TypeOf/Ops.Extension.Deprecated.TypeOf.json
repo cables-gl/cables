@@ -25,14 +25,14 @@
             {
                 "name": "input",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

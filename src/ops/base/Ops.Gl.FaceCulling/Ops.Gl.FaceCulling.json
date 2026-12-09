@@ -46,22 +46,22 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "enable",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "facing",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

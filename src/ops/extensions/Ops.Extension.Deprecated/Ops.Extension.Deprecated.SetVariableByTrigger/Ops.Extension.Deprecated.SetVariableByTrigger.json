@@ -18,21 +18,21 @@
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Variable index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Variable",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Variable",
-                "type": "1"
+                "type": 1
             }
         ]
     },

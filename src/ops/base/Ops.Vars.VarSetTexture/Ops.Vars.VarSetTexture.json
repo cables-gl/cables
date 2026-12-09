@@ -31,16 +31,16 @@
                 "group": "Variable",
                 "name": "Variable",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Variable",
                 "name": "Create new variable",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

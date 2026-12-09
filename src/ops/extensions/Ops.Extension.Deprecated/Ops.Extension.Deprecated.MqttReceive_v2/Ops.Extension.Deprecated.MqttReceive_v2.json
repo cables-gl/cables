@@ -43,35 +43,35 @@
         "portsIn": [
             {
                 "name": "MQTT Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Channel",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "MQTT Object - Out",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Message String",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Message Float",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Message Boolean",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Topic",
-                "type": "5"
+                "type": 5
             }
         ]
     },

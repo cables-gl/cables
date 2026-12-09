@@ -33,36 +33,36 @@
         "portsIn": [
             {
                 "name": "Trigger In",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Color",
                 "name": "R",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "G",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Color",
                 "name": "B",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Intensity",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger Out",
-                "type": "1"
+                "type": 1
             }
         ]
     },

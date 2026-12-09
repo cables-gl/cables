@@ -72,41 +72,41 @@
         "portsIn": [
             {
                 "name": "Chrome File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Firefox File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Safari File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "IE <= 11 File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Edge File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Opera File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Default File",
-                "type": "5"
+                "type": 5
             }
         ],
         "portsOut": [
             {
                 "name": "Browser Specific File",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Detected Browser",
-                "type": "5"
+                "type": 5
             }
         ]
     },

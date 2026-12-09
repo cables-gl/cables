@@ -12,38 +12,38 @@
             {
                 "name": "posx",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "negx",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posy",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "negy",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "posz",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "negz",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "cubemap",
-                "type": "2"
+                "type": 2
             }
         ]
     },

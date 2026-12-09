@@ -11,23 +11,23 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blendmode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Premultiplied",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -11,47 +11,47 @@
         "portsIn": [
             {
                 "name": "link",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Text",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Input",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Default",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Default",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Grey Out",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Visible",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "childs",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Value",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

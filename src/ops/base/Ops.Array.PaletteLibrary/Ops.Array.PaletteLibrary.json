@@ -19,7 +19,7 @@
         "portsOut": [
             {
                 "name": "Palette Array out",
-                "type": "3"
+                "type": 3
             }
         ]
     },

@@ -19,17 +19,17 @@
         "portsIn": [
             {
                 "name": "Value",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Set Value",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Out Value",
-                "type": "0"
+                "type": 0
             }
         ]
     },

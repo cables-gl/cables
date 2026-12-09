@@ -21,73 +21,73 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Scale",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Strength",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Smooth",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Output",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scroll X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scroll Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Scroll Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "WorldSpace",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

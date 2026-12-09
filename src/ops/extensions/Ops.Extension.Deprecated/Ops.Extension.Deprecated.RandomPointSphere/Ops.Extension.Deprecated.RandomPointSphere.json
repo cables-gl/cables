@@ -20,56 +20,56 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Num",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Distance Random",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Distribution index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Distribution",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger out",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Geometry",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Points",
-                "type": "3"
+                "type": 3
             }
         ]
     },

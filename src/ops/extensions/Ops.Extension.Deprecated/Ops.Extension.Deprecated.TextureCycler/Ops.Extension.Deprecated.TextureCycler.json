@@ -14,25 +14,25 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "texture0",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture1",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "texture2",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "texture",
-                "type": "2"
+                "type": 2
             }
         ]
     },

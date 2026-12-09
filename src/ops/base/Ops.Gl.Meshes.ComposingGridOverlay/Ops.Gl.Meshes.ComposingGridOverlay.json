@@ -28,19 +28,19 @@
         "portsIn": [
             {
                 "name": "d19uw4ogh",
-                "type": "1",
+                "type": 1,
                 "uititle": "Render"
             },
             {
                 "name": "m8bjeyajy",
                 "subType": "number",
-                "type": "0",
+                "type": 0,
                 "uititle": "Scale"
             },
             {
                 "name": "3yfne154r",
                 "subType": "boolean",
-                "type": "0",
+                "type": 0,
                 "uititle": "Show Center"
             }
         ],

@@ -10,33 +10,33 @@
         "portsIn": [
             {
                 "name": "Audio In",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Depth",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Type",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Octaves",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Wet",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

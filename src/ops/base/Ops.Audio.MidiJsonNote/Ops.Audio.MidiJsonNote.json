@@ -10,52 +10,52 @@
         "portsIn": [
             {
                 "name": "Data",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Note",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Channel",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Beat Start",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Beat End",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Count",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Progress",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time since last",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Reseted",
-                "type": "1"
+                "type": 1
             }
         ]
     },

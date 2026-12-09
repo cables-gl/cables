@@ -19,19 +19,19 @@
             {
                 "name": "Number",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Or",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

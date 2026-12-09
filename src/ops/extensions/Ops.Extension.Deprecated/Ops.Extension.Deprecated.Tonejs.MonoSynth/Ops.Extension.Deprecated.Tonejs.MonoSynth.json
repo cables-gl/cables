@@ -30,25 +30,25 @@
         "portsIn": [
             {
                 "name": "Frequency",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Detune",
-                "type": "4"
+                "type": 4
             },
             {
                 "name": "Portamento (Time)",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Volume",
-                "type": "4"
+                "type": 4
             }
         ],
         "portsOut": [
             {
                 "name": "Audio Out",
-                "type": "2"
+                "type": 2
             }
         ]
     },

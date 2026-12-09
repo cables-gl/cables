@@ -18,19 +18,19 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "width",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "height",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },

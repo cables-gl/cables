@@ -65,34 +65,34 @@
         "portsIn": [
             {
                 "name": "Message",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Address",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Learn",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Result Message",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Array out",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "Array length",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Received",
-                "type": "1"
+                "type": 1
             }
         ]
     },

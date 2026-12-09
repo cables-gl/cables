@@ -36,28 +36,28 @@
         "portsIn": [
             {
                 "name": "String",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Num Lines",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Reverse",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Force Num Lines",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Result",
-                "type": "5"
+                "type": 5
             }
         ]
     },

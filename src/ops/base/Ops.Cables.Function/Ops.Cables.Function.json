@@ -28,17 +28,17 @@
             {
                 "name": "Function Name",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

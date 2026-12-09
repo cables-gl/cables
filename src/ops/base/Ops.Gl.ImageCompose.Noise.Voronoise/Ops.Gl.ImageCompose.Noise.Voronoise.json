@@ -37,64 +37,64 @@
         "portsIn": [
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Movement",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Num",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "seed",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fill index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Isolines",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Distance",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Draw Center",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

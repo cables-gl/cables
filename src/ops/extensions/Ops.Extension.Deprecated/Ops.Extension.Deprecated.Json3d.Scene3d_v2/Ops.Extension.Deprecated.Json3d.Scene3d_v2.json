@@ -46,46 +46,46 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "file",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Create Nodes",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Create Non Mesh Nodes",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Create Materials",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Detect Clones",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Mesh Materials",
-                "type": "2"
+                "type": 2
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Loading",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ]
     },

@@ -28,23 +28,23 @@
         "portsIn": [
             {
                 "name": "Values",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Start Value",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ],
         "portsOut": [
             {
                 "name": "Next Value",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             }
         ]
     },

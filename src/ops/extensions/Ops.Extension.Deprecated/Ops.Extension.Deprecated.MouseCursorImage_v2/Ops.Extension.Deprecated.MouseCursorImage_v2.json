@@ -33,27 +33,27 @@
         "portsIn": [
             {
                 "name": "Update",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "file",
-                "type": "5"
+                "type": 5
             },
             {
                 "name": "Offset X",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Offset Y",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Next",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -17,21 +17,21 @@
         "portsIn": [
             {
                 "name": "Object",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Key",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Array Value",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "Result Object",
-                "type": "2"
+                "type": 2
             }
         ]
     },

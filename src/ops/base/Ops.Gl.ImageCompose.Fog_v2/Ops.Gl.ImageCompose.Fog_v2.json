@@ -93,88 +93,88 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Blend Mode index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Blend Mode",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Blending",
                 "name": "Amount",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "depth texture",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Color gradient",
-                "type": "2"
+                "type": 2
             },
             {
                 "name": "Frustum near",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Frustum far",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fogStart",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fogEnd",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "density",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fog r",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fog g",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fog b",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "fog a",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "invert direction",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

@@ -23,26 +23,26 @@
         "portsIn": [
             {
                 "name": "exe",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "array",
-                "type": "3"
+                "type": 3
             },
             {
                 "name": "index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "new Array",
-                "type": "3"
+                "type": 3
             }
         ],
         "portsOut": [
             {
                 "name": "values",
-                "type": "3"
+                "type": 3
             }
         ]
     },

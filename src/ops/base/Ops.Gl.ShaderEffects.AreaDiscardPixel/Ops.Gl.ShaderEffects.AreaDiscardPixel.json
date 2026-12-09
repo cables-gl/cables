@@ -89,86 +89,86 @@
         "portsIn": [
             {
                 "name": "render",
-                "type": "1"
+                "type": 1
             },
             {
                 "name": "Invert",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Area index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Area",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size X",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size Y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Size Z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Repeat Distance",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "x",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "y",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "z",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Position",
                 "name": "WorldSpace",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "trigger",
-                "type": "1"
+                "type": 1
             }
         ]
     },

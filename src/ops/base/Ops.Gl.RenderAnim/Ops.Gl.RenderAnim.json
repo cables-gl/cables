@@ -35,7 +35,7 @@
             {
                 "name": "Progress",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             }
         ]
     },
@@ -47,68 +47,68 @@
             {
                 "name": "Filename",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fileformat index",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Fileformat",
                 "subType": "string",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Render",
-                "type": "1"
+                "type": 1
             },
             {
                 "group": "Timing",
                 "name": "Start Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Timing",
                 "name": "End Time",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Timing",
                 "name": "FPS",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Use Viewport Size",
                 "subType": "boolean",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Width",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             },
             {
                 "group": "Size",
                 "name": "Height",
                 "subType": "integer",
-                "type": "0"
+                "type": 0
             }
         ],
         "portsOut": [
             {
                 "name": "Progress",
                 "subType": "number",
-                "type": "0"
+                "type": 0
             },
             {
                 "name": "Finished",
-                "type": "1"
+                "type": 1
             }
         ]
     },
