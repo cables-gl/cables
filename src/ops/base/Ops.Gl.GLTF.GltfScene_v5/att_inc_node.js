@@ -30,6 +30,7 @@ const gltfNode = class
         this._node = node;
         this.isChild = node.isChild || false;
         this.name = node.name;
+        if (node.children) this.children = node.children.slice();
 
         this.updateMatrix();
 
@@ -142,16 +143,6 @@ const gltfNode = class
 
                 if (num > 0 && inGpuInstancing.get()) this.instancer = new GltfInstancer(this, instanceMatrices);
 
-            }
-        }
-
-        if (this._node.children)
-        {
-            for (let i = 0; i < this._node.children.length; i++)
-            {
-                this._gltf.json.nodes[this._node.children[i]].isChild = true;
-                if (this._gltf.nodes[this._node.children[i]]) this._gltf.nodes[this._node.children[i]].isChild = true;
-                this.children.push(this._node.children[i]);
             }
         }
     }
