@@ -350,13 +350,17 @@ let gltfMesh = class
                     const tan = vec3.create();
 
                     const tangents = geom.tangents;
-                    geom.tangents = new Float32Array(tangents.length / 4 * 3);
-                    geom.biTangents = new Float32Array(tangents.length / 4 * 3);
+                    const normals = geom.vertexNormals;
+                    const newTangents = new Float32Array(tangents.length / 4 * 3);
+                    const biTangents = new Float32Array(tangents.length / 4 * 3);
+                    geom.tangents = newTangents;
+                    geom.biTangents = biTangents;
 
+                    // geom getters search the attribute list on every access, too slow inside the per vertex loop
                     for (let i = 0; i < tangents.length; i += 4)
                     {
                         const idx = i / 4 * 3;
-                        const norm = [geom.vertexNormals[idx], geom.vertexNormals[idx + 1], geom.vertexNormals[idx + 2]];
+                        const norm = [normals[idx], normals[idx + 1], normals[idx + 2]];
 
                         vec3.set(tan, tangents[i], tangents[i + 1], tangents[i + 2]);
                         vec3.cross(bitan, norm, tan);
@@ -372,13 +376,13 @@ let gltfMesh = class
                         vec3.div(bitan, bitan, [tangents[i + 3], tangents[i + 3], tangents[i + 3]]);
                         vec3.normalize(bitan, bitan);
 
-                        geom.biTangents[idx + 0] = bitan[0];
-                        geom.biTangents[idx + 1] = bitan[1];
-                        geom.biTangents[idx + 2] = bitan[2];
+                        biTangents[idx + 0] = bitan[0];
+                        biTangents[idx + 1] = bitan[1];
+                        biTangents[idx + 2] = bitan[2];
 
-                        geom.tangents[idx + 0] = tan[0];
-                        geom.tangents[idx + 1] = tan[1];
-                        geom.tangents[idx + 2] = tan[2];
+                        newTangents[idx + 0] = tan[0];
+                        newTangents[idx + 1] = tan[1];
+                        newTangents[idx + 2] = tan[2];
                     }
                 }
 
