@@ -257,11 +257,13 @@ function updatetitle()
     op.setUiAttrib({ "extendTitle": str });
 }
 
-function finishLoading()
+function finishLoading(newGltf)
 {
     gltfLoadingError = false;
-    if (!gltf)
+    if (!newGltf)
     {
+        if (gltf) gltf.dispose();
+        gltf = null;
         finishedLoading = true;
         gltfLoadingError = true;
         cgl.patch.loading.finished(loadingId);
@@ -272,16 +274,18 @@ function finishLoading()
 
     op.setUiError("nogltf", null);
 
-    if (gltf.loadingMeshes > 0)
+    if (newGltf.loadingMeshes > 0 || newGltf.loadingTextures > 0)
     {
-        setTimeout(finishLoading, 50);
+        setTimeout(() => { finishLoading(newGltf); }, 50);
         return;
     }
-    if (gltf.loadingTextures > 0)
-    {
-        setTimeout(finishLoading, 50);
-        return;
-    }
+
+    // render code reads the global gltf, so the old scene stays visible until here
+    if (gltf && gltf != newGltf) gltf.dispose();
+    gltf = newGltf;
+    boundingPoints = [];
+    maxTime = 0;
+    sortNodes();
 
     gltf.timing.push(["finishLoading()", Math.round((performance.now() - gltf.startTime))]);
 
@@ -400,17 +404,12 @@ function loadBin(addCacheBuster)
                     return;
                 }
 
-                boundingPoints = [];
-                maxTime = 0;
-
                 const measure = op.patch.cgl.profileData.start("gltf parse");
-                if (gltf) gltf.dispose();
-                gltf = parseGltf(arrayBuffer);
-                sortNodes();
+                const newGltf = parseGltf(arrayBuffer);
                 measure.finish();
 
                 arrayBuffer = null;
-                finishLoading();
+                finishLoading(newGltf);
             }).catch((e) =>
             {
                 if (loadingId) cgl.patch.loading.finished(loadingId);
@@ -706,10 +705,10 @@ function setNewOpPosition(newOp, num)
     num = num || 1;
 
     newOp.setUiAttrib(
-        {
-            "subPatch": op.uiAttribs.subPatch,
-            "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
-        });
+    {
+        "subPatch": op.uiAttribs.subPatch,
+        "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
+    });
 }
 
 op.exposeNode = function (name, type, options)
@@ -801,21 +800,21 @@ op.setOrder = function (name)
     data.nodeOrders = data.nodeOrders || {};
 
     new CABLES.UI.ModalDialog(
+    {
+        "prompt": true,
+        "title": "Order",
+        "text": "enter a number, smaller number get rendered earlier",
+        "promptValue": n.order,
+        "promptOk": (str) =>
         {
-            "prompt": true,
-            "title": "Order",
-            "text": "enter a number, smaller number get rendered earlier",
-            "promptValue": n.order,
-            "promptOk": (str) =>
-            {
-                n.order = parseFloat(str);
-                data.nodeOrders[name] = n.order;
+            n.order = parseFloat(str);
+            data.nodeOrders[name] = n.order;
 
-                sortNodes();
-                saveData();
+            sortNodes();
+            saveData();
             // reloadSoon();
-            }
-        });
+        }
+    });
 };
 
 op.toggleNodeVisibility = function (name)
