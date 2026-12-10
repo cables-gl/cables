@@ -537,11 +537,7 @@ function hideNodesFromArray()
 {
     const hideArr = inHideNodes.get();
 
-    if (!gltf || !data || !data.hiddenNodes) return;
-    if (!hideArr)
-    {
-        return;
-    }
+    if (!gltf || !hideArr) return;
 
     for (let i = 0; i < hideArr.length; i++)
     {
@@ -572,7 +568,6 @@ function hideNodesFromData()
             }
         }
     }
-    hideNodesFromArray();
 
     if (data && data.nodeOrders)
     {
@@ -666,8 +661,8 @@ op.exposePunctualLight = function (name, idx, nodeName)
     {
         // todo: angles need work
         // todo: point at extraction ?
-        newop.getPort("Cone Angle").set(l.spot.innerConeAngle * CGL.RAD2DEG);
-        newop.getPort("Inner Cone Angle").set(l.spot.outerConeAngle * CGL.RAD2DEG);
+        newop.getPort("Cone Angle").set(l.spot.outerConeAngle * CGL.RAD2DEG);
+        newop.getPort("Inner Cone Angle").set(l.spot.innerConeAngle * CGL.RAD2DEG);
     }
 
     for (let i = 0; i < gltf.nodes.length; i++)
@@ -711,10 +706,10 @@ function setNewOpPosition(newOp, num)
     num = num || 1;
 
     newOp.setUiAttrib(
-    {
-        "subPatch": op.uiAttribs.subPatch,
-        "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
-    });
+        {
+            "subPatch": op.uiAttribs.subPatch,
+            "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
+        });
 }
 
 op.exposeNode = function (name, type, options)
@@ -799,18 +794,6 @@ op.assignMaterial = function (name)
     gui.closeModal();
 };
 
-op.exposeMaterial = function (name)
-{
-    const newop = gui.corePatch().addOp("Ops.Gl.GLTF.GltfMaterialUseProperties");
-    newop.getPort("Material Name").set(name);
-    op.patch.link(op, next.name, newop, "Update");
-    setNewOpPosition(newop);
-    gui.patchView.testCollision(newop);
-    gui.patchView.centerSelectOp(newop.id, true);
-
-    gui.closeModal();
-};
-
 op.setOrder = function (name)
 {
     const n = gltf.getNode(name);
@@ -818,21 +801,21 @@ op.setOrder = function (name)
     data.nodeOrders = data.nodeOrders || {};
 
     new CABLES.UI.ModalDialog(
-    {
-        "prompt": true,
-        "title": "Order",
-        "text": "enter a number, smaller number get rendered earlier",
-        "promptValue": n.order,
-        "promptOk": (str) =>
         {
-            n.order = parseFloat(str);
-            data.nodeOrders[name] = n.order;
+            "prompt": true,
+            "title": "Order",
+            "text": "enter a number, smaller number get rendered earlier",
+            "promptValue": n.order,
+            "promptOk": (str) =>
+            {
+                n.order = parseFloat(str);
+                data.nodeOrders[name] = n.order;
 
-            sortNodes();
-            saveData();
+                sortNodes();
+                saveData();
             // reloadSoon();
-        }
-    });
+            }
+        });
 };
 
 op.toggleNodeVisibility = function (name)
