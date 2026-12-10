@@ -49,8 +49,10 @@ const GltfSkin = class
                 const jointIdx = gltf.json.skins[skinIdx].joints[i];
                 const nodeJoint = gltf.nodes[jointIdx];
 
-                for (let j = 0; j < 16; j++)
-                    this._invBindMatrix[j] = gltf.accBuffers[gltf.json.skins[skinIdx].inverseBindMatrices][i16 + j];
+                const ibm = gltf.accBuffers[gltf.json.skins[skinIdx].inverseBindMatrices];
+                if (ibm)
+                    for (let j = 0; j < 16; j++) this._invBindMatrix[j] = ibm[i16 + j];
+                else mat4.identity(this._invBindMatrix);
 
                 mat4.mul(this._m, nodeJoint.modelMatAbs(), this._invBindMatrix);
 
