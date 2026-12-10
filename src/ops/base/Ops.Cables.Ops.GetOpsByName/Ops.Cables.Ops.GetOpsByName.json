@@ -1,0 +1,49 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796907856362,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796908587964,
+            "message": "Local.GetOpsByName renamed to Ops.Cables.Ops.GetOpsByName",
+            "type": "rename"
+        }
+    ],
+    "created": 1796907856348,
+    "id": "10c8a2dd-b089-4fb9-9ad3-7b531461f3c7",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Name",
+                "type": 5
+            },
+            {
+                "name": "Case Sensitive",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Active",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            },
+            {
+                "name": "Num Ops",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT"
+}

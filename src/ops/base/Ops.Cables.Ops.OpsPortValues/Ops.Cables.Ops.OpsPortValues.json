@@ -1,0 +1,47 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1796907866686,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1796908712733,
+            "message": "Local.OpsPortValues renamed to Ops.Cables.Ops.OpsPortValues",
+            "type": "rename"
+        }
+    ],
+    "created": 1796907866670,
+    "id": "9ba76731-32d3-4936-a1cb-a2a72bb10064",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Ops",
+                "type": 3
+            },
+            {
+                "name": "Port Name",
+                "type": 5
+            },
+            {
+                "name": "Skip Missing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Values",
+                "type": 3
+            },
+            {
+                "name": "Ops With Port",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT"
+}
