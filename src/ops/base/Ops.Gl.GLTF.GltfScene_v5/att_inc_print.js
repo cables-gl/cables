@@ -9,6 +9,25 @@ function closeTab()
     tab = null;
 }
 
+/**
+ * @param {string} str
+ */
+function escHtml(str)
+{
+    return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+/**
+ * @param {String} str
+ */
+function escArg(str)
+{
+    return escHtml(String(str).replace(/\\/g, "\\\\").replace(/'/g, "\\'"));
+}
+
+/**
+ * @param {string | any[]} arr
+ */
 function formatVec(arr)
 {
     const nums = [];
@@ -28,6 +47,11 @@ op.toggleShowAll = () =>
     printInfo();
 };
 
+/**
+ * @param {string} html
+ * @param {Object} node
+ * @param {number} level
+ */
 function printNode(html, node, level)
 {
     if (!gltf) return;
@@ -47,7 +71,7 @@ function printNode(html, node, level)
 
     let hideclass = "";
     if (node.hidden) hideclass = "node-hidden";
-    html += "<td><span class=\"icon iconhover icon-eye " + hideclass + "\" onclick=\"gui.corePatch().getOpById('" + op.id + "').toggleNodeVisibility('" + node.name + "');this.classList.toggle('node-hidden');\"></span></td>";
+    html += "<td><span class=\"icon iconhover icon-eye " + hideclass + "\" onclick=\"gui.corePatch().getOpById('" + op.id + "').toggleNodeVisibility('" + escArg(node.name) + "');this.classList.toggle('node-hidden');\"></span></td>";
 
     for (let i = 1; i < level; i++)
     {
@@ -63,7 +87,7 @@ function printNode(html, node, level)
     if (node.mesh && node.mesh.meshes.length) html += "<span class=\"icon icon-cube\"></span>&nbsp;";
     else html += "<span class=\"icon icon-box-select\"></span> &nbsp;";
 
-    html += node.name;
+    html += escHtml(node.name);
     if (node.children && node.children.length) html += "<span style=\"opacity:0.5\"> (" + node.children.length + ")</span>";
 
     html += "</td><td></td>";
@@ -123,7 +147,7 @@ function printNode(html, node, level)
             {
                 if (gltf.json.materials[node.mesh.meshes[i].material])
                 {
-                    matStr += gltf.json.materials[node.mesh.meshes[i].material].name || "";
+                    matStr += escHtml(gltf.json.materials[node.mesh.meshes[i].material].name || "");
                     countMats++;
                 }
             }
@@ -139,14 +163,14 @@ function printNode(html, node, level)
         for (let i = 0; i < node.mesh.meshes.length; i++)
         {
             if (i > 0) namestt += ", ";
-            namestt += node.mesh.meshes[i].name || "";
+            namestt += escHtml(node.mesh.meshes[i].name || "");
         }
 
         html += "<td style=\"text-overflow:ellipsis;max-width:100px;overflow:hidden;\" class=\"tt\" data-tt=\"" + namestt + "\">";
         for (let i = 0; i < node.mesh.meshes.length; i++)
         {
             if (i > 0) html += ", ";
-            html += node.mesh.meshes[i].name || "";
+            html += escHtml(node.mesh.meshes[i].name || "");
         }
 
         html += "</td>";
@@ -163,17 +187,17 @@ function printNode(html, node, level)
 
     html += "<td>";
     if (node.isChild)
-        html += "<span class=\"button-small\" onclick=\"gui.corePatch().getOpById('" + op.id + "').setOrder('" + node.name + "');\">" + node.order + "</span>";
+        html += "<span class=\"button-small\" onclick=\"gui.corePatch().getOpById('" + op.id + "').setOrder('" + escArg(node.name) + "');\">" + node.order + "</span>";
     html += "</td>";
 
     html += "<td>";
 
-    html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "','transform')\" class=\"iconbutton-small tt\" data-tt=\"Trans\"><span class=\"icon icon-gizmo\"></span></a>";
-    html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "','hierarchy')\" class=\"iconbutton-small tt\" data-tt=\"Hierarchy\"><span class=\"icon icon-list\"></span></a>";
-    html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "')\" class=\"iconbutton-small tt\" data-tt=\"Node\"><span class=\"icon icon-op\"></span></a>";
+    html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + escArg(node.name) + "','transform')\" class=\"iconbutton-small tt\" data-tt=\"Trans\"><span class=\"icon icon-gizmo\"></span></a>";
+    html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + escArg(node.name) + "','hierarchy')\" class=\"iconbutton-small tt\" data-tt=\"Hierarchy\"><span class=\"icon icon-list\"></span></a>";
+    html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + escArg(node.name) + "')\" class=\"iconbutton-small tt\" data-tt=\"Node\"><span class=\"icon icon-op\"></span></a>";
 
     if (node.hasSkin())
-        html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "',false,{skin:true});\" class=\"treebutton\">Skin</a>";
+        html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + escArg(node.name) + "',false,{skin:true});\" class=\"treebutton\">Skin</a>";
 
     html += "</td>";
 
@@ -194,12 +218,12 @@ function printMaterial(mat, idx)
 
     let html = "<tr>";
     html += " <td>" + idx + "</td>";
-    html += " <td>" + mat.name + "</td>";
+    html += " <td>" + escHtml(mat.name) + "</td>";
     html += " <td>";
 
     const info = JSON.stringify(mat, null, 4).replaceAll("\"", "").replaceAll("\n", "<br/>");
 
-    html += "<span class=\"icon icon-info\" onclick=\"new CABLES.UI.ModalDialog({ 'html': '<pre>" + info + "</pre>', 'title': '" + mat.name + "' });\"></span>&nbsp;";
+    html += "<span class=\"icon icon-info\" onclick=\"new CABLES.UI.ModalDialog({ 'html': '<pre>" + info + "</pre>', 'title': '" + escArg(mat.name) + "' });\"></span>&nbsp;";
 
     if (mat.doubleSided) html += "<span class=\"tt\" data-tt=\"Double Sided\">DS </span>&nbsp;";
 
@@ -218,8 +242,8 @@ function printMaterial(mat, idx)
 
     html += "</td>";
 
-    html += "<td style=\"\">" + (gltf.shaders[idx] ? "-" : "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').assignMaterial('" + mat.name + "')\" class=\"treebutton\">Assign</a>&nbsp;");
-    html += (gltf.shaders[idx] ? "-" : "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeMaterial('" + mat.name + "')\" class=\"treebutton\">Properties</a>&nbsp;");
+    html += "<td style=\"\">" + (gltf.shaders[idx] ? "-" : "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').assignMaterial('" + escArg(mat.name) + "')\" class=\"treebutton\">Assign</a>&nbsp;");
+    // html += (gltf.shaders[idx] ? "-" : "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeMaterial('" + escArg(mat.name) + "')\" class=\"treebutton\">Properties</a>&nbsp;");
 
     let texStr = "";
     if (gltf.json.textures)
@@ -310,7 +334,7 @@ function printInfo()
         if (nodeFilter && !gltf.json.meshes[i].name.toLowerCase().includes(nodeFilter)) continue;
 
         html += "<tr>";
-        html += "<td>" + (gltf.json.meshes[i].name || "?") + "</td>";
+        html += "<td>" + escHtml(gltf.json.meshes[i].name || "?") + "</td>";
 
         html += "<td>";
         if (gltf.json.meshes[i].primitives)
@@ -349,8 +373,8 @@ function printInfo()
                     if (count == 1) nodename = gltf.json.nodes[j].name;
                 }
             }
-        if (count > 1) html += (count) + " nodes (" + nodename + " ...)";
-        else html += nodename || "";
+        if (count > 1) html += (count) + " nodes (" + escHtml(nodename) + " ...)";
+        else html += escHtml(nodename || "");
         html += "</td>";
 
         // -------
@@ -362,7 +386,7 @@ function printInfo()
             {
                 if (gltf.json.materials[gltf.json.meshes[i]])
                 {
-                    html += (gltf.json.materials[gltf.json.meshes[i].primitives[j].material].name || "-") + " ";
+                    html += escHtml(gltf.json.materials[gltf.json.meshes[i].primitives[j].material].name || "-") + " ";
                 }
             }
             else html += "None";
@@ -409,7 +433,7 @@ function printInfo()
         html += "<td>";
         for (let j = 0; j < gltf.json.meshes[i].primitives.length; j++)
         {
-            html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeGeom('" + gltf.json.meshes[i].name + "')\" class=\"iconbutton tt\" data-tt=\"create geometry op\"><span class=\"icon icon-cube\"></span></a>";
+            html += " <a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeGeom('" + escArg(gltf.json.meshes[i].name) + "')\" class=\"iconbutton tt\" data-tt=\"create geometry op\"><span class=\"icon icon-cube\"></span></a>";
         }
 
         html += "</td>";
@@ -509,7 +533,7 @@ function printInfo()
         for (let i = 0; i < gltf.json.images.length; i++)
         {
             html += "<tr>";
-            html += "<td>" + i + " " + gltf.json.images[i].name + "</td>";
+            html += "<td>" + i + " " + escHtml(gltf.json.images[i].name) + "</td>";
             html += "<td>" + gltf.json.images[i].mimeType;
 
             if (gltf.json.images[i].hasOwnProperty("bufferView"))
@@ -539,7 +563,7 @@ function printInfo()
             let name = gltf.json.images[i].name;
             if (name === undefined) name = gltf.json.images[i].bufferView;
 
-            html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeTexture('" + name + "')\" class=\"treebutton\">Expose</a>";
+            html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeTexture('" + escArg(name) + "')\" class=\"treebutton\">Expose</a>";
             html += "</td>";
 
             html += "<tr>";
@@ -601,10 +625,10 @@ function printInfo()
             for (let j = 0; j < gltf.json.animations[i].channels.length; j++)
             {
                 html += "<tr>";
-                html += "  <td> Anim " + i + ": " + gltf.json.animations[i].name + "</td>";
+                html += "  <td> Anim " + i + ": " + escHtml(gltf.json.animations[i].name) + "</td>";
 
                 const node = gltf.nodes[gltf.json.animations[i].channels[j].target.node];
-                html += "  <td>" + (node ? node.name : "-") + "</td>";
+                html += "  <td>" + (node ? escHtml(node.name) : "-") + "</td>";
                 html += "  <td>";
                 html += gltf.json.animations[i].channels[j].target.path + " ";
                 html += "  </td>";
@@ -657,7 +681,7 @@ function printInfo()
         for (let i = 0; i < gltf.json.cameras.length; i++)
         {
             html += "<tr>";
-            html += "<td>" + gltf.json.cameras[i].name + "</td>";
+            html += "<td>" + escHtml(gltf.json.cameras[i].name) + "</td>";
             html += "<td>" + gltf.json.cameras[i].type + "</td>";
             html += "<td>";
 
@@ -696,11 +720,11 @@ function printInfo()
         for (let i = 0; i < punctualLights.length; i++)
         {
             html += "<tr>";
-            html += "<td>" + punctualLights[i].name + "</td>";
+            html += "<td>" + escHtml(punctualLights[i].name) + "</td>";
             html += "<td>punctual: " + punctualLights[i].type + "</td>";
             html += "<td>";
 
-            html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposePunctualLight('" + punctualLights[i].name + "','" + i + "')\" class=\"iconbutton-small tt\" data-tt=\"Trans\"><span class=\"icon icon-op\"></span></a>";
+            html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposePunctualLight('" + escArg(punctualLights[i].name) + "','" + i + "')\" class=\"iconbutton-small tt\" data-tt=\"Trans\"><span class=\"icon icon-op\"></span></a>";
 
             // if (gltf.json.cameras[i].perspective)
             // {
@@ -737,7 +761,7 @@ function printInfo()
         for (let i = 0; i < gltf.json.skins.length; i++)
         {
             html += "<tr>";
-            html += "<td>" + gltf.json.skins[i].name + "</td>";
+            html += "<td>" + escHtml(gltf.json.skins[i].name) + "</td>";
             html += "<td>" + "</td>";
             html += "<td>" + gltf.json.skins[i].joints.length + "</td>";
             html += "<td>";
