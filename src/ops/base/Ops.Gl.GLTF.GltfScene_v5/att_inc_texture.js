@@ -58,7 +58,7 @@ let GltfTexture = class
         const loadingId = cgl.patch.loading.start("gltfTexture", "gltfTex " + CABLES.basename(inFile.get()) + ": " + img.name, op);
         // console.log("gltfTexture", gltf, texInfo,img);
 
-        gltf.loadingTextures = CABLES.loadingTextures || 0;
+        gltf.loadingTextures = gltf.loadingTextures || 0;
         gltf.loadingTextures++;
 
         if (img.mimeType == "image/ktx2")
@@ -80,7 +80,8 @@ let GltfTexture = class
 
                 gltf.loadingTextures--;
 
-            }, {
+            },
+            {
                 "wrap": this.cgl_wrap,
                 "filter": this.cgl_filter,
                 "name": "gltfTex " + img.name,
@@ -98,7 +99,8 @@ let GltfTexture = class
                     console.error("img load error", err);
                     if (!this.tex) return;
                 }
-            }, {
+            },
+            {
                 "anisotropic": cgl_aniso,
                 "wrap": this.cgl_wrap,
                 "flip": false,
@@ -108,20 +110,20 @@ let GltfTexture = class
                 "filter": this.cgl_filter
             });
         }
-        if (!this.tex)console.log("notex!???");
+        if (!this.tex) console.log("notex!???");
     }
 
     getInfoLine()
     {
         let str = this.tex.width + " x " + this.tex.height + " ";
-        if (this.cgl_wrap == CGL.Texture.WRAP_CLAMP)str += "clamp";
-        else if (this.cgl_wrap == CGL.Texture.WRAP_REPEAT)str += "repeat";
-        else if (this.cgl_wrap == CGL.Texture.WRAP_MIRRORED_REPEAT)str += "mirror repeat";
+        if (this.cgl_wrap == CGL.Texture.WRAP_CLAMP) str += "clamp";
+        else if (this.cgl_wrap == CGL.Texture.WRAP_REPEAT) str += "repeat";
+        else if (this.cgl_wrap == CGL.Texture.WRAP_MIRRORED_REPEAT) str += "mirror repeat";
         else str += "unknown wrap";
         str += ",";
-        if (this.cgl_filter == CGL.Texture.FILTER_LINEAR)str += "linear";
-        else if (this.cgl_filter == CGL.Texture.FILTER_NEAREST)str += "nearest";
-        else if (this.cgl_filter == CGL.Texture.FILTER_MIPMAP)str += "mipmap";
+        if (this.cgl_filter == CGL.Texture.FILTER_LINEAR) str += "linear";
+        else if (this.cgl_filter == CGL.Texture.FILTER_NEAREST) str += "nearest";
+        else if (this.cgl_filter == CGL.Texture.FILTER_MIPMAP) str += "mipmap";
         else str += "unknown filter";
         return str;
     }
