@@ -1239,6 +1239,21 @@ class CglShader extends CgShader
             const str = this._cgl.gl.getProgramInfoLog(program);
             if (str) this._log.log("shaderprogram link failed:", str);
 
+            let failedShader = null;
+            let failedSrc = null;
+            if (!this._cgl.gl.getShaderParameter(this.vshader, this._cgl.gl.COMPILE_STATUS)) { failedShader = this.vshader; failedSrc = this.finalShaderVert; }
+            else if (!this._cgl.gl.getShaderParameter(this.fshader, this._cgl.gl.COMPILE_STATUS)) { failedShader = this.fshader; failedSrc = this.finalShaderFrag; }
+
+            if (failedShader)
+            {
+                this.error = { "str": failedSrc, "infoLog": this._cgl.gl.getShaderInfoLog(failedShader) };
+
+                if (CABLES.UI) gui.emitEvent("ShaderError", this);
+
+                if (this.error.infoLog) this.setSource(CglShader.getDefaultVertexShader(), CglShader.getErrorFragmentShader());
+                else this._log.warn("empty shader info log", this._name);
+            }
+
             if (!CABLES.UI) this._log.log(this);
             this._isValid = false;
 
@@ -1567,19 +1582,7 @@ CglShader.createShader = function (cgl, str, type, cglShader)
     cgl.gl.shaderSource(shader, str);
     cgl.gl.compileShader(shader);
 
-    if (!cgl.gl.getShaderParameter(shader, cgl.gl.COMPILE_STATUS))
-    {
-        cglShader.error = { "str": str, "infoLog": cgl.gl.getShaderInfoLog(shader) };
-
-        if (CABLES.UI) gui.emitEvent("ShaderError", cglShader);
-
-        if (!cglShader.error.infoLog)
-        {
-            cglShader._log.warn("empty shader info log", this._name);
-            return;
-        }
-        cglShader.setSource(CglShader.getDefaultVertexShader(), CglShader.getErrorFragmentShader());
-    }
+    // compile errors are read in checkLinkStatus, querying COMPILE_STATUS here would wait for the driver
     return shader;
 };
 
