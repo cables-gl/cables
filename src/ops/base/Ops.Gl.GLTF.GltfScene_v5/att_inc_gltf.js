@@ -324,28 +324,14 @@ function loadCams(gltf)
 
 function loadAfterDraco()
 {
-    if (!window.DracoDecoder)
-    {
-        setTimeout(() =>
-        {
-            loadAfterDraco();
-        }, 100);
-    }
-
-    reloadSoon();
+    if (!window.DracoDecoder) setTimeout(loadAfterDraco, 100);
+    else reloadSoon();
 }
 
 function loadAfterKtx()
 {
-    if (!CABLES.ktx)
-    {
-        setTimeout(() =>
-        {
-            loadAfterKtx();
-        }, 100);
-    }
-
-    reloadSoon();
+    if (!CABLES.ktx) setTimeout(loadAfterKtx, 100);
+    else reloadSoon();
 }
 
 function parseGltf(arrayBuffer)
