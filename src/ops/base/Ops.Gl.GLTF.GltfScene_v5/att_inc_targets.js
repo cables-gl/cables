@@ -166,7 +166,7 @@ const GltfTargetsRenderer = class
         );
 
         if (w < 1 || h < 1) console.warn("gltf target texture is very small...");
-        console.log("tex", w, h, geom);
+        // console.log("tex", w, h, geom);
         this.tex.initFromData(pixels, w, h, CGL.Texture.FILTER_NEAREST, CGL.Texture.WRAP_REPEAT);
 
     }
