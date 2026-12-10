@@ -18,6 +18,7 @@ const outArr = op.outArray("Result");
 
 const resultArr = [];
 let easingFunction = null;
+let needsUpdate = true;
 
 easing.onChange = function ()
 {
@@ -28,9 +29,8 @@ easing.onChange = function ()
     else if (easing.get() == "Cubic out") easingFunction = CABLES.easeCubicOut;
     else if (easing.get() == "Cubic in out") easingFunction = CABLES.easeCubicInOut;
     else easingFunction = null;
+    needsUpdate = true;
 };
-
-let needsUpdate = true;
 
 inArr1.onChange =
 inArr2.onChange =
@@ -65,6 +65,15 @@ exe.onTriggered = function ()
 
                 let ppos = pos - i;
                 if (reverse.get())ppos = pos - (arr1.length - i);
+
+                if (distNum === 0)
+                {
+                    // Width 0 means no interpolation range: hard step at Pos
+                    // instead of dividing by zero (0/0 would give NaN)
+                    resultArr[i] = ppos > 0 ? val2 : val1;
+                    continue;
+                }
+
                 let dist = ppos / distNum;
 
                 if (dist > 1) resultArr[i] = val2;
