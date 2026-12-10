@@ -526,6 +526,9 @@ export class CglContext extends CgContext
      */
     pushGlFrameBuffer(fb)
     {
+        const frame = this.fpsCounter.frameCount;
+        if (fb.cglLastFrame != frame) fb.cglContinuous = fb.cglLastFrame == frame - 1;
+        fb.cglLastFrame = frame;
         this._glFrameBufferStack.push(fb);
     }
 

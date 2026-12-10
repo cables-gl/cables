@@ -80,6 +80,9 @@ class CglShader extends CgShader
     materialPropUniforms = {};
     #validated = false;
 
+    /** @type {Object} */
+    #parallelCompileExt = null;
+
     /** @type {import("../../../../cables_ui/src/ui/api/opsserver.js").LinterDiag[]} */
     diagnosticsFrag = [];
 
@@ -797,12 +800,14 @@ class CglShader extends CgShader
     bind()
     {
         if (!this._isValid || this._cgl.aborted) return;
+        if (this.#isLinkPending()) return false;
         if (this.needsCheckLinkStatus) this.checkLinkStatus();
 
         MESH.lastShader = this;
 
         if (!this._program || this.needsRecompile()) this.compile();
         if (!this._isValid) return;
+        if (this.#parallelCompileExt && this.#canSkipDraw()) return false;
 
         if (!this._projMatrixUniform && !this.ignoreMissingUniforms)
         {
@@ -1196,6 +1201,7 @@ class CglShader extends CgShader
 
         this._cgl.gl.linkProgram(program);
         this._cgl.printError("gl.linkprogram");
+        this.#parallelCompileExt = this._cgl.enableExtension("KHR_parallel_shader_compile");
         this._isValid = true;
         this._hasErrors = false;
         this.diagnosticsFrag = [];
@@ -1207,6 +1213,22 @@ class CglShader extends CgShader
             // this.checkLinkStatus(program);
         }
         this.#validated = false;
+    }
+
+    // any other program query before the link is done blocks until the driver finished compiling
+    // only draws that repeat next frame are skipped meanwhile, one-shot framebuffer renders (ibl maps, textures) wait instead
+    #canSkipDraw()
+    {
+        const fb = this._cgl.getCurrentGlFrameBuffer();
+        return !fb || fb.cglContinuous;
+    }
+
+    #isLinkPending()
+    {
+        if (!this.#parallelCompileExt || !this._program || !this.#canSkipDraw()) return false;
+        if (!this._cgl.gl.getProgramParameter(this._program, this.#parallelCompileExt.COMPLETION_STATUS_KHR)) return true;
+        this.#parallelCompileExt = null;
+        return false;
     }
 
     /**
