@@ -259,6 +259,13 @@ function updatetitle()
 
 function finishLoading(newGltf)
 {
+    // deactivated while fetching or while textures were still loading
+    if (!inActive.get())
+    {
+        if (newGltf) newGltf.dispose();
+        return;
+    }
+
     gltfLoadingError = false;
     if (!newGltf)
     {
@@ -445,8 +452,23 @@ inActive.onChange = () =>
 
     if (!inActive.get())
     {
+        clearTimeout(idle);
+        if (loadingId) cgl.patch.loading.finished(loadingId);
+        loadingId = null;
+
         if (gltf) gltf.dispose();
         gltf = null;
+        cam = null;
+        if (gltfLoadingErrorMesh) gltfLoadingErrorMesh.dispose();
+        gltfLoadingErrorMesh = null;
+        finishedLoading = false;
+        boundingPoints = [];
+
+        outBounds.setRef(null);
+        outPoints.set(null);
+        outLoading.set(false);
+        outLoaded.set(false);
+        closeTab();
     }
     updateUi();
 };
