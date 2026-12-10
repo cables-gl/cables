@@ -250,7 +250,7 @@ function loadAnims(gltf)
                     anims.push(newAnim);
                 }
 
-                if (sampler.interpolation === "LINEAR") {}
+                if (!sampler.interpolation || sampler.interpolation === "LINEAR") {}
                 else if (sampler.interpolation === "STEP")
                     for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_ABSOLUTE;
                 else if (sampler.interpolation === "CUBICSPLINE")
@@ -489,7 +489,7 @@ function parseGltf(arrayBuffer)
                         stride = stride || 2;
 
                         dataBuff = new Uint16Array(num);
-                        dataBuff.cblStride = stride;
+                        dataBuff.cblStride = numComps;
 
                         for (j = 0; j < num; j++)
                         {
@@ -507,7 +507,7 @@ function parseGltf(arrayBuffer)
                         if (acc.componentType == 5121) dataBuff = new Uint8Array(num);
                         else dataBuff = new Int8Array(num);
 
-                        dataBuff.cblStride = stride;
+                        dataBuff.cblStride = numComps;
 
                         for (j = 0; j < num; j++)
                         {
@@ -526,7 +526,7 @@ function parseGltf(arrayBuffer)
                         stride = stride || 1;
 
                         dataBuff = new Int8Array(num);
-                        dataBuff.cblStride = stride;
+                        dataBuff.cblStride = numComps;
 
                         for (j = 0; j < num; j++)
                         {
