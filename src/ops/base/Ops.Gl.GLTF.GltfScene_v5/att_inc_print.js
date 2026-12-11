@@ -591,13 +591,13 @@ function printInfo()
             if (gltf.json.textures)
                 for (let ti = 0; ti < gltf.json.textures.length; ti++)
                 {
-                    if (gltf.json.textures[ti].source != i) continue;
+                    if (getTextureSourceForIndex(gltf, ti) != i) continue;
                     const tidx = i;
 
                     if (gltf.textures[tidx])
                     {
                         html += " - " + tidx + ": " + gltf.textures[tidx].getInfoLine();
-                        html += "<br/><img style=\"max-width:250px;\" src=\"" + gltf.textures[tidx].previewUri + "\"/>";
+                        if (gltf.json.images[i].mimeType != "image/ktx2") html += "<br/><img style=\"max-width:250px;\" src=\"" + gltf.textures[tidx].previewUri + "\"/>";
                     }
                     else html += "- tex not loaded";
                     break;
