@@ -141,6 +141,7 @@ let GltfMaterial = class
     {
         if (!currentShader) return console.log("no shader");
         if (!currentShader.materialPropUniforms) return console.log("noo");
+        this.boundShader = currentShader;
 
         const uniPbrMetalness = currentShader.materialPropUniforms.pbrMetalness;
         const uniPbrRoughness = currentShader.materialPropUniforms.pbrRoughness;

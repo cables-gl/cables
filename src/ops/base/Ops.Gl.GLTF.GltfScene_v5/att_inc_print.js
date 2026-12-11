@@ -39,6 +39,12 @@ function formatVec(arr)
     return nums.join(",");
 }
 
+op.refreshInfo = () =>
+{
+    closeTab();
+    printInfo();
+};
+
 op.toggleShowAll = () =>
 {
     if (maxChilds == 100) maxChilds = 9999999;
@@ -212,6 +218,41 @@ function printNode(html, node, level)
     return html;
 }
 
+function getMaterialTexWarnings(mat, idx)
+{
+    // an assigned shader replaces the material properties completely
+    if (gltf.shaders[idx]) return [];
+
+    const pbr = mat.pbrMetallicRoughness || {};
+    const lightmap = mat.extensions && mat.extensions.CABLES_materials_lightmap;
+    const texs = [
+        ["NORM", "normalTexture", mat.normalTexture],
+        ["BASE", "diffuseTexture", pbr.baseColorTexture],
+        ["MR", "metalRoughnessTexture", pbr.metallicRoughnessTexture],
+        ["OCC", "occlusionTexture", mat.occlusionTexture],
+        ["EMISS", "emissionTexture", mat.emissiveTexture],
+        ["LIGHT", "lightmapTexture", lightmap && lightmap.lightMapTexture]
+    ].filter((t) => { return t[2]; });
+
+    if (!texs.length) return [];
+    if (!inUseMatProps.get()) return ["textures not used: Use Material Properties is off"];
+    if (!inUseMatTexProps.get()) return ["textures not used: Use Material Textures is off"];
+
+    const shader = gltf.materials[idx] && gltf.materials[idx].boundShader;
+    if (!shader) return ["textures not checked: material was not rendered yet"];
+
+    const warnings = [];
+    const unis = shader.materialPropUniforms;
+    for (const [label, uniName] of texs)
+    {
+        const uni = unis[uniName];
+        // bind() only sets the emission texture on shaders that also have emissiveColor (PbrMaterial_v3)
+        const usable = uni && uni.isValidLoc() && (uniName != "emissionTexture" || unis.emissiveColor);
+        if (!usable) warnings.push(label + " texture not used: shader has no active " + uniName + " uniform");
+    }
+    return warnings;
+}
+
 function printMaterial(mat, idx)
 {
     if (nodeFilter && !mat.name.toLowerCase().includes(nodeFilter)) return "";
@@ -260,6 +301,9 @@ function printMaterial(mat, idx)
 
         if (texStr) html += "Textures: " + texStr;
     }
+
+    const warnings = getMaterialTexWarnings(mat, idx);
+    if (warnings.length) html += "<br/><span style=\"color:var(--color-warning)\"><span class=\"icon icon-alert-triangle\"></span> " + warnings.join("<br/>") + "</span>";
     html += "</td>";
 
     html += "</tr>";
@@ -278,6 +322,7 @@ function printInfo()
     let html = "<div style=\"overflow:scroll;width:100%;height:100%\">";
     html += "<input id=\"gltfsearchnodes\" value=\"" + nodeFilter + "\" type=\"search\" style=\"width: 150px;top:40px;margin-right:20px;position:absolute;right:0px;\" placeholder=\"Filter\">";
 
+    html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').refreshInfo()\" class=\"button-small\">Refresh</a><br/><br/>";
     html += "File: <a href=\"" + CABLES.platform.getCablesUrl() + "/asset/patches/?filename=" + inFile.get() + "\" target=\"_blank\">" + CABLES.basename(inFile.get()) + "</a><br/>";
 
     html += "Generator: " + gltf.json.asset.generator + "<br/>";
