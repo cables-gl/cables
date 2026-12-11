@@ -251,8 +251,6 @@ let gltfMesh = class
 
     geomMikkt(geom)
     {
-        return geom;
-
         if (geom.texCoords.length == 0)
         {
             geom.texCoords = new Float32Array(geom.vertexNormals.length / 3 * 2);
@@ -279,10 +277,7 @@ let gltfMesh = class
             {
                 try
                 {
-
-                    console.log("mikkt", geom.tangents.lenth);
                     const a = MIKKTSPACE.generateTangents(geo.vertices, geo.vertexNormals, geo.texCoords);
-                    for (let i = 0; i < a.length; i += 4) a[i + 3] *= -1;
                     geo.tangents = a;
                     // console.log("text",geo.tangents);
                 }
