@@ -223,7 +223,7 @@ export class VarGetOpWrapper
         varnamePort.setUiAttribs({ "_variableSelectGet": true });
 
         this._varnamePort.onChange = this._changeVar.bind(this);
-        this._op.patch.addEventListener("variablesChanged", this._init.bind(this));
+        this._op.patch.addEventListener("variablesChanged", this._onVariablesChanged.bind(this));
 
         this._op.onDelete = () =>
         {
@@ -318,6 +318,16 @@ export class VarGetOpWrapper
             this._op.setUiAttrib({ "extendTitle": "#invalid" });
             if (this._valueOutPort) this._setValueOut(0);
         }
+    }
+
+    _onVariablesChanged()
+    {
+        if (this._variable && this._variable === this._op.patch.getVar(this._varnamePort.get()))
+        {
+            if (this._op.isCurrentUiOp()) this._updateVarNamesDropdown();
+            return;
+        }
+        this._init();
     }
 
     _init()
