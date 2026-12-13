@@ -2283,7 +2283,10 @@ export class Op extends Events
     initVarPorts()
     {
         for (let i = 0; i < this.portsIn.length; i++)
-            if (this.portsIn[i].getVariableName()) this.portsIn[i].setVariable(this.portsIn[i].getVariableName());
+        {
+            const varName = this.portsIn[i].getVariableName();
+            if (varName && this.portsIn[i]._variableIn?.getName() !== varName) this.portsIn[i].setVariable(varName);
+        }
     }
 
     checkLinkTimeWarnings() {}
