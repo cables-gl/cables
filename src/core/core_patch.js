@@ -1800,6 +1800,7 @@ export class Patch extends Events
             }
         }
 
+        const newIds = new Map();
         for (const i in json.ops)
         {
             const op = json.ops[i];
@@ -1826,50 +1827,38 @@ export class Patch extends Events
 
             /* minimalcore:end */
 
-            const newID = op.id = newId;
+            op.id = newId;
+            newIds.set(oldId, newId);
 
             if (options.oldIdAsRef) // when loading json
             {
                 op.storage = op.storage || {};
                 op.storage.ref = oldId;
             }
+        }
 
-            for (const j in json.ops)
+        const remapLinks = (ports) =>
+        {
+            for (const k in ports)
             {
-                if (json.ops[j].portsIn)
-                    for (const k in json.ops[j].portsIn)
-                    {
-                        if (json.ops[j].portsIn[k].links)
-                        {
-                            let l = json.ops[j].portsIn[k].links.length;
+                const links = ports[k].links;
+                if (!links) continue;
 
-                            while (l--) if (json.ops[j].portsIn[k].links[l] === null) json.ops[j].portsIn[k].links.splice(l, 1);
+                let l = links.length;
+                while (l--) if (links[l] === null) links.splice(l, 1);
 
-                            for (l in json.ops[j].portsIn[k].links)
-                            {
-                                if (json.ops[j].portsIn[k].links[l].objIn === oldId) json.ops[j].portsIn[k].links[l].objIn = newID;
-                                if (json.ops[j].portsIn[k].links[l].objOut === oldId) json.ops[j].portsIn[k].links[l].objOut = newID;
-                            }
-                        }
-                    }
-
-                if (json.ops[j].portsOut)
-                    for (const k in json.ops[j].portsOut)
-                    {
-                        if (json.ops[j].portsOut[k].links)
-                        {
-                            let l = json.ops[j].portsOut[k].links.length;
-
-                            while (l--) if (json.ops[j].portsOut[k].links[l] === null) json.ops[j].portsOut[k].links.splice(l, 1);
-
-                            for (l in json.ops[j].portsOut[k].links)
-                            {
-                                if (json.ops[j].portsOut[k].links[l].objIn === oldId) json.ops[j].portsOut[k].links[l].objIn = newID;
-                                if (json.ops[j].portsOut[k].links[l].objOut === oldId) json.ops[j].portsOut[k].links[l].objOut = newID;
-                            }
-                        }
-                    }
+                for (l in links)
+                {
+                    if (newIds.has(links[l].objIn)) links[l].objIn = newIds.get(links[l].objIn);
+                    if (newIds.has(links[l].objOut)) links[l].objOut = newIds.get(links[l].objOut);
+                }
             }
+        };
+
+        for (const j in json.ops)
+        {
+            if (json.ops[j].portsIn) remapLinks(json.ops[j].portsIn);
+            if (json.ops[j].portsOut) remapLinks(json.ops[j].portsOut);
         }
 
         // set correct subpatch
