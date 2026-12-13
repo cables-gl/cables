@@ -115,7 +115,7 @@ function printNode(html, node, level)
     if (node.extensions && node.extensions.EXT_mesh_gpu_instancing)
     {
         let info = "instanced<br/>";
-        console.log(node.extensions);
+        // console.log(node.extensions);
 
         let count = gltf.json.accessors[node.extensions.EXT_mesh_gpu_instancing.attributes.TRANSLATION].count;
         info += "instances:" + count;
