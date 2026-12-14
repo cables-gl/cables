@@ -7,9 +7,17 @@ const
 
 let soon = null;
 
-op.patch.on(CABLES.Patch.EVENT_OP_ADDED, updateSoon);
-op.patch.on(CABLES.Patch.EVENT_OP_DELETED, updateSoon);
-op.patch.on(CABLES.Patch.EVENT_PATCHLOADEND, updateSoon);
+const listenerIds = [
+    op.patch.on(CABLES.Patch.EVENT_OP_ADDED, updateSoon),
+    op.patch.on(CABLES.Patch.EVENT_OP_DELETED, updateSoon),
+    op.patch.on(CABLES.Patch.EVENT_PATCHLOADEND, updateSoon)
+];
+
+op.onDelete = () =>
+{
+    for (const id of listenerIds) op.patch.off(id);
+    clearTimeout(soon);
+};
 
 inName.onChange =
     inCase.onChange =
