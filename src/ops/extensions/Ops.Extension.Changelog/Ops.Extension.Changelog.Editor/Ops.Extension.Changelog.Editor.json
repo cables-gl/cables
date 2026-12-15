@@ -696,6 +696,18 @@
             "date": 1796648092183,
             "message": "Fixed loading order of opdependency libraries",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1796924237317,
+            "message": "Performance/render optimizations especially for huge patches",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1796924260297,
+            "message": "Core: Asynchronous shader compilation",
+            "type": "feature"
         }
     ],
     "created": 1773655929509,
