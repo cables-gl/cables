@@ -39,7 +39,6 @@ const
 
 inFontData.ignoreValueSerialize = true;
 
-
 op.setPortGroup("Font", [inTex, inFontData]);
 op.setPortGroup("Alignment", [align, valign]);
 op.setPortGroup("Color", [r, g, b, a]);
@@ -54,10 +53,10 @@ let disabled = false;
 let valignMode = 1;
 const alignVec = vec3.create();
 const vScale = vec3.create();
-let heightAll = 0, widthAll = 0;
+let heightAll = 0,
+    widthAll = 0;
 let strings = [];
 let minY, maxY, minX, maxX;
-
 
 const shader = new CGL.Shader(cgl, "TextMeshSDF");
 
@@ -79,9 +78,9 @@ const
 scale.onChange = updateScale;
 
 inTexColor.onChange =
-inTexMask.onChange =
-inShadow.onChange =
-doSDF.onChange =
+    inTexMask.onChange =
+    inShadow.onChange =
+    doSDF.onChange =
     updateDefines;
 
 updateDefines();
@@ -97,7 +96,6 @@ align.onChange =
         needUpdate = true;
     };
 
-
 valign.onChange = updateAlign;
 
 function updateDefines()
@@ -108,7 +106,6 @@ function updateDefines()
     shader.toggleDefine("TEXTURE_COLOR", inTexColor.isLinked());
     shader.toggleDefine("TEXTURE_MASK", inTexMask.isLinked());
 }
-
 
 inFontData.onChange = function ()
 {
@@ -138,20 +135,18 @@ inFontData.onChange = function ()
     needUpdate = true;
 };
 
-
 function updateScale()
 {
     const s = scale.get();
     vec3.set(vScale, s, s, s);
 }
 
-
 function updateAlign()
 {
     if (minX == undefined) return;
-    if (valign.get() == "Top")valignMode = 0;
-    else if (valign.get() == "Middle")valignMode = 1;
-    else if (valign.get() == "Bottom")valignMode = 2;
+    if (valign.get() == "Top") valignMode = 0;
+    else if (valign.get() == "Middle") valignMode = 1;
+    else if (valign.get() == "Bottom") valignMode = 2;
 
     let offY = 0;
 
@@ -167,7 +162,6 @@ function updateAlign()
     outHeight.set(heightAll);
     outStartY.set(maxY + offY);
 }
-
 
 render.onTriggered = function ()
 {
@@ -206,7 +200,6 @@ render.onTriggered = function ()
         // heightAll=(strings.length-1)*( lineHeight.get());
         // outHeight.set(heightAll);
 
-
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, alignVec);
 
@@ -234,7 +227,7 @@ render.onTriggered = function ()
             mesh.setAttribute("instMat", new Float32Array(transMats), 16, { "instanced": true });
         }
 
-        if (cgl.getShader())cgl.getShader().define("INSTANCING");
+        if (cgl.getShader()) cgl.getShader().define("INSTANCING");
 
         if (!disabled)
         {
@@ -244,7 +237,6 @@ render.onTriggered = function ()
         }
 
         cgl.popModelMatrix();
-
 
         cgl.setTexture(0, null);
         cgl.popShader();
@@ -258,7 +250,6 @@ function getChar(chStr)
 {
     return font.characters[String(chStr)] || font.characters["?"] || font.characters._ || font.characters.X;
 }
-
 
 function generateMesh()
 {
@@ -302,15 +293,15 @@ function generateMesh()
         ];
     }
 
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     mesh = new CGL.Mesh(cgl, geom);
 
     strings = (theString).split("\n");
     outLines.set(strings.length);
 
     const transformations = [];
-    const tcOffsets = [];// new Float32Array(str.get().length*2);
-    const sizes = [];// new Float32Array(str.get().length*2);
+    const tcOffsets = []; // new Float32Array(str.get().length*2);
+    const sizes = []; // new Float32Array(str.get().length*2);
     const texPos = [];
     const tcSizes = [];
     let charCounter = 0;
@@ -372,7 +363,6 @@ function generateMesh()
 
             mat4.identity(m);
 
-
             let adv = (char.xadvance / 2) * mulSize;
             pos += adv;
 
@@ -394,7 +384,6 @@ function generateMesh()
 
             minX = Math.min(pos - charWidth, minX);
             maxX = Math.max(pos + charWidth, maxX);
-
 
             // widthMax=Math.max(pos,widthMax);
 
@@ -422,7 +411,6 @@ function generateMesh()
     mesh.setAttribute("attrTexOffsets", new Float32Array(tcOffsets), 2, { "instanced": true });
     mesh.setAttribute("attrTcSize", new Float32Array(tcSizes), 2, { "instanced": true });
     mesh.setAttribute("attrSize", new Float32Array(sizes), 2, { "instanced": true });
-
 
     updateAlign();
     updateAlign();

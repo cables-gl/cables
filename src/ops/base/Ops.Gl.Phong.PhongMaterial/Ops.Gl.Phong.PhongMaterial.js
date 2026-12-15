@@ -12,14 +12,8 @@ let specularStrength = op.inFloat("Specular Strength", 1);
 let shininess = op.inFloat("Shininess", 20);
 let fresnel = op.inFloatSlider("Fresnel", 0);
 
-
-
-
 shaderOut.ignoreValueSerialize = true;
 let MAX_LIGHTS = 16;
-
-
-
 
 let shader = new CGL.Shader(cgl, "PhongMaterial");
 shader.setModules(["MODULE_VERTEX_POSITION", "MODULE_COLOR", "MODULE_NORMAL", "MODULE_BEGIN_FRAG"]);
@@ -30,8 +24,6 @@ shaderOut.set(shader);
 let uniSpecStrngth = new CGL.Uniform(shader, "f", "specularStrength", specularStrength);
 let uniShininess = new CGL.Uniform(shader, "f", "shininess", shininess);
 let uniFresnel = new CGL.Uniform(shader, "f", "fresnel", fresnel);
-
-
 
 let lights = [];
 
@@ -69,9 +61,6 @@ for (var i = 0; i < MAX_LIGHTS; i++)
 let normIntensity = op.inFloat("Normal Texture Intensity", 1);
 let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIntensity);
 
-
-
-
 {
     // diffuse color
 
@@ -108,8 +97,6 @@ let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIn
     b.set(Math.random());
     a.set(1.0);
 }
-
-
 
 {
     let colorizeTex = this.addInPort(new CABLES.Port(this, "colorize texture", CABLES.Port.TYPE_VALUE, { "display": "bool" }));
@@ -166,7 +153,6 @@ let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIn
         }
     };
 
-
     var specTexture = this.addInPort(new CABLES.Port(this, "Specular Texture", CABLES.Port.TYPE_TEXTURE, { "preview": true, "display": "createOpHelper" }));
     let specTextureUniform = null;
 
@@ -186,7 +172,6 @@ let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIn
             specTextureUniform = null;
         }
     };
-
 
     var normalTexture = this.addInPort(new CABLES.Port(this, "Normal Texture", CABLES.Port.TYPE_TEXTURE, { "preview": true, "display": "createOpHelper" }));
     let normalTextureUniform = null;
@@ -208,8 +193,6 @@ let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIn
         }
     };
 
-
-
     let diffuseRepeatX = this.addInPort(new CABLES.Port(this, "diffuseRepeatX", CABLES.Port.TYPE_VALUE));
     let diffuseRepeatY = this.addInPort(new CABLES.Port(this, "diffuseRepeatY", CABLES.Port.TYPE_VALUE));
     diffuseRepeatX.set(1);
@@ -228,8 +211,6 @@ let uniNormIntensity = new CGL.Uniform(shader, "f", "normalTexIntensity", normIn
     var diffuseRepeatXUniform = new CGL.Uniform(shader, "f", "diffuseRepeatX", diffuseRepeatX.get());
     var diffuseRepeatYUniform = new CGL.Uniform(shader, "f", "diffuseRepeatY", diffuseRepeatY.get());
 }
-
-
 
 {
     // lights
@@ -330,7 +311,7 @@ var bindTextures = function ()
     if (cgl.tempData.phong && cgl.tempData.phong.lights)
         for (i in cgl.tempData.phong.lights)
         {
-            if (cgl.tempData.phong.lights[i].shadowPass == 1.0)uniShadowPass.setValue(1);
+            if (cgl.tempData.phong.lights[i].shadowPass == 1.0) uniShadowPass.setValue(1);
         }
 };
 

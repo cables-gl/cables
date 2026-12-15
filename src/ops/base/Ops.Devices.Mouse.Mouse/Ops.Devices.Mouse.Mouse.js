@@ -1,103 +1,104 @@
 const
-    relative=op.inBool("relative"),
-    normalize=op.inBool("normalize"),
-    active=op.inBool("Active",true),
-    smooth=op.inBool("smooth"),
-    smoothSpeed=op.inFloat("smoothSpeed",20),
-    area=op.inDropDown("Area",['Canvas','Document','Parent Element'],"Canvas"),
-    multiply=op.inFloat("multiply",1),
-    flipY=op.inBool("flip y",true),
-    outMouseX=op.outNumber("x"),
-    outMouseY=op.outNumber("y"),
-    rightClickPrevDef=op.inBool("right click prevent default",true),
-    mouseDown=op.outBool("button down"),
-    mouseClick=op.outTrigger("click"),
-    mouseUp=op.outTrigger("Button Up"),
-    mouseClickRight=op.outTrigger("click right"),
+    relative = op.inBool("relative"),
+    normalize = op.inBool("normalize"),
+    active = op.inBool("Active", true),
+    smooth = op.inBool("smooth"),
+    smoothSpeed = op.inFloat("smoothSpeed", 20),
+    area = op.inDropDown("Area", ['Canvas', 'Document', 'Parent Element'], "Canvas"),
+    multiply = op.inFloat("multiply", 1),
+    flipY = op.inBool("flip y", true),
+    outMouseX = op.outNumber("x"),
+    outMouseY = op.outNumber("y"),
+    rightClickPrevDef = op.inBool("right click prevent default", true),
+    mouseDown = op.outBool("button down"),
+    mouseClick = op.outTrigger("click"),
+    mouseUp = op.outTrigger("Button Up"),
+    mouseClickRight = op.outTrigger("click right"),
 
-    mouseOver=op.outBool("mouseOver"),
-    outButton=op.outNumber("button");
+    mouseOver = op.outBool("mouseOver"),
+    outButton = op.outNumber("button");
 
-var smoothTimer=0;
-var cgl=op.patch.cgl;
-var listenerElement=null;
+var smoothTimer = 0;
+var cgl = op.patch.cgl;
+var listenerElement = null;
 
-function setValue(x,y)
+function setValue(x, y)
 {
-    if(normalize.get())
+    if (normalize.get())
     {
-        var w=cgl.canvas.width/cgl.pixelDensity;
-        var h=cgl.canvas.height/cgl.pixelDensity;
-        if(listenerElement==document.body)
+        var w = cgl.canvas.width / cgl.pixelDensity;
+        var h = cgl.canvas.height / cgl.pixelDensity;
+        if (listenerElement == document.body)
         {
-            w=listenerElement.clientWidth/cgl.pixelDensity;
-            h=listenerElement.clientHeight/cgl.pixelDensity;
+            w = listenerElement.clientWidth / cgl.pixelDensity;
+            h = listenerElement.clientHeight / cgl.pixelDensity;
         }
-        outMouseX.set( (x/w*2.0-1.0)*multiply.get() );
-        outMouseY.set( (y/h*2.0-1.0)*multiply.get() );
+        outMouseX.set((x / w * 2.0 - 1.0) * multiply.get());
+        outMouseY.set((y / h * 2.0 - 1.0) * multiply.get());
     }
     else
     {
-        outMouseX.set( x*multiply.get() );
-        outMouseY.set( y*multiply.get() );
+        outMouseX.set(x * multiply.get());
+        outMouseY.set(y * multiply.get());
     }
 }
 
-smooth.onChange=function()
+smooth.onChange = function ()
 {
-    if(smooth.get()) smoothTimer = setInterval(updateSmooth, 5);
-        else if(smoothTimer)clearTimeout(smoothTimer);
+    if (smooth.get()) smoothTimer = setInterval(updateSmooth, 5);
+    else if (smoothTimer) clearTimeout(smoothTimer);
 };
 
-var smoothX,smoothY;
-var lineX=0,lineY=0;
+var smoothX, smoothY;
+var lineX = 0,
+    lineY = 0;
 
-normalize.onChange=function()
+normalize.onChange = function ()
 {
-    mouseX=0;
-    mouseY=0;
-    setValue(mouseX,mouseY);
+    mouseX = 0;
+    mouseY = 0;
+    setValue(mouseX, mouseY);
 };
 
-var mouseX=cgl.canvas.width/2;
-var mouseY=cgl.canvas.height/2;
+var mouseX = cgl.canvas.width / 2;
+var mouseY = cgl.canvas.height / 2;
 
-lineX=mouseX;
-lineY=mouseY;
+lineX = mouseX;
+lineY = mouseY;
 
 outMouseX.set(mouseX);
 outMouseY.set(mouseY);
 
-var relLastX=0;
-var relLastY=0;
-var offsetX=0;
-var offsetY=0;
+var relLastX = 0;
+var relLastY = 0;
+var offsetX = 0;
+var offsetY = 0;
 addListeners();
 
-area.onChange=addListeners;
+area.onChange = addListeners;
 
-var speed=0;
+var speed = 0;
 
 function updateSmooth()
 {
-    speed=smoothSpeed.get();
-    if(speed<=0)speed=0.01;
+    speed = smoothSpeed.get();
+    if (speed <= 0) speed = 0.01;
     var distanceX = Math.abs(mouseX - lineX);
-    var speedX = Math.round( distanceX / speed, 0 );
+    var speedX = Math.round(distanceX / speed, 0);
     lineX = (lineX < mouseX) ? lineX + speedX : lineX - speedX;
 
     var distanceY = Math.abs(mouseY - lineY);
-    var speedY = Math.round( distanceY / speed, 0 );
+    var speedY = Math.round(distanceY / speed, 0);
     lineY = (lineY < mouseY) ? lineY + speedY : lineY - speedY;
 
-    setValue(lineX,lineY);
+    setValue(lineX, lineY);
 }
 
 function onMouseEnter(e)
 {
     mouseDown.set(false);
     mouseOver.set(true);
-    speed=smoothSpeed.get();
+    speed = smoothSpeed.get();
 }
 
 function onMouseDown(e)
@@ -116,7 +117,7 @@ function onMouseUp(e)
 function onClickRight(e)
 {
     mouseClickRight.trigger();
-    if(rightClickPrevDef.get()) e.preventDefault();
+    if (rightClickPrevDef.get()) e.preventDefault();
 }
 
 function onmouseclick(e)
@@ -124,21 +125,20 @@ function onmouseclick(e)
     mouseClick.trigger();
 }
 
-
 function onMouseLeave(e)
 {
-    relLastX=0;
-    relLastY=0;
+    relLastX = 0;
+    relLastY = 0;
 
-    speed=100;
+    speed = 100;
 
-    if(area.get()!='Document')
+    if (area.get() != 'Document')
     {
         // leave anim
-        if(smooth.get())
+        if (smooth.get())
         {
-            mouseX=cgl.canvas.width/2;
-            mouseY=cgl.canvas.height/2;
+            mouseX = cgl.canvas.width / 2;
+            mouseY = cgl.canvas.height / 2;
         }
 
     }
@@ -146,61 +146,61 @@ function onMouseLeave(e)
     mouseDown.set(false);
 }
 
-relative.onChange=function()
+relative.onChange = function ()
 {
-    offsetX=0;
-    offsetY=0;
+    offsetX = 0;
+    offsetY = 0;
 }
 
 function onmousemove(e)
 {
     mouseOver.set(true);
 
-    if(!relative.get())
+    if (!relative.get())
     {
-        if(area.get()!="Document")
+        if (area.get() != "Document")
         {
-            offsetX=e.offsetX;
-            offsetY=e.offsetY;
+            offsetX = e.offsetX;
+            offsetY = e.offsetY;
         }
         else
         {
-            offsetX=e.clientX;
-            offsetY=e.clientY;
+            offsetX = e.clientX;
+            offsetY = e.clientY;
         }
 
-        if(smooth.get())
+        if (smooth.get())
         {
-            mouseX=offsetX;
+            mouseX = offsetX;
 
-            if(flipY.get()) mouseY=listenerElement.clientHeight-offsetY;
-                else mouseY=offsetY;
+            if (flipY.get()) mouseY = listenerElement.clientHeight - offsetY;
+            else mouseY = offsetY;
         }
         else
         {
-            if(flipY.get()) setValue(offsetX,listenerElement.clientHeight-offsetY);
-                else setValue(offsetX,offsetY);
+            if (flipY.get()) setValue(offsetX, listenerElement.clientHeight - offsetY);
+            else setValue(offsetX, offsetY);
         }
     }
     else
     {
-        if(relLastX!=0 && relLastY!=0)
+        if (relLastX != 0 && relLastY != 0)
         {
-            offsetX=e.offsetX-relLastX;
-            offsetY=e.offsetY-relLastY;
+            offsetX = e.offsetX - relLastX;
+            offsetY = e.offsetY - relLastY;
         }
         else
         {
 
         }
 
-        relLastX=e.offsetX;
-        relLastY=e.offsetY;
+        relLastX = e.offsetX;
+        relLastY = e.offsetY;
 
-        mouseX+=offsetX;
-        mouseY+=offsetY;
+        mouseX += offsetX;
+        mouseY += offsetY;
 
-        if(mouseY>460)mouseY=460;
+        if (mouseY > 460) mouseY = 460;
     }
 };
 
@@ -208,7 +208,7 @@ function ontouchstart(event)
 {
     mouseDown.set(true);
 
-    if(event.touches && event.touches.length>0) onMouseDown(event.touches[0]);
+    if (event.touches && event.touches.length > 0) onMouseDown(event.touches[0]);
 }
 
 function ontouchend(event)
@@ -229,16 +229,16 @@ function removeListeners()
     listenerElement.removeEventListener('mouseup', onMouseUp);
     listenerElement.removeEventListener('mouseenter', onMouseEnter);
     listenerElement.removeEventListener('contextmenu', onClickRight);
-    listenerElement=null;
+    listenerElement = null;
 }
 
 function addListeners()
 {
-    if(listenerElement)removeListeners();
+    if (listenerElement) removeListeners();
 
-    listenerElement=cgl.canvas;
-    if(area.get()=='Document') listenerElement=document.body;
-    if(area.get()=='Parent Element') listenerElement=cgl.canvas.parentElement;
+    listenerElement = cgl.canvas;
+    if (area.get() == 'Document') listenerElement = document.body;
+    if (area.get() == 'Parent Element') listenerElement = cgl.canvas.parentElement;
 
     listenerElement.addEventListener('touchend', ontouchend);
     listenerElement.addEventListener('touchstart', ontouchstart);
@@ -252,13 +252,13 @@ function addListeners()
     listenerElement.addEventListener('contextmenu', onClickRight);
 }
 
-active.onChange=function()
+active.onChange = function ()
 {
-    if(listenerElement)removeListeners();
-    if(active.get())addListeners();
+    if (listenerElement) removeListeners();
+    if (active.get()) addListeners();
 }
 
-op.onDelete=function()
+op.onDelete = function ()
 {
     removeListeners();
 };

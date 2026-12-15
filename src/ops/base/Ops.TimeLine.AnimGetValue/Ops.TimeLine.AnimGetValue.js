@@ -5,7 +5,7 @@ const
     outLoobIdc = op.outNumber("Loop");
 
 inTime.onChange =
-inAnim.onChange = update;
+    inAnim.onChange = update;
 
 function update()
 {

@@ -45,7 +45,7 @@ function Particle()
 {
     this.pos = null;
     this.startPos = null;
-    this.startTime = 0;// timer.get()- (Math.random() * ( lifetime.get() - lifetimeMin.get() ) + lifetimeMin.get())/2.0;
+    this.startTime = 0; // timer.get()- (Math.random() * ( lifetime.get() - lifetimeMin.get() ) + lifetimeMin.get())/2.0;
     this.lifeTime = 0;
     this.lifeTimePercent = 0;
     this.endTime = 0;
@@ -88,15 +88,15 @@ function Particle()
 
         let r = Math.random();
 
-        if (centerX.get())r -= 0.5;
+        if (centerX.get()) r -= 0.5;
         const x = r * sizeX.get();
 
         r = Math.random();
-        if (centerY.get())r -= 0.5;
+        if (centerY.get()) r -= 0.5;
         const y = r * sizeY.get();
 
         r = Math.random();
-        if (centerZ.get())r -= 0.5;
+        if (centerZ.get()) r -= 0.5;
         const z = r * sizeZ.get();
 
         this.startPos = vec3.fromValues(
@@ -122,7 +122,7 @@ exe.onTriggered = function ()
 
     for (let i = 0; i < particles.length; i++)
     {
-        if (particles[i].isDead)particles[i].reAnimate(time);
+        if (particles[i].isDead) particles[i].reAnimate(time);
         particles[i].update(time);
 
         positions[i * 3 + 0] = particles[i].pos[0];
@@ -130,7 +130,7 @@ exe.onTriggered = function ()
         positions[i * 3 + 2] = particles[i].pos[2];
 
         lifetimes[i] = particles[i].lifeTimePercent;
-        if (lifetimes[i] > 1.0)lifetimes[i] = 1.0;
+        if (lifetimes[i] > 1.0) lifetimes[i] = 1.0;
     }
 
     outPositions.setRef(positions);

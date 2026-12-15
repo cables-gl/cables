@@ -15,7 +15,7 @@ const identVec = vec3.create();
 let div = Math.randomSeed = 1;
 inUnit.onChange = () =>
 {
-    if (inUnit.get() == "CSS")div = cgl.pixelDensity;
+    if (inUnit.get() == "CSS") div = cgl.pixelDensity;
     else div = 1;
 };
 

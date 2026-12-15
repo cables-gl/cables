@@ -31,6 +31,7 @@ reset.onTriggered = function ()
 };
 
 let dir = false;
+
 function changeDir(d)
 {
     dir = !dir;
@@ -41,16 +42,14 @@ function changeDir(d)
 function isOutside()
 {
     if (
-        pos[0] > max.get() || pos[0] < -max.get()
-        || pos[1] > max.get() || pos[1] < -max.get()
-        || pos[2] > max.get() || pos[2] < -max.get())
+        pos[0] > max.get() || pos[0] < -max.get() ||
+        pos[1] > max.get() || pos[1] < -max.get() ||
+        pos[2] > max.get() || pos[2] < -max.get())
         return true;
     return false;
 }
 
-function move()
-{
-}
+function move() {}
 
 exec.onTriggered = function ()
 {

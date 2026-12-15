@@ -36,7 +36,8 @@ el.appendChild(label);
 // el.appendChild(inputWrapper);
 let input = document.createElement("input");
 input.classList.add("sidebar__color-picker-input");
-/* input.classList.add('jscolor'); */ /* color picker library */
+/* input.classList.add('jscolor'); */
+/* color picker library */
 input.setAttribute("type", "text");
 input.setAttribute("value", defaultValuePort.get());
 // inputWrapper.appendChild(input);

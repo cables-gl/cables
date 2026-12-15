@@ -30,7 +30,7 @@ function update()
 
     let subtract = inValue.get();
 
-    if (newArr.length != arr.length)newArr.length = arr.length;
+    if (newArr.length != arr.length) newArr.length = arr.length;
 
     let i = 0;
 

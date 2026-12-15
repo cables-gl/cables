@@ -45,7 +45,7 @@ op.renderVizLayer = (ctx, layer) =>
     const step = mulX / (stride);
 
     let off = 0;
-    if (inCurve.get())off = mulX / 2;
+    if (inCurve.get()) off = mulX / 2;
     for (let i = -stride; i < arr.length; i += stride)
     {
         if (i / stride % 2 == 0) ctx.fillStyle = "#222";
@@ -78,7 +78,7 @@ op.renderVizLayer = (ctx, layer) =>
 
                 y = CABLES.map(y, min, max, layer.height - 3, 3);
                 y += layer.y;
-                if (i === st)ctx.moveTo(layer.x, y);
+                if (i === st) ctx.moveTo(layer.x, y);
                 else ctx.lineTo(layer.x + (i - st) / stride * mulX, y);
             }
 

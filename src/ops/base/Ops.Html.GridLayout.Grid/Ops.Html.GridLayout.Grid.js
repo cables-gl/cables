@@ -20,12 +20,12 @@ outElement.setRef(div);
 create();
 
 outElement.onLinkChanged =
-inDir.onChange = inActive.onChange =
-numCols.onChange = inObjs.onChange = inHelper.onChange = create;
+    inDir.onChange = inActive.onChange =
+    numCols.onChange = inObjs.onChange = inHelper.onChange = create;
 
 inGap.onChange =
-inGapUnit.onChange =
-inSizes.onChange = updateStyle;
+    inGapUnit.onChange =
+    inSizes.onChange = updateStyle;
 
 function updateStyle()
 {
@@ -33,7 +33,8 @@ function updateStyle()
     let colStr = "";
 
     const colSizes = inSizes.get();
-    for (let j = 0; j < numCols.get(); j++) if (colSizes.length >= j && colSizes[j])colStr += (colSizes[j].get() || "1fr") + " ";
+    for (let j = 0; j < numCols.get(); j++)
+        if (colSizes.length >= j && colSizes[j]) colStr += (colSizes[j].get() || "1fr") + " ";
 
     const dir = inDir.get().toLowerCase();
     let gapKey = "column";
@@ -76,7 +77,7 @@ function create()
     let foundposerr = false;
     for (let j = 0; j < numCols.get(); j++)
     {
-        if (inSizes.get()[count].get() == "")inSizes.get()[count].set("1fr");
+        if (inSizes.get()[count].get() == "") inSizes.get()[count].set("1fr");
 
         const eles = inObjs.get();
         if (eles[count] && eles[count].isLinked())
@@ -108,7 +109,7 @@ function create()
 
         count++;
     }
-    if (foundposerr)op.setUiError("elepos", "Child element position should be relative");
+    if (foundposerr) op.setUiError("elepos", "Child element position should be relative");
     else op.setUiError("elepos", null);
 
     updateStyle();

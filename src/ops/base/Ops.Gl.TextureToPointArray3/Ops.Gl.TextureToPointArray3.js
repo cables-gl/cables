@@ -31,7 +31,8 @@ let channelType = op.patch.cgl.gl.UNSIGNED_BYTE;
 
 pUpdate.onTriggered = function ()
 {
-    let realTexture = tex.get(), gl = cgl.gl;
+    let realTexture = tex.get(),
+        gl = cgl.gl;
 
     if (!realTexture)
     {
@@ -41,7 +42,7 @@ pUpdate.onTriggered = function ()
         return;
     }
     if (!fb) fb = gl.createFramebuffer();
-    if (!coords)coords = [];
+    if (!coords) coords = [];
 
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb);
 

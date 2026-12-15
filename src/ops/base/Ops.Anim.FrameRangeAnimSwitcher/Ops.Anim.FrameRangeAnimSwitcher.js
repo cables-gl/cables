@@ -40,7 +40,7 @@ function setIndex()
     let startTime = now;
     anim.clear();
 
-    if (oldIdx == -1)oldIdx = idx.get();
+    if (oldIdx == -1) oldIdx = idx.get();
 
     anim.setValue(now, 0);
     anim.setValue(now + inDur.get(), 1,

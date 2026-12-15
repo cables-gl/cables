@@ -1,10 +1,10 @@
 const
     exe = op.inTrigger('Execute'),
-    passThrough = op.inBool('Pass Through',true),
+    passThrough = op.inBool('Pass Through', true),
     triggerOut = op.outTrigger('Trigger out');
 
-exe.onTriggered = function()
+exe.onTriggered = function ()
 {
-    if(passThrough.get())
+    if (passThrough.get())
         triggerOut.trigger();
 }

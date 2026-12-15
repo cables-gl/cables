@@ -12,7 +12,7 @@ bezier.onChange = calc;
 inArr.onChange = calc;
 bezierEndPoints.onChange = calc;
 
-function ip(x0, x1, x2, t)// Bezier
+function ip(x0, x1, x2, t) // Bezier
 {
     let r = (x0 * (1 - t) * (1 - t) + 2 * x1 * (1 - t) * t + x2 * t * t);
     return r;
@@ -51,7 +51,7 @@ function calc()
             for (j = 0; j < subd; j++)
             {
                 arr[count] =
-                        inPoints[i] + (inPoints[i + 1] - inPoints[i]) * j / subd;
+                    inPoints[i] + (inPoints[i + 1] - inPoints[i]) * j / subd;
                 count++;
             }
         }
@@ -60,7 +60,7 @@ function calc()
     if (subd > 0 && bezier.get())
     {
         let newLen = (inPoints.length - 6) * (subd - 1);
-        if (bezierEndPoints.get())newLen += 6;
+        if (bezierEndPoints.get()) newLen += 6;
 
         if (newLen != arr.length) arr.length = Math.floor(Math.abs(newLen));
         count = 0;

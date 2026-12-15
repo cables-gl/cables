@@ -10,7 +10,8 @@ const srcBodyVert = ""
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.addUniform("f", "MOD_strength", inStrength);
-mod.addModule({
+mod.addModule(
+{
     "title": op.objName,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.scalebynormal_vert,

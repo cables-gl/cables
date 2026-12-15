@@ -16,11 +16,11 @@ let history = [];
 let countFrames = 0;
 
 exec.onLinkChanged =
-next.onLinkChanged = () =>
-{
-    end();
-    shouldStart = true;
-};
+    next.onLinkChanged = () =>
+    {
+        end();
+        shouldStart = true;
+    };
 
 let showHistory = false;
 
@@ -63,7 +63,8 @@ function showCodeModal(title, code, type)
 
     html += "<pre><code class=\"" + (type || "javascript") + "\">" + code + "</code></pre>";
 
-    new CABLES.UI.ModalDialog({
+    new CABLES.UI.ModalDialog(
+    {
         "title": title,
         "html": html
     });
@@ -106,7 +107,7 @@ function getHistoryString(i)
     let str = history[i].f + "( ";
     for (let j in history[i].a)
     {
-        if (j != 0)str += ", ";
+        if (j != 0) str += ", ";
 
         const typ = typeof history[i].a[j];
 
@@ -120,7 +121,7 @@ function getHistoryString(i)
         else if (typ == "string")
         {
             let argStr = history[i].a[j] + "";
-            if (argStr.length > 20)argStr = argStr.substr(0, 20) + "...\"";
+            if (argStr.length > 20) argStr = argStr.substr(0, 20) + "...\"";
             argStr = argStr.replace(/(\r\n|\n|\r)/gm, "");
 
             str += "\"" + argStr + "\"";
@@ -135,7 +136,7 @@ function getHistoryString(i)
 
             if (argStr == "{}") argStr = history[i].a[j];
 
-            if (argStr.length > 20)argStr = argStr.substr(0, 20) + "...";
+            if (argStr.length > 20) argStr = argStr.substr(0, 20) + "...";
             str += argStr;
         }
     }

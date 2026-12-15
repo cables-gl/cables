@@ -72,7 +72,7 @@ function loadImage(_i, _url, nocache, cb)
                 const errMsg = "could not load texture \"" + url + "\"";
                 op.setUiAttribs({ "error": errMsg });
                 op.warn("[TextureArrayLoader] " + errMsg);
-                if (cb)cb();
+                if (cb) cb();
                 return;
             }
             else op.setUiAttribs({ "error": null });
@@ -84,8 +84,9 @@ function loadImage(_i, _url, nocache, cb)
             arr[i] = tex;
 
             arrOut.setRef(arr);
-            if (cb)cb();
-        }, {
+            if (cb) cb();
+        },
+        {
             "wrap": cgl_wrap,
             "flip": flip.get(),
             "unpackAlpha": unpackAlpha.get(),
@@ -99,7 +100,7 @@ function realReload(nocache)
 
     if (!files || files.length == 0) return;
 
-    if (loadingId)cgl.patch.loading.finished(loadingId);
+    if (loadingId) cgl.patch.loading.finished(loadingId);
 
     loadingId = cgl.patch.loading.start("texturearray", CABLES.uuid(), op);
     loading.set(true);

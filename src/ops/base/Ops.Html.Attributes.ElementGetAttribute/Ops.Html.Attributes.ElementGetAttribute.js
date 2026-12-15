@@ -5,27 +5,27 @@ const
     outHasAttr = op.outBoolNum("Has Attribute");
 
 inAttrName.onChange =
-inEle.onChange = () =>
-{
-    if (inAttrName.get() == "") return result.set("");
-
-    op.setUiAttrib({ "extendTitle": inAttrName.get() + "" });
-
-    if (inEle.get())
+    inEle.onChange = () =>
     {
-        const hasAttr = inEle.get().hasAttribute(inAttrName.get());
+        if (inAttrName.get() == "") return result.set("");
 
-        if (hasAttr)
+        op.setUiAttrib({ "extendTitle": inAttrName.get() + "" });
+
+        if (inEle.get())
         {
-            const v = inEle.get().getAttribute(inAttrName.get());
-            result.set(v);
+            const hasAttr = inEle.get().hasAttribute(inAttrName.get());
+
+            if (hasAttr)
+            {
+                const v = inEle.get().getAttribute(inAttrName.get());
+                result.set(v);
+            }
+            else
+                result.set("");
+            outHasAttr.set(hasAttr);
         }
         else
+        {
             result.set("");
-        outHasAttr.set(hasAttr);
-    }
-    else
-    {
-        result.set("");
-    }
-};
+        }
+    };

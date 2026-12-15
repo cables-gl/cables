@@ -7,10 +7,10 @@ const
     outTimestamp = op.outNumber("Timestamp");
 
 inYear.onChange =
-inMonth.onChange =
-inDay.onChange =
-inHour.onChange =
-inMinute.onChange = setDate;
+    inMonth.onChange =
+    inDay.onChange =
+    inHour.onChange =
+    inMinute.onChange = setDate;
 
 function setDate()
 {

@@ -3,10 +3,10 @@ const
     inActive = op.inBool("Active", true);
 
 code.setUiAttribs(
-    {
-        "editorSyntax": "css",
-        "ignoreBigPort": true
-    });
+{
+    "editorSyntax": "css",
+    "ignoreBigPort": true
+});
 
 let styleEle = null;
 const eleId = "css_" + CABLES.uuid();

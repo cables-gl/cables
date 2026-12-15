@@ -25,7 +25,7 @@ const
 const cgl = op.patch.cgl;
 
 render.onLinkChanged =
-inUseTexAlpha.onChange =
+    inUseTexAlpha.onChange =
     inTarget.onChange =
     inBlend.onChange =
     inDiscard.onChange =
@@ -39,7 +39,8 @@ op.setPortGroup("Rotation", [inRotX, inRotY, inRotZ]);
 op.setPortGroup("Position", [inPosX, inPosY]);
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.maptexture_body_vert,
@@ -52,7 +53,8 @@ mod.addModule({
 let head_frag = attachments.maptexture_frag;
 // head_frag = head_frag.replace("{{BLENDCODE}}", CGL.TextureEffect.getBlendCode(3));
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": head_frag,
@@ -98,7 +100,7 @@ function updateDefines()
     mod.toggleDefine("MOD_TARGET_COLOR", inTarget.get() == "Color");
     mod.toggleDefine("MOD_TARGET_POINTSIZE", inTarget.get() == "Pointsize");
 
-    if (inTarget.get() == "Pointsize" && inMethod.get() == "Screen")op.setUiError("pointscreen", "This combination of Mapping and Target is not possible", 1);
+    if (inTarget.get() == "Pointsize" && inMethod.get() == "Screen") op.setUiError("pointscreen", "This combination of Mapping and Target is not possible", 1);
     else op.setUiError("pointscreen", null);
 
     CGL.TextureEffect.setupBlending(op, mod, inBlend, inAmount);

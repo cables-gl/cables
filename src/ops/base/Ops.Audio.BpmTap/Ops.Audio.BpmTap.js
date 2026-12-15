@@ -43,9 +43,9 @@ exe.onTriggered = function ()
         {
             beat.trigger();
 
-            if (beatCounter == 1)beat2.trigger();
-            if (beatCounter == 3)beat2.trigger();
-            if (beatCounter == 3)beat4.trigger();
+            if (beatCounter == 1) beat2.trigger();
+            if (beatCounter == 3) beat2.trigger();
+            if (beatCounter == 3) beat4.trigger();
             incrementState();
             outStates.set(null);
             outStates.set(states);

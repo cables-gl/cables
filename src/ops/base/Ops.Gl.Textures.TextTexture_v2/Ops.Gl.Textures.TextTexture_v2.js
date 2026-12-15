@@ -77,7 +77,7 @@ function refresh()
     ctx.fillStyle = "white";
     let fontSize = parseFloat(inFontSize.get());
     let fontname = font.get();
-    if (fontname.indexOf(" ") > -1)fontname = "\"" + fontname + "\"";
+    if (fontname.indexOf(" ") > -1) fontname = "\"" + fontname + "\"";
     ctx.font = fontSize + "px " + fontname + "";
     ctx.textAlign = align.get();
 
@@ -108,8 +108,7 @@ function refresh()
         let maxWidth = 0;
         let maxHeight = 0;
 
-        do
-        {
+        do {
             count++;
             if (count > (texHeight.get() + texWidth.get()) / 2)
             {

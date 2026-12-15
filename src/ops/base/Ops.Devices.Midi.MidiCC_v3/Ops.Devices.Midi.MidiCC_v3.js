@@ -22,9 +22,11 @@ learn.onTriggered = () =>
 {
     if (CABLES.UI)
     {
-        dia = new CABLES.UI.ModalDialog({
+        dia = new CABLES.UI.ModalDialog(
+        {
             "title": "Learn Midi...",
-            "text": "Just rotate a knob or press a button on your midi device" });
+            "text": "Just rotate a knob or press a button on your midi device"
+        });
 
         dia.on("close", () =>
         {
@@ -59,7 +61,7 @@ inEvent.onChange = () =>
         midiChannelDropdown.set(event.channel + 1);
 
         learning = false;
-        if (dia)dia.close();
+        if (dia) dia.close();
         dia = null;
 
         if (CABLES.UI)

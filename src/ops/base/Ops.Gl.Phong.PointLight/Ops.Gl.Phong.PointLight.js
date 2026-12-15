@@ -1,5 +1,3 @@
-
-
 const exe = op.inTrigger("exe"),
     trigger = op.outTrigger("trigger"),
     attachment = op.outTrigger("attachment"),
@@ -83,8 +81,8 @@ exe.onTriggered = function ()
 {
     if (needsUpdate)
     {
-        if (!cgl.tempData.phong)cgl.tempData.phong = {};
-        if (!cgl.tempData.phong.lights)cgl.tempData.phong.lights = [];
+        if (!cgl.tempData.phong) cgl.tempData.phong = {};
+        if (!cgl.tempData.phong.lights) cgl.tempData.phong.lights = [];
         light = light || {};
         light.id = id;
         light.type = 0;
@@ -105,7 +103,6 @@ exe.onTriggered = function ()
 
     light.pos = mpos;
     light.type = 0;
-
 
     if (cgl.shouldDrawHelpers(op))
     {
@@ -129,10 +126,9 @@ exe.onTriggered = function ()
 
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+        {
+            "posX": x,
+            "posY": y,
+            "posZ": z
+        });
 };
-

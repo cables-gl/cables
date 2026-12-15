@@ -151,19 +151,19 @@ function getTypedValue(val)
     {
         switch (value)
         {
-        case "true":
-            value = true;
-            break;
+            case "true":
+                value = true;
+                break;
 
-        case "false":
-            value = false;
-            break;
+            case "false":
+                value = false;
+                break;
 
-        default:
-            if (!isNaN(value))
-            {
-                value = Number(value);
-            }
+            default:
+                if (!isNaN(value))
+                {
+                    value = Number(value);
+                }
         }
     }
     return value;
@@ -174,7 +174,8 @@ function parseQuery(str)
     if (typeof str != "string" || str.length == 0) return {};
     let s = str.split("&");
     let s_length = s.length;
-    let bit, query = {}, first, second;
+    let bit, query = {},
+        first, second;
     for (let i = 0; i < s_length; i++)
     {
         bit = s[i].split("=");
@@ -219,7 +220,8 @@ function matchLocation(path, currentLocation)
         path = "/" + cleanPath(path);
     }
 
-    let match = matchRoute(context, {
+    let match = matchRoute(context,
+    {
         "name": String(path),
         "path": path,
         "handler": function handler() {},

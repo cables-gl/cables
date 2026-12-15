@@ -213,7 +213,8 @@ function createModuleShaders()
 
     shaderModule.removeModule(op.objName);
 
-    shaderModule.addModule({
+    shaderModule.addModule(
+    {
         "name": "MODULE_VERTEX_POSITION",
         "title": op.objName,
         // "priority": -2,
@@ -221,7 +222,8 @@ function createModuleShaders()
         "srcBodyVert": srcBodyVert
     });
 
-    shaderModule.addModule({
+    shaderModule.addModule(
+    {
         "name": "MODULE_COLOR",
         // "priority": -2,
         "title": op.objName,
@@ -234,7 +236,8 @@ function createModuleShaders()
 
 // * SHADOW PASS MODULE *
 const shadowShaderModule = new CGL.ShaderModifier(cgl, "shadowPassModifier_" + op.id);
-shadowShaderModule.addModule({
+shadowShaderModule.addModule(
+{
     "name": "MODULE_COLOR",
     // "priority": -2,
     "title": op.objName + "shadowPass",

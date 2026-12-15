@@ -66,11 +66,11 @@ render.onTriggered = function ()
 
             if (op.isCurrentUiOp())
                 gui.setTransformGizmo(
-                    {
-                        "posX": posX,
-                        "posY": posY,
-                        "posZ": posZ
-                    });
+                {
+                    "posX": posX,
+                    "posY": posY,
+                    "posZ": posZ
+                });
         }
     }
 };

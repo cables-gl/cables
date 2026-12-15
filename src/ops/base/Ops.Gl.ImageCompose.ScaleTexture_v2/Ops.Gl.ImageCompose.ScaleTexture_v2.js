@@ -31,11 +31,11 @@ const
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 inClear.onChange =
-multiplierTex.onChange = function ()
-{
-    shader.toggleDefine("MASK_SCALE", multiplierTex.isLinked());
-    shader.toggleDefine("CLEAR", inClear.get());
-};
+    multiplierTex.onChange = function ()
+    {
+        shader.toggleDefine("MASK_SCALE", multiplierTex.isLinked());
+        shader.toggleDefine("CLEAR", inClear.get());
+    };
 
 render.onTriggered = function ()
 {

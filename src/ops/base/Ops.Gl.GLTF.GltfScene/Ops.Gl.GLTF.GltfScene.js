@@ -56,21 +56,19 @@ inTimeLine.onChange = function ()
     inTime.setUiAttribs({ "greyout": inTimeLine.get() });
 };
 
-
 inExec.onTriggered = function ()
 {
     if (inTimeLine.get()) time = op.patch.timer.getTime();
     else time = Math.max(0, inTime.get());
 
-
     if (inLoop.get())
     {
         time %= maxTime;
-        if (time < lastTime)outAnimFinished.trigger();
+        if (time < lastTime) outAnimFinished.trigger();
     }
     else
     {
-        if (maxTime > 0 && time >= maxTime)outAnimFinished.trigger();
+        if (maxTime > 0 && time >= maxTime) outAnimFinished.trigger();
     }
     lastTime = time;
 
@@ -94,7 +92,7 @@ inExec.onTriggered = function ()
 
         if (gltf.bounds && cgl.shouldDrawHelpers(op))
         {
-            if (CABLES.UI && gui.shouldDrawOverlay)cgl.pushShader(CABLES.GL_MARKER.getDefaultShader(cgl));
+            if (CABLES.UI && gui.shouldDrawOverlay) cgl.pushShader(CABLES.GL_MARKER.getDefaultShader(cgl));
             else cgl.pushShader(CABLES.GL_MARKER.getSelectedShader(cgl));
             gltf.bounds.render(cgl);
             cgl.popShader();
@@ -113,7 +111,7 @@ inExec.onTriggered = function ()
 
 function loadBin()
 {
-    if (!loadingId)loadingId = cgl.patch.loading.start("gltf", inFile.get(), op);
+    if (!loadingId) loadingId = cgl.patch.loading.start("gltf", inFile.get(), op);
 
     const url = op.patch.getFilePath(String(inFile.get()));
     const oReq = new XMLHttpRequest();
@@ -122,11 +120,9 @@ function loadBin()
     closeTab();
     op.setUiAttrib({ "extendTitle": null });
 
-
     oReq.onload = function (oEvent)
     {
         op.setUiAttrib({ "extendTitle": CABLES.basename(inFile.get()) });
-
 
         maxTime = 0;
         const arrayBuffer = oReq.response;
@@ -137,10 +133,9 @@ function loadBin()
         op.refreshParams();
         outAnimLength.set(maxTime);
         hideNodesFromData();
-        if (tab)printInfo();
+        if (tab) printInfo();
         console.log("gltf.bounds", gltf.bounds);
     };
-
 
     oReq.send(null);
 }
@@ -158,7 +153,6 @@ function reloadSoon(nocache)
         loadBin();
     }, 30);
 }
-
 
 function updateMaterials()
 {
@@ -188,12 +182,12 @@ function updateMaterials()
         }
     }
     needsMatUpdate = false;
-    if (tab)printInfo();
+    if (tab) printInfo();
 }
 
 function hideNodesFromData()
 {
-    if (!data)loadData();
+    if (!data) loadData();
 
     if (gltf && data && data.hiddenNodes)
     {
@@ -206,15 +200,14 @@ function hideNodesFromData()
     }
 }
 
-
 function loadData()
 {
     data = dataPort.get();
 
-    if (!data || data === "")data = {};
+    if (!data || data === "") data = {};
     else data = JSON.parse(data);
 
-    if (gltf)hideNodesFromData();
+    if (gltf) hideNodesFromData();
 
     return data;
 }
@@ -223,7 +216,6 @@ function saveData()
 {
     dataPort.set(JSON.stringify(data));
 }
-
 
 op.exposeNode = function (name)
 {
@@ -252,7 +244,7 @@ op.toggleNodeVisibility = function (name)
     data.hiddenNodes = data.hiddenNodes || {};
 
     if (n)
-        if (n.hidden)data.hiddenNodes[name] = true;
+        if (n.hidden) data.hiddenNodes[name] = true;
         else delete data.hiddenNodes[name];
 
     saveData();

@@ -9,9 +9,9 @@ function capitalizeFirstLetter(val)
 }
 
 inCap.onChange =
-inStr.onChange = function ()
-{
-    if (!inStr.get())outStr.set("");
-    else if (inCap.get()) outStr.set(capitalizeFirstLetter(inStr.get()));
-    else outStr.set((String(inStr.get())).toUpperCase());
-};
+    inStr.onChange = function ()
+    {
+        if (!inStr.get()) outStr.set("");
+        else if (inCap.get()) outStr.set(capitalizeFirstLetter(inStr.get()));
+        else outStr.set((String(inStr.get())).toUpperCase());
+    };

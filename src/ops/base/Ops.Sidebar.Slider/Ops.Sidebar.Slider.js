@@ -58,7 +58,6 @@ const inputWrapper = document.createElement("div");
 inputWrapper.classList.add("sidebar__slider-input-wrapper");
 el.appendChild(inputWrapper);
 
-
 const activeTrack = document.createElement("div");
 activeTrack.classList.add("sidebar__slider-input-active-track");
 inputWrapper.appendChild(activeTrack);
@@ -71,7 +70,6 @@ input.setAttribute("step", stepPort.get());
 input.setAttribute("value", defaultValuePort.get());
 input.style.display = "block"; /* needed because offsetWidth returns 0 otherwise */
 inputWrapper.appendChild(input);
-
 
 updateActiveTrack();
 input.addEventListener("input", onSliderInput);
@@ -252,12 +250,12 @@ function onParentChanged()
 
 function showElement(el)
 {
-    if (el)el.style.display = "block";
+    if (el) el.style.display = "block";
 }
 
 function hideElement(el)
 {
-    if (el)el.style.display = "none";
+    if (el) el.style.display = "none";
 }
 
 function onDelete()

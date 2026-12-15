@@ -43,14 +43,15 @@ inUndef.onTriggered = () =>
 inPromiseFailEx.onTriggered = () =>
 {
     fetch(
-        "https://dewdewdew",
-        {
-            "mode": "cors",
-            "headers": {
-                "Access-Control-Allow-Origin": "*"
+            "https://dewdewdew",
+            {
+                "mode": "cors",
+                "headers":
+                {
+                    "Access-Control-Allow-Origin": "*"
+                }
             }
-        }
-    )
+        )
         .then((response) => { return response.json(); })
         .then(() => {});
 };

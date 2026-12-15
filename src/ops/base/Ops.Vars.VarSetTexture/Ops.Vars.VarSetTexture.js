@@ -27,7 +27,8 @@ function updateVarNamesDropdown()
     {
         const varnames = [];
         const vars = op.patch.getVars();
-        for (const i in vars) if (i != "0") varnames.push(i);
+        for (const i in vars)
+            if (i != "0") varnames.push(i);
         op.varName.uiAttribs.values = varnames;
     }
 }

@@ -20,11 +20,11 @@ const outError = op.outBoolNum("Has error");
 
 // Bind functions
 inNum.onChange = inLocaleString.onChange =
-inStyle.onChange = inMaxFrac.onChange =
-inMaxSign.onChange = inMinFrac.onChange =
-inMinDig.onChange = inMinSign.onChange =
-inUseGroup.onChange = inCurrencyName.onChange =
-inCurrencyDisplay.onChange = inLocaleSwitch.onChange = formatNumber;
+    inStyle.onChange = inMaxFrac.onChange =
+    inMaxSign.onChange = inMinFrac.onChange =
+    inMinDig.onChange = inMinSign.onChange =
+    inUseGroup.onChange = inCurrencyName.onChange =
+    inCurrencyDisplay.onChange = inLocaleSwitch.onChange = formatNumber;
 
 function formatNumber()
 {

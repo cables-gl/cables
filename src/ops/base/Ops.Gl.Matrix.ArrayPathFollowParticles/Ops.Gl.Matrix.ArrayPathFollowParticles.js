@@ -1,4 +1,3 @@
-
 const exec = op.inTrigger("Exec");
 const inPoints = op.inArray("Points");
 const inParticles = op.inFloat("Num Particles", 500);
@@ -8,7 +7,6 @@ const inOffset = op.inFloat("Offset");
 const inMaxDistance = op.inFloat("Max Distance", 0);
 const inRandomSpeed = op.inBool("RandomSpeed");
 const next = op.outTrigger("Next");
-
 
 const cgl = op.patch.cgl;
 let shaderModule = null;
@@ -33,12 +31,11 @@ inSpread.onChange = resetLater;
 
 pointArray = new Float32Array(99);
 
-
 inPoints.onChange = function ()
 {
     if (inPoints.get())
     {
-        pointArray = inPoints.get();// new Float32Array(inPoints.get());
+        pointArray = inPoints.get(); // new Float32Array(inPoints.get());
         updateUniformPoints = true;
     }
 };
@@ -69,7 +66,7 @@ function rebuild()
         verts[i + 2] = (Math.random() - 0.5);
     }
 
-    if (!geom)geom = new CGL.Geometry(op.name);
+    if (!geom) geom = new CGL.Geometry(op.name);
     geom.setPointVertices(verts);
 
     if (!mesh)
@@ -90,7 +87,7 @@ function rebuild()
     const rndArray = new Float32Array(num);
 
     let spread = inSpread.get();
-    if (spread < 0)spread = 0;
+    if (spread < 0) spread = 0;
 
     for (i = 0; i < num / 3; i++)
     {
@@ -104,7 +101,6 @@ function rebuild()
     rndArray[i] = (Math.random() - 0.5) * spread;
 
     mesh.setAttribute("rndPos", rndArray, 3);
-
 
     // offset random
 
@@ -151,28 +147,27 @@ function updateCheckDistance()
     }
 }
 
-
 exec.onTriggered = function ()
 {
     // if(op.instanced(exec))return;
     if (!inPoints.get() || inPoints.get().length === 0) return;
-    if (needsRebuild)rebuild();
+    if (needsRebuild) rebuild();
 
     if (cgl.getShader() != shader)
     {
-        if (shader)removeModule();
+        if (shader) removeModule();
 
         shader = cgl.getShader();
 
         // shader.glslVersion=300;
         shaderModule = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                "srcHeadVert": attachments.pathfollow_head_vert,
-                "srcBodyVert": attachments.pathfollow_vert,
-                "priority": -2
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            "srcHeadVert": attachments.pathfollow_head_vert,
+            "srcBodyVert": attachments.pathfollow_vert,
+            "priority": -2
+        });
 
         shaderModule.offset = new CGL.Uniform(shader, "f", shaderModule.prefix + "offset", 0);
         shaderModule.point = new CGL.Uniform(shader, "i", shaderModule.prefix + "point", 0);

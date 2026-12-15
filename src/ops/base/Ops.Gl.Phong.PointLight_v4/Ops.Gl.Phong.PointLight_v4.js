@@ -1,4 +1,3 @@
-
 function Light(config)
 {
     this.type = config.type || "point";
@@ -42,7 +41,6 @@ inSpecularR.setUiAttribs({ "colorPick": true });
 const colorSpecularIn = [inSpecularR, inSpecularG, inSpecularB];
 op.setPortGroup("Specular Color", colorSpecularIn);
 
-
 const inFalloff = op.inFloatSlider("Falloff", 0.5);
 
 const attribIns = [inIntensity, inRadius];
@@ -61,7 +59,8 @@ const inLight = {
 
 const cgl = op.patch.cgl;
 
-const light = new Light({
+const light = new Light(
+{
     "type": "point",
     "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
@@ -92,7 +91,6 @@ Object.keys(inLight).forEach(function (key)
     }
 });
 
-
 const sc = vec3.create();
 const result = vec3.create();
 const position = vec3.create();
@@ -111,7 +109,8 @@ inTrigger.onTriggered = function ()
 
     if (op.isCurrentUiOp())
     {
-        gui.setTransformGizmo({
+        gui.setTransformGizmo(
+        {
             "posX": inPosX,
             "posY": inPosY,
             "posZ": inPosZ,
@@ -127,5 +126,3 @@ inTrigger.onTriggered = function ()
     outTrigger.trigger();
     cgl.tempData.lightStack.pop();
 };
-
-

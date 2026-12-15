@@ -6,10 +6,10 @@ op.setUiAttribs({ "display": "reroute" });
 v.onChange = exec;
 
 result.onLinkChanged =
-v.onLinkChanged = () =>
-{
-    v.copyLinkedUiAttrib("objType", result);
-};
+    v.onLinkChanged = () =>
+    {
+        v.copyLinkedUiAttrib("objType", result);
+    };
 
 function exec()
 {

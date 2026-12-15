@@ -24,7 +24,7 @@ const
     strengthUniform = new CGL.Uniform(shader, "f", "strength", strength);
 
 inNumSamples.onChange =
-inMaskSource.onChange =
+    inMaskSource.onChange =
     inMaskInv.onChange =
     inMaskTex.onChange = updateDefines;
 

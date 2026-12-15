@@ -15,22 +15,22 @@ let geom = new CGL.Geometry();
 
 inVerts.onChange = () =>
 {
-    if (inVerts.get())updateVerts = true;
+    if (inVerts.get()) updateVerts = true;
 };
 
 inTexCoords.onChange = () =>
 {
-    if (inTexCoords.get())updateTexCoords = true;
+    if (inTexCoords.get()) updateTexCoords = true;
 };
 
 inNormals.onChange = () =>
 {
-    if (inNormals.get())updateNormals = true;
+    if (inNormals.get()) updateNormals = true;
 };
 
 inFaces.onChange = () =>
 {
-    if (inFaces.get())updateFaces = true;
+    if (inFaces.get()) updateFaces = true;
 };
 
 inFaces.onLinkChanged =
@@ -83,7 +83,7 @@ exec.onTriggered = function ()
         else geom.normals = [];
     }
 
-    if (changed)outGeom.setRef(geom);
+    if (changed) outGeom.setRef(geom);
 
     next.trigger();
 };

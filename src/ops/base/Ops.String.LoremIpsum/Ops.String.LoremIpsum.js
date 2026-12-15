@@ -1,9 +1,9 @@
 const
-    outStr=op.outString("String"),
-    outHtml=op.outString("HTML String"),
-    outArray=op.outArray("Array");
+    outStr = op.outString("String"),
+    outHtml = op.outString("HTML String"),
+    outArray = op.outArray("Array");
 
-const paragraphs=[
+const paragraphs = [
 "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris pretium tempor enim, sit amet elementum ex sodales eu. Nulla porttitor, ante vel condimentum volutpat, nisi est faucibus enim, sed pulvinar arcu justo eget eros. Vivamus blandit ex et ipsum ornare bibendum. Proin rutrum nisl est, eu pellentesque enim fermentum vel. Praesent tempor eget ligula sed lacinia. Curabitur at interdum nibh. Mauris porta ultricies eros, eu varius nisi.",
 "Maecenas quis sapien eget eros luctus lacinia in quis turpis. Fusce luctus, nibh ac dictum elementum, turpis libero tincidunt nulla, a facilisis nulla erat scelerisque felis. In hac habitasse platea dictumst. Vestibulum cursus malesuada diam ut laoreet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis arcu leo, ut ornare nunc ultrices a. Curabitur pellentesque odio ac est aliquet porta. Morbi metus felis, ornare vitae dictum sit amet, elementum sed dolor. Duis quis commodo dolor. Cras nec ipsum semper, lobortis libero et, finibus felis. Donec ipsum felis, fermentum et congue non, rhoncus non risus. Nullam et lacus eu eros imperdiet blandit in sed arcu. Nullam a massa nec turpis consequat aliquam. Nulla nec purus a sem convallis mattis.",
 "Phasellus sed interdum risus. Aliquam fermentum nulla eget egestas condimentum. Vestibulum et nulla et leo suscipit facilisis. Pellentesque ut lectus porttitor, facilisis quam eu, ultrices nulla. Maecenas dapibus aliquet suscipit. Sed pretium justo molestie purus vehicula hendrerit. Quisque auctor tempus ipsum, ut tincidunt libero dapibus vel. Sed faucibus mi at nisi tristique, id efficitur nunc commodo. Quisque ac erat tincidunt, iaculis augue eu, imperdiet magna. Donec tempor facilisis placerat. Nam sed turpis molestie, efficitur dolor vitae, sollicitudin quam.",

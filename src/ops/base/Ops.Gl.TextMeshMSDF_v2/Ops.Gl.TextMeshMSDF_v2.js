@@ -77,7 +77,8 @@ let geom = null;
 let mesh = null;
 let disabled = false;
 let valignMode = 1;
-let heightAll = 0, widthAll = 0;
+let heightAll = 0,
+    widthAll = 0;
 let avgHeight = 0;
 let minY, maxY, minX, maxX;
 let needsUpdateTransmats = true;
@@ -115,10 +116,10 @@ inRotArr.onChange =
     inScaleArr.onChange = function () { needsUpdateTransmats = true; };
 
 inTexColor.onChange =
-inTexMask.onChange =
-inShadow.onChange =
-inBorder.onChange =
-doSDF.onChange =
+    inTexMask.onChange =
+    inShadow.onChange =
+    inBorder.onChange =
+    doSDF.onChange =
     updateDefines;
 
 inColors.onLinkChanged = () =>
@@ -252,7 +253,7 @@ function updateAlign()
     if (valignMode === 1) offY = heightAll / 2;
     else if (valignMode === 2) offY = heightAll;
 
-    if (valignMode != 0)offY -= avgHeight;
+    if (valignMode != 0) offY -= avgHeight;
 
     updateScale();
 }
@@ -332,13 +333,13 @@ render.onTriggered = function ()
         if (fontTexs[0]) cgl.setTexture(0, fontTexs[0].tex);
         else cgl.setTexture(0, CGL.Texture.getEmptyTexture(cgl).tex);
 
-        if (fontTexs[1])cgl.setTexture(1, fontTexs[1].tex);
+        if (fontTexs[1]) cgl.setTexture(1, fontTexs[1].tex);
         else cgl.setTexture(1, CGL.Texture.getEmptyTexture(cgl).tex);
 
-        if (fontTexs[2])cgl.setTexture(2, fontTexs[2].tex);
+        if (fontTexs[2]) cgl.setTexture(2, fontTexs[2].tex);
         else cgl.setTexture(2, CGL.Texture.getEmptyTexture(cgl).tex);
 
-        if (fontTexs[3])cgl.setTexture(3, fontTexs[3].tex);
+        if (fontTexs[3]) cgl.setTexture(3, fontTexs[3].tex);
         else cgl.setTexture(3, CGL.Texture.getEmptyTexture(cgl).tex);
 
         if (inTexColor.get()) cgl.setTexture(4, inTexColor.get().tex);
@@ -422,7 +423,7 @@ function generateMesh()
         ];
     }
 
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     mesh = new CGL.Mesh(cgl, geom);
 
     const strings = (theString).split("\n");

@@ -2,7 +2,7 @@ let tab = null;
 
 function closeTab()
 {
-    if (tab)gui.mainTabs.closeTab(tab.id);
+    if (tab) gui.mainTabs.closeTab(tab.id);
     tab = null;
 }
 
@@ -30,14 +30,14 @@ function printNode(html, node, level)
     {
         identSpace += "&nbsp;&nbsp;&nbsp;";
         let identClass = "identBg";
-        if (i == 1)identClass = "identBgLevel0";
+        if (i == 1) identClass = "identBgLevel0";
         ident += "<td class=\"ident " + identClass + "\" ><div style=\"\"></div></td>";
     }
     let id = CABLES.uuid();
     html += ident;
     html += "<td colspan=\"" + (21 - level) + "\">";
 
-    if (node.mesh && node.mesh.meshes.length)html += "<span class=\"icon icon-cube\"></span>&nbsp;";
+    if (node.mesh && node.mesh.meshes.length) html += "<span class=\"icon icon-cube\"></span>&nbsp;";
     else html += "<span class=\"icon icon-box-select\"></span> &nbsp;";
 
     html += node.name + "</td><td></td>";
@@ -47,7 +47,7 @@ function printNode(html, node, level)
         html += "<td>";
         for (let i = 0; i < node.mesh.meshes.length; i++)
         {
-            if (i > 0)html += ", ";
+            if (i > 0) html += ", ";
             html += node.mesh.meshes[i].name;
         }
 
@@ -61,7 +61,7 @@ function printNode(html, node, level)
         let countMats = 0;
         for (let i = 0; i < node.mesh.meshes.length; i++)
         {
-            if (countMats > 0)html += ", ";
+            if (countMats > 0) html += ", ";
             if (gltf.json.materials && node.mesh.meshes[i].hasOwnProperty("material"))
             {
                 if (gltf.json.materials[node.mesh.meshes[i].material])
@@ -71,7 +71,7 @@ function printNode(html, node, level)
                 }
             }
         }
-        if (countMats == 0)html += "none";
+        if (countMats == 0) html += "none";
         html += "</td>";
     }
     else
@@ -85,9 +85,9 @@ function printNode(html, node, level)
     {
         let info = "";
 
-        if (node._node.translation)info += "Translate: `" + formatVec(node._node.translation) + "` || ";
-        if (node._node.rotation)info += "Rotation: `" + formatVec(node._node.rotation) + "` || ";
-        if (node._node.scale)info += "Scale: `" + formatVec(node._node.scale) + "` || ";
+        if (node._node.translation) info += "Translate: `" + formatVec(node._node.translation) + "` || ";
+        if (node._node.rotation) info += "Rotation: `" + formatVec(node._node.rotation) + "` || ";
+        if (node._node.scale) info += "Scale: `" + formatVec(node._node.scale) + "` || ";
 
         html += "<span class=\"icon icon-gizmo info\" data-info=\"" + info + "\"></span> &nbsp;";
     }
@@ -108,7 +108,7 @@ function printNode(html, node, level)
 
     html += "<td>";
     let hideclass = "";
-    if (node.hidden)hideclass = "node-hidden";
+    if (node.hidden) hideclass = "node-hidden";
 
     // html+='';
     html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "','transform')\" class=\"treebutton\">Transform</a>";
@@ -175,7 +175,7 @@ function printInfo()
     html += "Generator:" + gltf.json.asset.generator;
 
     let numNodes = 0;
-    if (gltf.json.nodes)numNodes = gltf.json.nodes.length;
+    if (gltf.json.nodes) numNodes = gltf.json.nodes.length;
     html += "<div id=\"groupNodes\">Nodes (" + numNodes + ")</div>";
 
     html += "<table id=\"sectionNodes\" class=\"table treetable\">";
@@ -200,12 +200,10 @@ function printInfo()
     // / //////////////////
 
     let numMaterials = 0;
-    if (gltf.json.materials)numMaterials = gltf.json.materials.length;
+    if (gltf.json.materials) numMaterials = gltf.json.materials.length;
     html += "<div id=\"groupMaterials\">Materials (" + numMaterials + ")</div>";
 
-    if (!gltf.json.materials || gltf.json.materials.length == 0)
-    {
-    }
+    if (!gltf.json.materials || gltf.json.materials.length == 0) {}
     else
     {
         html += "<table id=\"materialtable\"  class=\"table treetable\">";
@@ -315,7 +313,7 @@ function printInfo()
                 if (sizeBufferViews.indexOf(bufView) == -1)
                 {
                     sizeBufferViews.push(bufView);
-                    if (gltf.json.bufferViews[bufView])sizes.meshes += gltf.json.bufferViews[bufView].byteLength;
+                    if (gltf.json.bufferViews[bufView]) sizes.meshes += gltf.json.bufferViews[bufView].byteLength;
                 }
             }
 
@@ -327,7 +325,7 @@ function printInfo()
                 if (sizeBufferViews.indexOf(bufView2) == -1)
                 {
                     sizeBufferViews.push(bufView2);
-                    if (gltf.json.bufferViews[bufView2])sizes.meshes += gltf.json.bufferViews[bufView2].byteLength;
+                    if (gltf.json.bufferViews[bufView2]) sizes.meshes += gltf.json.bufferViews[bufView2].byteLength;
                 }
             }
         }
@@ -414,7 +412,7 @@ function printInfo()
     // / ///////////////////
 
     let numImages = 0;
-    if (gltf.json.images)numImages = gltf.json.images.length;
+    if (gltf.json.images) numImages = gltf.json.images.length;
     html += "<div id=\"groupImages\">Images (" + numImages + ")</div>";
 
     if (gltf.json.images)
@@ -441,7 +439,7 @@ function printInfo()
             html += "<td>";
 
             let name = gltf.json.images[i].name;
-            if (name === undefined)name = gltf.json.images[i].bufferView;
+            if (name === undefined) name = gltf.json.images[i].bufferView;
 
             html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeTexture('" + name + "')\" class=\"treebutton\">Expose</a>";
             html += "</td>";
@@ -454,7 +452,7 @@ function printInfo()
     // / ///////////////////////
 
     let numCameras = 0;
-    if (gltf.json.cameras)numCameras = gltf.json.cameras.length;
+    if (gltf.json.cameras) numCameras = gltf.json.cameras.length;
     html += "<div id=\"groupCameras\">Cameras (" + numCameras + ")</div>";
 
     if (gltf.json.cameras)
@@ -492,7 +490,7 @@ function printInfo()
     // / ////////////////////////////////////
 
     let numSkins = 0;
-    if (gltf.json.skins)numSkins = gltf.json.skins.length;
+    if (gltf.json.skins) numSkins = gltf.json.skins.length;
     html += "<div id=\"groupSkins\">Skins (" + numSkins + ")</div>";
 
     if (gltf.json.skins)

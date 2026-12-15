@@ -13,7 +13,7 @@ function update()
     let n = num.get();
 
     let pad = "";
-    for (let i = 0; i < n; i++)pad += ("" + char.get());
+    for (let i = 0; i < n; i++) pad += ("" + char.get());
 
     let str = v + "";
     str = pad.substring(0, pad.length - str.length) + str;

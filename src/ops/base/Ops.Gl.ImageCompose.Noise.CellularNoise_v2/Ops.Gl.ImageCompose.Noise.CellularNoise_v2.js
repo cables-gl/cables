@@ -30,9 +30,10 @@ const textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
     uniScale = new CGL.Uniform(shader, "f", "scale", scale);
 
 tile.onChange = updateTileable;
+
 function updateTileable()
 {
-    if (tile.get())shader.define("DO_TILEABLE");
+    if (tile.get()) shader.define("DO_TILEABLE");
     else shader.removeDefine("DO_TILEABLE");
 }
 
@@ -60,10 +61,10 @@ inHarmonics.onChange = () =>
 };
 
 offsetX.onChange =
-offsetY.onChange =
-offsetZ.onChange =
-inTexMask.onChange =
-inTexOffsetTex.onChange = updateDefines;
+    offsetY.onChange =
+    offsetZ.onChange =
+    inTexMask.onChange =
+    inTexOffsetTex.onChange = updateDefines;
 updateDefines();
 
 function updateDefines()

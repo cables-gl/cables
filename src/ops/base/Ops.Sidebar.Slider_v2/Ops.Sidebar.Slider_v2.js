@@ -136,8 +136,16 @@ function onTextInputBlur(ev)
     if (blur)
     {
         let resetValue = false;
-        if (newValue < min) { newValue = min; resetValue = true; }
-        else if (newValue > max) { newValue = max; resetValue = true; }
+        if (newValue < min)
+        {
+            newValue = min;
+            resetValue = true;
+        }
+        else if (newValue > max)
+        {
+            newValue = max;
+            resetValue = true;
+        }
 
         if (resetValue)
         {
@@ -280,12 +288,12 @@ function onParentChanged()
 
 function showElement(el)
 {
-    if (el)el.style.display = "block";
+    if (el) el.style.display = "block";
 }
 
 function hideElement(el)
 {
-    if (el)el.style.display = "none";
+    if (el) el.style.display = "none";
 }
 
 function onDelete()

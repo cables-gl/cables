@@ -52,7 +52,6 @@ function init()
     }
 }
 
-
 function onChange(v)
 {
     updateVarNamesDropdown();

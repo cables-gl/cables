@@ -24,7 +24,7 @@ let selectIndex = 0;
 mathSelect.onChange = onFilterChange;
 
 inArray_0.onChange = numberIn.onChange = inValueIfFalse.onChange =
-inValueIfTrue.onChange = update;
+    inValueIfTrue.onChange = update;
 
 onFilterChange();
 

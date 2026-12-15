@@ -116,7 +116,7 @@ const gltfNode = class
 
     transform(cgl, _time)
     {
-        if (!_time)_time = time || 0;
+        if (!_time) _time = time || 0;
 
         if (!this._animTrans)
         {
@@ -163,7 +163,7 @@ const gltfNode = class
             mat4.mul(cgl.mMatrix, cgl.mMatrix, this._animMat);
         }
 
-        if (this.addTranslate)mat4.translate(cgl.mMatrix, cgl.mMatrix, this.addTranslate);
+        if (this.addTranslate) mat4.translate(cgl.mMatrix, cgl.mMatrix, this.addTranslate);
 
         mat4.copy(this.absMat, cgl.mMatrix);
     }
@@ -189,6 +189,6 @@ const gltfNode = class
                 if (gltf.nodes[this.children[i]])
                     gltf.nodes[this.children[i]].render(cgl, dontTransform, dontDrawMesh, ignoreMaterial, ignoreChilds, drawHidden, _time);
 
-        if (!dontTransform)cgl.popModelMatrix();
+        if (!dontTransform) cgl.popModelMatrix();
     }
 };

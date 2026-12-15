@@ -29,13 +29,13 @@ const
     amountYUniform = new CGL.Uniform(shader, "f", "amountY", amountY),
     repeatUni = new CGL.Uniform(shader, "2f", "repeat", 1, 1),
     amountUniform = new CGL.Uniform(shader, "f", "amount", amount),
-    uniPSize = new CGL.Uniform(shader, "2f", "psize", 0,0);
+    uniPSize = new CGL.Uniform(shader, "2f", "psize", 0, 0);
 
 inMapping.onChange =
-inZero.onChange =
-inWrap.onChange =
-inMultisample.onChange =
-inInput.onChange = updateDefines;
+    inZero.onChange =
+    inWrap.onChange =
+    inMultisample.onChange =
+    inInput.onChange = updateDefines;
 
 updateDefines();
 
@@ -70,17 +70,17 @@ render.onTriggered = function ()
     {
         cgl.pushShader(shader);
         cgl.currentTextureEffect.bind();
-        
+
         let w = cgl.currentTextureEffect.getCurrentSourceTexture().width;
         let h = cgl.currentTextureEffect.getCurrentSourceTexture().height;
-        
+
         repeatUni.setValue([
             w / displaceTex.get().width,
             h / displaceTex.get().height]);
 
         cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
         if (displaceTex.get()) cgl.setTexture(1, displaceTex.get().tex);
-        if (inMultisample.get()) uniPSize.setValue([(1.0/w)*(1.0/16.0),(1.0/h)*(1.0/16.0)]);
+        if (inMultisample.get()) uniPSize.setValue([(1.0 / w) * (1.0 / 16.0), (1.0 / h) * (1.0 / 16.0)]);
 
         cgl.currentTextureEffect.finish();
         cgl.popShader();

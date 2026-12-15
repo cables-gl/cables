@@ -1,4 +1,3 @@
-
 const
     download = op.inTriggerButton("download"),
     filename = op.inString("Filename", "jsonexport"),

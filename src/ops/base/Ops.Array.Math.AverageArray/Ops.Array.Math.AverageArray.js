@@ -49,7 +49,9 @@ function smooth(values)
 
 function update()
 {
-    let array = inArray.get(), num = inIterations.get(), i;
+    let array = inArray.get(),
+        num = inIterations.get(),
+        i;
 
     if (!array)
         return;

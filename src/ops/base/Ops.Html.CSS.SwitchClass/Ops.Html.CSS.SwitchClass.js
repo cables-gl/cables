@@ -34,7 +34,7 @@ function update()
     if (!inEle.isLinked()) remove(oldEle);
 
     if (!cn || !ele || !ele.classList) return;
-    if (oldEle && ele != oldEle)oldEle.classList.remove(cn);
+    if (oldEle && ele != oldEle) oldEle.classList.remove(cn);
     remove(ele);
 
     if (!inActive.get()) ele.classList.remove(cn);

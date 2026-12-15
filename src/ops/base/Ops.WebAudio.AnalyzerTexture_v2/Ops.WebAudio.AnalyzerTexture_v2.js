@@ -26,20 +26,20 @@ inMirrorActive.onChange = () =>
 };
 
 const texFFT = new CGL.Texture(cgl,
-    {
-        "name": "AnalyzerTexture - FFT Texture " + op.id,
-        "wrap": CGL.Texture.CLAMP_TO_EDGE,
-        "filter": CGL.Texture.FILTER_LINEAR,
-    });
+{
+    "name": "AnalyzerTexture - FFT Texture " + op.id,
+    "wrap": CGL.Texture.CLAMP_TO_EDGE,
+    "filter": CGL.Texture.FILTER_LINEAR,
+});
 
 const texDefault = new CGL.Texture(cgl,
-    {
-        "name": "AnalyzerTexture - Render Texture " + op.id,
-        "wrap": CGL.Texture.CLAMP_TO_EDGE,
-        "filter": CGL.Texture.FILTER_LINEAR,
-        "width": Number(inTextureSize.get()),
-        "height": Number(inTextureSize.get()),
-    });
+{
+    "name": "AnalyzerTexture - Render Texture " + op.id,
+    "wrap": CGL.Texture.CLAMP_TO_EDGE,
+    "filter": CGL.Texture.FILTER_LINEAR,
+    "width": Number(inTextureSize.get()),
+    "height": Number(inTextureSize.get()),
+});
 
 let data = [];
 
@@ -98,14 +98,13 @@ function updateFFT()
 }
 
 let effect = new CGL.TextureEffect(cgl,
-    {
-        // "isFloatingPointTexture": true,
-        "filter": CGL.Texture.FILTER_LINEAR,
-        "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
-        "width": Number(inTextureSize.get()),
-        "height": Number(inTextureSize.get()),
-    }
-);
+{
+    // "isFloatingPointTexture": true,
+    "filter": CGL.Texture.FILTER_LINEAR,
+    "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
+    "width": Number(inTextureSize.get()),
+    "height": Number(inTextureSize.get()),
+});
 
 let prevViewPort = [0, 0, 0, 0];
 

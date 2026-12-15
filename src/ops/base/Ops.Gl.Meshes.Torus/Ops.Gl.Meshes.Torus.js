@@ -8,24 +8,28 @@ const
     trigger = op.outTrigger("trigger"),
     geomOut = op.outObject("geometry");
 
-const UP = vec3.fromValues(0, 1, 0), RIGHT = vec3.fromValues(1, 0, 0);
-let tmpNormal = vec3.create(), tmpVec = vec3.create();
+const UP = vec3.fromValues(0, 1, 0),
+    RIGHT = vec3.fromValues(1, 0, 0);
+let tmpNormal = vec3.create(),
+    tmpVec = vec3.create();
 
 geomOut.ignoreValueSerialize = true;
 
 let cgl = op.patch.cgl;
 let mesh = null;
 let geom = null;
-let j = 0, i = 0, idx = 0;
+let j = 0,
+    i = 0,
+    idx = 0;
 let needsUpdate = true;
 
 rings.onChange =
-sides.onChange =
-innerRadius.onChange =
-outerRadius.onChange = function ()
-{
-    needsUpdate = true;
-};
+    sides.onChange =
+    innerRadius.onChange =
+    outerRadius.onChange = function ()
+    {
+        needsUpdate = true;
+    };
 
 render.onTriggered = function ()
 {
@@ -39,8 +43,8 @@ function updateMesh()
 {
     let nrings = Math.round(rings.get());
     let nsides = Math.round(sides.get());
-    if (nrings < 2)nrings = 2;
-    if (nsides < 2)nsides = 2;
+    if (nrings < 2) nrings = 2;
+    if (nsides < 2) nsides = 2;
     let r = innerRadius.get();
     let r2 = outerRadius.get();
     generateTorus(r, r2, nrings, nsides);
@@ -54,7 +58,7 @@ function circleTable(n, halfCircle)
     let size = Math.abs(n);
 
     /* Determine the angle between samples */
-    let angle = (halfCircle ? 1 : 2) * Math.PI / n;// ( n === 0 ) ? 1 : n ;
+    let angle = (halfCircle ? 1 : 2) * Math.PI / n; // ( n === 0 ) ? 1 : n ;
 
     /* Allocate memory for n samples, plus duplicate of first entry at the end */
     let sint = [];
@@ -151,13 +155,13 @@ function generateTorus(iradius, oradius, nRings, nSides)
         idx += 2;
     }
 
-    if (geom.biTangents.length == biTangents.length)geom.biTangents.set(biTangents);
+    if (geom.biTangents.length == biTangents.length) geom.biTangents.set(biTangents);
     else geom.biTangents = new Float32Array(biTangents);
 
-    if (geom.tangents.length == tangents.length)geom.tangents.set(tangents);
+    if (geom.tangents.length == tangents.length) geom.tangents.set(tangents);
     else geom.tangents = new Float32Array(tangents);
 
-    if (geom.vertexNormals.length == vertexNormals.length)geom.vertexNormals.set(vertexNormals);
+    if (geom.vertexNormals.length == vertexNormals.length) geom.vertexNormals.set(vertexNormals);
     else geom.vertexNormals = new Float32Array(vertexNormals);
 
     geom.setTexCoords(tc);
@@ -165,6 +169,6 @@ function generateTorus(iradius, oradius, nRings, nSides)
     geomOut.set(null);
     geomOut.set(geom);
 
-    if (!mesh)mesh = new CGL.Mesh(cgl, geom, cgl.gl.TRIANGLE_STRIP);
+    if (!mesh) mesh = new CGL.Mesh(cgl, geom, cgl.gl.TRIANGLE_STRIP);
     else mesh.setGeom(geom);
 }

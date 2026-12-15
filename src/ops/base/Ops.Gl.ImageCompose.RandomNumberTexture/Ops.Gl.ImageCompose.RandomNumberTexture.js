@@ -46,7 +46,7 @@ render.onTriggered = function ()
     cgl.pushShader(shader);
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (inTexMul.get())cgl.setTexture(1, inTexMul.get().tex);
+    if (inTexMul.get()) cgl.setTexture(1, inTexMul.get().tex);
 
     cgl.currentTextureEffect.bind();
 

@@ -33,7 +33,7 @@ function update()
 {
     if (!inActive.get()) return;
 
-    if (ele != inEle.get())removeProp();
+    if (ele != inEle.get()) removeProp();
 
     ele = inEle.get();
     if (ele)
@@ -49,5 +49,5 @@ function update()
 
 inClear.onTriggered = () =>
 {
-    if (ele)ele.innerHTML = "";
+    if (ele) ele.innerHTML = "";
 };

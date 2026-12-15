@@ -26,20 +26,20 @@ let count = 0;
 
 maxDepth.onChange =
     deeper.onChange =
-        seed.onChange =
-            inScale.onChange =
-                width.onChange =
-                    height.onChange =
-                        function ()
-                        {
-                            needsChange = true;
-                        };
+    seed.onChange =
+    inScale.onChange =
+    width.onChange =
+    height.onChange =
+    function ()
+    {
+        needsChange = true;
+    };
 
 function drawSquare(x, y, depth, scale)
 {
     let godeeper = Math.seededRandom() > deeper.get() * 0.9;
 
-    if (depth > maxDepth.get())godeeper = false;
+    if (depth > maxDepth.get()) godeeper = false;
 
     if (godeeper)
     {

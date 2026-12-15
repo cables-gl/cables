@@ -27,7 +27,7 @@ addZ.uniform == new CGL.Uniform(shader, "f", "addZ", addZ);
 
 inRGB.onChange = function ()
 {
-    if (inRGB.get())shader.define("RGB");
+    if (inRGB.get()) shader.define("RGB");
     else shader.removeDefine("RGB");
 };
 

@@ -5,8 +5,8 @@ const
     result = op.outNumber("Result");
 
 inX.onChange =
-inBias.onChange =
-inGain.onChange = getGain;
+    inBias.onChange =
+    inGain.onChange = getGain;
 
 function getBias(x, bias)
 {

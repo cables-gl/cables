@@ -77,8 +77,7 @@ inTime.onChange = function ()
                 arrNames[t] = note.name;
                 arrVelocity[t] = note.velocity;
 
-                const data =
-                {
+                const data = {
                     "beat": 0,
                     "names": arrNames,
                     "progress": arrProgress,

@@ -1,8 +1,8 @@
 //Create a input port of the type value
-const inVal = op.inFloat("Number in ",0);
+const inVal = op.inFloat("Number in ", 0);
 
 //Create a output port of the type value
-const outResult  = op.outNumber("Value out");
+const outResult = op.outNumber("Value out");
 
 //when input port changes call the function 'update'
 inVal.onChange = update;

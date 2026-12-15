@@ -4,7 +4,7 @@ const outIndexes = op.outArray("Index", -1);
 const outFound = op.outBoolNum("Found", false);
 
 inValue.onChange =
-inArr.onChange = exec;
+    inArr.onChange = exec;
 
 function exec()
 {

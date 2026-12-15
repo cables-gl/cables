@@ -40,7 +40,8 @@ let
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.define("INSTANCING");
 
-mod.addModule({
+mod.addModule(
+{
     "name": "MODULE_VERTEX_POSITION",
     "title": op.name,
     "priority": -2,
@@ -48,13 +49,15 @@ mod.addModule({
     "srcBodyVert": attachments.instancer_body_vert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "name": "MODULE_VERTEX_MODELVIEW",
     "title": op.name + "_billboard",
     "srcBodyVert": attachments.billboard_vert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "name": "MODULE_COLOR",
     "priority": -2,
     "title": op.name,
@@ -78,9 +81,9 @@ exe.onLinkChanged = function ()
 updateLimit();
 
 inRot.onChange =
-inScales.onChange =
-inTranslates.onChange =
-inRotMeth.onChange =
+    inScales.onChange =
+    inTranslates.onChange =
+    inRotMeth.onChange =
     function ()
     {
         arrayChangedTrans = true;
@@ -88,17 +91,17 @@ inRotMeth.onChange =
 
         const useQuats = inRotMeth.get() == "Quaternions";
         let stride = 3;
-        if (useQuats)stride = 4;
+        if (useQuats) stride = 4;
         inRot.setUiAttribs({ "stride": stride });
     };
 
 inBillboarding.onChange =
-inTexCoords.onChange = function ()
-{
-    arrayChangedTexcoords = true;
-    recalc = true;
-    needsUpdateDefines = true;
-};
+    inTexCoords.onChange = function ()
+    {
+        arrayChangedTexcoords = true;
+        recalc = true;
+        needsUpdateDefines = true;
+    };
 
 inColor.onChange = function ()
 {
@@ -110,7 +113,7 @@ inColor.onChange = function ()
 function reset()
 {
     arrayChangedColor = true,
-    arrayChangedTrans = true;
+        arrayChangedTrans = true;
     recalc = true;
 }
 
@@ -129,7 +132,7 @@ function updateDefines()
 
 geom.onChange = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     if (!geom.get())
     {
         mesh = null;
@@ -154,7 +157,7 @@ function setupArray()
 
     num = Math.floor(transforms.length / 3);
 
-    if (needsUpdateDefines)updateDefines();
+    if (needsUpdateDefines) updateDefines();
 
     const colArr = inColor.get();
     const tcArr = inTexCoords.get();

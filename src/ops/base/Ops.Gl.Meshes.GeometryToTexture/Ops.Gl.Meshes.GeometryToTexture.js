@@ -35,7 +35,8 @@ const drawBuffArr = [true, true];
 
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "priority": 200,
     "title": vertModTitle,
     "name": "MODULE_VERTEX_POSITION",
@@ -43,7 +44,8 @@ mod.addModule({
     "srcBodyVert": attachments.vertpos_vert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": "IN vec3 MOD_pos;",
@@ -68,47 +70,43 @@ function shuffleArray(array)
 }
 
 inRandomize.onChange =
-inGeom.onChange = function ()
-{
-    const geo = inGeom.get();
-    needsUpdate = true;
-
-    if (mesh)mesh.dispose();
-    if (geo && geo.copy)
+    inGeom.onChange = function ()
     {
-        const g = geo.copy();
+        const geo = inGeom.get();
+        needsUpdate = true;
 
-        mesh = new CGL.Mesh(cgl, g, cgl.gl.POINTS);
-        mesh.addVertexNumbers = true;
-
-        let numVerts = g.vertices.length / 3;
-
-        if (inRandomize.get())
+        if (mesh) mesh.dispose();
+        if (geo && geo.copy)
         {
-            let vertNums = new Float32Array(numVerts);
-            for (let i = 0; i < numVerts; i++) vertNums[i] = i;
-            shuffleArray(vertNums);
+            const g = geo.copy();
 
-            mesh._setVertexNumbers(vertNums);
+            mesh = new CGL.Mesh(cgl, g, cgl.gl.POINTS);
+            mesh.addVertexNumbers = true;
+
+            let numVerts = g.vertices.length / 3;
+
+            if (inRandomize.get())
+            {
+                let vertNums = new Float32Array(numVerts);
+                for (let i = 0; i < numVerts; i++) vertNums[i] = i;
+                shuffleArray(vertNums);
+
+                mesh._setVertexNumbers(vertNums);
+            }
+            else mesh._setVertexNumbers();
+
+            outNumVerts.set(numVerts);
         }
-        else mesh._setVertexNumbers();
+        else
+        {
+            mesh = null;
+            outNumVerts.set(0);
+        }
+    };
 
-        outNumVerts.set(numVerts);
-    }
-    else
-    {
-        mesh = null;
-        outNumVerts.set(0);
-    }
-};
+function warning() {}
 
-function warning()
-{
-}
-
-function updateUI()
-{
-}
+function updateUI() {}
 
 function initFbLater()
 {
@@ -119,7 +117,7 @@ function initFbLater()
 function initFb()
 {
     needInit = false;
-    if (fb)fb.delete();
+    if (fb) fb.delete();
 
     fb = null;
 
@@ -135,7 +133,8 @@ function initFb()
 
     if (cgl.glVersion >= 2)
     {
-        fb = new CGL.Framebuffer2(cgl, w, h, {
+        fb = new CGL.Framebuffer2(cgl, w, h,
+        {
             "isFloatingPointTexture": true,
             "multisampling": false,
             "wrap": selectedWrap,
@@ -147,7 +146,8 @@ function initFb()
     }
     else
     {
-        fb = new CGL.Framebuffer(cgl, inWidth.get(), inWidth.get(), {
+        fb = new CGL.Framebuffer(cgl, inWidth.get(), inWidth.get(),
+        {
             "isFloatingPointTexture": true,
             "filter": filter,
             "wrap": selectedWrap
@@ -159,7 +159,7 @@ exec.onTriggered = function ()
 {
     const vp = cgl.getViewPort();
 
-    if (!fb || needInit)initFb();
+    if (!fb || needInit) initFb();
 
     if (inGeom.get())
     {

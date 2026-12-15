@@ -28,7 +28,6 @@ function updateState()
     inDV.setUiAttribs({ "greyout": !doView });
 }
 
-
 function ex()
 {
     if (doView)

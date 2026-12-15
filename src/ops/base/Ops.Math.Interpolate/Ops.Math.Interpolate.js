@@ -5,8 +5,8 @@ const
     result = op.outNumber("Result");
 
 val1.onChange =
-val2.onChange =
-perc.onChange = update;
+    val2.onChange =
+    perc.onChange = update;
 
 function update()
 {

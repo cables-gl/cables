@@ -39,163 +39,163 @@ function triangleNormal(a, b, c)
 }
 
 inExtrudeWalls.onChange =
-inCapTop.onChange =
-inCapBottom.onChange =
-inHeight.onChange =
-inGeom.onChange = () =>
-{
-    const geom = inGeom.get();
-
-    if (!geom)
+    inCapTop.onChange =
+    inCapBottom.onChange =
+    inHeight.onChange =
+    inGeom.onChange = () =>
     {
-        outGeom.set(null);
-        return;
-    }
+        const geom = inGeom.get();
 
-    function edgesUsedMulti(idx1, idx2)
-    {
-        let count = 0;
-        for (let i = 0; i < geom.verticesIndices.length; i += 3)
+        if (!geom)
         {
-            if (
-                (
-                    geom.verticesIndices[i] == idx1 ||
-                    geom.verticesIndices[i + 1] == idx1 ||
-                    geom.verticesIndices[i + 2] == idx1
-                ) &&
-                (
-                    geom.verticesIndices[i] == idx2 ||
-                    geom.verticesIndices[i + 1] == idx2 ||
-                    geom.verticesIndices[i + 2] == idx2
-                ))
-            {
-                count++;
-                if (count == 2) return true;
-            }
+            outGeom.set(null);
+            return;
         }
 
-        return false;
-    }
-
-    let verts = [];
-    let norms = [];
-    const h = inHeight.get();// Math.min(inHeight.get(), -inHeight.get());
-
-    if (inExtrudeWalls.get())
-        for (let i = 0; i < geom.verticesIndices.length; i += 3)
+        function edgesUsedMulti(idx1, idx2)
         {
-            let n = [0, 0, 0];
-            const vert1 = geom.verticesIndices[i];
-            const vert2 = geom.verticesIndices[i + 1];
-            const vert3 = geom.verticesIndices[i + 2];
-
-            let a = [];
-
-            // 1
-            if (!edgesUsedMulti(vert1, vert2))
+            let count = 0;
+            for (let i = 0; i < geom.verticesIndices.length; i += 3)
             {
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-
-                a.length = 0;
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2] + h]);
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
+                if (
+                    (
+                        geom.verticesIndices[i] == idx1 ||
+                        geom.verticesIndices[i + 1] == idx1 ||
+                        geom.verticesIndices[i + 2] == idx1
+                    ) &&
+                    (
+                        geom.verticesIndices[i] == idx2 ||
+                        geom.verticesIndices[i + 1] == idx2 ||
+                        geom.verticesIndices[i + 2] == idx2
+                    ))
+                {
+                    count++;
+                    if (count == 2) return true;
+                }
             }
 
-            // 2
-            if (!edgesUsedMulti(vert3, vert2))
-            {
-                a.length = 0;
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2]]);
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-
-                a.length = 0;
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2] + h]);
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
-                a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-            }
-            // 3
-
-            if (!edgesUsedMulti(vert3, vert1))
-            {
-                a.length = 0;
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2]]);
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-
-                a.length = 0;
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
-                a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
-                a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
-                verts = verts.concat(a);
-
-                n = triangleNormal(a[0], a[1], a[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-                norms.push(n[0], n[1], n[2]);
-            }
+            return false;
         }
 
-    const newGeom = CGL.Geometry.buildFromFaces(verts, "extrude", true);
-    newGeom.calculateNormals();
-    newGeom.calcTangentsBitangents();
+        let verts = [];
+        let norms = [];
+        const h = inHeight.get(); // Math.min(inHeight.get(), -inHeight.get());
 
-    newGeom.vertexNormals = norms;
+        if (inExtrudeWalls.get())
+            for (let i = 0; i < geom.verticesIndices.length; i += 3)
+            {
+                let n = [0, 0, 0];
+                const vert1 = geom.verticesIndices[i];
+                const vert2 = geom.verticesIndices[i + 1];
+                const vert3 = geom.verticesIndices[i + 2];
 
-    // geom.unIndex()
-    if (inCapBottom.get()) newGeom.merge(geom);
+                let a = [];
 
-    if (inCapTop.get())
-    {
-        const flippedgeo = geom.copy();
+                // 1
+                if (!edgesUsedMulti(vert1, vert2))
+                {
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
+                    verts = verts.concat(a);
 
-        flippedgeo.flipVertDir();
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
 
-        for (let i = 0; i < flippedgeo.vertices.length; i += 3)
+                    a.length = 0;
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
+                    verts = verts.concat(a);
+
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                }
+
+                // 2
+                if (!edgesUsedMulti(vert3, vert2))
+                {
+                    a.length = 0;
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2]]);
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
+                    verts = verts.concat(a);
+
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+
+                    a.length = 0;
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert2 * 3 + 0], geom.vertices[vert2 * 3 + 1], geom.vertices[vert2 * 3 + 2]]);
+                    verts = verts.concat(a);
+
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                }
+                // 3
+
+                if (!edgesUsedMulti(vert3, vert1))
+                {
+                    a.length = 0;
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2]]);
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
+                    verts = verts.concat(a);
+
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+
+                    a.length = 0;
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2] + h]);
+                    a.push([geom.vertices[vert1 * 3 + 0], geom.vertices[vert1 * 3 + 1], geom.vertices[vert1 * 3 + 2]]);
+                    a.push([geom.vertices[vert3 * 3 + 0], geom.vertices[vert3 * 3 + 1], geom.vertices[vert3 * 3 + 2] + h]);
+                    verts = verts.concat(a);
+
+                    n = triangleNormal(a[0], a[1], a[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                    norms.push(n[0], n[1], n[2]);
+                }
+            }
+
+        const newGeom = CGL.Geometry.buildFromFaces(verts, "extrude", true);
+        newGeom.calculateNormals();
+        newGeom.calcTangentsBitangents();
+
+        newGeom.vertexNormals = norms;
+
+        // geom.unIndex()
+        if (inCapBottom.get()) newGeom.merge(geom);
+
+        if (inCapTop.get())
         {
-            flippedgeo.vertices[i + 2] += h;
+            const flippedgeo = geom.copy();
+
+            flippedgeo.flipVertDir();
+
+            for (let i = 0; i < flippedgeo.vertices.length; i += 3)
+            {
+                flippedgeo.vertices[i + 2] += h;
+            }
+
+            flippedgeo.flipNormals();
+            newGeom.merge(flippedgeo);
+            newGeom.flipVertDir();
         }
 
-        flippedgeo.flipNormals();
-        newGeom.merge(flippedgeo);
         newGeom.flipVertDir();
-    }
+        newGeom.calculateNormals();
 
-    newGeom.flipVertDir();
-    newGeom.calculateNormals();
-
-    outGeom.setRef(newGeom);
-};
+        outGeom.setRef(newGeom);
+    };

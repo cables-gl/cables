@@ -15,13 +15,13 @@ let newArray = [];
 let totalSplineLength = 0;
 
 num.onChange =
-inArr.onChange = function ()
-{
-    needsMapping = true;
+    inArr.onChange = function ()
+    {
+        needsMapping = true;
 
-    if (needsMapping)mapArrays();
-    buildResultArray();
-};
+        if (needsMapping) mapArrays();
+        buildResultArray();
+    };
 
 function dist(x1, y1, z1, x2, y2, z2)
 {

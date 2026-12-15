@@ -13,7 +13,6 @@ function update()
 
     if (!iarr) return outArr.set(null);
 
-
     let l = iarr.length / 2 * 3;
     arr.length = l;
     const radius = inRad.get();

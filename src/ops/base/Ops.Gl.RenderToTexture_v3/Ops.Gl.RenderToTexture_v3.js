@@ -82,7 +82,8 @@ function doRender()
             if (msaa.get() == "4x") msSamples = 4;
             if (msaa.get() == "8x") msSamples = 8;
 
-            fb = new CGL.Framebuffer2(cgl, 8, 8, {
+            fb = new CGL.Framebuffer2(cgl, 8, 8,
+            {
                 "name": "render2texture " + op.id,
                 "pixelFormat": inPixelFormat.get(),
                 "multisampling": ms,

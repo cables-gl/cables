@@ -11,7 +11,7 @@ inStr.onChange = inIdx.onChange = () =>
     let idx = inIdx.get() || 0;
     let line = 0;
 
-    if (idx < 0)idx = 0;
+    if (idx < 0) idx = 0;
 
     let off = 0;
     let found = false;

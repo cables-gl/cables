@@ -25,7 +25,7 @@ start.onTriggered = function ()
     if (inTex.get().textureType == CGL.Texture.TYPE_FLOAT) op.setUiError("fptex", "Texture is more than 8 bit, not possible to create files with high precision");
     else op.setUiError("fptex", null);
 
-    if (!fb)fb = gl.createFramebuffer();
+    if (!fb) fb = gl.createFramebuffer();
 
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb);
     gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, inTex.get().tex, 0);
@@ -78,7 +78,7 @@ start.onTriggered = function ()
                 reader.onload = function (e)
                 {
                     window.location.href = reader.result;
-                //   window.open(reader.result);
+                    //   window.open(reader.result);
                 };
                 reader.readAsDataURL(blob);
             }

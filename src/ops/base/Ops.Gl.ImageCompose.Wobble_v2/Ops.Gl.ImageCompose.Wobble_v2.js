@@ -30,19 +30,19 @@ const textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
     maskUniform = new CGL.Uniform(shader, "t", "texMask", 1);
 
 inMaskTex.onChange =
-inMaskSource.onChange =
-inMaskInv.onChange = () =>
-{
-    shader.toggleDefine("HAS_MASK", inMaskTex.isLinked());
-    shader.toggleDefine("MASK_SRC_R", inMaskSource.get() == "R");
-    shader.toggleDefine("MASK_SRC_G", inMaskSource.get() == "G");
-    shader.toggleDefine("MASK_SRC_B", inMaskSource.get() == "B");
-    shader.toggleDefine("MASK_SRC_A", inMaskSource.get() == "A");
-    shader.toggleDefine("MASK_SRC_LUM", inMaskSource.get() == "Lum");
-    shader.toggleDefine("MASK_INV", inMaskInv.get());
-    inMaskSource.setUiAttribs({ "greyout": !inMaskTex.isLinked() });
-    inMaskInv.setUiAttribs({ "greyout": !inMaskTex.isLinked() });
-};
+    inMaskSource.onChange =
+    inMaskInv.onChange = () =>
+    {
+        shader.toggleDefine("HAS_MASK", inMaskTex.isLinked());
+        shader.toggleDefine("MASK_SRC_R", inMaskSource.get() == "R");
+        shader.toggleDefine("MASK_SRC_G", inMaskSource.get() == "G");
+        shader.toggleDefine("MASK_SRC_B", inMaskSource.get() == "B");
+        shader.toggleDefine("MASK_SRC_A", inMaskSource.get() == "A");
+        shader.toggleDefine("MASK_SRC_LUM", inMaskSource.get() == "Lum");
+        shader.toggleDefine("MASK_INV", inMaskInv.get());
+        inMaskSource.setUiAttribs({ "greyout": !inMaskTex.isLinked() });
+        inMaskInv.setUiAttribs({ "greyout": !inMaskTex.isLinked() });
+    };
 
 render.onTriggered = function ()
 {

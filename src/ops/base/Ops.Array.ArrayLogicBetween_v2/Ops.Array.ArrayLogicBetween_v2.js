@@ -6,43 +6,43 @@ const
     outArray = op.outArray("Result");
 
 inArray.onChange =
-inMin.onChange =
-inMax.onChange =
-inPass.onChange =
-function update()
-{
-    let arr = inArray.get();
-    if (!arr) return;
-
-    let pass = inPass.get();
-    const min = inMin.get();
-    const max = inMax.get();
-
-    let newArr = [];
-    newArr.length = arr.length;
-
-    if (!pass)
+    inMin.onChange =
+    inMax.onChange =
+    inPass.onChange =
+    function update()
     {
-        for (var i = 0; i < arr.length; i++)
+        let arr = inArray.get();
+        if (!arr) return;
+
+        let pass = inPass.get();
+        const min = inMin.get();
+        const max = inMax.get();
+
+        let newArr = [];
+        newArr.length = arr.length;
+
+        if (!pass)
         {
-            if (arr[i] > min && arr[i] < max)
+            for (var i = 0; i < arr.length; i++)
             {
-                newArr[i] = 1.0;
+                if (arr[i] > min && arr[i] < max)
+                {
+                    newArr[i] = 1.0;
+                }
+                else newArr[i] = 0.0;
             }
-            else newArr[i] = 0.0;
         }
-    }
-    else
-    {
-        for (var i = 0; i < arr.length; i++)
+        else
         {
-            if (arr[i] > min && arr[i] < max)
+            for (var i = 0; i < arr.length; i++)
             {
-                newArr[i] = arr[i];
+                if (arr[i] > min && arr[i] < max)
+                {
+                    newArr[i] = arr[i];
+                }
+                else newArr[i] = 0.0;
             }
-            else newArr[i] = 0.0;
         }
-    }
-    outArray.set(null);
-    outArray.set(newArr);
-};
+        outArray.set(null);
+        outArray.set(newArr);
+    };

@@ -11,10 +11,10 @@ let newArr = [];
 outArray.set(newArr);
 
 numx.onChange =
-numy.onChange =
-numz.onChange =
-mul.onChange =
-center.onChange = update;
+    numy.onChange =
+    numz.onChange =
+    mul.onChange =
+    center.onChange = update;
 
 function update()
 {

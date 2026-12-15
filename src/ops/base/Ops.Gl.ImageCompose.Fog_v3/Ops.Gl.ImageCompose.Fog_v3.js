@@ -48,10 +48,10 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, inAmount);
 
 let texturesChanged = false;
 inGradientTexture.onChange =
-inBgTex.onChange = () =>
-{
-    texturesChanged = true;
-};
+    inBgTex.onChange = () =>
+    {
+        texturesChanged = true;
+    };
 
 function updateDefines()
 {
@@ -73,13 +73,13 @@ render.onTriggered = function ()
         op.setUiError("noDepthTex", null);
     }
 
-    if (texturesChanged)updateDefines();
+    if (texturesChanged) updateDefines();
 
     if (image.get() && image.get().tex)
     {
         const a =
-            cgl.currentTextureEffect.getCurrentSourceTexture().height
-            / cgl.currentTextureEffect.getCurrentSourceTexture().width;
+            cgl.currentTextureEffect.getCurrentSourceTexture().height /
+            cgl.currentTextureEffect.getCurrentSourceTexture().width;
 
         uniAspect.set(a);
 

@@ -54,23 +54,25 @@ function setupAnim()
     const dur2 = duration2.get() || 0.001;
     // attack
     anim.setValue(time +
-                        dur1, value1.get(), function ()
-    {
+        dur1, value1.get(),
+        function () {
 
-    });
+        });
     // Hold
     anim.setValue(time +
-                        dur1 + holdDuration.get(), value1.get(), function ()
-    {
-        middle.trigger();
-    });
+        dur1 + holdDuration.get(), value1.get(),
+        function ()
+        {
+            middle.trigger();
+        });
     // release
     anim.setValue(time +
-                        dur1 +
-                        dur2 + holdDuration.get(), value2.get(), function ()
-    {
-        finished.trigger();
-    });
+        dur1 +
+        dur2 + holdDuration.get(), value2.get(),
+        function ()
+        {
+            finished.trigger();
+        });
 
     anim.keys[0].setEasing(
         anim.easingFromString(easing1.get()));

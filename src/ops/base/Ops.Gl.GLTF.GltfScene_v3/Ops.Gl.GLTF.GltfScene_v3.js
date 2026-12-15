@@ -137,7 +137,7 @@ function setCam()
 
     for (let i = 0; i < gltf.nodes.length; i++)
     {
-        if (gltf.nodes[i].name == inCamera.get())cam = new gltfCamera(gltf, gltf.nodes[i]);
+        if (gltf.nodes[i].name == inCamera.get()) cam = new gltfCamera(gltf, gltf.nodes[i]);
     }
 }
 
@@ -153,11 +153,11 @@ inExec.onTriggered = function ()
     if (inLoop.get())
     {
         time %= maxTime;
-        if (time < lastTime)outAnimFinished.trigger();
+        if (time < lastTime) outAnimFinished.trigger();
     }
     else
     {
-        if (maxTime > 0 && time >= maxTime)outAnimFinished.trigger();
+        if (maxTime > 0 && time >= maxTime) outAnimFinished.trigger();
     }
     lastTime = time;
 
@@ -198,7 +198,7 @@ inExec.onTriggered = function ()
             {
                 if (gltf.bounds && cgl.shouldDrawHelpers(op))
                 {
-                    if (CABLES.UI && gui.shouldDrawOverlay)cgl.pushShader(CABLES.GL_MARKER.getDefaultShader(cgl));
+                    if (CABLES.UI && gui.shouldDrawOverlay) cgl.pushShader(CABLES.GL_MARKER.getDefaultShader(cgl));
                     else cgl.pushShader(CABLES.GL_MARKER.getSelectedShader(cgl));
                     gltf.bounds.render(cgl);
                     cgl.popShader();
@@ -233,7 +233,7 @@ inExec.onTriggered = function ()
 
     cgl.popModelMatrix();
 
-    if (cam)cam.end();
+    if (cam) cam.end();
 };
 
 function finishLoading()
@@ -260,7 +260,7 @@ function finishLoading()
     gltf.bounds = new CABLES.CG.BoundingBox();
     // gltf.bounds.applyPos(0, 0, 0);
 
-    if (!gltf)op.setUiError("urlerror", "could not load gltf:<br/>\"" + inFile.get() + "\"", 2);
+    if (!gltf) op.setUiError("urlerror", "could not load gltf:<br/>\"" + inFile.get() + "\"", 2);
     else op.setUiError("urlerror", null);
 
     gltf.timing.push(["start calc bounds", Math.round((performance.now() - gltf.startTime))]);
@@ -272,7 +272,7 @@ function finishLoading()
         if (!node.isChild) node.calcBounds(gltf, null, gltf.bounds);
     }
 
-    if (gltf.bounds)outBounds.set(gltf.bounds);
+    if (gltf.bounds) outBounds.set(gltf.bounds);
 
     gltf.timing.push(["calced bounds", Math.round((performance.now() - gltf.startTime))]);
 
@@ -280,7 +280,7 @@ function finishLoading()
 
     gltf.timing.push(["hideNodesFromData", Math.round((performance.now() - gltf.startTime))]);
 
-    if (tab)printInfo();
+    if (tab) printInfo();
 
     gltf.timing.push(["printinfo", Math.round((performance.now() - gltf.startTime))]);
 
@@ -346,13 +346,13 @@ function loadBin(addCacheBuster)
 {
     if (!inActive.get()) return;
 
-    if (!loadingId)loadingId = cgl.patch.loading.start("gltfScene", inFile.get(), op);
+    if (!loadingId) loadingId = cgl.patch.loading.start("gltfScene", inFile.get(), op);
 
     let fileToLoad = inFile.get();
     let url = op.patch.getFilePath(String(inFile.get()));
     if (inFile.get() && !inFile.get().startsWith("data:"))
     {
-        if (addCacheBuster === true)url += "?rnd=" + CABLES.generateUUID();
+        if (addCacheBuster === true) url += "?rnd=" + CABLES.generateUUID();
     }
     finishedLoading = false;
     outLoading.set(true);
@@ -480,7 +480,7 @@ function updateMaterials()
         }
     }
     needsMatUpdate = false;
-    if (tab)printInfo();
+    if (tab) printInfo();
 }
 
 function hideNodesFromArray()
@@ -496,13 +496,13 @@ function hideNodesFromArray()
     for (let i = 0; i < hideArr.length; i++)
     {
         const n = gltf.getNode(hideArr[i]);
-        if (n)n.hidden = true;
+        if (n) n.hidden = true;
     }
 }
 
 function hideNodesFromData()
 {
-    if (!data)loadData();
+    if (!data) loadData();
     if (!gltf) return;
 
     gltf.unHideAll();
@@ -523,10 +523,10 @@ function loadData()
 {
     data = dataPort.get();
 
-    if (!data || data === "")data = {};
+    if (!data || data === "") data = {};
     else data = JSON.parse(data);
 
-    if (gltf)hideNodesFromData();
+    if (gltf) hideNodesFromData();
 
     return data;
 }
@@ -585,10 +585,10 @@ function setNewOpPosition(newOp, num)
     num = num || 1;
 
     newOp.setUiAttrib(
-        {
-            "subPatch": op.uiAttribs.subPatch,
-            "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
-        });
+    {
+        "subPatch": op.uiAttribs.subPatch,
+        "translate": { "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y + num * CABLES.GLUI.glUiConfig.newOpDistanceY }
+    });
 }
 
 op.exposeNode = function (name, type, options)
@@ -644,8 +644,8 @@ op.exposeNode = function (name, type, options)
     else
     {
         let newopname = "Ops.Gl.GLTF.GltfNode_v2";
-        if (options && options.skin)newopname = "Ops.Gl.GLTF.GltfSkin";
-        if (type == "transform")newopname = "Ops.Gl.GLTF.GltfNodeTransform_v2";
+        if (options && options.skin) newopname = "Ops.Gl.GLTF.GltfSkin";
+        if (type == "transform") newopname = "Ops.Gl.GLTF.GltfNodeTransform_v2";
 
         gui.serverOps.loadOpLibs(newopname, () =>
         {
@@ -680,7 +680,7 @@ op.toggleNodeVisibility = function (name)
     data.hiddenNodes = data.hiddenNodes || {};
 
     if (n)
-        if (n.hidden)data.hiddenNodes[name] = true;
+        if (n.hidden) data.hiddenNodes[name] = true;
         else delete data.hiddenNodes[name];
 
     saveData();
@@ -703,7 +703,8 @@ op.toggleNodeVisibility = function (name)
 
 function uniqueArray(arr)
 {
-    const u = {}, a = [];
+    const u = {},
+        a = [];
     for (let i = 0, l = arr.length; i < l; ++i)
     {
         if (!u.hasOwnProperty(arr[i]))

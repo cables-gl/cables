@@ -33,13 +33,13 @@ const
 
 inMask.onChange = function ()
 {
-    if (inMask.isLinked())shader.define("MASK");
+    if (inMask.isLinked()) shader.define("MASK");
     else shader.removeDefine("MASK");
 };
 
 inMaskInvert.onChange = function ()
 {
-    if (inMaskInvert.get())shader.define("INVERTMASK");
+    if (inMaskInvert.get()) shader.define("INVERTMASK");
     else shader.removeDefine("INVERTMASK");
 };
 

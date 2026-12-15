@@ -4,12 +4,12 @@ const
     result = op.outNumber("Result");
 
 inNum.onChange =
-inOr.onChange = update;
+    inOr.onChange = update;
 update();
 
 function update()
 {
     const n = inNum.get();
-    if (!n || n != n)result.set(inOr.get());
+    if (!n || n != n) result.set(inOr.get());
     else result.set(inNum.get());
 }

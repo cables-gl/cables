@@ -45,12 +45,12 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                "srcHeadVert": srcHeadVert,
-                "srcBodyVert": srcBodyVert
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            "srcHeadVert": srcHeadVert,
+            "srcBodyVert": srcBodyVert
+        });
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         inOffset.offset = new CGL.Uniform(shader, "f", moduleVert.prefix + "offset", inOffset);

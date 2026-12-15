@@ -4,7 +4,7 @@ const
     result = op.outBoolNum("Result");
 
 str1.onChange =
-str2.onChange = update;
+    str2.onChange = update;
 update();
 op.setUiAttribs({ "mathTitle": true });
 

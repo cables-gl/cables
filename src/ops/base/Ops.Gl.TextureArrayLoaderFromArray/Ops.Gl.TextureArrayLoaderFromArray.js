@@ -23,7 +23,7 @@ const arr = [];
 arrOut.set(arr);
 
 inPatchAsset.onChange =
-flip.onChange = function () { reload(); };
+    flip.onChange = function () { reload(); };
 filenames.onChange = reload;
 
 tfilter.onChange = onFilterChange;
@@ -66,7 +66,7 @@ function loadImage(_i, _url, nocache, cb)
 
     url = op.patch.getFilePath(url);
     if (!inCaching.get())
-        if (nocache)url += "?rnd=" + CABLES.generateUUID();
+        if (nocache) url += "?rnd=" + CABLES.generateUUID();
 
     // if((filename.get() && filename.get().length>1))
     {
@@ -81,7 +81,7 @@ function loadImage(_i, _url, nocache, cb)
                     const errMsg = "could not load texture \"" + url + "\"";
                     op.setUiError("error", errMsg);
                     op.warn("[TextureArrayLoader] " + errMsg);
-                    if (cb)cb();
+                    if (cb) cb();
                     return;
                 }
                 else op.setUiError("error", null);
@@ -94,8 +94,9 @@ function loadImage(_i, _url, nocache, cb)
 
                 arrOut.set(null);
                 arrOut.set(arr);
-                if (cb)cb();
-            }, {
+                if (cb) cb();
+            },
+            {
                 "wrap": cgl_wrap,
                 "flip": flip.get(),
                 "unpackAlpha": unpackAlpha.get(),
@@ -119,7 +120,7 @@ function realReload(nocache)
     {
         arr[i] = CGL.Texture.getEmptyTexture(cgl);
         let cb = null;
-        if (i == files.length - 1)cb = function ()
+        if (i == files.length - 1) cb = function ()
         {
             loadingId = cgl.patch.loading.finished(loadingId);
         };
@@ -147,8 +148,7 @@ function onWrapChange()
     reload();
 }
 
-op.onFileChanged = function (fn)
-{
+op.onFileChanged = function (fn) {
 
 };
 

@@ -39,7 +39,7 @@ let numVerts = 1;
 let gotBounds = false;
 
 inPixelFormat.onChange =
-tfilter.onChange =
+    tfilter.onChange =
     twrap.onChange = initFbLater;
 
 inWidth.onChange =
@@ -51,7 +51,8 @@ updateUI();
 
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "priority": 200,
     "title": vertModTitle,
     "name": "MODULE_VERTEX_POSITION",
@@ -59,7 +60,8 @@ mod.addModule({
     "srcBodyVert": attachments.vertpos_vert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": "IN vec3 MOD_pos;",
@@ -86,14 +88,14 @@ function shuffleArray(array)
 }
 
 inResize.onChange =
-inResizeNewSize.onChange =
-inTexColor.onChange =
-inGeom.onChange = function ()
-{
-    needsUpdateSize = true;
-    needsUpdate = true;
-    gotBounds = false;
-};
+    inResizeNewSize.onChange =
+    inTexColor.onChange =
+    inGeom.onChange = function ()
+    {
+        needsUpdateSize = true;
+        needsUpdate = true;
+        gotBounds = false;
+    };
 
 function updateRescale()
 {
@@ -130,9 +132,7 @@ inOrder.onChange = () =>
     needsUpdate = true;
 };
 
-function warning()
-{
-}
+function warning() {}
 
 function updateUI()
 {
@@ -189,7 +189,8 @@ function initFb()
 
     if (cgl.glVersion >= 2)
     {
-        fb = new CGL.Framebuffer2(cgl, size, size, {
+        fb = new CGL.Framebuffer2(cgl, size, size,
+        {
             "name": "geom2tex",
             "pixelFormat": inPixelFormat.get(),
             "multisampling": false,
@@ -202,7 +203,8 @@ function initFb()
     }
     else
     {
-        fb = new CGL.Framebuffer(cgl, size, size, {
+        fb = new CGL.Framebuffer(cgl, size, size,
+        {
             "name": "geom2tex",
             "isFloatingPointTexture": true,
             "filter": filter,
@@ -239,7 +241,7 @@ exec.onTriggered = function ()
     oldGeom = geo;
     g = geo.copy();
 
-    if (!mesh)mesh = new CGL.Mesh(cgl, new CGL.Geometry("geom2tex"), cgl.gl.POINTS);
+    if (!mesh) mesh = new CGL.Mesh(cgl, new CGL.Geometry("geom2tex"), cgl.gl.POINTS);
 
     g.glPrimitive = cgl.gl.POINTS;
     mesh.setGeom(g);
@@ -260,13 +262,13 @@ exec.onTriggered = function ()
     outNumVerts.set(numVerts);
 
     const effect = cgl.currentTextureEffect;
-    if (effect)effect.endEffect();
+    if (effect) effect.endEffect();
 
-    if (inTexColor.get())mod.pushTexture("MOD_texColor", inTexColor.get().tex);
+    if (inTexColor.get()) mod.pushTexture("MOD_texColor", inTexColor.get().tex);
 
     render();
 
-    if (effect)effect.continueEffect();
+    if (effect) effect.continueEffect();
 
     needsUpdate = false;
     next.trigger();

@@ -30,7 +30,7 @@ function block()
 {
     let t = updateTime() + 0.5;
     v = t % 2.0;
-    if (v <= 1.0)v = -1;
+    if (v <= 1.0) v = -1;
     else v = 1;
     v *= amplitude.get();
     result.set(v);

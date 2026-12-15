@@ -58,7 +58,7 @@ render.onTriggered = function ()
     uniHeight.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().height);
     const numPasses = inPasses.get();
 
-    if (mask.get())cgl.setTexture(1, mask.get().tex);
+    if (mask.get()) cgl.setTexture(1, mask.get().tex);
 
     for (let i = 0; i < numPasses; i++)
     {

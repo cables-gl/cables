@@ -27,7 +27,7 @@ addListener();
 
 flip.onChange = function ()
 {
-    if (flip.get())dir = -1;
+    if (flip.get()) dir = -1;
     else dir = 1;
 };
 
@@ -41,8 +41,8 @@ function normalizeWheel(event)
     {
         sY = event.deltaY;
         // if (deltaY < 1.0)deltaY *= 16;
-        if (event.deltaY > 20)sY = 20;
-        else if (event.deltaY < -20)sY = -20;
+        if (event.deltaY > 20) sY = 20;
+        else if (event.deltaY < -20) sY = -20;
     }
     return sY * dir;
 }
@@ -54,8 +54,8 @@ function normalizeWheelX(event)
     if ("deltaX" in event)
     {
         sX = event.deltaX;
-        if (event.deltaX > 20)sX = 20;
-        else if (event.deltaX < -20)sX = -20;
+        if (event.deltaX > 20) sX = 20;
+        else if (event.deltaX < -20) sX = -20;
     }
     return sX;
 }
@@ -74,7 +74,7 @@ function onMouseWheel(e)
         let d = normalizeWheel(e);
         if (inSimpleIncrement.get())
         {
-            if (d > 0)d = speed.get();
+            if (d > 0) d = speed.get();
             else d = -speed.get();
         }
         else d *= 0.01 * speed.get();
@@ -104,12 +104,12 @@ function updateArea()
     else if (area.get() == "Parent") listenerElement = cgl.canvas.parentElement;
     else listenerElement = cgl.canvas;
 
-    if (active.get())addListener();
+    if (active.get()) addListener();
 }
 
 function addListener()
 {
-    if (!listenerElement)updateArea();
+    if (!listenerElement) updateArea();
     listenerElement.addEventListener("wheel", onMouseWheel, { "passive": false });
 }
 

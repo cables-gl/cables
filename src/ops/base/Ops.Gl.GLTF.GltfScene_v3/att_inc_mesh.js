@@ -73,7 +73,7 @@ let gltfMesh = class
             const view = gltf.chunks[0].data.bufferViews[prim.extensions.KHR_draco_mesh_compression.bufferView];
             const num = view.byteLength;
             const dataBuff = new Int8Array(num);
-            let accPos = (view.byteOffset || 0);// + (acc.byteOffset || 0);
+            let accPos = (view.byteOffset || 0); // + (acc.byteOffset || 0);
             for (let j = 0; j < num; j++)
             {
                 dataBuff[j] = gltf.chunks[1].dataView.getInt8(accPos, le);
@@ -118,7 +118,7 @@ let gltfMesh = class
                 gltf.loadingMeshes--;
                 gltf.timing.push(["draco decode", Math.round((performance.now() - gltf.startTime))]);
 
-                if (finished)finished(this);
+                if (finished) finished(this);
             }, (error) => { op.logError(error); });
         }
         else
@@ -147,7 +147,7 @@ let gltfMesh = class
                     this.geom.morphTargets.push(tgeom);
                 }
             }
-            if (finished)finished(this);
+            if (finished) finished(this);
         }
     }
 
@@ -213,11 +213,11 @@ let gltfMesh = class
         if (attribs.hasOwnProperty("COLOR_3")) tgeom.setAttribute("attrVertColor3", this.calcVertexColors(gltf.accBuffers[attribs.COLOR_3]), 4);
         if (attribs.hasOwnProperty("COLOR_4")) tgeom.setAttribute("attrVertColor4", this.calcVertexColors(gltf.accBuffers[attribs.COLOR_4]), 4);
 
-        if (attribs.hasOwnProperty("TEXCOORD_0"))tgeom.texCoords = gltf.accBuffers[attribs.TEXCOORD_0];
-        if (attribs.hasOwnProperty("TEXCOORD_1"))tgeom.setAttribute("attrTexCoord1", gltf.accBuffers[attribs.TEXCOORD_1], 2);
-        if (attribs.hasOwnProperty("TEXCOORD_2"))tgeom.setAttribute("attrTexCoord2", gltf.accBuffers[attribs.TEXCOORD_2], 2);
-        if (attribs.hasOwnProperty("TEXCOORD_3"))tgeom.setAttribute("attrTexCoord3", gltf.accBuffers[attribs.TEXCOORD_3], 2);
-        if (attribs.hasOwnProperty("TEXCOORD_4"))tgeom.setAttribute("attrTexCoord4", gltf.accBuffers[attribs.TEXCOORD_4], 2);
+        if (attribs.hasOwnProperty("TEXCOORD_0")) tgeom.texCoords = gltf.accBuffers[attribs.TEXCOORD_0];
+        if (attribs.hasOwnProperty("TEXCOORD_1")) tgeom.setAttribute("attrTexCoord1", gltf.accBuffers[attribs.TEXCOORD_1], 2);
+        if (attribs.hasOwnProperty("TEXCOORD_2")) tgeom.setAttribute("attrTexCoord2", gltf.accBuffers[attribs.TEXCOORD_2], 2);
+        if (attribs.hasOwnProperty("TEXCOORD_3")) tgeom.setAttribute("attrTexCoord3", gltf.accBuffers[attribs.TEXCOORD_3], 2);
+        if (attribs.hasOwnProperty("TEXCOORD_4")) tgeom.setAttribute("attrTexCoord4", gltf.accBuffers[attribs.TEXCOORD_4], 2);
 
         if (attribs.hasOwnProperty("WEIGHTS_0"))
         {
@@ -225,7 +225,7 @@ let gltfMesh = class
         }
         if (attribs.hasOwnProperty("JOINTS_0"))
         {
-            if (!gltf.accBuffers[attribs.JOINTS_0])console.log("no !gltf.accBuffers[attribs.JOINTS_0]");
+            if (!gltf.accBuffers[attribs.JOINTS_0]) console.log("no !gltf.accBuffers[attribs.JOINTS_0]");
             tgeom.setAttribute("attrJoints", gltf.accBuffers[attribs.JOINTS_0], 4);
         }
 
@@ -233,18 +233,19 @@ let gltfMesh = class
         if (attribs.hasOwnProperty("NORMAL")) gltf.accBuffersDelete.push(attribs.NORMAL);
         if (attribs.hasOwnProperty("TEXCOORD_0")) gltf.accBuffersDelete.push(attribs.TEXCOORD_0);
         if (attribs.hasOwnProperty("TANGENT")) gltf.accBuffersDelete.push(attribs.TANGENT);
-        if (attribs.hasOwnProperty("COLOR_0"))gltf.accBuffersDelete.push(attribs.COLOR_0);
-        if (attribs.hasOwnProperty("COLOR_0"))gltf.accBuffersDelete.push(attribs.COLOR_0);
-        if (attribs.hasOwnProperty("COLOR_1"))gltf.accBuffersDelete.push(attribs.COLOR_1);
-        if (attribs.hasOwnProperty("COLOR_2"))gltf.accBuffersDelete.push(attribs.COLOR_2);
-        if (attribs.hasOwnProperty("COLOR_3"))gltf.accBuffersDelete.push(attribs.COLOR_3);
+        if (attribs.hasOwnProperty("COLOR_0")) gltf.accBuffersDelete.push(attribs.COLOR_0);
+        if (attribs.hasOwnProperty("COLOR_0")) gltf.accBuffersDelete.push(attribs.COLOR_0);
+        if (attribs.hasOwnProperty("COLOR_1")) gltf.accBuffersDelete.push(attribs.COLOR_1);
+        if (attribs.hasOwnProperty("COLOR_2")) gltf.accBuffersDelete.push(attribs.COLOR_2);
+        if (attribs.hasOwnProperty("COLOR_3")) gltf.accBuffersDelete.push(attribs.COLOR_3);
 
         if (attribs.hasOwnProperty("TEXCOORD_1")) gltf.accBuffersDelete.push(attribs.TEXCOORD_1);
         if (attribs.hasOwnProperty("TEXCOORD_2")) gltf.accBuffersDelete.push(attribs.TEXCOORD_2);
         if (attribs.hasOwnProperty("TEXCOORD_3")) gltf.accBuffersDelete.push(attribs.TEXCOORD_3);
         if (attribs.hasOwnProperty("TEXCOORD_4")) gltf.accBuffersDelete.push(attribs.TEXCOORD_4);
 
-        if (setGeom !== false) if (tgeom && tgeom.verticesIndices) this.setGeom(tgeom);
+        if (setGeom !== false)
+            if (tgeom && tgeom.verticesIndices) this.setGeom(tgeom);
     }
 
     setGeom(geom)
@@ -325,10 +326,10 @@ let gltfMesh = class
             }
 
             let glprim;
-            if (this.primitive == this.TRIANGLES)glprim = cgl.gl.TRIANGLES;
-            else if (this.primitive == this.LINES)glprim = cgl.gl.LINES;
-            else if (this.primitive == this.LINE_STRIP)glprim = cgl.gl.LINE_STRIP;
-            else if (this.primitive == this.POINTS)glprim = cgl.gl.POINTS;
+            if (this.primitive == this.TRIANGLES) glprim = cgl.gl.TRIANGLES;
+            else if (this.primitive == this.LINES) glprim = cgl.gl.LINES;
+            else if (this.primitive == this.LINE_STRIP) glprim = cgl.gl.LINE_STRIP;
+            else if (this.primitive == this.POINTS) glprim = cgl.gl.POINTS;
             else
             {
                 op.logWarn("unknown primitive type", this);
@@ -375,7 +376,7 @@ let gltfMesh = class
             }
 
             let useMat = !ignoreMaterial && this.material != -1 && gltf.shaders[this.material];
-            if (skinRenderer)useMat = false;
+            if (skinRenderer) useMat = false;
 
             if (useMat) cgl.pushShader(gltf.shaders[this.material]);
 

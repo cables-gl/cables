@@ -17,7 +17,9 @@ function calc()
     let step = 40;
 
     let arr = [];
-    let x = 0, y = 0, z = 0;
+    let x = 0,
+        y = 0,
+        z = 0;
     let form = parseInt(inForm.get());
     let th = 0.03;
 

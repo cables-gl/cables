@@ -42,7 +42,7 @@ function countLinks()
 {
     let count = 0;
     for (let i = 0; i < triggerPorts.length; i++)
-        if (triggerPorts[i] && triggerPorts[i].isLinked())count = i;
+        if (triggerPorts[i] && triggerPorts[i].isLinked()) count = i;
 
     outNumConnected.set(count);
 }

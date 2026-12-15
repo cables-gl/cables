@@ -59,23 +59,31 @@ function Utf8ArrayToStr(array)
         c = array[i++];
         switch (c >> 4)
         {
-        case 0: case 1: case 2: case 3: case 4: case 5: case 6: case 7:
-            // 0xxxxxxx
-            out += String.fromCharCode(c);
-            break;
-        case 12: case 13:
-            // 110x xxxx   10xx xxxx
-            char2 = array[i++];
-            out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
-            break;
-        case 14:
-            // 1110 xxxx  10xx xxxx  10xx xxxx
-            char2 = array[i++];
-            char3 = array[i++];
-            out += String.fromCharCode(((c & 0x0F) << 12) |
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+                // 0xxxxxxx
+                out += String.fromCharCode(c);
+                break;
+            case 12:
+            case 13:
+                // 110x xxxx   10xx xxxx
+                char2 = array[i++];
+                out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
+                break;
+            case 14:
+                // 1110 xxxx  10xx xxxx  10xx xxxx
+                char2 = array[i++];
+                char3 = array[i++];
+                out += String.fromCharCode(((c & 0x0F) << 12) |
                     ((char2 & 0x3F) << 6) |
                     ((char3 & 0x3F) << 0));
-            break;
+                break;
         }
     }
 
@@ -120,9 +128,7 @@ function readChunk(dv, bArr, arrayBuffer, offset)
             chunk.data = obj;
             outGenerator.set(obj.asset.generator);
         }
-        catch (e)
-        {
-        }
+        catch (e) {}
     }
     else
     {
@@ -161,9 +167,9 @@ function loadAnims(gltf)
             if (bufferIn && bufferOut)
             {
                 let numComps = 1;
-                if (accOut.type === "VEC2")numComps = 2;
-                else if (accOut.type === "VEC3")numComps = 3;
-                else if (accOut.type === "VEC4")numComps = 4;
+                if (accOut.type === "VEC2") numComps = 2;
+                else if (accOut.type === "VEC3") numComps = 3;
+                else if (accOut.type === "VEC4") numComps = 4;
                 else if (accOut.type === "SCALAR")
                 {
                     numComps = bufferOut.length / bufferIn.length; // is this really the way to find out ? cant find any other way,except number of morph targets, but not really connected...
@@ -183,8 +189,10 @@ function loadAnims(gltf)
                 }
 
                 if (sampler.interpolation === "LINEAR") {}
-                else if (sampler.interpolation === "STEP") for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_ABSOLUTE;
-                else if (sampler.interpolation === "CUBICSPLINE") for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_CUBICSPLINE;
+                else if (sampler.interpolation === "STEP")
+                    for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_ABSOLUTE;
+                else if (sampler.interpolation === "CUBICSPLINE")
+                    for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_CUBICSPLINE;
                 else op.warn("unknown interpolation", sampler.interpolation);
 
                 // console.log(bufferOut)
@@ -217,7 +225,7 @@ function loadAnims(gltf)
                         }
                     }
                 }
-                for (let k = 0; k < numComps; k++)anims[k].batchMode = false;
+                for (let k = 0; k < numComps; k++) anims[k].batchMode = false;
 
                 node.setAnim(chan.target.path, an.name, anims);
             }
@@ -270,7 +278,8 @@ function parseGltf(arrayBuffer)
 {
     const CHUNK_HEADER_SIZE = 8;
 
-    let j = 0, i = 0;
+    let j = 0,
+        i = 0;
 
     const gltf = new Gltf();
     gltf.timing.push(["Start parsing", Math.round((performance.now() - gltf.startTime))]);
@@ -350,11 +359,11 @@ function parseGltf(arrayBuffer)
             const view = views[acc.bufferView];
 
             let numComps = 0;
-            if (acc.type == "SCALAR")numComps = 1;
-            else if (acc.type == "VEC2")numComps = 2;
-            else if (acc.type == "VEC3")numComps = 3;
-            else if (acc.type == "VEC4")numComps = 4;
-            else if (acc.type == "MAT4")numComps = 16;
+            if (acc.type == "SCALAR") numComps = 1;
+            else if (acc.type == "VEC2") numComps = 2;
+            else if (acc.type == "VEC3") numComps = 3;
+            else if (acc.type == "VEC4") numComps = 4;
+            else if (acc.type == "MAT4") numComps = 16;
             else console.error("unknown accessor type", acc.type);
 
             //   const decoder = new decoderModule.Decoder();
@@ -383,7 +392,7 @@ function parseGltf(arrayBuffer)
                         stride = stride || 4;
 
                         const isInt = acc.componentType == 5125;
-                        if (isInt)dataBuff = new Uint32Array(num);
+                        if (isInt) dataBuff = new Uint32Array(num);
                         else dataBuff = new Float32Array(num);
 
                         dataBuff.cblStride = numComps;
@@ -393,7 +402,7 @@ function parseGltf(arrayBuffer)
                             if (isInt) dataBuff[j] = chunks[1].dataView.getUint32(accPos, le);
                             else dataBuff[j] = chunks[1].dataView.getFloat32(accPos, le);
 
-                            if (stride != 4 && (j + 1) % numComps === 0)accPos += stride - (numComps * 4);
+                            if (stride != 4 && (j + 1) % numComps === 0) accPos += stride - (numComps * 4);
                             accPos += 4;
                         }
                     }

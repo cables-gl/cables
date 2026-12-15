@@ -71,7 +71,7 @@ align.onChange =
 
 wrap.onChange = () =>
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
     tex = null;
     needsRefresh = true;
 };
@@ -97,11 +97,11 @@ op.patch.on("fontLoaded", (fontName) =>
 render.onTriggered = doRender;
 
 aniso.onChange =
-tfilter.onChange = () =>
-{
-    tex = null;
-    needsRefresh = true;
-};
+    tfilter.onChange = () =>
+    {
+        tex = null;
+        needsRefresh = true;
+    };
 
 textureOut.ignoreValueSerialize = true;
 
@@ -234,25 +234,25 @@ function refresh()
     // const num=String(parseInt(letterSpacing.get()));
     //     fontImage.style["letter-spacing"] = num+"px";
     // fontImage.style["font-kerning"]="normal";
-    const rgbStringClear = "rgba(255,"
-        + Math.floor(0 * 255) + "," + Math.floor(b.get() * 255) + ","
-        + 0.8 + ")";
+    const rgbStringClear = "rgba(255," +
+        Math.floor(0 * 255) + "," + Math.floor(b.get() * 255) + "," +
+        0.8 + ")";
 
     ctx.fillStyle = rgbStringClear;
     ctx.fillRect(0, 0, getWidth() / 2, getHeight());
 
-    const rgbStringClear2 = "rgba(255,"
-        + Math.floor(0 * 255) + "," + Math.floor(b.get() * 255) + ","
-        + 0.0 + ")";
+    const rgbStringClear2 = "rgba(255," +
+        Math.floor(0 * 255) + "," + Math.floor(b.get() * 255) + "," +
+        0.0 + ")";
 
     ctx.fillStyle = rgbStringClear2;
     ctx.clearRect(0, 0, getWidth() / 2, getHeight());
 
     // ctx.fillStyle = "white";
 
-    const rgbString = "rgba(" + Math.floor(r.get() * 255) + ","
-        + Math.floor(g.get() * 255) + "," + Math.floor(b.get() * 255) + ","
-        + inOpacity.get() + ")";
+    const rgbString = "rgba(" + Math.floor(r.get() * 255) + "," +
+        Math.floor(g.get() * 255) + "," + Math.floor(b.get() * 255) + "," +
+        inOpacity.get() + ")";
 
     ctx.fillStyle = rgbString;
     // op.log("rgbstring", rgbString);
@@ -278,8 +278,7 @@ function refresh()
         let maxWidth = 0;
         let maxHeight = 0;
 
-        do
-        {
+        do {
             count++;
             if (count > (getHeight() + getWidth()) / 2)
             {
@@ -406,7 +405,7 @@ function refresh()
 
     if (!cachetexture.get() || !tex || !textureOut.get() || tex.width != fontImage.width || tex.height != fontImage.height || tex.anisotropic != parseFloat(aniso.get()))
     {
-        if (tex)tex.delete();
+        if (tex) tex.delete();
         tex = new CGL.Texture.createFromImage(cgl, fontImage, { "filter": f, "anisotropic": parseFloat(aniso.get()), "wrap": cgl_wrap });
     }
 

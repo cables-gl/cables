@@ -46,10 +46,10 @@ function updateMode()
     shader.removeDefine("MODE_TRI");
     shader.removeDefine("MODE_SQR");
 
-    if (mode.get() == "Sine")shader.define("MODE_SINE");
-    else if (mode.get() == "Sawtooth")shader.define("MODE_SAW");
-    else if (mode.get() == "Triangle")shader.define("MODE_TRI");
-    else if (mode.get() == "Square")shader.define("MODE_SQR");
+    if (mode.get() == "Sine") shader.define("MODE_SINE");
+    else if (mode.get() == "Sawtooth") shader.define("MODE_SAW");
+    else if (mode.get() == "Triangle") shader.define("MODE_TRI");
+    else if (mode.get() == "Square") shader.define("MODE_SQR");
 }
 
 render.onTriggered = function ()

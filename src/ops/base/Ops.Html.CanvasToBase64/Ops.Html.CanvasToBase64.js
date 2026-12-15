@@ -23,11 +23,11 @@ outString.ignoreValueSerialize = true;
 start.onTriggered = () => { update(); };
 
 inQuality.onChange =
-inFormat.onChange =
-inCanvas.onChange = () =>
-{
-    texChanged = true;
-};
+    inFormat.onChange =
+    inCanvas.onChange = () =>
+    {
+        texChanged = true;
+    };
 
 function update()
 {

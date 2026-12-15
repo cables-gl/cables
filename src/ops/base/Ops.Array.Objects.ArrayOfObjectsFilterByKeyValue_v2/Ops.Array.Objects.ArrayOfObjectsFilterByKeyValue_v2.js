@@ -7,38 +7,37 @@ const outArray = op.outArray("arrayOut");
 const COMPARATOR_FUNC = (obj, comparator, key) => { return obj && obj[key] == comparator; };
 const INV_COMPARATOR_FUNC = (obj, comparator, key) => { return obj && (obj[key] != comparator); };
 
-inArray.onChange = inInvertEquality.onChange
-= inKeyToFilterBy.onChange = inKeyShouldEqual.onChange = function ()
+inArray.onChange = inInvertEquality.onChange = inKeyToFilterBy.onChange = inKeyShouldEqual.onChange = function ()
+{
+    const inValue = inArray.get();
+    if (!inValue)
     {
-        const inValue = inArray.get();
-        if (!inValue)
+        return;
+    }
+
+    if (Array.isArray(inValue))
+    {
+        const key = inKeyToFilterBy.get();
+
+        const comparatorFunction = !inInvertEquality.get() ?
+            COMPARATOR_FUNC : INV_COMPARATOR_FUNC;
+
+        const filteredArray = [];
+        const keyToEqual = inKeyShouldEqual.get();
+        for (let i = 0, len = inValue.length; i < len; i += 1)
         {
-            return;
-        }
-
-        if (Array.isArray(inValue))
-        {
-            const key = inKeyToFilterBy.get();
-
-            const comparatorFunction = !inInvertEquality.get() ?
-                COMPARATOR_FUNC : INV_COMPARATOR_FUNC;
-
-            const filteredArray = [];
-            const keyToEqual = inKeyShouldEqual.get();
-            for (let i = 0, len = inValue.length; i < len; i += 1)
+            const obj = inValue[i];
+            if (comparatorFunction(obj, keyToEqual, key))
             {
-                const obj = inValue[i];
-                if (comparatorFunction(obj, keyToEqual, key))
-                {
-                    filteredArray.push(obj);
-                }
+                filteredArray.push(obj);
             }
+        }
 
-            // outArray.set(null);
-            outArray.setRef(filteredArray);
-        }
-        else
-        {
-            outArray.set(null);
-        }
-    };
+        // outArray.set(null);
+        outArray.setRef(filteredArray);
+    }
+    else
+    {
+        outArray.set(null);
+    }
+};

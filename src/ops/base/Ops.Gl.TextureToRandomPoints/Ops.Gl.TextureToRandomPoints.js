@@ -27,7 +27,8 @@ const NUM_COL_CHANNELS = 4;
 
 function updatePixels()
 {
-    let realTexture = tex.get(), gl = cgl.gl;
+    let realTexture = tex.get(),
+        gl = cgl.gl;
 
     if (!realTexture) return;
     if (!fb) fb = gl.createFramebuffer();
@@ -61,7 +62,7 @@ function updatePixels()
     let num = inNum.get();
     let numPixels = pixelData.length;
 
-    if (num * 3 != points.length)points.length = num * 3;
+    if (num * 3 != points.length) points.length = num * 3;
 
     Math.randomSeed = inSeed.get();
 
@@ -75,10 +76,10 @@ function updatePixels()
     let count = 0;
 
     let colChanOffset = 0;
-    if (zPos.get() == "Green")colChanOffset = 1;
-    else if (zPos.get() == "Blue")colChanOffset = 2;
-    else if (zPos.get() == "Alpha")colChanOffset = 3;
-    else if (zPos.get() == "None")colChanOffset = 4;
+    if (zPos.get() == "Green") colChanOffset = 1;
+    else if (zPos.get() == "Blue") colChanOffset = 2;
+    else if (zPos.get() == "Alpha") colChanOffset = 3;
+    else if (zPos.get() == "None") colChanOffset = 4;
 
     while (ind < num * 3)
     {

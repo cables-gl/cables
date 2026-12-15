@@ -55,12 +55,10 @@ const geometryPort = op.outObject("Geometry", null, "geometry");
 
 // change listeners
 let updating = true;
-audioBufferPort.onChange = samplesPerPixelPort.onChange
-= showBottomHalfPort.onChange = centerPort.onChange
-= widthPort.onChange = inCalculateUV.onChange = () =>
-        {
-            updating = true;
-        };
+audioBufferPort.onChange = samplesPerPixelPort.onChange = showBottomHalfPort.onChange = centerPort.onChange = widthPort.onChange = inCalculateUV.onChange = () =>
+{
+    updating = true;
+};
 
 renderPort.onTriggered = () =>
 {

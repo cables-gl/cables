@@ -9,14 +9,14 @@ const
 let calculate = Math.cos;
 
 mul.onChange =
-amplitude.onChange =
-phase.onChange =
-value.onChange = function ()
-{
-    result.set(
-        amplitude.get() * calculate((value.get() * mul.get()) + phase.get())
-    );
-};
+    amplitude.onChange =
+    phase.onChange =
+    value.onChange = function ()
+    {
+        result.set(
+            amplitude.get() * calculate((value.get() * mul.get()) + phase.get())
+        );
+    };
 
 invert.onChange = function ()
 {

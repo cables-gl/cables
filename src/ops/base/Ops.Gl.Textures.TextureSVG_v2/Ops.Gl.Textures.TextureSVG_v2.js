@@ -26,7 +26,7 @@ function removeCanvas()
 
 function createCanvas()
 {
-    if (canvas)removeCanvas();
+    if (canvas) removeCanvas();
     canvas = document.createElement("canvas");
     canvas.id = "svgcanvas";
     ctx = canvas.getContext("2d", { "alpha": true });
@@ -47,12 +47,12 @@ function reSize()
 }
 
 let data = "data:image/svg+xml," +
-            "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\">" +
-           "<foreignObject width=\"100%\" height=\"100%\">" +
-           "<div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:40px\">" +
-           "</div>" +
-           "</foreignObject>" +
-           "</svg>";
+    "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\">" +
+    "<foreignObject width=\"100%\" height=\"100%\">" +
+    "<div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:40px\">" +
+    "</div>" +
+    "</foreignObject>" +
+    "</svg>";
 
 let cgl_filter = CGL.Texture.FILTER_MIPMAP;
 let cgl_wrap = CGL.Texture.WRAP_REPEAT;
@@ -112,7 +112,7 @@ function update()
     img.onabort = img.onerror = function (e)
     {
         outLoaded.set(false);
-        op.logWarn("could not load file",);
+        op.logWarn("could not load file", );
         op.patch.loading.finished(loadingId);
         op.setUiError("error", "Could not load SVG file!");
     };
@@ -129,7 +129,8 @@ function update()
             canvas.height = texHeight.get();
             ctx.clearRect(0, 0, canvas.width, canvas.height);
             ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-            textureOut.set(new CGL.Texture.createFromImage(cgl, canvas, {
+            textureOut.set(new CGL.Texture.createFromImage(cgl, canvas,
+            {
                 "wrap": cgl_wrap,
                 "filter": cgl_filter,
                 "width": canvas.width,

@@ -107,7 +107,7 @@ function buildTexture()
     }
 
     let filter = CGL.Texture.FILTER_NEAREST;
-    if (inLinear.get())filter = CGL.Texture.FILTER_LINEAR;
+    if (inLinear.get()) filter = CGL.Texture.FILTER_LINEAR;
 
     if (lastFilter == filter && textureOut.get()) textureOut.get().initTexture(canvas, filter);
     else textureOut.setRef(new CGL.Texture.createFromImage(op.patch.cgl, canvas, { "filter": filter }));

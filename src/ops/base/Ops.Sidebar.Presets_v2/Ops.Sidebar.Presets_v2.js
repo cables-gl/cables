@@ -202,7 +202,7 @@ function serializeSidebar()
                 }
             }
 
-            if (foundPort)values.push(p);
+            if (foundPort) values.push(p);
         }
     }
 
@@ -229,9 +229,14 @@ function addPreset()
 
     const newOp = op.patch.addOp("Ops.Json.ParseObject_v2");
 
-    newOp.setUiAttribs({ "translate": {
-        "x": op.uiAttribs.translate.x, "y": op.uiAttribs.translate.y - 100
-    } });
+    newOp.setUiAttribs(
+    {
+        "translate":
+        {
+            "x": op.uiAttribs.translate.x,
+            "y": op.uiAttribs.translate.y - 100
+        }
+    });
 
     newOp.getPortByName("JSON String").set(JSON.stringify(r));
 

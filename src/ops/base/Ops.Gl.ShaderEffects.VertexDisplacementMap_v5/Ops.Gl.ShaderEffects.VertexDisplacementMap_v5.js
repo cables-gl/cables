@@ -60,14 +60,16 @@ const srcBodyFrag = ""
     .endl();
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
     "srcBodyVert": srcBodyVert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": srcHeadFrag,

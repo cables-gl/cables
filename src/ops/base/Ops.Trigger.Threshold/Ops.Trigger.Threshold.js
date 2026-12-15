@@ -22,9 +22,9 @@ inDirection.onChange = function ()
 
 function update()
 {
-    const isThresholdReached = inDirection.get() === "Below"
-        ? inValue.get() <= inThreshold.get()
-        : inValue.get() >= inThreshold.get();
+    const isThresholdReached = inDirection.get() === "Below" ?
+        inValue.get() <= inThreshold.get() :
+        inValue.get() >= inThreshold.get();
 
     outBool.set(isThresholdReached ? 1 : 0);
 

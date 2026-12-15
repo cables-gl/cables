@@ -105,24 +105,24 @@ function doRender()
     {
         if (shader) removeModule();
         origShader = cgl.getShader();
-        shader = origShader;// .copy();
+        shader = origShader; // .copy();
 
         moduleVert = shader.addModule(
-            {
-                "priority": 2,
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                srcHeadVert,
-                srcBodyVert
-            });
+        {
+            "priority": 2,
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            srcHeadVert,
+            srcBodyVert
+        });
 
         moduleFrag = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_COLOR",
-                "srcHeadFrag": attachments.colorarea_head_frag,
-                "srcBodyFrag": attachments.colorarea_frag
-            }, moduleVert);
+        {
+            "title": op.objName,
+            "name": "MODULE_COLOR",
+            "srcHeadFrag": attachments.colorarea_head_frag,
+            "srcBodyFrag": attachments.colorarea_frag
+        }, moduleVert);
 
         uniforms.inSizeAmountFalloffSizeX = new CGL.Uniform(shader, "4f", moduleFrag.prefix + "inSizeAmountFalloffSizeX", inSize, inAmount, inFalloff, sizeX);
         uniforms.color = new CGL.Uniform(shader, "3f", moduleFrag.prefix + "color", r, g, b);

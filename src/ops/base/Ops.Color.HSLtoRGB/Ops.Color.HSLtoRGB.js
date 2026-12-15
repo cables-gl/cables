@@ -7,12 +7,12 @@ const
     outB = op.outNumber("B");
 
 inH.onChange =
-inS.onChange =
-inL.onChange = () =>
-{
-    const rgb = chroma(inH.get() * 360, inS.get(), inL.get(), "hsl").rgb();
+    inS.onChange =
+    inL.onChange = () =>
+    {
+        const rgb = chroma(inH.get() * 360, inS.get(), inL.get(), "hsl").rgb();
 
-    outR.set(rgb[0] / 255);
-    outG.set(rgb[1] / 255);
-    outB.set(rgb[2] / 255);
-};
+        outR.set(rgb[0] / 255);
+        outG.set(rgb[1] / 255);
+        outB.set(rgb[2] / 255);
+    };

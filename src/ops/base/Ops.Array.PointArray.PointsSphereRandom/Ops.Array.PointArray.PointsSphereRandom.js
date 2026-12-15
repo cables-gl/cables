@@ -31,8 +31,8 @@ function generate()
     let tempv = vec3.create();
 
     let dist = 0;
-    if (distrib.get() == "Poles")dist = 1;
-    if (distrib.get() == "Half")dist = 2;
+    if (distrib.get() == "Poles") dist = 1;
+    if (distrib.get() == "Half") dist = 2;
 
     let dRand = distRand.get();
 

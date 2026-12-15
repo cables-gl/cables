@@ -85,7 +85,6 @@ function onParentChanged()
     }
 }
 
-
 function deSerializeSidebar(obj)
 {
     if (!obj) return;
@@ -118,7 +117,6 @@ function deSerializeSidebar(obj)
     }
 }
 
-
 // inSet.onTriggered=setSidebar;
 function setSidebar(idx)
 {
@@ -147,7 +145,6 @@ function updatePreset()
     const valueOp = presetPorts[idx].links[0].getOtherPort(presetPorts[idx]).parent;
     valueOp.getPortByName("JSON String").set(JSON.stringify(r));
 }
-
 
 function serializeSidebar()
 {
@@ -179,7 +176,7 @@ function serializeSidebar()
                 }
             }
 
-            if (foundPort)values.push(p);
+            if (foundPort) values.push(p);
         }
     }
 
@@ -188,7 +185,6 @@ function serializeSidebar()
     if (CABLES.UI && gui) gui.savedState.setUnSaved("preset sidebar");
     return r;
 }
-
 
 function addPreset()
 {
@@ -207,11 +203,10 @@ function addPreset()
 
     const newOp = op.patch.addOp("Ops.Json.ParseObject");
     newOp.getPortByName("JSON String").set(JSON.stringify(r));
-    if (CABLES.UI)gui.patchView.centerSelectOp(newOp);
+    if (CABLES.UI) gui.patchView.centerSelectOp(newOp);
 
     op.patch.link(op, freePort.name, newOp, "Result");
 }
-
 
 op.serializeSidebar = serializeSidebar;
 op.deSerializeSidebar = deSerializeSidebar;

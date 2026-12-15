@@ -94,7 +94,7 @@ inData.onChange = function ()
         oldProgress[i] = progress[i];
     }
 
-    if (progCount == 0)notfound = true;
+    if (progCount == 0) notfound = true;
     else outProgress.set((prog / progCount) || 0);
 
     if (lastHit !== 0) outTimeSince.set((CABLES.now() - lastHit) / 1000);

@@ -29,9 +29,8 @@ let numItems = 0;
 
 render.onTriggered = function ()
 {
-    if (needsBuild)doRebuild();
+    if (needsBuild) doRebuild();
     if (inLength.get() === 0 || inStart.get() == 1.0) return;
-
 
     if (mesh && draw)
     {
@@ -88,7 +87,7 @@ function linesToGeom(points, options)
 
     let numPoints = points.length;
     if (inNumPoints.get() != 0 &&
-        inNumPoints.get() * 3 < points.length)numPoints = (inNumPoints.get() - 1) * 3;
+        inNumPoints.get() * 3 < points.length) numPoints = (inNumPoints.get() - 1) * 3;
 
     if (numPoints < 2)
     {
@@ -120,7 +119,7 @@ function linesToGeom(points, options)
     const strip = inStrip.get();
 
     let it = 3;
-    if (!strip)it = 6;
+    if (!strip) it = 6;
     const vv = vec3.create();
 
     for (var p = 0; p < numPoints; p += it)
@@ -187,7 +186,6 @@ function linesToGeom(points, options)
             points[p + 4] + vecRot[1] * -m,
             points[p + 5] + vecRot[2] * -m);
 
-
         //    A-----C
         //    |     |
         //    B-----D
@@ -204,7 +202,6 @@ function linesToGeom(points, options)
 
         repx0 = p / (numPoints);
         repx = repx0 + 1 / (numPoints / 3);
-
 
         // a
         geom.vertices[index++] = vecA[0];
@@ -234,7 +231,6 @@ function linesToGeom(points, options)
         geom.vertices[index++] = vecD[0];
         geom.vertices[index++] = vecD[1];
         geom.vertices[index++] = vecD[2];
-
 
         geom.texCoords[indexTc++] = repx;
         geom.texCoords[indexTc++] = repy;
@@ -279,7 +275,6 @@ function doRebuild()
     draw = true;
     const points = inPoints.get() || [];
 
-
     if (!points.length)
     {
         mesh = null;
@@ -306,8 +301,7 @@ function doRebuild()
     const attr2 = mesh.setAttribute(CGL.SHADERVAR_VERTEX_TEXCOORD, geom.texCoords, 2);
     attr2.numItems = numItems;
 
-
-    if (calcNormals.get())geom.calculateNormals({ "forceZUp": true });
+    if (calcNormals.get()) geom.calculateNormals({ "forceZUp": true });
 
     needsBuild = false;
 }

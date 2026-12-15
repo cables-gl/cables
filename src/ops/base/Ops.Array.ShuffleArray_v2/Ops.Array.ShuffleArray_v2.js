@@ -35,7 +35,7 @@ function update()
     if (arr.length != newArr.length)
     {
         rndArr.length =
-        newArr.length = arr.length;
+            newArr.length = arr.length;
     }
 
     let j = 0;

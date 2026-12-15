@@ -26,21 +26,23 @@ const
 const cgl = op.patch.cgl;
 
 inUseTexAlpha.onChange =
-inTarget.onChange =
-inBlend.onChange = inDiscard.onChange = inWorldSpace.onChange = inMethod.onChange = updateDefines;
+    inTarget.onChange =
+    inBlend.onChange = inDiscard.onChange = inWorldSpace.onChange = inMethod.onChange = updateDefines;
 
 op.setPortGroup("Rotation", [inRotX, inRotY, inRotZ]);
 op.setPortGroup("Position", [inPosX, inPosY]);
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.maptexture_body_vert,
     "srcBodyVert": attachments.maptexture_vert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.maptexture_frag,

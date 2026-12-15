@@ -16,12 +16,12 @@ const GltfInstancer = class
             GltfInstancer.mod = new CGL.ShaderModifier(cgl, "gltfinstancer", { "opId": op.id });
 
             GltfInstancer.mod.addModule(
-                {
-                    "priority": -2,
-                    "name": "MODULE_VERTEX_POSITION",
-                    "srcHeadVert": attachments.instance_head_vert || "",
-                    "srcBodyVert": attachments.instance_vert || ""
-                });
+            {
+                "priority": -2,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.instance_head_vert || "",
+                "srcBodyVert": attachments.instance_vert || ""
+            });
         }
         return GltfInstancer.mod;
     }

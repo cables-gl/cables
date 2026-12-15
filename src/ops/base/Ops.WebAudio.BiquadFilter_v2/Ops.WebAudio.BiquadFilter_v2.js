@@ -108,11 +108,13 @@ inAudio.onChange = function ()
 inFilterType.onChange = () =>
 {
     const type = inFilterType.get();
-    inGain.setUiAttribs({
+    inGain.setUiAttribs(
+    {
         "greyout": ["lowpass", "highpass", "bandpass", "notch", "allpass"].includes(type)
     });
 
-    inQ.setUiAttribs({
+    inQ.setUiAttribs(
+    {
         "greyout": ["lowshelf", "highshelf"].includes(type)
     });
 

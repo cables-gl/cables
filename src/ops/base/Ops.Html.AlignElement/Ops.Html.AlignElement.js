@@ -16,7 +16,7 @@ inEle.onLinkChanged =
     op.onDelete = remove;
 
 inUpdate.onTriggered =
-inOrientHor.onChange =
+    inOrientHor.onChange =
     inOrientVert.onChange =
     inEleAlign.onChange =
     inAlignVert.onChange =
@@ -38,7 +38,7 @@ inEle.onChange = update;
 
 update();
 
-if (op.patch.cgl)op.patch.cgl.on("resize", () =>
+if (op.patch.cgl) op.patch.cgl.on("resize", () =>
 {
     oldTop = null;
     update();
@@ -53,9 +53,9 @@ function remove()
         oldTop = null;
 
         oldTop =
-        oldLeft =
-        oldWidth =
-        oldHeight = -1;
+            oldLeft =
+            oldWidth =
+            oldHeight = -1;
     }
 }
 

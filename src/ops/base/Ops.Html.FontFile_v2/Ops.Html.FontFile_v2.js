@@ -23,11 +23,11 @@ filename.onChange = function ()
 };
 
 inActive.onChange =
-fontname.onChange = () =>
-{
-    loadSoon();
-    updateUi();
-};
+    fontname.onChange = () =>
+    {
+        loadSoon();
+        updateUi();
+    };
 
 function updateUi()
 {
@@ -53,7 +53,7 @@ op.patch.on("windowChanged",
 
 function addStyle(_doc)
 {
-    if (style)style.remove();
+    if (style) style.remove();
 
     if (fontFaceObj)
     {
@@ -61,15 +61,15 @@ function addStyle(_doc)
         fontFaceObj = null;
 
         setTimeout(() => // delete needs some time, so we delay this a bit.....
-        {
-            op.patch.emitEvent("fontLoaded", oldFontName);
-        }, 100);
+            {
+                op.patch.emitEvent("fontLoaded", oldFontName);
+            }, 100);
     }
 
     if (!inActive.get()) return;
     doc = _doc || doc || op.patch.cgl.canvas.ownerDocument || document;
 
-    if (loadingId)loadingId = op.patch.cgl.patch.loading.finished(loadingId);
+    if (loadingId) loadingId = op.patch.cgl.patch.loading.finished(loadingId);
 
     op.setUiError("loadingerror", null);
 

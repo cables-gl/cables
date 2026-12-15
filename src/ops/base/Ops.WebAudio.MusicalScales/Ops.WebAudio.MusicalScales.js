@@ -62,8 +62,7 @@ const outNoteSteps = op.outArray("Note Step Number Array");
 const outMidiNotes = op.outArray("Midi Note Array");
 const outCurrentScale = op.outString("Current Scale");
 // change listeners
-baseTonePort.onChange = scaleTypePort.onChange = octavePort.onChange
-= appendOctavePort.onChange = includeHighBaseTonePort.onChange = setOutput;
+baseTonePort.onChange = scaleTypePort.onChange = octavePort.onChange = appendOctavePort.onChange = includeHighBaseTonePort.onChange = setOutput;
 
 // functions
 function getToneAt(index, offset)

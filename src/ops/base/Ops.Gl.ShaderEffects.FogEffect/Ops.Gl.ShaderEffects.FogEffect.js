@@ -28,7 +28,7 @@ const srcHeadFrag = ""
 const srcBodyFrag = ""
     .endl() + "   float MOD_de=(MOD_fogPos.z+MOD_start)/(-1.0*MOD_end);"
     .endl() + "   float mx=clamp(MOD_de*MOD_amount,0.0,1.0);"
-// .endl() + "       mx=1.0-mx;"
+    // .endl() + "       mx=1.0-mx;"
 
     .endl() + "#ifdef MOD_FOGMODE_ALPHA"
     .endl() + "       col.a*=mix(col.a,MOD_color.r,mx);"
@@ -38,9 +38,9 @@ const srcBodyFrag = ""
     .endl() + "       col.rgb=mix(col.rgb,vec3(MOD_color.r,MOD_color.g,MOD_color.b), mx);"
     .endl() + "#endif"
 
-// .endl() + "   #ifdef MOD_ALPHA"
-// .endl() + "       col.a=1.0-clamp(MOD_de*MOD_amount,0.0,1.0);"
-// .endl() + "   #endif"
+    // .endl() + "   #ifdef MOD_ALPHA"
+    // .endl() + "       col.a=1.0-clamp(MOD_de*MOD_amount,0.0,1.0);"
+    // .endl() + "   #endif"
 
     .endl();
 
@@ -50,21 +50,21 @@ const moduleVert = null;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
 mod.addModule(
-    {
-        "priority": 4,
-        "title": op.name,
-        "name": "MODULE_VERTEX_POSITION",
-        "srcHeadVert": srcHeadVert,
-        "srcBodyVert": srcBodyVert
-    });
+{
+    "priority": 4,
+    "title": op.name,
+    "name": "MODULE_VERTEX_POSITION",
+    "srcHeadVert": srcHeadVert,
+    "srcBodyVert": srcBodyVert
+});
 
 mod.addModule(
-    {
-        "title": op.name,
-        "name": "MODULE_COLOR",
-        "srcHeadFrag": srcHeadFrag,
-        "srcBodyFrag": srcBodyFrag
-    });
+{
+    "title": op.name,
+    "name": "MODULE_COLOR",
+    "srcHeadFrag": srcHeadFrag,
+    "srcBodyFrag": srcBodyFrag
+});
 
 mod.addUniform("f", "MOD_amount", inAmount);
 mod.addUniform("f", "MOD_start", inStart);

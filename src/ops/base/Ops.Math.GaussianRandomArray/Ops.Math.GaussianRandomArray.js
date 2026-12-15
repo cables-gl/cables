@@ -25,8 +25,7 @@ function randomGaussian(mean, sd)
     }
     else
     {
-        do
-        {
+        do {
             x1 = Math.seededRandom() * 2 - 1;
             x2 = Math.seededRandom() * 2 - 1;
             w = x1 * x1 + x2 * x2;

@@ -35,7 +35,8 @@ inAbsolute.onChange = function ()
 };
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.objName,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
@@ -62,26 +63,13 @@ render.onTriggered = function ()
 {
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                "posX": posx,
-                "posY": posy,
-                "posZ": posz
-            });
+        {
+            "posX": posx,
+            "posY": posy,
+            "posZ": posz
+        });
 
     mod.bind();
     next.trigger();
     mod.unbind();
 };
-
-
-
-
-
-
-
-
-
-
-
-
-

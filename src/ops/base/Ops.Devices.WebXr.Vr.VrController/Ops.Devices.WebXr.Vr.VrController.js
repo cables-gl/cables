@@ -87,23 +87,24 @@ function setGamepadValues(gp)
     outAxis1.set(gp.axes[0]);
     outAxis2.set(gp.axes[1]);
 
-    if (gp.buttons[0])outButton1.set(gp.buttons[0].pressed);
-    if (gp.buttons[1])outButton2.set(gp.buttons[1].pressed);
-    if (gp.buttons[2])outButton3.set(gp.buttons[2].pressed);
-    if (gp.buttons[3])outButton4.set(gp.buttons[3].pressed);
-    if (gp.buttons[4])outButton5.set(gp.buttons[4].pressed);
-    if (gp.buttons[5])outButton6.set(gp.buttons[5].pressed);
-    if (gp.buttons[6])outButton7.set(gp.buttons[6].pressed);
+    if (gp.buttons[0]) outButton1.set(gp.buttons[0].pressed);
+    if (gp.buttons[1]) outButton2.set(gp.buttons[1].pressed);
+    if (gp.buttons[2]) outButton3.set(gp.buttons[2].pressed);
+    if (gp.buttons[3]) outButton4.set(gp.buttons[3].pressed);
+    if (gp.buttons[4]) outButton5.set(gp.buttons[4].pressed);
+    if (gp.buttons[5]) outButton6.set(gp.buttons[5].pressed);
+    if (gp.buttons[6]) outButton7.set(gp.buttons[6].pressed);
 
-    if (gp.buttons[0])outButton1Touch.set(gp.buttons[0].touched);
-    if (gp.buttons[1])outButton2Touch.set(gp.buttons[1].touched);
-    if (gp.buttons[2])outButton3Touch.set(gp.buttons[2].touched);
-    if (gp.buttons[3])outButton4Touch.set(gp.buttons[3].touched);
-    if (gp.buttons[4])outButton5Touch.set(gp.buttons[4].touched);
-    if (gp.buttons[5])outButton6Touch.set(gp.buttons[5].touched);
-    if (gp.buttons[6])outButton7Touch.set(gp.buttons[6].touched);
+    if (gp.buttons[0]) outButton1Touch.set(gp.buttons[0].touched);
+    if (gp.buttons[1]) outButton2Touch.set(gp.buttons[1].touched);
+    if (gp.buttons[2]) outButton3Touch.set(gp.buttons[2].touched);
+    if (gp.buttons[3]) outButton4Touch.set(gp.buttons[3].touched);
+    if (gp.buttons[4]) outButton5Touch.set(gp.buttons[4].touched);
+    if (gp.buttons[5]) outButton6Touch.set(gp.buttons[5].touched);
+    if (gp.buttons[6]) outButton7Touch.set(gp.buttons[6].touched);
 
-    const g = { "buttons": gp.buttons,
+    const g = {
+        "buttons": gp.buttons,
         "axes": gp.axes,
         "connected": gp.connected,
         "mapping": gp.mapping

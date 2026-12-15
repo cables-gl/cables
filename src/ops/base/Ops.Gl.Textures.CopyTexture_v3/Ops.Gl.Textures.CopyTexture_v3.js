@@ -99,15 +99,15 @@ function initEffect()
 
         if (tex) tex.delete();
         tex = new CGL.Texture(cgl,
-            {
-                "name": "copytexture_" + op.id,
-                "pixelFormat": inPixelFormat.get(),
-                "anisotropic": cgl_aniso,
-                "filter": selectedFilter,
-                "wrap": selectedWrap,
-                "width": Math.floor(width.get()),
-                "height": Math.floor(height.get())
-            });
+        {
+            "name": "copytexture_" + op.id,
+            "pixelFormat": inPixelFormat.get(),
+            "anisotropic": cgl_aniso,
+            "filter": selectedFilter,
+            "wrap": selectedWrap,
+            "width": Math.floor(width.get()),
+            "height": Math.floor(height.get())
+        });
     }
 
     effect.setSourceTexture(tex);
@@ -282,11 +282,11 @@ function updateParams()
         reInitEffect = true;
     }
     if (tex && (
-        tex.width != Math.floor(width.get()) ||
+            tex.width != Math.floor(width.get()) ||
             tex.height != Math.floor(height.get()) ||
             tex.wrap != selectedWrap ||
             tex.pixelFormat != inPixelFormat.get()
-    ))
+        ))
     {
         reInitEffect = true;
     }

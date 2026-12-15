@@ -66,7 +66,7 @@ gType.onChange = function ()
     if (gType.get() == "XY") shader.define("GRAD_XY");
     if (gType.get() == "X") shader.define("GRAD_X");
     if (gType.get() == "Y") shader.define("GRAD_Y");
-    if (gType.get() == "Radial")shader.define("GRAD_RADIAL");
+    if (gType.get() == "Radial") shader.define("GRAD_RADIAL");
 };
 
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);

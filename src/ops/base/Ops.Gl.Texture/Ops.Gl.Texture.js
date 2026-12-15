@@ -43,6 +43,7 @@ const setTempTexture = function ()
 
 let loadingId = null;
 let tex = null;
+
 function reloadSoon(nocache)
 {
     clearTimeout(timedLoader);
@@ -54,16 +55,16 @@ function reloadSoon(nocache)
 
 function realReload(nocache)
 {
-    if (!loadingId)loadingId = cgl.patch.loading.start(op.objName, filename.get(), op);
+    if (!loadingId) loadingId = cgl.patch.loading.start(op.objName, filename.get(), op);
 
     let url = op.patch.getFilePath(String(filename.get()));
-    if (nocache)url += "?rnd=" + CABLES.generateUUID();
+    if (nocache) url += "?rnd=" + CABLES.generateUUID();
 
     if ((filename.get() && filename.get().length > 1))
     {
         loading.set(true);
 
-        if (tex)tex.delete();
+        if (tex) tex.delete();
         tex = CGL.Texture.load(cgl, url, function (err)
         {
             if (err)
@@ -83,11 +84,11 @@ function realReload(nocache)
 
             if (!tex.isPowerOfTwo())
                 op.setUiError("hintnpot", "texture dimensions not power of two! - texture filtering will not work.", 0);
-                // op.setUiAttribs(
-                //     {
-                //         hint:'texture dimensions not power of two! - texture filtering will not work.',
-                //         warning:null
-                //     });
+            // op.setUiAttribs(
+            //     {
+            //         hint:'texture dimensions not power of two! - texture filtering will not work.',
+            //         warning:null
+            //     });
             else
                 op.setUiError("hintnpot", null);
             // op.setUiAttribs(
@@ -99,7 +100,8 @@ function realReload(nocache)
             textureOut.set(null);
             textureOut.set(tex);
             // tex.printInfo();
-        }, {
+        },
+        {
             "anisotropic": cgl_aniso,
             "wrap": cgl_wrap,
             "flip": flip.get(),
@@ -110,9 +112,7 @@ function realReload(nocache)
         textureOut.set(null);
         textureOut.set(tex);
 
-        if (!textureOut.get() && nocache)
-        {
-        }
+        if (!textureOut.get() && nocache) {}
 
         cgl.patch.loading.finished(loadingId);
     }

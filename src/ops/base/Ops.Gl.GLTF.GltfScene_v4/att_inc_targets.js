@@ -23,7 +23,8 @@ const GltfTargetsRenderer = class
         {
             this._mod = new CGL.ShaderModifier(cgl, "gltftarget");
 
-            this._mod.addModule({
+            this._mod.addModule(
+            {
                 "priority": -2,
                 "name": "MODULE_VERTEX_POSITION",
                 "srcHeadVert": attachments.targets_head_vert || "",
@@ -53,7 +54,7 @@ const GltfTargetsRenderer = class
 
         // draw mesh...
         cgl.pushModelMatrix();
-        if (this.identity)mat4.identity(cgl.mMatrix);
+        if (this.identity) mat4.identity(cgl.mMatrix);
     }
 
     makeTex(geom)

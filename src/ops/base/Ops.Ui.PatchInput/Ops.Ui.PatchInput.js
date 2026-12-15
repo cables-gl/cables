@@ -20,7 +20,6 @@ dyn.onLinkChanged = () =>
 
     if (!dyn.links.length || !mySubPatchOp || !mySubPatchOp.addNewInPort) return;
 
-
     const otherPort = dyn.links[0].getOtherPort(dyn);
     dyn.removeLinks();
 

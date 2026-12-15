@@ -40,8 +40,8 @@ function onFilterChange()
 {
     let selectedMode = shapeSelect.get();
 
-    if ((selectedMode === "circle") || (selectedMode === "eqi triangle") || (selectedMode === "pentagon")
-            || (selectedMode === "hexagon") || (selectedMode === "octogon") || (selectedMode === "hexagram"))
+    if ((selectedMode === "circle") || (selectedMode === "eqi triangle") || (selectedMode === "pentagon") ||
+        (selectedMode === "hexagon") || (selectedMode === "octogon") || (selectedMode === "hexagram"))
         selectIndex = 0;
 
     else if ((selectedMode === "box") || (selectedMode === "iso triangle") || (selectedMode === "rhombus"))
@@ -108,6 +108,7 @@ let uniformAspect = new CGL.Uniform(shader, "f", "aspect", 1);
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount, maskAlpha);
 
 render.onTriggered = update;
+
 function update()
 {
     if (!CGL.TextureEffect.checkOpInEffect(op, 3)) return;

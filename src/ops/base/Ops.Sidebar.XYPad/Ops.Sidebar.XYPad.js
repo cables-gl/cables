@@ -176,8 +176,8 @@ function setOutValue(x, y)
     inputX.set(x);
     inputY.set(y);
 
-    if (flipX.get())x = 1 - x;
-    if (flipY.get())y = 1 - y;
+    if (flipX.get()) x = 1 - x;
+    if (flipY.get()) y = 1 - y;
 
     let ox = x;
     let oy = y;

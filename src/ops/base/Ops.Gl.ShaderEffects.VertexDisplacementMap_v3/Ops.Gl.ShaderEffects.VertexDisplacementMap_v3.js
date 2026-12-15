@@ -1,4 +1,3 @@
-
 const
     render = op.inTrigger("render"),
     texture = op.inTexture("texture"),
@@ -33,7 +32,6 @@ op.setPortGroup("Colorize", [colorize, colorizeMin, colorizeMax]);
 
 op.toWorkPortsNeedToBeLinked(texture, next, render);
 
-
 render.onTriggered = dorender;
 
 colorize.onChange =
@@ -65,23 +63,23 @@ const srcBodyFrag = ""
     .endl() + "#endif"
     .endl();
 
-
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
     "srcBodyVert": srcBodyVert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": srcHeadFrag,
     "srcBodyFrag": srcBodyFrag
 
 });
-
 
 mod.addUniformVert("t", "MOD_texture", 0);
 mod.addUniformVert("f", "MOD_extrude", extrude);
@@ -92,7 +90,6 @@ mod.addUniformFrag("f", "MOD_colorizeMin", colorizeMin);
 mod.addUniformFrag("f", "MOD_colorizeMax", colorizeMax);
 
 updateDefines();
-
 
 function updateDefines()
 {

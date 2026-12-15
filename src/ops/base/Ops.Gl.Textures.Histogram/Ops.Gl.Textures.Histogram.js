@@ -39,27 +39,27 @@ let prevViewPort = [0, 0, 0, 0];
 function initEffect()
 {
     if (!fb) fb = new CGL.Framebuffer2(cgl, 256, 4,
-        {
-            "pixelFormat": CGL.Texture.PFORMATSTR_RGBA32F,
-            "multisampling": false,
-            "depth": true,
-            "multisamplingSamples": 0,
-            "clear": true,
-            "filter": CGL.Texture.FILTER_NEAREST,
-            "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
-        });
+    {
+        "pixelFormat": CGL.Texture.PFORMATSTR_RGBA32F,
+        "multisampling": false,
+        "depth": true,
+        "multisamplingSamples": 0,
+        "clear": true,
+        "filter": CGL.Texture.FILTER_NEAREST,
+        "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
+    });
 
     if (effect) effect.delete();
     effect = new CGL.TextureEffect(cgl, { "isFloatingPointTexture": false });
 
     let tex = new CGL.Texture(cgl,
-        {
-            "isFloatingPointTexture": false,
-            "filter": CGL.Texture.FILTER_LINEAR,
-            "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
-            "width": 256,
-            "height": 256
-        });
+    {
+        "isFloatingPointTexture": false,
+        "filter": CGL.Texture.FILTER_LINEAR,
+        "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
+        "width": 256,
+        "height": 256
+    });
 
     effect.setSourceTexture(tex);
     outTex.setRef(null);

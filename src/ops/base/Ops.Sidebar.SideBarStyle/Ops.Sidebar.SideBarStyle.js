@@ -6,8 +6,8 @@ const parentPort = op.inObject("link"),
     siblingsPort = op.outObject("childs");
 
 inColorSpecial.onChange =
-inBorderRadius.onChange =
-inWidth.onChange = setStyle;
+    inBorderRadius.onChange =
+    inWidth.onChange = setStyle;
 
 parentPort.onChange = onParentChanged;
 op.onDelete = onDelete;
@@ -57,6 +57,4 @@ function hideElement(el)
     el.style.display = "none";
 }
 
-function onDelete()
-{
-}
+function onDelete() {}

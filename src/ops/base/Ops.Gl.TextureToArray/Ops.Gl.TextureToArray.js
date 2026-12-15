@@ -26,7 +26,8 @@ let lastHeight = 0;
 
 pUpdate.onTriggered = function ()
 {
-    const realTexture = tex.get(), gl = cgl.gl;
+    const realTexture = tex.get(),
+        gl = cgl.gl;
 
     if (!realTexture) return;
     if (!fb) fb = gl.createFramebuffer();

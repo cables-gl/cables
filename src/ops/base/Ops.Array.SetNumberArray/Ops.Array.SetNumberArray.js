@@ -20,7 +20,7 @@ function update()
     }
 
     newArr.length = arr.length;
-    for (let i = 0; i < arr.length; i++)newArr[i] = arr[i];
+    for (let i = 0; i < arr.length; i++) newArr[i] = arr[i];
 
     newArr[Math.floor(index.get())] = value.get();
 

@@ -7,20 +7,22 @@ var value3Port = op.inFloat('Value 3');
 
 // outputs
 var nextPort = op.outTrigger('Next');
-var outArray=op.outArray("Result Array");
+var outArray = op.outArray("Result Array");
 
 // change listeners
 exePort.onTriggered = update;
 
-inArrayPort.onChange=function()
+inArrayPort.onChange = function ()
 {
     outArray.set(null);
     outArray.set(inArrayPort.get());
 };
 
-function update() {
+function update()
+{
     var arr = inArrayPort.get();
-    if(arr) {
+    if (arr)
+    {
         arr.push(value1Port.get(), value2Port.get(), value3Port.get());
         nextPort.trigger();
     }

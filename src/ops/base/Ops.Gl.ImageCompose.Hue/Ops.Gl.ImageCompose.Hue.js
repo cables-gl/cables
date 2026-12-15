@@ -19,11 +19,11 @@ const uniformHue = new CGL.Uniform(shader, "f", "hue", 1.0);
 hue.onChange = function () { uniformHue.setValue(hue.get()); };
 
 texMask.onChange =
-texOffset.onChange = () =>
-{
-    shader.toggleDefine("TEX_MASK", texMask.get());
-    shader.toggleDefine("TEX_OFFSET", texOffset.get());
-};
+    texOffset.onChange = () =>
+    {
+        shader.toggleDefine("TEX_MASK", texMask.get());
+        shader.toggleDefine("TEX_OFFSET", texOffset.get());
+    };
 
 render.onTriggered = function ()
 {

@@ -15,7 +15,8 @@ const srcBodyVert = ""
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
-mod.addModule({
+mod.addModule(
+{
     "priority": 2,
     "title": "vert" + op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -30,7 +31,6 @@ mod.addUniform("f", "MOD_z", z);
 mod.addUniform("f", "MOD_size", inSize);
 mod.addUniform("f", "MOD_strength", inStrength);
 mod.addUniform("b", "MOD_smooth", inSmooth);
-
 
 render.onTriggered = function ()
 {

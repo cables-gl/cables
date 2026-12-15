@@ -24,12 +24,12 @@ inTextureFlip.setUiAttribs({ "hidePort": true });
 inUnpackAlpha.setUiAttribs({ "hidePort": true });
 
 inTextureFilter.onChange =
-inTextureWrap.onChange = onFilterChange;
+    inTextureWrap.onChange = onFilterChange;
 
 inForce.onTriggered =
-inTextureFlip.onChange =
-inCanvas.onChange =
-inUnpackAlpha.onChange = reload;
+    inTextureFlip.onChange =
+    inCanvas.onChange =
+    inUnpackAlpha.onChange = reload;
 
 function reload()
 {
@@ -53,18 +53,28 @@ function onFilterChange()
 {
     switch (inTextureFilter.get())
     {
-    case "nearest": cgl_filter = CGL.Texture.FILTER_NEAREST; break;
-    case "mipmap": cgl_filter = CGL.Texture.FILTER_MIPMAP; break;
-    case "linear":
-    default: cgl_filter = CGL.Texture.FILTER_LINEAR;
+        case "nearest":
+            cgl_filter = CGL.Texture.FILTER_NEAREST;
+            break;
+        case "mipmap":
+            cgl_filter = CGL.Texture.FILTER_MIPMAP;
+            break;
+        case "linear":
+        default:
+            cgl_filter = CGL.Texture.FILTER_LINEAR;
     }
 
     switch (inTextureWrap.get())
     {
-    case "repeat": cgl_wrap = CGL.Texture.WRAP_REPEAT; break;
-    case "mirrored repeat": cgl_wrap = CGL.Texture.WRAP_MIRRORED_REPEAT; break;
-    case "clamp to edge":
-    default: cgl_wrap = CGL.Texture.WRAP_CLAMP_TO_EDGE;
+        case "repeat":
+            cgl_wrap = CGL.Texture.WRAP_REPEAT;
+            break;
+        case "mirrored repeat":
+            cgl_wrap = CGL.Texture.WRAP_MIRRORED_REPEAT;
+            break;
+        case "clamp to edge":
+        default:
+            cgl_wrap = CGL.Texture.WRAP_CLAMP_TO_EDGE;
     }
     reload();
 }

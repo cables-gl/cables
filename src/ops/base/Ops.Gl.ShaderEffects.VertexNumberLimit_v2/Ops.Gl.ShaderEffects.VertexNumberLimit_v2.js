@@ -31,17 +31,18 @@ const srcBodyFrag = ""
     .endl() + "if(MOD_discard>0.0) discard;"
     .endl();
 
-
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     srcHeadVert,
     srcBodyVert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": srcHeadFrag,
@@ -50,7 +51,6 @@ mod.addModule({
 
 mod.addUniform("2f", "MOD_vertLimit", limitMin, limitMax);
 inv.onChange = updateDefines;
-
 
 function updateDefines()
 {

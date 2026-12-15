@@ -19,13 +19,13 @@ cgl.on("resize", updateUnit);
 
 function updateUnit()
 {
-    if (inUnit.get() == "CSS")div = cgl.pixelDensity;
+    if (inUnit.get() == "CSS") div = cgl.pixelDensity;
     else div = 1;
 }
 
 exec.onTriggered = function ()
 {
-    if (div == -1)updateUnit();
+    if (div == -1) updateUnit();
     mat4.multiply(m, cgl.vMatrix, cgl.mMatrix);
 
     vec3.transformMat4(pos, identVec, m);

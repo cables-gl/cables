@@ -3,7 +3,7 @@ const queryPort = op.inString("Query");
 const outClosest = op.outObject("Element", null, "element");
 
 queryPort.onChange =
-inEle.onChange = update;
+    inEle.onChange = update;
 
 function update()
 {

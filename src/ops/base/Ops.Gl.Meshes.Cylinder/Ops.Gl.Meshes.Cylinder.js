@@ -18,7 +18,8 @@ geomOut.ignoreValueSerialize = true;
 let cgl = op.patch.cgl;
 let mesh = null;
 let geom = null;
-let i = 0, j = 0;
+let i = 0,
+    j = 0;
 let offset = 0;
 
 stacks.onChange = updateMesh;
@@ -37,8 +38,8 @@ function updateMesh()
 {
     let nstacks = Math.round(stacks.get());
     let nslices = Math.round(slices.get());
-    if (nstacks < 2)nstacks = 2;
-    if (nslices < 2)nslices = 2;
+    if (nstacks < 2) nstacks = 2;
+    if (nslices < 2) nslices = 2;
     let r = radius.get();
     generateCylinder(r, height.get(), nstacks, nslices);
 }
@@ -53,7 +54,7 @@ function circleTable(n, halfCircle)
     let size = Math.abs(n);
 
     /* Determine the angle between samples */
-    let angle = (halfCircle ? 1 : 2) * Math.PI / n;// ( n === 0 ) ? 1 : n ;
+    let angle = (halfCircle ? 1 : 2) * Math.PI / n; // ( n === 0 ) ? 1 : n ;
 
     /* Allocate memory for n samples, plus duplicate of first entry at the end */
     let sint = [];
@@ -64,8 +65,8 @@ function circleTable(n, halfCircle)
     cost[0] = 1.0;
 
     let ss = startSlice.get();
-    if (ss < 0.0)ss = 0;
-    if (ss > size - 1)ss = size - 1;
+    if (ss < 0.0) ss = 0;
+    if (ss > size - 1) ss = size - 1;
 
     for (i = ss; i < size; i++)
     {

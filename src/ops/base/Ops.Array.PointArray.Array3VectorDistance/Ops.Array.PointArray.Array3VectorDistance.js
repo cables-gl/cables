@@ -8,6 +8,7 @@ outArray.set(newArr);
 let showingError = false;
 
 inArray1.onChange = inArray2.onChange = update;
+
 function update()
 {
     let arr1 = inArray1.get();
@@ -31,7 +32,7 @@ function update()
         op.setUiAttribs({ "error": null });
     }
 
-    if (newArr.length != arr1.length)newArr.length = arr1.length;
+    if (newArr.length != arr1.length) newArr.length = arr1.length;
 
     let divisibleBy3 = newArr.length % 3 === 0;
     newArr.length = Math.floor(arr1.length / 3);

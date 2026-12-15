@@ -21,6 +21,7 @@ let selectedMode = false;
 
 onFilterChange();
 getDivisors();
+
 function onFilterChange()
 {
     selectedMode = inModeBool.get();
@@ -47,8 +48,8 @@ function getDivisors()
     if (selectedMode == false) divisorDown = incFactor.get();
     else divisorDown = decFactor.get();
 
-    if (divisorUp <= 0 || divisorUp != divisorUp)divisorUp = 0.0001;
-    if (divisorDown <= 0 || divisorDown != divisorDown)divisorDown = 0.0001;
+    if (divisorUp <= 0 || divisorUp != divisorUp) divisorUp = 0.0001;
+    if (divisorDown <= 0 || divisorDown != divisorDown) divisorDown = 0.0001;
     if (divisorUp <= 1.0) divisorUp = 1.0;
     if (divisorDown <= 1.0) divisorDown = 1.0;
 }
@@ -83,7 +84,7 @@ function update()
     }
 
     let tm = 1;
-    if (CABLES.now() - lastTrigger > 500 || lastTrigger === 0)reset = true;
+    if (CABLES.now() - lastTrigger > 500 || lastTrigger === 0) reset = true;
     else tm = (CABLES.now() - lastTrigger) / 17;
     lastTrigger = CABLES.now();
 
@@ -107,7 +108,7 @@ function update()
         else
             val += (diff) / (divisorUp * tm);
 
-        if (val > 0 && val < 0.000000001)val = 0;
+        if (val > 0 && val < 0.000000001) val = 0;
         if (!val) val = 0;
 
         if (newArr[i] != val)

@@ -35,6 +35,7 @@ render.onTriggered = function ()
 };
 
 let delayRebuild = 0;
+
 function rebuildDelayed()
 {
     clearTimeout(delayRebuild);
@@ -96,14 +97,16 @@ function rebuild()
     for (r = numRows; r >= 0; r--)
     {
         // op.log(r/numRows);
-        var lvx = null, lvy = null, lvz = null;
-        let ltx = null, lty = null;
+        var lvx = null,
+            lvy = null,
+            lvz = null;
+        let ltx = null,
+            lty = null;
         let log = 0;
         let doLoga = doLog.get();
 
         let linePoints = [];
         lines.push(linePoints);
-
 
         for (c = numColumns; c >= 0; c--)
         {

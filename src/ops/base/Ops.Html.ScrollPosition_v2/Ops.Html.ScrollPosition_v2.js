@@ -22,7 +22,7 @@ inUpdate.onTriggered = () =>
 
 inEle.onChange = () =>
 {
-    if (oldEle)oldEle.removeEventListener("scroll", updateScroll);
+    if (oldEle) oldEle.removeEventListener("scroll", updateScroll);
 
     oldEle = inEle.get();
     if (oldEle)
@@ -37,7 +37,7 @@ function updateScroll(trigNext = false)
     {
         // el = (window.pageXOffset !== undefined) ? window.pageXOffset : (document.documentElement || document.body.parentNode || document.body);
         el = document.documentElement;
-        if (document.body.scrollTop > 0)el = document.body;
+        if (document.body.scrollTop > 0) el = document.body;
         // if(document.documentElement.scrollTop>0)el=document.documentElement;
     }
 
@@ -56,6 +56,6 @@ function updateScroll(trigNext = false)
 
 inScrollTop.onTriggered = () =>
 {
-    if (el)el.scrollTo({ "top": Math.random() * 2, "behaviour": "smooth" });
+    if (el) el.scrollTo({ "top": Math.random() * 2, "behaviour": "smooth" });
     updateScroll();
 };

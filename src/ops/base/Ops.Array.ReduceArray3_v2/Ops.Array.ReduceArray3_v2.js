@@ -33,7 +33,6 @@ function update()
         return;
     }
 
-
     let step = num.get() * 3;
     // newArray.length=newLength;
 

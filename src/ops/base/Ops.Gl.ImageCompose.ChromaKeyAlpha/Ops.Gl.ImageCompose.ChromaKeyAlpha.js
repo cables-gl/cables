@@ -16,8 +16,8 @@ const
 shader.setSource(shader.getDefaultVertexShader(), attachments.chromakey_frag);
 
 new CGL.Uniform(shader, "t", "tex", 0),
-new CGL.Uniform(shader, "3f", "color", inR, inG, inB),
-new CGL.Uniform(shader, "f", "weightMul", w);
+    new CGL.Uniform(shader, "3f", "color", inR, inG, inB),
+    new CGL.Uniform(shader, "f", "weightMul", w);
 
 render.onTriggered = function ()
 {

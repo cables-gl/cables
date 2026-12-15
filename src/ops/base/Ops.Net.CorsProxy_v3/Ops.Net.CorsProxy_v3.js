@@ -7,8 +7,8 @@ const
 const CORS_CABLES_PROXY = "https://cors.cables.gl/";
 
 inUrl.onChange =
-inExportActive.onChange =
-inActive.onChange = update;
+    inExportActive.onChange =
+    inActive.onChange = update;
 
 update();
 

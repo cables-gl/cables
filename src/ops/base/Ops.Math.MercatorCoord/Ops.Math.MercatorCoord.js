@@ -9,10 +9,9 @@ inLat.onChange =
     inLon.onChange =
     inMapWidth.onChange = update;
 
-
 function update()
 {
-    let mapWidth = inMapWidth.get();// 1.289672544080605;
+    let mapWidth = inMapWidth.get(); // 1.289672544080605;
     let mapHeight = 1;
 
     let latitude = inLat.get();

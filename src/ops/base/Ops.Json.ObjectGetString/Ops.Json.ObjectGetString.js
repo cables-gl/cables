@@ -13,7 +13,7 @@ op.setUiAttrib({ "extendTitlePort": key.name });
 key.setUiAttribs({ "stringTrim": true });
 
 key.onChange =
-data.onChange = exec;
+    data.onChange = exec;
 
 function exec()
 {

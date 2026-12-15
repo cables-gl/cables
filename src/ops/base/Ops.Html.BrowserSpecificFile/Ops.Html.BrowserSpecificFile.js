@@ -1,4 +1,3 @@
-
 // input ports
 var chromeFilePort = op.inFile("Chrome File");
 var firefoxFilePort = op.inFile("Firefox File");
@@ -31,7 +30,7 @@ var isFirefox = typeof InstallTrigger !== 'undefined';
 // Safari 3.0+
 var isSafari = /constructor/i.test(window.HTMLElement) || (function (p) { return p.toString() === "[object SafariRemoteNotification]"; })(!window['safari'] || safari.pushNotification) || /iP(ad|hone|od).+Version\/[\d\.]+.*Safari/i.test(navigator.userAgent);
 // Internet Explorer 6-11
-var isIE = /*@cc_on!@*/false || !!document.documentMode;
+var isIE = /*@cc_on!@*/ false || !!document.documentMode;
 // Edge 20+
 var isEdge = !isIE && !!window.StyleMedia;
 // Chrome 1+
@@ -41,25 +40,39 @@ var isBlink = (isChrome || isOpera) && !!window.CSS;
 
 checkBrowserAndSetOutput();
 
-function checkBrowserAndSetOutput() {
-    if(isOpera) {
+function checkBrowserAndSetOutput()
+{
+    if (isOpera)
+    {
         outFile.set(operaFilePort.get() || defaultFilePort.get());
-    } else if(isFirefox) {
+    }
+    else if (isFirefox)
+    {
         detectedBrowserPort.set("Firefox");
         outFile.set(firefoxFilePort.get() || defaultFilePort.get());
-    } else if(isSafari) {
+    }
+    else if (isSafari)
+    {
         detectedBrowserPort.set("Safari");
         outFile.set(safariFilePort.get() || defaultFilePort.get());
-    } else if(isIE) {
+    }
+    else if (isIE)
+    {
         detectedBrowserPort.set("IE");
         outFile.set(ieFilePort.get() || defaultFilePort.get());
-    } else if(isEdge) {
+    }
+    else if (isEdge)
+    {
         detectedBrowserPort.set("Edge");
         outFile.set(edgeFilePort.get() || defaultFilePort.get());
-    } else if(isChrome) {
+    }
+    else if (isChrome)
+    {
         detectedBrowserPort.set("Chrome");
         outFile.set(chromeFilePort.get() || defaultFilePort.get());
-    } else {
+    }
+    else
+    {
         detectedBrowserPort.set("None");
         outFile.set(defaultFilePort.get());
     }

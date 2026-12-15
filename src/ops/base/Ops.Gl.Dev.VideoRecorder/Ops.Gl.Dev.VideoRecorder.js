@@ -158,11 +158,11 @@ function start()
 
             output = new mediabunny.Output({ "format": format, "target": new mediabunny.BufferTarget() });
             source = new mediabunny.CanvasSource(op.patch.cgl.canvas,
-                {
-                    "codec": CODECS[inCodec.get()],
-                    "bitrate": QUALITIES[inQuality.get()],
-                    "sizeChangeBehavior": "contain"
-                });
+            {
+                "codec": CODECS[inCodec.get()],
+                "bitrate": QUALITIES[inQuality.get()],
+                "sizeChangeBehavior": "contain"
+            });
             output.addVideoTrack(source, { "frameRate": fps });
 
             let warmupStart = 0;
@@ -248,22 +248,22 @@ function stop()
             blobUrl = URL.createObjectURL(new Blob([output.target.buffer], { "type": output.format.mimeType }));
 
             outReport.setRef(
-                {
-                    "recordedFrames": frames,
-                    "droppedFrames": droppedEncoderBusy + droppedRenderStall,
-                    "droppedEncoderBusy": droppedEncoderBusy,
-                    "droppedRenderStall": droppedRenderStall,
-                    "duration": lastTs + 1 / recFps,
-                    "fps": recFps,
-                    "startupEncodeMs": startupMs,
-                    "codec": inCodec.get(),
-                    "container": inContainer.get(),
-                    "quality": inQuality.get(),
-                    "width": recWidth,
-                    "height": recHeight,
-                    "bytes": output.target.buffer.byteLength,
-                    "mimeType": output.format.mimeType
-                });
+            {
+                "recordedFrames": frames,
+                "droppedFrames": droppedEncoderBusy + droppedRenderStall,
+                "droppedEncoderBusy": droppedEncoderBusy,
+                "droppedRenderStall": droppedRenderStall,
+                "duration": lastTs + 1 / recFps,
+                "fps": recFps,
+                "startupEncodeMs": startupMs,
+                "codec": inCodec.get(),
+                "container": inContainer.get(),
+                "quality": inQuality.get(),
+                "width": recWidth,
+                "height": recHeight,
+                "bytes": output.target.buffer.byteLength,
+                "mimeType": output.format.mimeType
+            });
 
             setState("idle");
             output = source = null;

@@ -4,16 +4,16 @@ const
     outArr = op.outArray("Result Array");
 
 rmFalsy.onChange =
-inArr.onChange = () =>
-{
-    let r = [];
-    let arr = inArr.get() || [];
-
-    for (let i = 0; i < arr.length; i++)
+    inArr.onChange = () =>
     {
-        if (!rmFalsy.get() || arr[i])
-            r.push(arr[i]);
-    }
+        let r = [];
+        let arr = inArr.get() || [];
 
-    outArr.setRef(r);
-};
+        for (let i = 0; i < arr.length; i++)
+        {
+            if (!rmFalsy.get() || arr[i])
+                r.push(arr[i]);
+        }
+
+        outArr.setRef(r);
+    };

@@ -43,16 +43,16 @@ class DracoDecoderClass
 
                 switch (message.type)
                 {
-                case "done":
-                    worker._callbacks[message.taskID].finishedCallback(message.geometry);
-                    break;
+                    case "done":
+                        worker._callbacks[message.taskID].finishedCallback(message.geometry);
+                        break;
 
-                case "error":
-                    worker._callbacks[message.taskID].errorCallback(message);
-                    break;
+                    case "error":
+                        worker._callbacks[message.taskID].errorCallback(message);
+                        break;
 
-                default:
-                    op.error("THREE.DRACOLoader: Unexpected message, \"" + message.type + "\"");
+                    default:
+                        op.error("THREE.DRACOLoader: Unexpected message, \"" + message.type + "\"");
                 }
                 this._releaseTask(worker, message.taskID);
             };
@@ -98,43 +98,43 @@ class DracoDecoderClass
             const message = e.data;
             switch (message.type)
             {
-            case "init":
-                const decoderConfig = message.decoderConfig;
-                const moduleConfig = decoderConfig.decoderSettings;
-                pendingDecoder = new Promise(function (resolve)
-                {
-                    moduleConfig.onModuleLoaded = function (draco)
+                case "init":
+                    const decoderConfig = message.decoderConfig;
+                    const moduleConfig = decoderConfig.decoderSettings;
+                    pendingDecoder = new Promise(function (resolve)
                     {
-                        // Module is Promise-like. Wrap before resolving to avoid loop.
-                        resolve({ "draco": draco });
-                    };
-                    moduleConfig.wasmBinary = decoderConfig.wasm;
-                    DracoDecoderModule(moduleConfig); // eslint-disable-line no-undef
-                });
-                break;
-            case "decode":
-                pendingDecoder.then((module) =>
-                {
-                    const draco = module.draco;
+                        moduleConfig.onModuleLoaded = function (draco)
+                        {
+                            // Module is Promise-like. Wrap before resolving to avoid loop.
+                            resolve({ "draco": draco });
+                        };
+                        moduleConfig.wasmBinary = decoderConfig.wasm;
+                        DracoDecoderModule(moduleConfig); // eslint-disable-line no-undef
+                    });
+                    break;
+                case "decode":
+                    pendingDecoder.then((module) =>
+                    {
+                        const draco = module.draco;
 
-                    const f = new draco.Decoder();
-                    const dataBuff = new Int8Array(message.buffer);
+                        const f = new draco.Decoder();
+                        const dataBuff = new Int8Array(message.buffer);
 
-                    const geometryType = f.GetEncodedGeometryType(dataBuff);
-                    const buffer = new draco.DecoderBuffer();
-                    buffer.Init(dataBuff, dataBuff.byteLength);
+                        const geometryType = f.GetEncodedGeometryType(dataBuff);
+                        const buffer = new draco.DecoderBuffer();
+                        buffer.Init(dataBuff, dataBuff.byteLength);
 
-                    let outputGeometry = new draco.Mesh();
-                    const status = f.DecodeBufferToMesh(buffer, outputGeometry);
-                    const attribute = f.GetAttributeByUniqueId(outputGeometry, 1);
-                    const geometry = dracoAttributes(draco, f, outputGeometry, geometryType, name);
+                        let outputGeometry = new draco.Mesh();
+                        const status = f.DecodeBufferToMesh(buffer, outputGeometry);
+                        const attribute = f.GetAttributeByUniqueId(outputGeometry, 1);
+                        const geometry = dracoAttributes(draco, f, outputGeometry, geometryType, name);
 
-                    this.postMessage({ "type": "done", "taskID": message.taskID, "geometry": geometry });
+                        this.postMessage({ "type": "done", "taskID": message.taskID, "geometry": geometry });
 
-                    draco.destroy(f);
-                    draco.destroy(buffer);
-                });
-                break;
+                        draco.destroy(f);
+                        draco.destroy(buffer);
+                    });
+                    break;
             }
         };
 
@@ -235,13 +235,20 @@ class DracoDecoderClass
         {
             switch (attributeType)
             {
-            case "Float32Array": return draco.DT_FLOAT32;
-            case "Int8Array": return draco.DT_INT8;
-            case "Int16Array": return draco.DT_INT16;
-            case "Int32Array": return draco.DT_INT32;
-            case "Uint8Array": return draco.DT_UINT8;
-            case "Uint16Array": return draco.DT_UINT16;
-            case "Uint32Array": return draco.DT_UINT32;
+                case "Float32Array":
+                    return draco.DT_FLOAT32;
+                case "Int8Array":
+                    return draco.DT_INT8;
+                case "Int16Array":
+                    return draco.DT_INT16;
+                case "Int32Array":
+                    return draco.DT_INT32;
+                case "Uint8Array":
+                    return draco.DT_UINT8;
+                case "Uint16Array":
+                    return draco.DT_UINT16;
+                case "Uint32Array":
+                    return draco.DT_UINT32;
             }
         };
     }

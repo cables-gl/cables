@@ -1,4 +1,3 @@
-
 const
     render = op.inTrigger("render"),
     texture = op.inTexture("texture"),
@@ -73,7 +72,6 @@ const srcBodyFrag = ""
     .endl() + "#endif"
     .endl();
 
-
 function removeModule()
 {
     if (shader && moduleFrag) shader.removeModule(moduleFrag);
@@ -116,12 +114,12 @@ function dorender()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                "srcHeadVert": srcHeadVert,
-                "srcBodyVert": srcBodyVert
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            "srcHeadVert": srcHeadVert,
+            "srcBodyVert": srcBodyVert
+        });
 
         uniTexture = new CGL.Uniform(shader, "t", moduleVert.prefix + "texture", 0);
         uniExtrude = new CGL.Uniform(shader, "f", moduleVert.prefix + "extrude", extrude);
@@ -129,12 +127,12 @@ function dorender()
         uniOffsetY = new CGL.Uniform(shader, "f", moduleVert.prefix + "offsetY", offsetY);
 
         moduleFrag = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_COLOR",
-                "srcHeadFrag": srcHeadFrag,
-                "srcBodyFrag": srcBodyFrag
-            }, moduleVert);
+        {
+            "title": op.objName,
+            "name": "MODULE_COLOR",
+            "srcHeadFrag": srcHeadFrag,
+            "srcBodyFrag": srcBodyFrag
+        }, moduleVert);
         uniColorizeMin = new CGL.Uniform(shader, "f", moduleVert.prefix + "colorizeMin", colorizeMin);
         uniColorizeMax = new CGL.Uniform(shader, "f", moduleVert.prefix + "colorizeMax", colorizeMax);
 

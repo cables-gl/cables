@@ -145,7 +145,8 @@ render.onTriggered = function ()
 
     // GUI for dolly, boom and truck
     if (op.isCurrentUiOp())
-        gui.setTransformGizmo({
+        gui.setTransformGizmo(
+        {
             "posX": posX,
             "posY": posY,
             "posZ": posZ

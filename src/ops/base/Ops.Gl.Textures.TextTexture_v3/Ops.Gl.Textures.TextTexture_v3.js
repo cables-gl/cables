@@ -34,7 +34,6 @@ const
 
 r.setUiAttribs({ "colorPick": true });
 
-
 op.setPortGroup("Color", [r, g, b]);
 op.setPortGroup("Size", [font, maximize, inFontSize, lineDistance]);
 op.setPortGroup("Texture", [texWidth, texHeight, tfilter, aniso]);
@@ -58,11 +57,11 @@ align.onChange =
 render.onTriggered = doRender;
 
 aniso.onChange =
-tfilter.onChange = () =>
-{
-    tex = null;
-    needsRefresh = true;
-};
+    tfilter.onChange = () =>
+    {
+        tex = null;
+        needsRefresh = true;
+    };
 
 textureOut.ignoreValueSerialize = true;
 
@@ -80,7 +79,6 @@ var needsRefresh = true;
 const mesh = CGL.MESHES.getSimpleRect(cgl, "texttexture rect");
 const vScale = vec3.create();
 
-
 const shader = new CGL.Shader(cgl, "texttexture");
 shader.setModules(["MODULE_VERTEX_POSITION", "MODULE_COLOR", "MODULE_BEGIN_FRAG"]);
 shader.setSource(attachments.text_vert, attachments.text_frag);
@@ -88,7 +86,6 @@ const texUni = new CGL.Uniform(shader, "t", "tex");
 const aspectUni = new CGL.Uniform(shader, "f", "aspect", 0);
 const opacityUni = new CGL.Uniform(shader, "f", "a", inOpacity);
 const uniColor = new CGL.Uniform(shader, "3f", "color", r, g, b);
-
 
 if (cgl.glVersion == 1)
 {
@@ -103,7 +100,7 @@ renderHard.onChange = function ()
 
 function doRender()
 {
-    if (ctx.canvas.width != texWidth.get())needsRefresh = true;
+    if (ctx.canvas.width != texWidth.get()) needsRefresh = true;
     if (needsRefresh)
     {
         reSize();
@@ -142,7 +139,6 @@ function reSize()
 
     outAspect.set(fontImage.width / fontImage.height);
 
-
     needsRefresh = true;
 }
 
@@ -160,7 +156,7 @@ function refresh()
     ctx.fillStyle = "white";
     let fontSize = parseFloat(inFontSize.get());
     let fontname = font.get();
-    if (fontname.indexOf(" ") > -1)fontname = "\"" + fontname + "\"";
+    if (fontname.indexOf(" ") > -1) fontname = "\"" + fontname + "\"";
     ctx.font = fontSize + "px " + fontname + "";
     ctx.textAlign = align.get();
 
@@ -187,8 +183,7 @@ function refresh()
         let maxWidth = 0;
         let maxHeight = 0;
 
-        do
-        {
+        do {
             count++;
             if (count > (texHeight.get() + texWidth.get()) / 2)
             {

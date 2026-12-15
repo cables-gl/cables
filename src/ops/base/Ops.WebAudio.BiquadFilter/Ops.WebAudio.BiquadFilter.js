@@ -1,4 +1,4 @@
-this.name="BiquadFilter";
+this.name = "BiquadFilter";
 
 var audioContext = CABLES.WEBAUDIO.createAudioContext(op);
 
@@ -12,47 +12,47 @@ var biquadFilter = audioContext.createBiquadFilter();
 var audioInPort = CABLES.WEBAUDIO.createAudioInPort(op, "Audio In", biquadFilter);
 var audioOutPort = CABLES.WEBAUDIO.createAudioOutPort(op, "Audio Out", biquadFilter);
 
-var type = op.inDropDown ("type",['allpass','lowpass','highpass','bandpass','lowshelf','highshelf','peaking','notch'],'allpass');
+var type = op.inDropDown("type", ['allpass', 'lowpass', 'highpass', 'bandpass', 'lowshelf', 'highshelf', 'peaking', 'notch'], 'allpass');
 
-var frequency = op.inFloat("frequency",1000);
+var frequency = op.inFloat("frequency", 1000);
 
-var detune = op.inFloatSlider("detune",0);
-var q = op.inFloatSlider("q",0);
-var gain = op.inFloatSlider("gain",0.5);
+var detune = op.inFloatSlider("detune", 0);
+var q = op.inFloatSlider("q", 0);
+var gain = op.inFloatSlider("gain", 0.5);
 
-var updateType = function(){
+var updateType = function ()
+{
     biquadFilter.type = type.get();
 };
 
-var updateFrequency = function()
+var updateFrequency = function ()
 {
     var freq = frequency.get();
-    if(freq && freq >= FREQUENCY_MIN && freq <= FREQUENCY_MAX)
+    if (freq && freq >= FREQUENCY_MIN && freq <= FREQUENCY_MAX)
     {
         biquadFilter.frequency.setValueAtTime(frequency.get(), window.audioContext.currentTime);
     }
 };
 
-var updateDetune = function()
+var updateDetune = function ()
 {
     biquadFilter.detune.setValueAtTime(detune.get(), window.audioContext.currentTime);
 };
 
-var updateQ = function()
+var updateQ = function ()
 {
     biquadFilter.Q.setValueAtTime(q.get(), window.audioContext.currentTime);
 };
 
-var updateGain = function()
+var updateGain = function ()
 {
     biquadFilter.gain.setValueAtTime(gain.get(), window.audioContext.currentTime);
 };
 
-type.onChange=updateType;
-frequency.onChange=updateFrequency;
-detune.onChange=updateDetune;
-q.onChange=updateQ;
-gain.onChange=updateGain;
+type.onChange = updateType;
+frequency.onChange = updateFrequency;
+detune.onChange = updateDetune;
+q.onChange = updateQ;
+gain.onChange = updateGain;
 
 updateType();
-

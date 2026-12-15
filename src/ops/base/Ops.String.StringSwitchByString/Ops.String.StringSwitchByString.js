@@ -7,7 +7,7 @@ const strings = [];
 const numbers = [];
 
 inDefault.onChange =
-inStr.onChange = update;
+    inStr.onChange = update;
 
 for (let i = 0; i < numberStrings.length; i++)
 {
@@ -16,7 +16,7 @@ for (let i = 0; i < numberStrings.length; i++)
     const inum = op.inString("Result String " + idx, idx);
 
     istr.onChange =
-    inum.onChange = update;
+        inum.onChange = update;
 
     strings.push(istr);
     numbers.push(inum);

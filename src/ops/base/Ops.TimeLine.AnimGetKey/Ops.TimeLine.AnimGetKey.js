@@ -6,7 +6,7 @@ const
     outTime = op.outNumber("Key Time");
 
 inTime.onChange =
-inAnim.onChange = update;
+    inAnim.onChange = update;
 
 function update()
 {

@@ -11,7 +11,7 @@ const img1 = new Image();
 const img2 = new Image();
 
 img2.onload =
-img1.onload = compare;
+    img1.onload = compare;
 
 inCanv1.onChange = () =>
 {

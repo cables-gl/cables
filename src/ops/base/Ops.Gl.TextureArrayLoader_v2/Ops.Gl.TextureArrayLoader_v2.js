@@ -86,7 +86,7 @@ function loadImage(i, nocache)
     url = url.replace(replaceString, numberString);
     url = op.patch.getFilePath(url);
 
-    if (nocache)url += "?rnd=" + CABLES.generateUUID();
+    if (nocache) url += "?rnd=" + CABLES.generateUUID();
 
     if ((filename.get() && filename.get().length > 1))
     {
@@ -108,7 +108,8 @@ function loadImage(i, nocache)
                 arr[i - parseInt(indexStart.get())] = tex;
 
                 arrOut.setRef(arr);
-            }, {
+            },
+            {
                 "wrap": cgl_wrap,
                 "flip": flip.get(),
                 "unpackAlpha": unpackAlpha.get(),
@@ -157,9 +158,7 @@ function onWrapChange()
     reload();
 }
 
-op.onFileChanged = function (fn)
-{
-};
+op.onFileChanged = function (fn) {};
 
 tfilter.set("linear");
 wrap.set("repeat");

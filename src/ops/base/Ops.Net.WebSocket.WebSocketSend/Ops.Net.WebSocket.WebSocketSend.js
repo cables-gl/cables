@@ -16,7 +16,7 @@ inSend.onTriggered = function ()
 {
     if (connection && inObject.get())
     {
-        if (inStringify.get())connection.send(JSON.stringify(inObject.get()));
+        if (inStringify.get()) connection.send(JSON.stringify(inObject.get()));
         else connection.send(inObject.get());
 
         outSent.set(true);

@@ -85,7 +85,6 @@ function compareVec3(arr)
     return deduped;
 }
 
-
 /*
 // OLD CODE IN CASE OF SOMETHING GOING WRONG
 

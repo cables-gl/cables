@@ -54,12 +54,12 @@ let isInitialized = false;
 
 function reInitTexture()
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
     tex = new CGL.Texture(cgl,
-        {
-            "wrap": cgl_wrap,
-            "filter": cgl_filter
-        });
+    {
+        "wrap": cgl_wrap,
+        "filter": cgl_filter
+    });
 }
 
 autoPlay.onChange = () =>
@@ -94,7 +94,7 @@ function resetTime()
 
 fps.onChange = function ()
 {
-    if (fps.get() < 0.1)fps.set(1);
+    if (fps.get() < 0.1) fps.set(1);
     clearTimeout(timeout);
     timeout = setTimeout(updateTexture, 1000 / fps.get());
 };
@@ -191,7 +191,7 @@ function updateTexture(force)
         }
     }
 
-    if (!tex)reInitTexture();
+    if (!tex) reInitTexture();
 
     if (!videoElementPlaying) return;
 
@@ -202,7 +202,7 @@ function updateTexture(force)
     outHeight.set(tex.height);
     outAspect.set(tex.width / tex.height);
 
-    if (!tex)reInitTexture();
+    if (!tex) reInitTexture();
     if (!canPlayThrough.get()) return;
     if (!videoElementPlaying) return;
     if (!videoElement) return;
@@ -223,9 +223,7 @@ function updateTexture(force)
     const perc = currentTime / videoElement.duration;
     if (!isNaN(perc)) outProgress.set(perc);
 
-
     outTime.set(currentTime);
-
 
     cgl.gl.bindTexture(cgl.gl.TEXTURE_2D, tex.tex);
 

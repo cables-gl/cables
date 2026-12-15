@@ -7,12 +7,12 @@ const
     outL = op.outNumber("Lightness");
 
 inR.onChange =
-inG.onChange =
-inB.onChange = () =>
-{
-    const hsl = chroma(inR.get() * 255, inG.get() * 255, inB.get() * 255, "rgb").hsl();
+    inG.onChange =
+    inB.onChange = () =>
+    {
+        const hsl = chroma(inR.get() * 255, inG.get() * 255, inB.get() * 255, "rgb").hsl();
 
-    outH.set(hsl[0] / 360);
-    outS.set(hsl[1]);
-    outL.set(hsl[2]);
-};
+        outH.set(hsl[0] / 360);
+        outS.set(hsl[1]);
+        outL.set(hsl[2]);
+    };

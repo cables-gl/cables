@@ -38,7 +38,8 @@ function Light(config)
 
 const cgl = op.patch.cgl;
 
-const light = new Light({
+const light = new Light(
+{
     "type": "ambient",
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
     "intensity": inIntensity.get(),

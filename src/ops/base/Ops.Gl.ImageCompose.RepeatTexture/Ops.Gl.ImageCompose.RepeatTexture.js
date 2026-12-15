@@ -33,7 +33,7 @@ render.onTriggered = function ()
     cgl.currentTextureEffect.bind();
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (mulTex.get())cgl.setTexture(2, mulTex.get().tex);
+    if (mulTex.get()) cgl.setTexture(2, mulTex.get().tex);
 
     cgl.currentTextureEffect.finish();
     cgl.popShader();

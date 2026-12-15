@@ -31,7 +31,7 @@ inDraw.onChange = () => { op.setUiAttrib({ "extendTitle": inDraw.get() ? "" : "x
 
 render.onTriggered = function ()
 {
-    if (!mesh)calc();
+    if (!mesh) calc();
     if (inDraw.get() && mesh) mesh.render();
     trigger.trigger();
 };
@@ -47,23 +47,32 @@ function calc()
         normals = [],
         tangents = [],
         biTangents = [];
-    let i = 0, degInRad = 0;
-    let oldPosX = 0, oldPosY = 0;
-    let oldPosXTexCoord = 0, oldPosYTexCoord = 0;
+    let i = 0,
+        degInRad = 0;
+    let oldPosX = 0,
+        oldPosY = 0;
+    let oldPosXTexCoord = 0,
+        oldPosYTexCoord = 0;
 
-    let oldPosXIn = 0, oldPosYIn = 0;
-    let oldPosXTexCoordIn = 0, oldPosYTexCoordIn = 0;
+    let oldPosXIn = 0,
+        oldPosYIn = 0;
+    let oldPosXTexCoordIn = 0,
+        oldPosYTexCoordIn = 0;
 
-    let posxTexCoordIn = 0, posyTexCoordIn = 0;
-    let posxTexCoord = 0, posyTexCoord = 0;
-    let posx = 0, posy = 0;
+    let posxTexCoordIn = 0,
+        posyTexCoordIn = 0;
+    let posxTexCoord = 0,
+        posyTexCoord = 0;
+    let posx = 0,
+        posy = 0;
 
     let verts = [];
-    let outX = 0, outY = 0;
+    let outX = 0,
+        outY = 0;
 
     let imode = 0;
-    if (shape.get() == "Saw")imode = 1;
-    if (shape.get() == "Gear")imode = 2;
+    if (shape.get() == "Saw") imode = 1;
+    if (shape.get() == "Gear") imode = 2;
 
     let cycleGear = true;
 
@@ -78,40 +87,40 @@ function calc()
 
         switch (imode)
         {
-        case 0:
-            outX = ((posx + oldPosX) * 0.5) * outerRadius.get();
-            outY = ((posy + oldPosY) * 0.5) * outerRadius.get();
-            break;
+            case 0:
+                outX = ((posx + oldPosX) * 0.5) * outerRadius.get();
+                outY = ((posy + oldPosY) * 0.5) * outerRadius.get();
+                break;
 
-        case 1:
-            outX = (posx) * outerRadius.get();
-            outY = (posy) * outerRadius.get();
-            break;
-
-        case 2:
-            if (cycleGear)
-            {
+            case 1:
                 outX = (posx) * outerRadius.get();
                 outY = (posy) * outerRadius.get();
+                break;
 
-                degInRad = (360 / segs) * (i - 1) * CGL.DEG2RAD;
-                let ooutX = Math.cos(degInRad) * radius.get();
-                let ooutY = Math.sin(degInRad) * radius.get();
+            case 2:
+                if (cycleGear)
+                {
+                    outX = (posx) * outerRadius.get();
+                    outY = (posy) * outerRadius.get();
 
-                ooutX *= outerRadius.get();
-                ooutY *= outerRadius.get();
+                    degInRad = (360 / segs) * (i - 1) * CGL.DEG2RAD;
+                    let ooutX = Math.cos(degInRad) * radius.get();
+                    let ooutY = Math.sin(degInRad) * radius.get();
 
-                faces.push(
+                    ooutX *= outerRadius.get();
+                    ooutY *= outerRadius.get();
+
+                    faces.push(
                     [ooutX, ooutY, 0],
                     [outX, outY, 0],
                     [oldPosX, oldPosY, 0]
-                );
-                normals.push(0, 0, 1, 0, 0, 1, 0, 0, 1);
-                tangents.push(1, 0, 0, 1, 0, 0, 1, 0, 0);
-                biTangents.push(0, 1, 0, 0, 1, 0, 0, 1, 0);
-            }
+                    );
+                    normals.push(0, 0, 1, 0, 0, 1, 0, 0, 1);
+                    tangents.push(1, 0, 0, 1, 0, 0, 1, 0, 0);
+                    biTangents.push(0, 1, 0, 0, 1, 0, 0, 1, 0);
+                }
 
-            break;
+                break;
         }
 
         if (fill.get())
@@ -152,6 +161,6 @@ function calc()
     geomOut.set(geom);
 
     if (geom.vertices.length == 0) return;
-    if (!mesh)mesh = op.patch.cg.createMesh(geom, { "opId": op.id });
+    if (!mesh) mesh = op.patch.cg.createMesh(geom, { "opId": op.id });
     mesh.setGeom(geom);
 }

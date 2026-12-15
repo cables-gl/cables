@@ -15,6 +15,7 @@ let needsCalc = true;
 exe.onTriggered = update;
 
 inArr1.onChange = inArr2.onChange = calcLater;
+
 function calcLater()
 {
     needsCalc = true;
@@ -42,8 +43,8 @@ function update()
             if (emptyArray.length != arrlen)
                 for (let i = 0; i < arrlen; i++) emptyArray[i] = 0;
 
-            if (!array1)array1 = emptyArray;
-            if (!array2)array2 = emptyArray;
+            if (!array1) array1 = emptyArray;
+            if (!array2) array2 = emptyArray;
         }
 
         if (array1.length !== array2.length)

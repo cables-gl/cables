@@ -1,4 +1,3 @@
-
 const render = op.inTrigger("render");
 const trigger = op.outTrigger("trigger");
 
@@ -18,7 +17,6 @@ const renderRect = op.inBool("Render Rectangle", true);
 const divVisible = op.inBool("Show Boundings", true);
 const cursorPort = op.inDropDown("Cursor", ["auto", "crosshair", "pointer", "Hand", "move", "n-resize", "ne-resize", "e-resize", "se-resize", "s-resize", "sw-resize", "w-resize", "nw-resize", "text", "wait", "help", "none"], "pointer");
 const active = op.inBool("Render", true);
-
 
 const geomOut = op.outObject("geometry");
 geomOut.ignoreValueSerialize = true;
@@ -61,7 +59,6 @@ height.onChange = rebuild;
 cursorPort.onChange = updateCursor;
 rebuild();
 
-
 const modelMatrix = mat4.create();
 const identViewMatrix = mat4.create();
 const zeroVec3 = vec3.create();
@@ -89,8 +86,8 @@ function rebuild()
     let x = 0;
     let y = 0;
 
-    if (typeof w == "string")w = parseFloat(w);
-    if (typeof h == "string")h = parseFloat(h);
+    if (typeof w == "string") w = parseFloat(w);
+    if (typeof h == "string") h = parseFloat(h);
 
     if (pivotX.get() == "center")
     {
@@ -227,15 +224,12 @@ function updateDivSize()
 {
     // var vp=cgl.getViewPort();
 
-
     mat4.multiply(mMatrix, cgl.vMatrix, cgl.mMatrix);
     vec3.transformMat4(pos, divAlign, mMatrix);
     vec3.transformMat4(trans, pos, cgl.pMatrix);
 
-
     const x1 = (trans[0] * cgl.canvasWidth / 2) + cgl.canvasWidth / 2;
     const y1 = (trans[1] * cgl.canvasHeight / 2) + cgl.canvasHeight / 2;
-
 
     divAlignSize[0] = divAlign[0] + width.get();
     divAlignSize[1] = divAlign[1];
@@ -246,7 +240,6 @@ function updateDivSize()
     const x2 = ((trans[0] * cgl.canvasWidth / 2) + cgl.canvasWidth / 2);
     const y2 = ((trans[1] * cgl.canvasHeight / 2) + cgl.canvasHeight / 2);
 
-
     divAlignSize[0] = divAlign[0];
     divAlignSize[1] = divAlign[1] + height.get();
 
@@ -256,7 +249,6 @@ function updateDivSize()
     const x3 = ((trans[0] * cgl.canvasWidth / 2) + cgl.canvasWidth / 2);
     const y3 = ((trans[1] * cgl.canvasHeight / 2) + cgl.canvasHeight / 2);
 
-
     divAlignSize[0] = divAlign[0] + width.get();
     divAlignSize[1] = divAlign[1] + height.get();
 
@@ -265,7 +257,6 @@ function updateDivSize()
 
     const x4 = ((trans[0] * cgl.canvasWidth / 2) + cgl.canvasWidth / 2);
     const y4 = ((trans[1] * cgl.canvasHeight / 2) + cgl.canvasHeight / 2);
-
 
     divX = Math.min(x1, x2, x3, x4);
     divY = Math.min(cgl.canvasHeight - y1, cgl.canvasHeight - y2, cgl.canvasHeight - y3, cgl.canvasHeight - y4);
@@ -280,7 +271,6 @@ function updateDivSize()
 
     divWidth = Math.abs(xb - divX);
     divHeight = Math.abs(yb - divY);
-
 
     divX /= op.patch.cgl.pixelDensity;
     divY /= op.patch.cgl.pixelDensity;
@@ -312,7 +302,7 @@ function updateClassNames()
 
 op.onDelete = function ()
 {
-    if (div)div.remove();
+    if (div) div.remove();
 };
 
 function setUpDiv()
@@ -414,8 +404,8 @@ function onTouchMove(e)
     }
 }
 
-
 active.onChange = updateActiveRender;
+
 function updateActiveRender()
 {
     if (active.get())
@@ -431,19 +421,20 @@ function updateActiveRender()
 }
 
 isInteractive.onChange = updateIsInteractive;
+
 function updateIsInteractive()
 {
     if (isInteractive.get())
     {
         addListeners();
-        if (div)div.style["pointer-events"] = "initial";
+        if (div) div.style["pointer-events"] = "initial";
     }
     else
     {
         removeListeners();
         mouseDown.set(false);
         mouseOver.set(false);
-        if (div)div.style["pointer-events"] = "none";
+        if (div) div.style["pointer-events"] = "none";
     }
 }
 
@@ -468,7 +459,7 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement)removeListeners();
+    if (listenerElement) removeListeners();
 
     listenerElement = div;
 

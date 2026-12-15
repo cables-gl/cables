@@ -8,6 +8,7 @@ const
 
 op.setPortGroup("Size", [width, height]);
 op.setPortGroup("Attributes", [src, elId]);
+
 function updateSize()
 {
     element.style.width = width.get() + "px";

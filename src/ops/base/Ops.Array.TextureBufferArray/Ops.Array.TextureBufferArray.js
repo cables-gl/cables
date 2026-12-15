@@ -111,15 +111,15 @@ function render()
         return;
     }
 
-    if (!quadMesh)createMesh();
-    if (!inited || !frameBuf)init();
+    if (!quadMesh) createMesh();
+    if (!inited || !frameBuf) init();
     if (!textures[0] || textures.length == 0)
     {
         op.log("no tex");
         return;
     }
 
-    if (!textures[0].compareSettings(inTexture.get()))init();
+    if (!textures[0].compareSettings(inTexture.get())) init();
     // if(inTexture.get().width!=textures[0].width)init();
     // if(inTexture.get().height!=textures[0].height)init();
 

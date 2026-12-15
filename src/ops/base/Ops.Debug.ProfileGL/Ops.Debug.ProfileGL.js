@@ -67,13 +67,13 @@ function profile(func, funcName)
         if (CABLES.profilerBranches && CABLES.profilerBranches.length > 0)
         {
             let branchName = CABLES.profilerBranches.join(" / ");
-            if (CABLES.profilerBranches.length == 0)branchName = "_unknown";
+            if (CABLES.profilerBranches.length == 0) branchName = "_unknown";
             branches[branchName] = branches[branchName] || {};
             branches[branchName].counts = branches[branchName].counts || {};
             branches[branchName].counts[funcName] = branches[branchName].counts[funcName] || 0;
             branches[branchName].counts[funcName]++;
         }
-        if (funcName == "getError")CABLES.logStack();
+        if (funcName == "getError") CABLES.logStack();
 
         durations[funcName] += duration;
         counts[funcName]++;

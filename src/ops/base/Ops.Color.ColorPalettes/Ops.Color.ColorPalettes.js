@@ -14,7 +14,7 @@ body.appendChild(canvas);
 let ctx = canvas.getContext("2d");
 
 index.onChange =
-inLinear.onChange = buildTextureLater;
+    inLinear.onChange = buildTextureLater;
 
 let arr = [];
 arr.length = 5 * 3;
@@ -50,9 +50,9 @@ function buildTextureLater()
 function buildTexture()
 {
     let ind = Math.round(index.get()) * 5;
-    if (ind >= colors.length - 5)ind = 0;
-    if (ind < 0)ind = 0;
-    if (ind != ind)ind = 0;
+    if (ind >= colors.length - 5) ind = 0;
+    if (ind < 0) ind = 0;
+    if (ind != ind) ind = 0;
 
     for (let i = 0; i < 5; i++)
     {
@@ -74,7 +74,7 @@ function buildTexture()
     }
 
     let filter = CGL.Texture.FILTER_NEAREST;
-    if (inLinear.get())filter = CGL.Texture.FILTER_LINEAR;
+    if (inLinear.get()) filter = CGL.Texture.FILTER_LINEAR;
 
     if (lastFilter == filter && textureOut.get()) textureOut.get().initTexture(canvas, filter);
     else textureOut.set(new CGL.Texture.createFromImage(op.patch.cgl, canvas, { "filter": filter }));
@@ -1090,4 +1090,4 @@ const colors = [
     "#2DEBA2", "#91F57F", "#EBAA69", "#E70049", "2B0027",
     "#990000", "#336699", "#DDDDDD", "#999999", "333333",
     "#F13A4B", "#3D3C3E", "#22BDAF", "#F4F4F4", "D7D7D7",
-    "#F53A59", "#001D2D", "#15A88C", "#B7D9C8", "F3F5F4",];
+    "#F53A59", "#001D2D", "#15A88C", "#B7D9C8", "F3F5F4", ];

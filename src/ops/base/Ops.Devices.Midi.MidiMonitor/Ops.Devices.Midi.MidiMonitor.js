@@ -91,64 +91,65 @@ inData.onChange = function ()
 
     switch (messageType)
     {
-    case "NRPN":
-        OUTPUTS["NRPN Number"].set(event.nrpnIndex);
-        OUTPUTS["NRPN Value"].set(event.nrpnValue);
-        Object.keys(OUTPUTS)
-            .filter(
-                (key) => !key.startsWith(messageType)
-          && key !== "Message Type" && key !== "MIDI Channel" && key !== "Device",
-            )
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
-        break;
-    case "CC":
-        const [, ccIndex, ccValue] = event.data;
-        OUTPUTS["CC Number"].set(ccIndex);
-        OUTPUTS["CC Value"].set(ccValue);
-        Object.keys(OUTPUTS)
-            .filter(
-                (key) => !key.startsWith(messageType)
-          && key !== "Message Type" && key !== "MIDI Channel" && key !== "Device",
-            )
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
-        break;
-    case "Note":
-        const {
-            "newNote": [noteIndex],
-            velocity,
-        } = event;
-        OUTPUTS.Note.set(noteIndex);
-        OUTPUTS["Note Velocity"].set(velocity);
-        Object.keys(OUTPUTS)
-            .filter(
-                (key) => !key.startsWith(messageType)
-          && key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
-            )
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
-        break;
-    case "Pitch Bend":
-        OUTPUTS["Pitch Bend Value"].set(getPitchBendValue(dataByte1LSB, dataByte2MSB));
-        Object.keys(OUTPUTS)
-            .filter(
-                (key) => !key.startsWith(messageType)
-          && key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
-            )
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
-        break;
-    case "Program Change":
-        const [, pcValue] = event.data;
-        OUTPUTS["Program Change Value"].set(pcValue);
-        Object.keys(OUTPUTS)
-            .filter(
-                (key) => !key.startsWith(messageType)
-          && key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
-            )
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
-        break;
-    default:
-        Object.keys(OUTPUTS)
-            .filter((key) => key !== "Message Type" && key !== "MIDI Channel" && key !== "Device")
-            .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+        case "NRPN":
+            OUTPUTS["NRPN Number"].set(event.nrpnIndex);
+            OUTPUTS["NRPN Value"].set(event.nrpnValue);
+            Object.keys(OUTPUTS)
+                .filter(
+                    (key) => !key.startsWith(messageType) &&
+                    key !== "Message Type" && key !== "MIDI Channel" && key !== "Device",
+                )
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+            break;
+        case "CC":
+            const [, ccIndex, ccValue] = event.data;
+            OUTPUTS["CC Number"].set(ccIndex);
+            OUTPUTS["CC Value"].set(ccValue);
+            Object.keys(OUTPUTS)
+                .filter(
+                    (key) => !key.startsWith(messageType) &&
+                    key !== "Message Type" && key !== "MIDI Channel" && key !== "Device",
+                )
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+            break;
+        case "Note":
+            const
+            {
+                "newNote": [noteIndex],
+                velocity,
+            } = event;
+            OUTPUTS.Note.set(noteIndex);
+            OUTPUTS["Note Velocity"].set(velocity);
+            Object.keys(OUTPUTS)
+                .filter(
+                    (key) => !key.startsWith(messageType) &&
+                    key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
+                )
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+            break;
+        case "Pitch Bend":
+            OUTPUTS["Pitch Bend Value"].set(getPitchBendValue(dataByte1LSB, dataByte2MSB));
+            Object.keys(OUTPUTS)
+                .filter(
+                    (key) => !key.startsWith(messageType) &&
+                    key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
+                )
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+            break;
+        case "Program Change":
+            const [, pcValue] = event.data;
+            OUTPUTS["Program Change Value"].set(pcValue);
+            Object.keys(OUTPUTS)
+                .filter(
+                    (key) => !key.startsWith(messageType) &&
+                    key !== "Message Type" && key !== "MIDI Channel" && key !== "Device"
+                )
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
+            break;
+        default:
+            Object.keys(OUTPUTS)
+                .filter((key) => key !== "Message Type" && key !== "MIDI Channel" && key !== "Device")
+                .forEach((filteredKey) => OUTPUTS[filteredKey].set("-"));
     }
 
     triggerOut.trigger();

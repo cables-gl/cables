@@ -56,16 +56,16 @@ render.onLinkChanged = () =>
 };
 
 op.preRender =
-render.onTriggered = function ()
-{
-    if (needsRebuild) rebuild();
-    if (mesh && doRender.get()) mesh.render(op.patch.cg.getShader());
-    trigger.trigger();
-};
+    render.onTriggered = function ()
+    {
+        if (needsRebuild) rebuild();
+        if (mesh && doRender.get()) mesh.render(op.patch.cg.getShader());
+        trigger.trigger();
+    };
 
 op.onDelete = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
     rebuildLater();
 };
 
@@ -76,8 +76,8 @@ function rebuild()
     let x = 0;
     let y = 0;
 
-    if (typeof w == "string")w = parseFloat(w);
-    if (typeof h == "string")h = parseFloat(h);
+    if (typeof w == "string") w = parseFloat(w);
+    if (typeof h == "string") h = parseFloat(h);
 
     if (pivotX.get() == "center") x = 0;
     else if (pivotX.get() == "right") x = -w / 2;
@@ -165,8 +165,10 @@ function rebuild()
         }
     }
 
-    if (flipTcY.get()) for (let i = 0; i < tc.length; i += 2)tc[i + 1] = 1.0 - tc[i + 1];
-    if (flipTcX.get()) for (let i = 0; i < tc.length; i += 2)tc[i] = 1.0 - tc[i];
+    if (flipTcY.get())
+        for (let i = 0; i < tc.length; i += 2) tc[i + 1] = 1.0 - tc[i + 1];
+    if (flipTcX.get())
+        for (let i = 0; i < tc.length; i += 2) tc[i] = 1.0 - tc[i];
 
     geom.clear();
     geom.vertices = verts;

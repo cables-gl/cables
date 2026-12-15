@@ -17,7 +17,7 @@ function onOrientationChange()
 {
     count++;
     if (!screen.orientation) return;
-    if (screen.orientation.hasOwnProperty("angle"))angle.set(screen.orientation.angle);
+    if (screen.orientation.hasOwnProperty("angle")) angle.set(screen.orientation.angle);
     let s = screen.orientation.type + " #" + count + " WINORIENT:" + window.orientation;
     str.set(s);
 }

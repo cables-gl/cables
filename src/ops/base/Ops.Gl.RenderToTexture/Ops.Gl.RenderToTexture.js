@@ -91,16 +91,16 @@ function doRender()
             if (msaa.get() == "8x") msSamples = 8;
 
             fb = new CGL.Framebuffer2(cgl, 8, 8,
-                {
-                    "name": "render2texture " + op.id,
-                    "isFloatingPointTexture": fpTexture.get(),
-                    "multisampling": ms,
-                    "wrap": selectedWrap,
-                    "filter": selectFilter,
-                    "depth": depth.get(),
-                    "multisamplingSamples": msSamples,
-                    "clear": clear.get()
-                });
+            {
+                "name": "render2texture " + op.id,
+                "isFloatingPointTexture": fpTexture.get(),
+                "multisampling": ms,
+                "wrap": selectedWrap,
+                "filter": selectFilter,
+                "depth": depth.get(),
+                "multisamplingSamples": msSamples,
+                "clear": clear.get()
+            });
         }
         else
         {

@@ -1,121 +1,107 @@
+var cgl = op.patch.cgl;
 
-var cgl=op.patch.cgl;
+op.render = op.inTrigger("render");
+op.trigger = op.outTrigger("trigger");
 
-op.render=op.inTrigger("render");
-op.trigger=op.outTrigger("trigger");
-
-var inDistance=op.inFloat("Distance",1);
-var inAbsolute=op.inBool("Absolute",false);
+var inDistance = op.inFloat("Distance", 1);
+var inAbsolute = op.inBool("Absolute", false);
 
 {
-    var x=op.inFloat("add x");
-    var y=op.inFloat("add y");
-    var z=op.inFloat("add z");
+    var x = op.inFloat("add x");
+    var y = op.inFloat("add y");
+    var z = op.inFloat("add z");
 
-    var mulx=op.inFloat("mul x",1);
-    var muly=op.inFloat("mul y",1);
-    var mulz=op.inFloat("mul z",1);
+    var mulx = op.inFloat("mul x", 1);
+    var muly = op.inFloat("mul y", 1);
+    var mulz = op.inFloat("mul z", 1);
 
-    var posx=op.inFloat("x");
-    var posy=op.inFloat("y");
-    var posz=op.inFloat("z");
+    var posx = op.inFloat("x");
+    var posy = op.inFloat("y");
+    var posz = op.inFloat("z");
 }
 
-var inSize=op.inFloat("Size",1);
+var inSize = op.inFloat("Size", 1);
 
-var shader=null;
+var shader = null;
 
-var srcHeadVert=attachments.explode_divided_mesh_vert;
+var srcHeadVert = attachments.explode_divided_mesh_vert;
 
-var srcBodyVert=''
-    .endl()+'pos=MOD_deform(pos,attrVertNormal,attrVertIndex);'
+var srcBodyVert = ''
+    .endl() + 'pos=MOD_deform(pos,attrVertNormal,attrVertIndex);'
     .endl();
 
-var moduleVert=null;
+var moduleVert = null;
 
 function removeModule()
 {
-    if(shader && moduleVert) shader.removeModule(moduleVert);
-    shader=null;
+    if (shader && moduleVert) shader.removeModule(moduleVert);
+    shader = null;
 }
 
-var absoluteChanged=false;
+var absoluteChanged = false;
 
-inAbsolute.onChange=function()
+inAbsolute.onChange = function ()
 {
-    absoluteChanged=true;
+    absoluteChanged = true;
 };
 
-op.render.onLinkChanged=removeModule;
+op.render.onLinkChanged = removeModule;
 
-op.render.onTriggered=function()
+op.render.onTriggered = function ()
 {
-    if(!cgl.getShader())
+    if (!cgl.getShader())
     {
-         op.trigger.trigger();
-         return;
+        op.trigger.trigger();
+        return;
     }
 
-    if(op.isCurrentUiOp())
+    if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                posX:posx,
-                posY:posy,
-                posZ:posz
-            });
+        {
+            posX: posx,
+            posY: posy,
+            posZ: posz
+        });
 
-    if(cgl.getShader()!=shader)
+    if (cgl.getShader() != shader)
     {
-        if(shader) removeModule();
-        shader=cgl.getShader();
+        if (shader) removeModule();
+        shader = cgl.getShader();
 
-        moduleVert=shader.addModule(
-            {
-                title:op.objName,
-                name:'MODULE_VERTEX_POSITION',
-                srcHeadVert:srcHeadVert,
-                srcBodyVert:srcBodyVert
-            });
+        moduleVert = shader.addModule(
+        {
+            title: op.objName,
+            name: 'MODULE_VERTEX_POSITION',
+            srcHeadVert: srcHeadVert,
+            srcBodyVert: srcBodyVert
+        });
 
-        inDistance.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'dist',inDistance);
+        inDistance.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'dist', inDistance);
 
-        x.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'x',x);
-        y.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'y',y);
-        z.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'z',z);
+        x.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'x', x);
+        y.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'y', y);
+        z.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'z', z);
 
-        mulx.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'mulx',mulx);
-        muly.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'muly',muly);
-        mulz.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'mulz',mulz);
+        mulx.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'mulx', mulx);
+        muly.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'muly', muly);
+        mulz.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'mulz', mulz);
 
-        posx.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'posx',posx);
-        posy.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'posy',posy);
-        posz.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'posz',posz);
+        posx.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'posx', posx);
+        posy.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'posy', posy);
+        posz.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'posz', posz);
 
-        inSize.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'size',inSize);
+        inSize.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'size', inSize);
     }
 
-    if(absoluteChanged)
+    if (absoluteChanged)
     {
-        absoluteChanged=false;
-        if(inAbsolute.get()) shader.define("ABSOLUTE");
-            else shader.removeDefine("ABSOLUTE");
+        absoluteChanged = false;
+        if (inAbsolute.get()) shader.define("ABSOLUTE");
+        else shader.removeDefine("ABSOLUTE");
 
     }
 
-    if(!shader)return;
+    if (!shader) return;
 
     op.trigger.trigger();
 };
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -49,8 +49,8 @@ r3.onChange = g3.onChange = b3.onChange = updateCol3;
 r.onChange = g.onChange = b.onChange = updateCol;
 
 r2.onLinkChanged = g2.onLinkChanged = b2.onLinkChanged =
-r3.onLinkChanged = g3.onLinkChanged = b3.onLinkChanged =
-r.onLinkChanged = g.onLinkChanged = b.onLinkChanged = updateUi;
+    r3.onLinkChanged = g3.onLinkChanged = b3.onLinkChanged =
+    r.onLinkChanged = g.onLinkChanged = b.onLinkChanged = updateUi;
 
 updateCol();
 updateCol2();
@@ -58,8 +58,8 @@ updateCol3();
 updateDefines();
 
 inSrgb.onChange =
-inColSpace.onChange =
-smoothStep.onChange =
+    inColSpace.onChange =
+    smoothStep.onChange =
     gType.onChange = updateDefines;
 
 function updateUi()

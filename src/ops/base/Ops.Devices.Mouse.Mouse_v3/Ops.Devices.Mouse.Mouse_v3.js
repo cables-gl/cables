@@ -21,7 +21,7 @@ let listenerElement = null;
 let areaElement = null;
 
 inPassive.onChange =
-area.onChange = addListeners;
+    area.onChange = addListeners;
 
 inCoords.onChange = updateCoordNormalizing;
 op.onDelete = removeListeners;
@@ -131,8 +131,8 @@ touchscreen.onChange = function ()
 
 active.onChange = function ()
 {
-    if (listenerElement)removeListeners();
-    if (active.get())addListeners();
+    if (listenerElement) removeListeners();
+    if (active.get()) addListeners();
 };
 
 function updateCoordNormalizing()
@@ -260,7 +260,7 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement || !active.get())removeListeners();
+    if (listenerElement || !active.get()) removeListeners();
     if (!active.get()) return;
 
     listenerElement = areaElement = cgl.canvas;
@@ -281,7 +281,7 @@ function addListeners()
     op.setUiError("noarea", null);
 
     let passive = false;
-    if (inPassive.get())passive = { "passive": true };
+    if (inPassive.get()) passive = { "passive": true };
 
     if (touchscreen.get())
     {

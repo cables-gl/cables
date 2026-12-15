@@ -71,10 +71,10 @@ inArr.onChange = function ()
 
 inExec.onTriggered = function ()
 {
-    if (needsMapping)mapArrays();
+    if (needsMapping) mapArrays();
 
     let d = inDist.get();
-    if (inNormalized.get())d *= outSplineLength.get();
+    if (inNormalized.get()) d *= outSplineLength.get();
 
     outX.set(animX.getValue(d));
     outY.set(animY.getValue(d));

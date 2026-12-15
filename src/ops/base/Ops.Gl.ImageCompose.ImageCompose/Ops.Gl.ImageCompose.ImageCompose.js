@@ -21,7 +21,8 @@ texOut.set(CGL.Texture.getEmptyTexture(cgl));
 let effect = null;
 let tex = null;
 
-let w = 8, h = 8;
+let w = 8,
+    h = 8;
 const prevViewPort = [0, 0, 0, 0];
 let reInitEffect = true;
 
@@ -40,20 +41,20 @@ let selectedWrap = CGL.Texture.WRAP_CLAMP_TO_EDGE;
 
 function initEffect()
 {
-    if (effect)effect.delete();
-    if (tex)tex.delete();
+    if (effect) effect.delete();
+    if (tex) tex.delete();
 
     effect = new CGL.TextureEffect(cgl, { "isFloatingPointTexture": fpTexture.get() });
 
     tex = new CGL.Texture(cgl,
-        {
-            "name": "image compose",
-            "isFloatingPointTexture": fpTexture.get(),
-            "filter": selectedFilter,
-            "wrap": selectedWrap,
-            "width": Math.ceil(width.get()),
-            "height": Math.ceil(height.get()),
-        });
+    {
+        "name": "image compose",
+        "isFloatingPointTexture": fpTexture.get(),
+        "filter": selectedFilter,
+        "wrap": selectedWrap,
+        "width": Math.ceil(width.get()),
+        "height": Math.ceil(height.get()),
+    });
 
     effect.setSourceTexture(tex);
     texOut.set(CGL.Texture.getEmptyTexture(cgl));
@@ -77,7 +78,7 @@ fpTexture.onChange = function ()
 
 function updateResolution()
 {
-    if (!effect)initEffect();
+    if (!effect) initEffect();
 
     if (useVPSize.get())
     {

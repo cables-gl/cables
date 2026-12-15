@@ -13,5 +13,5 @@ inval.onChange = function ()
 
 op.init = () =>
 {
-    if (inval.isLinked())next.trigger();
+    if (inval.isLinked()) next.trigger();
 };

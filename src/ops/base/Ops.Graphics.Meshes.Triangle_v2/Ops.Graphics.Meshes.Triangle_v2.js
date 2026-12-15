@@ -24,8 +24,8 @@ render.onLinkChanged = () =>
 
 render.onTriggered = function ()
 {
-    if (!mesh)create();
-    if (inDraw.get() && mesh)mesh.render();
+    if (!mesh) create();
+    if (inDraw.get() && mesh) mesh.render();
     trigger.trigger();
 };
 

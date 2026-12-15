@@ -88,12 +88,12 @@ function resetShader()
 function initFb()
 {
     needInit = false;
-    if (fb)fb.delete();
+    if (fb) fb.delete();
 
     const oldLen = drawBuffArr.length;
     numTextures = parseInt(inNumTex.get());
     drawBuffArr.length = 0;
-    for (let i = 0; i < numTextures; i++)drawBuffArr[i] = true;
+    for (let i = 0; i < numTextures; i++) drawBuffArr[i] = true;
 
     if (oldLen != drawBuffArr.length)
     {
@@ -124,26 +124,26 @@ function initFb()
     if (cgl.glVersion >= 2)
     {
         fb = new CGL.Framebuffer2(cgl, w, h,
-            {
-                "anisotropic": cgl_aniso,
-                "isFloatingPointTexture": inFloatingPoint.get(),
-                "multisampling": false,
-                "numRenderBuffers": numTextures,
-                "wrap": selectedWrap,
-                "filter": filter,
-                "depth": true,
-                "multisamplingSamples": 0,
-                "clear": true
-            });
+        {
+            "anisotropic": cgl_aniso,
+            "isFloatingPointTexture": inFloatingPoint.get(),
+            "multisampling": false,
+            "numRenderBuffers": numTextures,
+            "wrap": selectedWrap,
+            "filter": filter,
+            "depth": true,
+            "multisamplingSamples": 0,
+            "clear": true
+        });
     }
     else
     {
         fb = new CGL.Framebuffer(cgl, inWidth.get(), inHeight.get(),
-            {
-                "isFloatingPointTexture": inFloatingPoint.get(),
-                "filter": filter,
-                "wrap": selectedWrap
-            });
+        {
+            "isFloatingPointTexture": inFloatingPoint.get(),
+            "filter": filter,
+            "wrap": selectedWrap
+        });
     }
 }
 
@@ -151,7 +151,7 @@ exec.onTriggered = function ()
 {
     const vp = cgl.getViewPort();
 
-    if (!fb || needInit)initFb();
+    if (!fb || needInit) initFb();
     if (inVPSize.get() && fb && (vp[2] != fb.getTextureColor().width || vp[3] != fb.getTextureColor().height)) initFb();
 
     if (!inShader.get() || !inShader.get().setDrawBuffers) return;

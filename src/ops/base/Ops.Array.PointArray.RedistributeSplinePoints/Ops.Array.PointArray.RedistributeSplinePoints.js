@@ -95,6 +95,6 @@ inArr.onChange = function ()
 
 inExec.onTriggered = function ()
 {
-    if (needsMapping)mapArrays();
+    if (needsMapping) mapArrays();
     buildResultArray();
 };

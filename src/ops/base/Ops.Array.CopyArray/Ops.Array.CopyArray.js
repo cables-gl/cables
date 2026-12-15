@@ -6,7 +6,6 @@ const
     deflt = op.inArray("Default"),
     outArr = op.outArray("Result");
 
-
 function copyArray(source)
 {
     let dest = [];
@@ -19,13 +18,13 @@ function copyArray(source)
 }
 
 inReset.onTriggered =
-deflt.onChange = function ()
-{
-    let arr = deflt.get();
+    deflt.onChange = function ()
+    {
+        let arr = deflt.get();
 
-    if (arr) outArr.setRef(copyArray(arr));
-    else outArr.set(null);
-};
+        if (arr) outArr.setRef(copyArray(arr));
+        else outArr.set(null);
+    };
 
 inExec.onTriggered = function ()
 {

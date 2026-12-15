@@ -51,7 +51,7 @@ op.onDelete = onDelete;
 
 inShowTitle.onChange = () =>
 {
-    if (inShowTitle.get())header.style.display = "block";
+    if (inShowTitle.get()) header.style.display = "block";
     else header.style.display = "none";
 };
 
@@ -87,7 +87,8 @@ function onParentChanged()
     if (parent && parent.parentElement)
     {
         parent.parentElement.appendChild(el);
-        childrenPort.set({
+        childrenPort.set(
+        {
             "parentElement": groupItems,
             "parentOp": op,
         });

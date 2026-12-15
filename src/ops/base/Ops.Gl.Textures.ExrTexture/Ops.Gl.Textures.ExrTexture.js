@@ -72,13 +72,13 @@ function loadBin(addCacheBuster)
                     if (inFilter.get() === "Linear") filter = CGL.Texture.FILTER_LINEAR;
 
                     const tex = new CGL.Texture(cgl,
-                        {
-                            "name": "exr texture",
-                            "filter": filter,
-                            "wrap": filter,
-                            "flip": inFlip.get(),
-                            "isFloatingPointTexture": true
-                        });
+                    {
+                        "name": "exr texture",
+                        "filter": filter,
+                        "wrap": filter,
+                        "flip": inFlip.get(),
+                        "isFloatingPointTexture": true
+                    });
 
                     tex.initFromData(arr, p.width, p.height, filter, filter);
                     outTex.set(tex);

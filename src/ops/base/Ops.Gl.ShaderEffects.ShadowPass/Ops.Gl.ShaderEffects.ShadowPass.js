@@ -5,6 +5,6 @@ const
 
 exec.onTriggered = () =>
 {
-    if (op.patch.cgl.tempData.shadowPass)nextShadow.trigger();
+    if (op.patch.cgl.tempData.shadowPass) nextShadow.trigger();
     else nextNormal.trigger();
 };

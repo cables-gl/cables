@@ -36,20 +36,17 @@ mat4.identity(transMatrix);
 
 const arr = [];
 
-
 render.onTriggered = function ()
 {
     if (cgl.tempData.shadowPass) return trigger.trigger();
 
-
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                "posX": eyeX,
-                "posY": eyeY,
-                "posZ": eyeZ
-            });
-
+        {
+            "posX": eyeX,
+            "posY": eyeY,
+            "posZ": eyeZ
+        });
 
     cgl.pushViewMatrix();
 

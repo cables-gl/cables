@@ -44,13 +44,13 @@ function rebuildLater()
 }
 
 op.preRender =
-render.onTriggered = function ()
-{
-    if (!CGL.TextureEffect.checkOpNotInTextureEffect(op)) return;
-    if (needsRebuild)rebuild();
-    if (active.get() && mesh) mesh.render(cgl.getShader());
-    trigger.trigger();
-};
+    render.onTriggered = function ()
+    {
+        if (!CGL.TextureEffect.checkOpNotInTextureEffect(op)) return;
+        if (needsRebuild) rebuild();
+        if (active.get() && mesh) mesh.render(cgl.getShader());
+        trigger.trigger();
+    };
 
 function rebuild()
 {
@@ -59,8 +59,8 @@ function rebuild()
     let x = 0;
     let y = 0;
 
-    if (typeof w == "string")w = parseFloat(w);
-    if (typeof h == "string")h = parseFloat(h);
+    if (typeof w == "string") w = parseFloat(w);
+    if (typeof h == "string") h = parseFloat(h);
 
     if (pivotX.get() == "center") x = 0;
     else if (pivotX.get() == "right") x = -w / 2;
@@ -140,7 +140,7 @@ function rebuild()
     geom.tangents = tangents;
     geom.biTangents = biTangents;
 
-    if (numColumns * numRows > 64000)geom.unIndex();
+    if (numColumns * numRows > 64000) geom.unIndex();
 
     // if (!mesh) mesh = new CGL.Mesh(cgl, geom);
     if (!mesh) mesh = new CGL.Mesh(cgl, geom);
@@ -154,5 +154,5 @@ function rebuild()
 
 op.onDelete = function ()
 {
-    if (mesh)mesh.dispose();
+    if (mesh) mesh.dispose();
 };

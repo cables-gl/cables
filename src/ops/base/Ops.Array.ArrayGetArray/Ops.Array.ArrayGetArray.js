@@ -4,7 +4,7 @@ const
     result = op.outArray("Result Array");
 
 inArrays.onChange =
-index.onChange = update;
+    index.onChange = update;
 op.toWorkPortsNeedToBeLinked(inArrays);
 
 function update()

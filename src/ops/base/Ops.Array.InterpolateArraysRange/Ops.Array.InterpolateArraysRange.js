@@ -9,7 +9,7 @@ const easing = op.inDropDown("Easing", [
     "Linear",
     "Expo in", "Expo out", "Expo in out",
     "Cubic in", "Cubic out", "Cubic in out"],
-"Linear");
+    "Linear");
 
 const reverse = op.inBool("Reverse");
 
@@ -33,12 +33,12 @@ easing.onChange = function ()
 };
 
 inArr1.onChange =
-inArr2.onChange =
-inPos.onChange =
-inWidth.onChange = () =>
-{
-    needsUpdate = true;
-};
+    inArr2.onChange =
+    inPos.onChange =
+    inWidth.onChange = () =>
+    {
+        needsUpdate = true;
+    };
 
 exe.onTriggered = function ()
 {
@@ -51,43 +51,43 @@ exe.onTriggered = function ()
             op.setUiError("arraylength", "array length is not the same!");
             outArr.set(null);
         }
-        else
+    else
+    {
+        op.setUiError("arraylength", null);
+        if (resultArr.length != arr1.length) resultArr.length = arr1.length;
+        const distNum = inWidth.get() * (resultArr.length * 4);
+        const pos = inPos.get() * (arr1.length + distNum);
+
+        for (let i = 0; i < arr1.length; i++)
         {
-            op.setUiError("arraylength", null);
-            if (resultArr.length != arr1.length) resultArr.length = arr1.length;
-            const distNum = inWidth.get() * (resultArr.length * 4);
-            const pos = inPos.get() * (arr1.length + distNum);
+            const val1 = arr1[i];
+            const val2 = arr2[i];
 
-            for (let i = 0; i < arr1.length; i++)
+            let ppos = pos - i;
+            if (reverse.get()) ppos = pos - (arr1.length - i);
+
+            if (distNum === 0)
             {
-                const val1 = arr1[i];
-                const val2 = arr2[i];
-
-                let ppos = pos - i;
-                if (reverse.get())ppos = pos - (arr1.length - i);
-
-                if (distNum === 0)
-                {
-                    // Width 0 means no interpolation range: hard step at Pos
-                    // instead of dividing by zero (0/0 would give NaN)
-                    resultArr[i] = ppos > 0 ? val2 : val1;
-                    continue;
-                }
-
-                let dist = ppos / distNum;
-
-                if (dist > 1) resultArr[i] = val2;
-                else if (dist <= 0) resultArr[i] = val1;
-                else
-                {
-                    if (easingFunction) dist = easingFunction(dist);
-                    const m = ((val2 - val1) * dist + val1);
-                    resultArr[i] = m;
-                }
+                // Width 0 means no interpolation range: hard step at Pos
+                // instead of dividing by zero (0/0 would give NaN)
+                resultArr[i] = ppos > 0 ? val2 : val1;
+                continue;
             }
 
-            outArr.setRef(resultArr);
+            let dist = ppos / distNum;
+
+            if (dist > 1) resultArr[i] = val2;
+            else if (dist <= 0) resultArr[i] = val1;
+            else
+            {
+                if (easingFunction) dist = easingFunction(dist);
+                const m = ((val2 - val1) * dist + val1);
+                resultArr[i] = m;
+            }
         }
+
+        outArr.setRef(resultArr);
+    }
 
     next.trigger();
     needsUpdate = false;

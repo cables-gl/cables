@@ -38,11 +38,11 @@ exec.onTriggered = () =>
         for (let i = 0; i < num; i++)
         {
             gui.setTransformGizmo(
-                {
-                    "posX": stringPorts[i * 3 + 0],
-                    "posY": stringPorts[i * 3 + 1],
-                    "posZ": stringPorts[i * 3 + 2],
-                }, i);
+            {
+                "posX": stringPorts[i * 3 + 0],
+                "posY": stringPorts[i * 3 + 1],
+                "posZ": stringPorts[i * 3 + 2],
+            }, i);
         }
     }
 };

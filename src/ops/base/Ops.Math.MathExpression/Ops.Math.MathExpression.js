@@ -39,7 +39,6 @@ const evaluateFunction = () =>
     outExpressionIsValid.set(functionValid);
 };
 
-
 inA.onChange = inB.onChange = inC.onChange = inD.onChange = evaluateFunction;
 inExpression.onChange = createFunction;
 createFunction();

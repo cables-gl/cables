@@ -10,7 +10,11 @@ const
 let
     fb = null,
     texChanged = false;
-tex.onChange = function () { needsUpdate = true; texChanged = true; };
+tex.onChange = function ()
+{
+    needsUpdate = true;
+    texChanged = true;
+};
 
 let isFloatingPoint = false;
 let channelType = op.patch.cgl.gl.UNSIGNED_BYTE;
@@ -38,7 +42,8 @@ pUpdate.onTriggered = function ()
 
 function updateArray()
 {
-    const realTexture = tex.get(), gl = cgl.gl;
+    const realTexture = tex.get(),
+        gl = cgl.gl;
 
     if (op.patch.cgl.currentTextureEffect) op.setUiError("texeffect", "texcture2colorArray should not be in an imagecompose", 1);
 

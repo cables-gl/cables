@@ -61,12 +61,12 @@ op.onLoaded = function ()
 };
 
 inEle.onChange =
-outEle.onLinkChanged =
-inEle.onLinkChanged = () =>
-{
-    outEle.setRef(inEle.get());
-    updateVisibility();
-};
+    outEle.onLinkChanged =
+    inEle.onLinkChanged = () =>
+    {
+        outEle.setRef(inEle.get());
+        updateVisibility();
+    };
 
 function updateVisibility()
 {
@@ -106,7 +106,8 @@ function updateVisibility()
                     theTimeout = setTimeout(function ()
                     {
                         ele.classList.remove(getFadeInClassName());
-                        ele.classList.add(getFadedInClassName()); outEle.setRef(inEle.get());
+                        ele.classList.add(getFadedInClassName());
+                        outEle.setRef(inEle.get());
 
                         outShowing.set(true);
                     }, inDuration.get() * 1000);
@@ -124,7 +125,8 @@ function updateVisibility()
                     theTimeout = setTimeout(function ()
                     {
                         ele.classList.add(getFadedOutClassName());
-                        ele.classList.remove(getFadeOutClassName()); outEle.setRef(inEle.get());
+                        ele.classList.remove(getFadeOutClassName());
+                        outEle.setRef(inEle.get());
 
                         outShowing.set(false);
                     }, inDuration.get() * 1000);
@@ -140,9 +142,9 @@ function getCssContent()
 {
     let css = attachments.fadeInOut_css;
 
-    while (css.indexOf("$LENGTH") > -1)css = css.replace("$LENGTH", inDuration.get());
-    while (css.indexOf("$FULLOPACITY") > -1)css = css.replace("$FULLOPACITY", inOpacity.get());
-    while (css.indexOf("$CLASSES_ID") > -1)css = css.replace("$CLASSES_ID", getStyleId());
+    while (css.indexOf("$LENGTH") > -1) css = css.replace("$LENGTH", inDuration.get());
+    while (css.indexOf("$FULLOPACITY") > -1) css = css.replace("$FULLOPACITY", inOpacity.get());
+    while (css.indexOf("$CLASSES_ID") > -1) css = css.replace("$CLASSES_ID", getStyleId());
 
     return css;
 }

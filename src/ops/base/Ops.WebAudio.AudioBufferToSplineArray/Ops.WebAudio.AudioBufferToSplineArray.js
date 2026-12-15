@@ -46,20 +46,19 @@ const outArray = op.outArray("Array Out");
 
 // change listeners
 let updating = true;
-audioBufferPort.onChange = samplesPerPixelPort.onChange
-= inWidth.onChange = inHeight.onChange = () =>
+audioBufferPort.onChange = samplesPerPixelPort.onChange = inWidth.onChange = inHeight.onChange = () =>
+{
+    if (audioBufferPort.get())
     {
-        if (audioBufferPort.get())
+        if (!renderPort.isLinked())
         {
-            if (!renderPort.isLinked())
-            {
-                const audioBuffer = audioBufferPort.get();
-                if (!(audioBuffer instanceof AudioBuffer)) return;
-            }
+            const audioBuffer = audioBufferPort.get();
+            if (!(audioBuffer instanceof AudioBuffer)) return;
         }
+    }
 
-        updating = true;
-    };
+    updating = true;
+};
 
 renderPort.onTriggered = () =>
 {

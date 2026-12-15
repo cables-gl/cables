@@ -24,7 +24,7 @@ const textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount, maskAlpha);
 
 inSquare.onChange =
-inCentered.onChange = updateDefines;
+    inCentered.onChange = updateDefines;
 
 updateDefines();
 

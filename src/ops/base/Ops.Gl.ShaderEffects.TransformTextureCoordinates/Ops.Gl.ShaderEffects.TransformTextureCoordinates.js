@@ -15,7 +15,8 @@ const
 const cgl = op.patch.cgl;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
-mod.addModule({
+mod.addModule(
+{
     "priority": -2,
     "name": "MODULE_VERTEX_POSITION",
     "srcBodyVert": attachments.trans_vert || ""

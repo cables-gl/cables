@@ -23,11 +23,9 @@ const vQuat = quat.create();
 const transMatrix = mat4.create();
 mat4.identity(transMatrix);
 
-
 // arr[i*3+0]=n._animTrans[0].getValue(t);
 
 // arrRot[i*4+3]=n._animRot[3].getValue(t);
-
 
 const arr = [];
 
@@ -37,11 +35,11 @@ render.onTriggered = function ()
 
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                "posX": eyeX,
-                "posY": eyeY,
-                "posZ": eyeZ
-            });
+        {
+            "posX": eyeX,
+            "posY": eyeY,
+            "posZ": eyeZ
+        });
 
     cgl.pushViewMatrix();
 

@@ -29,7 +29,7 @@ const
 
 greyscale.onChange = function ()
 {
-    if (greyscale.get())shader.define("GREY");
+    if (greyscale.get()) shader.define("GREY");
     else shader.removeDefine("GREY");
 };
 

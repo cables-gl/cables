@@ -21,12 +21,12 @@ function update()
             if (v instanceof Float32Array) v = Array.from(v);
 
             lines.push(
-                {
-                    "name": shader._uniforms[i]._name,
-                    "type": shader._uniforms[i]._type,
-                    "value": v,
-                    "loc": shader._uniforms[i].getLoc()
-                });
+            {
+                "name": shader._uniforms[i]._name,
+                "type": shader._uniforms[i]._type,
+                "value": v,
+                "loc": shader._uniforms[i].getLoc()
+            });
         }
 
         outArr.setRef(lines);

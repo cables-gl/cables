@@ -44,8 +44,8 @@ inWrap.onChange =
     inPixel.onChange = reInitLater;
 
 inTex.onLinkChanged =
-inSize.onChange =
-inUVTex.onChange = updateUi;
+    inSize.onChange =
+    inUVTex.onChange = updateUi;
 
 render.onTriggered =
     op.preRender = doRender;
@@ -54,21 +54,21 @@ updateUi();
 
 function initEffect()
 {
-    if (effect)effect.delete();
-    if (tex)tex.delete();
+    if (effect) effect.delete();
+    if (tex) tex.delete();
 
     effect = new CGL.TextureEffect(cgl, { "isFloatingPointTexture": CGL.Texture.isPixelFormatFloat(inPixel.get()) });
 
     tex = new CGL.Texture(cgl,
-        {
-            "name": "image_compose_v2_" + op.id,
-            "isFloatingPointTexture": CGL.Texture.isPixelFormatFloat(inPixel.get()),
-            "pixelFormat": inPixel.get(),
-            "filter": getFilter(),
-            "wrap": getWrap(),
-            "width": getWidth(),
-            "height": getHeight()
-        });
+    {
+        "name": "image_compose_v2_" + op.id,
+        "isFloatingPointTexture": CGL.Texture.isPixelFormatFloat(inPixel.get()),
+        "pixelFormat": inPixel.get(),
+        "filter": getFilter(),
+        "wrap": getWrap(),
+        "width": getWidth(),
+        "height": getHeight()
+    });
 
     effect.setSourceTexture(tex);
 
@@ -118,13 +118,13 @@ function reInitLater()
 function updateResolution()
 {
     if ((
-        getWidth() != tex.width ||
-        getHeight() != tex.height ||
-        // tex.isFloatingPoint() != CGL.Texture.isPixelFormatFloat(inPixel.get()) ||
-        tex.pixelFormat != inPixel.get() ||
-        tex.filter != getFilter() ||
-        tex.wrap != getWrap()
-    ) && (getWidth() !== 0 && getHeight() !== 0))
+            getWidth() != tex.width ||
+            getHeight() != tex.height ||
+            // tex.isFloatingPoint() != CGL.Texture.isPixelFormatFloat(inPixel.get()) ||
+            tex.pixelFormat != inPixel.get() ||
+            tex.filter != getFilter() ||
+            tex.wrap != getWrap()
+        ) && (getWidth() !== 0 && getHeight() !== 0))
     {
         initEffect();
         effect.setSourceTexture(tex);
@@ -154,13 +154,13 @@ function updateResolutionInfo()
     let changed = false;
     changed = inSize.uiAttribs.info != info;
     inSize.setUiAttribs({ "info": info });
-    if (changed)op.refreshParams();
+    if (changed) op.refreshParams();
 }
 
 function updateDefines()
 {
-    if (copyShader)copyShader.toggleDefine("USE_TEX", inTex.isLinked());
-    if (copyShader)copyShader.toggleDefine("USE_UVTEX", inUVTex.isLinked());
+    if (copyShader) copyShader.toggleDefine("USE_TEX", inTex.isLinked());
+    if (copyShader) copyShader.toggleDefine("USE_UVTEX", inUVTex.isLinked());
 }
 
 function updateUi()

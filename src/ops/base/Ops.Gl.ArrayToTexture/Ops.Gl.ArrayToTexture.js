@@ -26,7 +26,7 @@ tfilter.onChange =
     inWidth.onChange =
     inHeight.onChange = function ()
     {
-        if (tex)tex.delete();
+        if (tex) tex.delete();
         tex = null;
         arrayResized = true;
 
@@ -73,7 +73,7 @@ function update()
         pixels[i] = 255;
     }
 
-    if (!tex)tex = new CGL.Texture(cgl);
+    if (!tex) tex = new CGL.Texture(cgl);
 
     tex.initFromData(pixels, w, h, cgl_filter, cgl_wrap);
 

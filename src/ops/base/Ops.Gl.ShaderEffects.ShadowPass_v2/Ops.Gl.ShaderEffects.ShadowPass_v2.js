@@ -5,7 +5,7 @@ const
 
 exec.onTriggered = () =>
 {
-    if (inPass.get() == "All")next.trigger();
-    else if (op.patch.cgl.tempData.shadowPass && inPass.get() != "Color")next.trigger();
-    else if (!op.patch.cgl.tempData.shadowPass && inPass.get() == "Color")next.trigger();
+    if (inPass.get() == "All") next.trigger();
+    else if (op.patch.cgl.tempData.shadowPass && inPass.get() != "Color") next.trigger();
+    else if (!op.patch.cgl.tempData.shadowPass && inPass.get() == "Color") next.trigger();
 };

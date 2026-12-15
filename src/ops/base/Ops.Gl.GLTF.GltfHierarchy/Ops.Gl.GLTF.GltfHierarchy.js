@@ -8,11 +8,8 @@ exec.onTriggered = update;
 
 const cgl = op.patch.cgl;
 
-
 let node = null;
 const tr = vec3.create();
-
-
 
 inNodeName.onChange = () =>
 {
@@ -67,7 +64,6 @@ function update()
     {
         found = true;
     }
-
 
     if (found && node)
     {

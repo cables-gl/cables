@@ -47,20 +47,20 @@ render.onTriggered = function ()
         if (shader) removeModule();
         shader = cgl.getShader();
         module = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                "srcHeadVert": srcHeadVert,
-                "srcBodyVert": srcBodyVert
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            "srcHeadVert": srcHeadVert,
+            "srcBodyVert": srcBodyVert
+        });
 
         moduleFrag = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_COLOR",
-                "srcHeadFrag": srcHeadFrag,
-                "srcBodyFrag": srcBodyFrag
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_COLOR",
+            "srcHeadFrag": srcHeadFrag,
+            "srcBodyFrag": srcBodyFrag
+        });
 
         limitMax.uniform = new CGL.Uniform(shader, "f", "vertlimitmax", limitMax);
     }

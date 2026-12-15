@@ -25,7 +25,7 @@ let cubemapTargets = [ // targets for use in some gl functions for working with 
 
 function reInit()
 {
-    if (dynamicCubemap)cgl.gl.deleteTexture(dynamicCubemap);
+    if (dynamicCubemap) cgl.gl.deleteTexture(dynamicCubemap);
     init();
 }
 
@@ -92,10 +92,8 @@ function init()
 
     outTex.set({ "cubemap": dynamicCubemap });
 
-
     initialized = true;
 }
-
 
 function doRender()
 {
@@ -146,7 +144,6 @@ function doRender()
     gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_CUBE_MAP_POSITIVE_Y, dynamicCubemap, 0);
     cgl.vMatrix = modelview;
     next.trigger();
-
 
     gl.bindTexture(gl.TEXTURE_CUBE_MAP, dynamicCubemap);
     gl.generateMipmap(gl.TEXTURE_CUBE_MAP);

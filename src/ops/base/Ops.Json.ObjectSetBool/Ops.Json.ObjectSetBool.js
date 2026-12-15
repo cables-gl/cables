@@ -14,7 +14,7 @@ op.toWorkPortsNeedsString(inKey);
 function update()
 {
     let obj = inObject.get();
-    if (!obj)obj = {};
+    if (!obj) obj = {};
 
     const newObj = JSON.parse(JSON.stringify(obj));
 

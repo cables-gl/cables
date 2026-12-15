@@ -26,13 +26,13 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, amount, maskAlpha);
 op.toWorkPortsNeedToBeLinked(render);
 
 inTexMul.onChange =
-normalize.onChange =
-inRGB.onChange = function ()
-{
-    shader.toggleDefine("HAS_MULMASK", inTexMul.get());
-    shader.toggleDefine("RGB", inRGB.get());
-    shader.toggleDefine("NORMALIZE", normalize.get());
-};
+    normalize.onChange =
+    inRGB.onChange = function ()
+    {
+        shader.toggleDefine("HAS_MULMASK", inTexMul.get());
+        shader.toggleDefine("RGB", inRGB.get());
+        shader.toggleDefine("NORMALIZE", normalize.get());
+    };
 
 render.onTriggered = function ()
 {
@@ -44,7 +44,7 @@ render.onTriggered = function ()
     cgl.pushShader(shader);
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (inTexMul.get())cgl.setTexture(1, inTexMul.get().tex);
+    if (inTexMul.get()) cgl.setTexture(1, inTexMul.get().tex);
 
     cgl.currentTextureEffect.bind();
 

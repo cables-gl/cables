@@ -30,17 +30,17 @@ const handleEvent = (event) =>
 };
 
 eventNamePort.onChange =
-useCapturePort.onChange =
-preventDefaultPort.onChange =
-stopPropagationPort.onChange =
-inElements.onChange = () =>
-{
-    if (!eventNamePort.get()) return;
-    removeListeners(currentEventName);
-    currentElements = inElements.get() || [];
-    currentEventName = eventNamePort.get();
-    addListeners(currentEventName);
-};
+    useCapturePort.onChange =
+    preventDefaultPort.onChange =
+    stopPropagationPort.onChange =
+    inElements.onChange = () =>
+    {
+        if (!eventNamePort.get()) return;
+        removeListeners(currentEventName);
+        currentElements = inElements.get() || [];
+        currentEventName = eventNamePort.get();
+        addListeners(currentEventName);
+    };
 
 function addListeners(eventName)
 {

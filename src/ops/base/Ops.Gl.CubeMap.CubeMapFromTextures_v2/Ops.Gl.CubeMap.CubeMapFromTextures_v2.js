@@ -51,7 +51,7 @@ function loadImages()
     loadingId = cgl.patch.loading.start("cubemap texture", "", op);
 
     const images = Promise.all(
-        inFilenames.map((inFile) => { return inFile.get(); }) // get file address
+            inFilenames.map((inFile) => { return inFile.get(); }) // get file address
             .filter(Boolean) // remove all 0's (empty file adresses) so we only resolve
             .map((filename) => { return loadImage(op.patch.getFilePath(String(filename))); })) // map to resolver function
         .then((images) =>

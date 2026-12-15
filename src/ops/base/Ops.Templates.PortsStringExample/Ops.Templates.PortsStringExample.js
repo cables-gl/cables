@@ -1,5 +1,5 @@
 //Create a input port of the type String
-const inString  = op.inString("String in", "default string");
+const inString = op.inString("String in", "default string");
 //Create a output port of the type String
 const outString = op.outString("String out");
 

@@ -29,13 +29,13 @@ function update()
                 {
                     str += shader._uniforms[i]._value[j];
 
-                    if (j < shader._uniforms[i]._value.length - 1)str += ", ";
+                    if (j < shader._uniforms[i]._value.length - 1) str += ", ";
                 }
             }
             else
                 str += JSON.stringify(shader._uniforms[i]._value);
 
-            if (!shader._uniforms[i]._isValidLoc())str += " invalid Loc!";
+            if (!shader._uniforms[i]._isValidLoc()) str += " invalid Loc!";
             lines.push(str);
 
             lines.push(shader._uniforms[i]._type);

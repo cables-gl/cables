@@ -35,11 +35,11 @@ inExec.onTriggered = () =>
     cgl.pushBlend(true);
     cgl.pushBlendMode(CGL.BLEND_NORMAL, false);
 
-    if (inBlendEquation.get() == "Add")gl.blendEquation(gl.FUNC_ADD);
-    if (inBlendEquation.get() == "Sub")gl.blendEquation(gl.FUNC_SUBTRACT);
-    if (inBlendEquation.get() == "Reverse Sub")gl.blendEquation(gl.FUNC_REVERSE_SUBTRACT);
-    if (inBlendEquation.get() == "Min")gl.blendEquation(gl.MIN);
-    if (inBlendEquation.get() == "Max")gl.blendEquation(gl.MAX);
+    if (inBlendEquation.get() == "Add") gl.blendEquation(gl.FUNC_ADD);
+    if (inBlendEquation.get() == "Sub") gl.blendEquation(gl.FUNC_SUBTRACT);
+    if (inBlendEquation.get() == "Reverse Sub") gl.blendEquation(gl.FUNC_REVERSE_SUBTRACT);
+    if (inBlendEquation.get() == "Min") gl.blendEquation(gl.MIN);
+    if (inBlendEquation.get() == "Max") gl.blendEquation(gl.MAX);
 
     gl.blendFuncSeparate(gl[inSrc.get()], gl[inDst.get()], gl[inSrcAlpha.get()], gl[inDstAlpha.get()]);
 

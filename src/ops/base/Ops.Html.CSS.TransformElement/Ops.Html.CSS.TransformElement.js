@@ -24,13 +24,13 @@ let cachedLeft = -1;
 let currTransformStr = 0;
 
 exec.onTriggered =
-() =>
-{
-    if (!inActive.get()) return next.trigger();
+    () =>
+    {
+        if (!inActive.get()) return next.trigger();
 
-    setProperties();
-    next.trigger();
-};
+        setProperties();
+        next.trigger();
+    };
 
 op.onDelete = removeProperties;
 
@@ -51,14 +51,14 @@ function updateTransform()
     }
 
     let translateStr = "";
-    if (inAlignVert.get() == "Left")translateStr = "0%";
-    if (inAlignVert.get() == "Center")translateStr = "-50%";
-    if (inAlignVert.get() == "Right")translateStr = "-100%";
+    if (inAlignVert.get() == "Left") translateStr = "0%";
+    if (inAlignVert.get() == "Center") translateStr = "-50%";
+    if (inAlignVert.get() == "Right") translateStr = "-100%";
 
     translateStr += ", ";
-    if (inAlignHor.get() == "Top")translateStr += "0%";
-    if (inAlignHor.get() == "Center")translateStr += "-50%";
-    if (inAlignHor.get() == "Bottom")translateStr += "-100%";
+    if (inAlignHor.get() == "Top") translateStr += "0%";
+    if (inAlignHor.get() == "Center") translateStr += "-50%";
+    if (inAlignHor.get() == "Bottom") translateStr += "-100%";
 
     const str = "translate(" + translateStr + ") scale(" + inScale.get() + ") rotate(" + inRotate.get() + "deg)";
 
@@ -159,7 +159,7 @@ function setProperties()
 
         if (inHideBehind.get())
         {
-            if (visible)ele.style.display = "initial";
+            if (visible) ele.style.display = "initial";
             else ele.style.display = "none";
         }
     }

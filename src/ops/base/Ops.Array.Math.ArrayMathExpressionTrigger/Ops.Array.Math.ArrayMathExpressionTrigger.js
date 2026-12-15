@@ -27,8 +27,7 @@ let functionValid = false;
 let showingError = false;
 let needsupdate = true;
 
-inA.onChange = inB.onChange = inC.onChange
-    = inX.onChange = inY.onChange = inZ.onChange = () => { needsupdate = true; };
+inA.onChange = inB.onChange = inC.onChange = inX.onChange = inY.onChange = inZ.onChange = () => { needsupdate = true; };
 
 inTrigger.onTriggered = evaluateFunction;
 inExpression.onChange = createFunction;
@@ -89,7 +88,7 @@ function evaluateFunction()
                 const firstValidArray = arrays.find(Boolean);
                 validArrays = arrays.map((arr, index) =>
                 {
-                // * map all undefined arrays to 0 values
+                    // * map all undefined arrays to 0 values
                     if (!arr) arr = arrays.find(Boolean).map((x) => { return 0; });
 
                     return arr;

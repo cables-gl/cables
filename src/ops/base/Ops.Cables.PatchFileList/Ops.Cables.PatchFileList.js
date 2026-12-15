@@ -19,6 +19,7 @@ op.on("fileChanged", update);
 
 inMeth.onChange = inFilterStr.onChange = updateSoon;
 updateSoon();
+
 function updateSoon()
 {
     clearTimeout(to);
@@ -32,8 +33,7 @@ function update()
 
     if (CABLESUILOADER && CABLESUILOADER.talkerAPI)
         CABLESUILOADER.talkerAPI.send(
-            CABLESUILOADER.TalkerAPI.CMD_GET_FILE_LIST,
-            { "source": "patch" }, (err, r) =>
+            CABLESUILOADER.TalkerAPI.CMD_GET_FILE_LIST, { "source": "patch" }, (err, r) =>
             {
                 const arr = [];
                 let count = 0;
@@ -42,10 +42,10 @@ function update()
                     const url = r[i].p || "";
 
                     let add = false;
-                    if (inMeth.get() == "None")add = true;
-                    else if (inMeth.get() == "EndsWith" && url.endsWith(inFilterStr.get()))add = true;
-                    else if (inMeth.get() == "Includes" && url.includes(inFilterStr.get()))add = true;
-                    else if (inMeth.get() == "StartsWith" && url.startsWith(inFilterStr.get()))add = true;
+                    if (inMeth.get() == "None") add = true;
+                    else if (inMeth.get() == "EndsWith" && url.endsWith(inFilterStr.get())) add = true;
+                    else if (inMeth.get() == "Includes" && url.includes(inFilterStr.get())) add = true;
+                    else if (inMeth.get() == "StartsWith" && url.startsWith(inFilterStr.get())) add = true;
 
                     if (add)
                     {

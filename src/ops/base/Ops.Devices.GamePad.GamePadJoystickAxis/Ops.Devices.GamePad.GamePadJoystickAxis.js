@@ -16,10 +16,10 @@ inAxis.onChange = function ()
     let x = 0;
     let y = 0;
 
-    if (arr[idx + 0] > 0)x = CABLES.map(arr[idx + 0], inDeadZone.get(), 1, 0, 1);
+    if (arr[idx + 0] > 0) x = CABLES.map(arr[idx + 0], inDeadZone.get(), 1, 0, 1);
     else x = CABLES.map(arr[idx + 0], -1, -inDeadZone.get(), -1, 0);
 
-    if (arr[idx + 1] > 0)y = CABLES.map(arr[idx + 1], inDeadZone.get(), 1, 0, 1);
+    if (arr[idx + 1] > 0) y = CABLES.map(arr[idx + 1], inDeadZone.get(), 1, 0, 1);
     else y = CABLES.map(arr[idx + 1], -1, -inDeadZone.get(), -1, 0);
 
     outX.set(x);

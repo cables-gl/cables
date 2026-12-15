@@ -72,19 +72,19 @@ function doRender()
                 msSamples = 0;
                 ms = false;
             }
-            if (msaa.get() == "2x")msSamples = 2;
-            if (msaa.get() == "4x")msSamples = 4;
-            if (msaa.get() == "8x")msSamples = 8;
+            if (msaa.get() == "2x") msSamples = 2;
+            if (msaa.get() == "4x") msSamples = 4;
+            if (msaa.get() == "8x") msSamples = 8;
 
             fb = new CGL.Framebuffer2(cgl, 8, 8,
-                {
-                    "numRenderBuffers": 4,
-                    "isFloatingPointTexture": fpTexture.get(),
-                    "multisampling": ms,
-                    "depth": depth.get(),
-                    "multisamplingSamples": msSamples,
-                    "clear": clear.get()
-                });
+            {
+                "numRenderBuffers": 4,
+                "isFloatingPointTexture": fpTexture.get(),
+                "multisampling": ms,
+                "depth": depth.get(),
+                "multisamplingSamples": msSamples,
+                "clear": clear.get()
+            });
         }
         else
         {

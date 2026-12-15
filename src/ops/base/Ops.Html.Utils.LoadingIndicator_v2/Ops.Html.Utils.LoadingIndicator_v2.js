@@ -13,7 +13,7 @@ const
     outReqs = op.outArray("Requests");
 
 inCenter.onChange =
-inStyle.onChange = updateStyle;
+    inStyle.onChange = updateStyle;
 
 div.appendChild(document.createElement("div"));
 div.appendChild(document.createElement("div"));
@@ -42,7 +42,7 @@ head.appendChild(styleEle);
 op.onDelete = () =>
 {
     remove();
-    if (styleEle)styleEle.remove();
+    if (styleEle) styleEle.remove();
 };
 
 canvas.appendChild(div);
@@ -60,7 +60,7 @@ function updateStatus()
 
     outReqs.setRef(op.patch.loading.getListJobs());
     clearTimeout(toUpdate);
-    if (op.patch.loading.getListJobs().length != 0 || op.patch.loading.getProgress() != 1)toUpdate = setTimeout(updateStatus, 500);
+    if (op.patch.loading.getListJobs().length != 0 || op.patch.loading.getProgress() != 1) toUpdate = setTimeout(updateStatus, 500);
 }
 
 function updateStyle()
@@ -112,7 +112,7 @@ function remove()
 function updateVisible()
 {
     // console.log("indicator", op.patch.loading.getListJobs().length);
-    if (inVisible.get() == "Auto")div.style.display = op.patch.loading.getListJobs().length == 0 ? "none" : "block";
-    else if (inVisible.get() == "Visible")div.style.display = "block";
-    else if (inVisible.get() == "Hidden")div.style.display = "none";
+    if (inVisible.get() == "Auto") div.style.display = op.patch.loading.getListJobs().length == 0 ? "none" : "block";
+    else if (inVisible.get() == "Visible") div.style.display = "block";
+    else if (inVisible.get() == "Hidden") div.style.display = "none";
 }

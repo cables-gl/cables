@@ -17,14 +17,16 @@ function update()
 
     const num = Math.floor(Math.max(0, inNum.get()));
 
-    if (num === 0) {
+    if (num === 0)
+    {
         outArr.setRef([]);
         return;
     }
 
     const arr = [];
 
-    if (num === 1) {
+    if (num === 1)
+    {
         arr.push(start); // Or choose to push 'end' if preferred
         outArr.setRef(arr);
         return;

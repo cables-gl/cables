@@ -9,7 +9,11 @@ const
 const cgl = op.patch.cgl;
 let mesh = null;
 let geom = new CGL.Geometry("fullscreen rectangle");
-let x = 0, y = 0, z = 0, w = 0, h = 0;
+let x = 0,
+    y = 0,
+    z = 0,
+    w = 0,
+    h = 0;
 
 op.toWorkShouldNotBeChild("Ops.Gl.TextureEffects.ImageCompose", CABLES.Port.TYPE_FUNCTION);
 op.toWorkPortsNeedToBeLinked(render);
@@ -35,7 +39,7 @@ let oldVp = [];
 updateUi();
 updateScale();
 
-op.onDelete = function () { if (mesh)mesh.dispose(); };
+op.onDelete = function () { if (mesh) mesh.dispose(); };
 
 inTexture.onChange = function ()
 {
@@ -61,7 +65,7 @@ op.preRender = function ()
 {
     updateShader();
     shader.bind();
-    if (mesh)mesh.render(shader);
+    if (mesh) mesh.render(shader);
     doRender();
 };
 
@@ -143,7 +147,8 @@ function rebuild()
 
     if (currentViewPort[2] == w && currentViewPort[3] == h && mesh) return;
 
-    let xx = 0, xy = 0;
+    let xx = 0,
+        xy = 0;
 
     w = currentViewPort[2];
     h = currentViewPort[3];

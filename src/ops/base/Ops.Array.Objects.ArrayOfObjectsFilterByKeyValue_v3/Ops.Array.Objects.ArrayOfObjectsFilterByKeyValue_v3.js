@@ -23,50 +23,50 @@ const COMP_FUNC_ENDSWITH = (obj, comparator, key) => { return obj && obj[key] &&
 const COMP_FUNC_ENDSWITH_INV = (obj, comparator, key) => { return obj && obj[key] && (!obj[key].endsWith(comparator)); };
 
 inKeyCompare.onChange =
-inArray.onChange =
-inInvertEquality.onChange =
-inKeyToFilterBy.onChange =
-inFilterStr.onChange = function ()
-{
-    const inValue = inArray.get();
-
-    op.setUiAttrib({ "extendTitle": inKeyToFilterBy.get() + " " + inKeyCompare.get() + " " + inFilterStr.get() });
-
-    if (!inValue) return;
-
-    if (Array.isArray(inValue))
+    inArray.onChange =
+    inInvertEquality.onChange =
+    inKeyToFilterBy.onChange =
+    inFilterStr.onChange = function ()
     {
-        const key = inKeyToFilterBy.get();
+        const inValue = inArray.get();
 
-        let comparatorFunction = CMP_EQUALS;
-        if (inKeyCompare.get() == CMP_EQUALS)
-            if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_EQUALS;
-            else comparatorFunction = COMP_FUNC_EQUALS_INV;
+        op.setUiAttrib({ "extendTitle": inKeyToFilterBy.get() + " " + inKeyCompare.get() + " " + inFilterStr.get() });
 
-        if (inKeyCompare.get() == CMP_INCLUDES)
-            if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_INCLUDES;
-            else comparatorFunction = COMP_FUNC_INCLUDES_INV;
+        if (!inValue) return;
 
-        if (inKeyCompare.get() == CMP_STARTSWITH)
-            if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_STARTSWITH;
-            else comparatorFunction = COMP_FUNC_STARTSWITH_INV;
-
-        if (inKeyCompare.get() == CMP_ENDSWITH)
-            if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_ENDSWITH;
-            else comparatorFunction = COMP_FUNC_ENDSWITH_INV;
-
-        const filteredArray = [];
-        const filterStr = inFilterStr.get();
-        for (let i = 0, len = inValue.length; i < len; i += 1)
+        if (Array.isArray(inValue))
         {
-            const obj = inValue[i];
-            if (comparatorFunction(obj, filterStr, key)) filteredArray.push(obj);
-        }
+            const key = inKeyToFilterBy.get();
 
-        outArray.setRef(filteredArray);
-    }
-    else
-    {
-        outArray.set(null);
-    }
-};
+            let comparatorFunction = CMP_EQUALS;
+            if (inKeyCompare.get() == CMP_EQUALS)
+                if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_EQUALS;
+                else comparatorFunction = COMP_FUNC_EQUALS_INV;
+
+            if (inKeyCompare.get() == CMP_INCLUDES)
+                if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_INCLUDES;
+                else comparatorFunction = COMP_FUNC_INCLUDES_INV;
+
+            if (inKeyCompare.get() == CMP_STARTSWITH)
+                if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_STARTSWITH;
+                else comparatorFunction = COMP_FUNC_STARTSWITH_INV;
+
+            if (inKeyCompare.get() == CMP_ENDSWITH)
+                if (!inInvertEquality.get()) comparatorFunction = COMP_FUNC_ENDSWITH;
+                else comparatorFunction = COMP_FUNC_ENDSWITH_INV;
+
+            const filteredArray = [];
+            const filterStr = inFilterStr.get();
+            for (let i = 0, len = inValue.length; i < len; i += 1)
+            {
+                const obj = inValue[i];
+                if (comparatorFunction(obj, filterStr, key)) filteredArray.push(obj);
+            }
+
+            outArray.setRef(filteredArray);
+        }
+        else
+        {
+            outArray.set(null);
+        }
+    };

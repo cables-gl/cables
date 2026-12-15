@@ -22,7 +22,7 @@ op.preRender = create;
 
 render.onTriggered = function ()
 {
-    if (draw.get())mesh.render(cgl.getShader());
+    if (draw.get()) mesh.render(cgl.getShader());
     trigger.trigger();
 };
 

@@ -78,9 +78,9 @@ function updateAnalyser()
         if (minDecibels < MAX_DBFS_RANGE_24_BIT)
         {
             op.setUiError("maxDbRangeMin",
-                "Your minimum is below the lowest possible dBFS value: "
-                + MAX_DBFS_RANGE_24_BIT
-                + "dBFS. To make sure your analyser data is correct, try increasing the minimum.",
+                "Your minimum is below the lowest possible dBFS value: " +
+                MAX_DBFS_RANGE_24_BIT +
+                "dBFS. To make sure your analyser data is correct, try increasing the minimum.",
                 1
             );
         }
@@ -113,12 +113,11 @@ function updateAnalyser()
     }
 }
 
-inFFTSize.onChange = inSmoothing.onChange
-= inRangeMin.onChange = inRangeMax.onChange = () =>
-    {
-        if (inTrigger.isLinked()) updating = true;
-        else updateAnalyser();
-    };
+inFFTSize.onChange = inSmoothing.onChange = inRangeMin.onChange = inRangeMax.onChange = () =>
+{
+    if (inTrigger.isLinked()) updating = true;
+    else updateAnalyser();
+};
 
 inTrigger.onTriggered = function ()
 {

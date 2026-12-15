@@ -62,21 +62,21 @@ impulseResponse.onChange = () =>
                 myImpulseBuffer = buffer;
                 convolver.buffer = myImpulseBuffer;
                 convolver.loop = false;
-        		convolver.normalize = normalize.get();
-        		convolverGain.gain.value = inConvolverGain.get();
+                convolver.normalize = normalize.get();
+                convolverGain.gain.value = inConvolverGain.get();
 
-        		audioOut.set(null);
+                audioOut.set(null);
 
-        		try
+                try
                 {
-        		    if (audioIn.get().connect) audioIn.get().connect(convolverGain);
-        		    convolverGain.connect(convolver);
-        		    convolver.connect(outputNode);
-        		}
+                    if (audioIn.get().connect) audioIn.get().connect(convolverGain);
+                    convolverGain.connect(convolver);
+                    convolver.connect(outputNode);
+                }
                 catch (e)
                 {
-        		    op.log("[audio in] Could not connect audio in to convolver" + e);
-        		}
+                    op.log("[audio in] Could not connect audio in to convolver" + e);
+                }
 
                 audioOut.set(outputNode);
 

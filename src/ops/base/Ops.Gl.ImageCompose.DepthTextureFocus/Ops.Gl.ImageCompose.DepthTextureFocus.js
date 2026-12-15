@@ -21,7 +21,7 @@ const uniwidth = new CGL.Uniform(shader, "f", "width", inWidth);
 
 inInv.onChange = function ()
 {
-    if (inInv.get())shader.define("INVERT");
+    if (inInv.get()) shader.define("INVERT");
     else shader.removeDefine("INVERT");
 };
 

@@ -73,7 +73,7 @@ inUrl.onChange = () =>
         }
         if (outProtocol.get() == "data")
         {
-            if (url.startsWith("data:text/plain"))outExt.set("txt");
+            if (url.startsWith("data:text/plain")) outExt.set("txt");
             else
             {
                 const a = url.split(":");
@@ -86,7 +86,7 @@ inUrl.onChange = () =>
                         if (c[0])
                         {
                             const d = c[0].split(",");
-                            if (d)outExt.set(d);
+                            if (d) outExt.set(d);
                         }
                     }
                 }
@@ -102,7 +102,7 @@ inUrl.onChange = () =>
     else
     {
         outFullPath.set("");
-        if (!isUrl)outFilename.set(url);
+        if (!isUrl) outFilename.set(url);
         outBasename.set(CABLES.basename(filePart));
     }
 

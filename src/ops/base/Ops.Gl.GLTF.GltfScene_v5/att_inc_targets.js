@@ -27,12 +27,12 @@ const GltfTargetsRenderer = class
             this._mod = new CGL.ShaderModifier(cgl, "gltftarget");
 
             this._mod.addModule(
-                {
-                    "priority": -2,
-                    "name": "MODULE_VERTEX_POSITION",
-                    "srcHeadVert": attachments.targets_head_vert || "",
-                    "srcBodyVert": attachments.targets_vert || ""
-                });
+            {
+                "priority": -2,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.targets_head_vert || "",
+                "srcBodyVert": attachments.targets_vert || ""
+            });
 
             this._mod.addUniformVert("4f", "MOD_targetTexInfo", [0, 0, 0, 0]);
             this._mod.addUniformVert("t", "MOD_targetTex", 1);

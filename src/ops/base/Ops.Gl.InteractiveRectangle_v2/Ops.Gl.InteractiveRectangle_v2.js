@@ -84,8 +84,8 @@ function rebuild()
     let x = 0;
     let y = 0;
 
-    if (typeof w == "string")w = parseFloat(w);
-    if (typeof h == "string")h = parseFloat(h);
+    if (typeof w == "string") w = parseFloat(w);
+    if (typeof h == "string") h = parseFloat(h);
 
     if (pivotX.get() == "center")
     {
@@ -303,7 +303,7 @@ function updateClassNames()
 
 op.onDelete = function ()
 {
-    if (div)div.remove();
+    if (div) div.remove();
 };
 
 function setUpDiv()
@@ -424,14 +424,14 @@ function updateIsInteractive()
     if (isInteractive.get())
     {
         addListeners();
-        if (div)div.style["pointer-events"] = "initial";
+        if (div) div.style["pointer-events"] = "initial";
     }
     else
     {
         removeListeners();
         mouseDown.set(false);
         mouseOver.set(false);
-        if (div)div.style["pointer-events"] = "none";
+        if (div) div.style["pointer-events"] = "none";
     }
 }
 
@@ -456,7 +456,7 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement)removeListeners();
+    if (listenerElement) removeListeners();
 
     listenerElement = div;
 

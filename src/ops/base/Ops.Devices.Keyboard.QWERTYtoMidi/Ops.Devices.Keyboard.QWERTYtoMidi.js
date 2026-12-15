@@ -21,13 +21,13 @@ function midiMessageReceived(msgs)
         channelPort.set(channel);
         commandPort.set(cmd);
 
-    /*
-    if (cmd==8) {
-      //myNode.noteOff(0);
-    } else if (cmd == 9) {
-      //myNode.noteOn(0);
-    }
-    */
+        /*
+        if (cmd==8) {
+          //myNode.noteOff(0);
+        } else if (cmd == 9) {
+          //myNode.noteOn(0);
+        }
+        */
     }
 }
 

@@ -70,8 +70,8 @@ function doRender()
         {
             // if(diffuseTextureUniform!==null)return;
             // shader.addveUniform('texDiffuse');
-            if (!shader.hasDefine("HAS_TEXTURE_DIFFUSE"))shader.define("HAS_TEXTURE_DIFFUSE");
-            if (!diffuseTextureUniform)diffuseTextureUniform = new CGL.Uniform(shader, "t", "texDiffuse", 0);
+            if (!shader.hasDefine("HAS_TEXTURE_DIFFUSE")) shader.define("HAS_TEXTURE_DIFFUSE");
+            if (!diffuseTextureUniform) diffuseTextureUniform = new CGL.Uniform(shader, "t", "texDiffuse", 0);
             updateTexRepeat();
         }
         else
@@ -94,7 +94,7 @@ function doRender()
             if (textureOpacityUniform !== null) return;
             shader.removeUniform("texOpacity");
             shader.define("HAS_TEXTURE_OPACITY");
-            if (!textureOpacityUniform)textureOpacityUniform = new CGL.Uniform(shader, "t", "texOpacity", 1);
+            if (!textureOpacityUniform) textureOpacityUniform = new CGL.Uniform(shader, "t", "texOpacity", 1);
         }
         else
         {

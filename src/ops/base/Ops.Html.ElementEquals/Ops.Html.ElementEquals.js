@@ -3,7 +3,7 @@ const inEle2 = op.inObject("HTML Element 2", null, "element");
 const outEqual = op.outBoolNum("Equal");
 
 inEle2.onChange =
-inEle.onChange = update;
+    inEle.onChange = update;
 
 function update()
 {

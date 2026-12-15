@@ -1,10 +1,10 @@
-const passThrough = op.inBool('Pass Through',true),
+const passThrough = op.inBool('Pass Through', true),
     arrayIn = op.inArray('Array in'),
     arrayOut = op.outArray('Array Out');
 
-arrayIn.onChange = passThrough.onChange = function()
+arrayIn.onChange = passThrough.onChange = function ()
 {
-    if(passThrough.get())
+    if (passThrough.get())
     {
         arrayOut.set(arrayIn.get());
     }

@@ -122,7 +122,8 @@ inLogErr.onTriggered = () =>
 
 inPrompt.onTriggered = () =>
 {
-    new CABLES.UI.ModalDialog({
+    new CABLES.UI.ModalDialog(
+    {
         "prompt": true,
         "title": "How Much",
         "text": "please enter something",
@@ -141,7 +142,8 @@ inResize.onChange = () =>
 
 inModal.onTriggered = () =>
 {
-    new CABLES.UI.ModalDialog({
+    new CABLES.UI.ModalDialog(
+    {
         "title": "Title",
         "text": "Dialog content <b>can be <i>html</i><b>"
     });
@@ -150,11 +152,11 @@ inModal.onTriggered = () =>
 inTab.onTriggered = () =>
 {
     const tab = new CABLES.UI.Tab("Example",
-        {
-            "icon": "cube",
-            "padding": true,
-            "singleton": false
-        });
+    {
+        "icon": "cube",
+        "padding": true,
+        "singleton": false
+    });
 
     gui.mainTabs.addTab(tab, true);
     tab.addEventListener("close", () => { op.log("tab was closed!"); });

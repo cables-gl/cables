@@ -55,20 +55,20 @@ const srcBodyFrag = ""
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.addModule(
-    {
-        "title": op.name,
-        "name": "MODULE_VERTEX_POSITION",
-        "srcHeadVert": srcHeadVert,
-        "srcBodyVert": srcBodyVert
-    });
+{
+    "title": op.name,
+    "name": "MODULE_VERTEX_POSITION",
+    "srcHeadVert": srcHeadVert,
+    "srcBodyVert": srcBodyVert
+});
 
 mod.addModule(
-    {
-        "title": op.name,
-        "name": "MODULE_COLOR",
-        "srcHeadFrag": attachments.pixelnoise_frag,
-        "srcBodyFrag": srcBodyFrag
-    });
+{
+    "title": op.name,
+    "name": "MODULE_COLOR",
+    "srcHeadFrag": attachments.pixelnoise_frag,
+    "srcBodyFrag": srcBodyFrag
+});
 
 mod.addUniformFrag("f", "MOD_scale", inScale);
 mod.addUniformFrag("f", "MOD_amount", inAmount);

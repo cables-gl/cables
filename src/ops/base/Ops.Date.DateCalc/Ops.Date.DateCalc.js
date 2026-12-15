@@ -23,26 +23,26 @@ function update()
     const date = new Date(ts);
     switch (diffType.get())
     {
-    case "years":
-        date.setYear(date.getYear() + diff);
-        break;
-    case "months":
-        date.setMonth(date.getMonth() + diff);
-        break;
-    case "days":
-        date.setDate(date.getDate() + diff);
-        break;
-    case "hours":
-        date.setHours(date.getHours() + diff);
-        break;
-    case "minutes":
-        date.setMinutes(date.getMinutes() + diff);
-        break;
-    case "seconds":
-        date.setSeconds(date.getSeconds() + diff);
-        break;
+        case "years":
+            date.setYear(date.getYear() + diff);
+            break;
+        case "months":
+            date.setMonth(date.getMonth() + diff);
+            break;
+        case "days":
+            date.setDate(date.getDate() + diff);
+            break;
+        case "hours":
+            date.setHours(date.getHours() + diff);
+            break;
+        case "minutes":
+            date.setMinutes(date.getMinutes() + diff);
+            break;
+        case "seconds":
+            date.setSeconds(date.getSeconds() + diff);
+            break;
 
-    default:
+        default:
             // code
     }
     outResult.set(date.getTime());

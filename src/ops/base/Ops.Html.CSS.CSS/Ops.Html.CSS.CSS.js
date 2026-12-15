@@ -34,5 +34,5 @@ function update()
 op.onDelete = function ()
 {
     styleEle = document.getElementById(eleId);
-    if (styleEle)styleEle.remove();
+    if (styleEle) styleEle.remove();
 };

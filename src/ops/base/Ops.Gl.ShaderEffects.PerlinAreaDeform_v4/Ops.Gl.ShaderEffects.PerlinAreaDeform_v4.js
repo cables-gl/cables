@@ -8,7 +8,7 @@ const
     inFlipNormals = op.inBool("Flip Normals", false),
 
     inFalloff = op.inFloatSlider("Falloff", 0.5),
-    output = op.inDropDown("Output", ["Mul Normal", "Mul Z", "Mul XYZ",, "Mul Norm Y", "Add XYZ", "Add X", "Add Y", "Add Z"], "Add XYZ"),
+    output = op.inDropDown("Output", ["Mul Normal", "Mul Z", "Mul XYZ", , "Mul Norm Y", "Add XYZ", "Add X", "Add Y", "Add Z"], "Add XYZ"),
     inPos = op.inSwitch("Source", ["Pos", "Orig Pos", "Model"], "Pos"),
     // inInstancer = op.inBool("For Instancing", false),
     x = op.inFloat("x"),
@@ -22,7 +22,7 @@ const cgl = op.patch.cgl;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
 inFlipNormals.onChange =
-inCalcNormals.onChange = updateCalcNormals;
+    inCalcNormals.onChange = updateCalcNormals;
 const inWorldSpace = op.inBool("WorldSpace");
 
 const moduleVert = null;
@@ -32,7 +32,8 @@ inPos.onChange =
 const mscaleUni = null;
 inWorldSpace.onChange = updateWorldspace;
 
-mod.addModule({
+mod.addModule(
+{
     "priority": 6,
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -121,7 +122,7 @@ render.onTriggered = function ()
     }
 
     const modelScale = getScaling(cgl.mMatrix);
-    if (mscaleUni)mscaleUni.setValue(modelScale);
+    if (mscaleUni) mscaleUni.setValue(modelScale);
 
     if (CABLES.UI)
     {
@@ -137,11 +138,11 @@ render.onTriggered = function ()
 
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-                {
-                    "posX": x,
-                    "posY": y,
-                    "posZ": z
-                });
+            {
+                "posX": x,
+                "posY": y,
+                "posZ": z
+            });
 
         cgl.popModelMatrix();
     }

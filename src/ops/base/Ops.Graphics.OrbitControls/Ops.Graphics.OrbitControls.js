@@ -53,8 +53,10 @@ let mouseDown = false;
 let radius = 5;
 outRadius.set(radius);
 
-let lastMouseX = 0, lastMouseY = 0;
-let percX = 0, percY = 0;
+let lastMouseX = 0,
+    lastMouseY = 0;
+let percX = 0,
+    percY = 0;
 
 vec3.set(vCenter, 0, 0, 0);
 vec3.set(vUp, 0, 1, 0);
@@ -196,7 +198,8 @@ function circlePosi(vec, perc)
 
     outRadius.set(radius * mmul);
 
-    let i = 0, degInRad = 0;
+    let i = 0,
+        degInRad = 0;
 
     degInRad = 360 * perc / 2 * CGL.DEG2RAD;
     vec3.set(vec,
@@ -209,12 +212,13 @@ function circlePosi(vec, perc)
 function circlePos(perc)
 {
     const mmul = mul.get();
-    if (radius < minDist.get() * mmul)radius = minDist.get() * mmul;
-    if (radius > maxDist.get() * mmul)radius = maxDist.get() * mmul;
+    if (radius < minDist.get() * mmul) radius = minDist.get() * mmul;
+    if (radius > maxDist.get() * mmul) radius = maxDist.get() * mmul;
 
     outRadius.set(radius * mmul);
 
-    let i = 0, degInRad = 0;
+    let i = 0,
+        degInRad = 0;
     const vec = vec3.create();
     degInRad = 360 * perc / 2 * CGL.DEG2RAD;
     vec3.set(vec,
@@ -257,8 +261,8 @@ function onmousemove(event)
 
             if (restricted.get())
             {
-                if (percY > 0.5)percY = 0.5;
-                if (percY < -0.5)percY = -0.5;
+                if (percY > 0.5) percY = 0.5;
+                if (percY < -0.5) percY = -0.5;
             }
         }
     }
@@ -346,7 +350,7 @@ const ontouchmove = function (event)
 
 active.onChange = function ()
 {
-    if (active.get())bind();
+    if (active.get()) bind();
     else unbind();
 };
 

@@ -25,7 +25,7 @@ inActive.onChange = () =>
 
 function removeProp()
 {
-    if (ele)ele.removeAttribute(inAttrName.get());
+    if (ele) ele.removeAttribute(inAttrName.get());
     ele = null;
     update();
 }
@@ -62,7 +62,7 @@ function update()
         }
         catch (e)
         {
-            if (e.message)op.setUiError("errd", e.message);
+            if (e.message) op.setUiError("errd", e.message);
         }
     }
 

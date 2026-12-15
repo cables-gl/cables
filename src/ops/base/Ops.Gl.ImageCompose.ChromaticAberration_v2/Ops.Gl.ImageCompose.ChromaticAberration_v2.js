@@ -23,13 +23,13 @@ const textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
 
 doSmooth.onChange = function ()
 {
-    if (doSmooth.get())shader.define("SMOOTH");
+    if (doSmooth.get()) shader.define("SMOOTH");
     else shader.removeDefine("SMOOTH");
 };
 
 textureMask.onChange = function ()
 {
-    if (textureMask.get())shader.define("MASK");
+    if (textureMask.get()) shader.define("MASK");
     else shader.removeDefine("MASK");
 };
 

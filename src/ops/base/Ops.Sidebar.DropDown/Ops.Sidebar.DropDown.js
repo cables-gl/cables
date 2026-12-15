@@ -6,7 +6,6 @@ const defaultValuePort = op.inValueString("Default", "");
 const inGreyOut = op.inBool("Grey Out", false);
 const inVisible = op.inBool("Visible", true);
 
-
 // outputs
 const siblingsPort = op.outObject("Children");
 const valuePort = op.outNumber("Result", defaultValuePort.get());
@@ -40,7 +39,6 @@ inVisible.onChange = function ()
 {
     el.style.display = inVisible.get() ? "block" : "none";
 };
-
 
 // events
 parentPort.onChange = onParentChanged;

@@ -12,5 +12,5 @@ exec();
 function exec()
 {
     result.set(number.get() > Math.min(number1.get(), number2.get()) &&
-            number.get() < Math.max(number1.get(), number2.get()));
+        number.get() < Math.max(number1.get(), number2.get()));
 }

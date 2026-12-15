@@ -10,10 +10,10 @@ exec.onTriggered = update;
 let lastParentCursor = "";
 
 exec.onLinkChanged =
-next.onLinkChanged = () =>
-{
-    op.patch.cgl.setCursor("auto");
-};
+    next.onLinkChanged = () =>
+    {
+        op.patch.cgl.setCursor("auto");
+    };
 
 parentEle.onChange = () =>
 {

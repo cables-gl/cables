@@ -20,9 +20,9 @@ updateUi();
 function updateUi()
 {
     spread.setUiAttribs(
-        {
-            "display": "spreadsheet"
-        });
+    {
+        "display": "spreadsheet"
+    });
 }
 
 function update()

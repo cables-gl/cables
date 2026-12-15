@@ -197,19 +197,19 @@ function load()
         const code = err.code;
         switch (code)
         {
-        case MediaError.MEDIA_ERR_ABORTED:
-            errorText = "Audio loading aborted by browser/user";
-            errorLevel = 1;
-            break;
-        case MediaError.MEDIA_ERR_NETWORK:
-            errorText = "Network error while loading audio";
-            break;
-        case MediaError.MEDIA_ERR_DECODE:
-            errorText = "Audio downloaded but could not be decoded";
-            break;
-        case MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED:
-            errorText = "Audio source missing or unsupported";
-            break;
+            case MediaError.MEDIA_ERR_ABORTED:
+                errorText = "Audio loading aborted by browser/user";
+                errorLevel = 1;
+                break;
+            case MediaError.MEDIA_ERR_NETWORK:
+                errorText = "Network error while loading audio";
+                break;
+            case MediaError.MEDIA_ERR_DECODE:
+                errorText = "Audio downloaded but could not be decoded";
+                break;
+            case MediaError.MEDIA_ERR_SRC_NOT_SUPPORTED:
+                errorText = "Audio source missing or unsupported";
+                break;
         }
         let info = fileName.get();
         if (err.message) info += ": " + err.message;

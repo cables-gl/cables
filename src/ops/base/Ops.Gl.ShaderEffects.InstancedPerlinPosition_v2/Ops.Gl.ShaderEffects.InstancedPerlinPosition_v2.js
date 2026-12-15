@@ -26,7 +26,8 @@ let srcBodyVert = ""
     .endl();
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.perlin_instposition_vert,
     "srcBodyVert": srcBodyVert
@@ -41,7 +42,7 @@ mod.addUniform("f", "MOD_minScale", minScale);
 mod.addUniform("3f", "MOD_mulAxis", mulx, muly, mulz);
 
 meth.onChange =
-inWorldSpace.onChange = updateDefines;
+    inWorldSpace.onChange = updateDefines;
 updateDefines();
 
 function updateDefines()

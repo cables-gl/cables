@@ -38,7 +38,8 @@ let sidebarEl = doc.querySelector("." + SIDEBAR_ID);
 if (!sidebarEl) sidebarEl = initSidebarElement();
 
 const sidebarItemsEl = sidebarEl.querySelector("." + SIDEBAR_ITEMS_CLASS);
-childrenPort.setRef({
+childrenPort.setRef(
+{
     "parentElement": sidebarItemsEl,
     "parentOp": op,
 });
@@ -77,14 +78,14 @@ function updateMinimize(header)
         header.classList.add("iconsidebar-chevron-up");
         header.classList.add("iconsidebar-minimizebutton");
 
-        if (undoButton)undoButton.style.marginRight = "20px";
+        if (undoButton) undoButton.style.marginRight = "20px";
     }
     else
     {
         header.classList.remove("iconsidebar-chevron-up");
         header.classList.remove("iconsidebar-minimizebutton");
 
-        if (undoButton)undoButton.style.marginRight = "initial";
+        if (undoButton) undoButton.style.marginRight = "initial";
     }
 }
 
@@ -179,8 +180,7 @@ function onVisiblePortChange()
     }
 }
 
-side.onChanged = function ()
-{
+side.onChanged = function () {
 
 };
 
@@ -270,7 +270,7 @@ function initSidebarElement()
 
 inTitle.onChange = function ()
 {
-    if (headerTitleText)headerTitleText.innerHTML = inTitle.get();
+    if (headerTitleText) headerTitleText.innerHTML = inTitle.get();
 };
 
 function setClosed(b)

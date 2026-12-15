@@ -21,7 +21,6 @@ setTimeout(function ()
     console.log("window.DeviceOrientationEvent: ", window.DeviceOrientationEvent);
 }, 3000);
 
-
 function registerEvents()
 {
     window.addEventListener("devicemotion", function (event)
@@ -52,7 +51,6 @@ function registerEvents()
             outObj.set(obj);
         }
     }, true);
-
 
     window.addEventListener("deviceorientation", function (event)
     {

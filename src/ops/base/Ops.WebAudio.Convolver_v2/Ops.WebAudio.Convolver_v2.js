@@ -93,12 +93,12 @@ impulseResponse.onChange = () =>
                 myImpulseBuffer = buffer;
                 convolver.buffer = myImpulseBuffer;
                 convolver.loop = false;
-        		convolver.normalize = normalize.get();
-        		convolverGain.gain.value = inConvolverGain.get();
+                convolver.normalize = normalize.get();
+                convolverGain.gain.value = inConvolverGain.get();
 
-        		audioOut.set(null);
+                audioOut.set(null);
 
-        		try
+                try
                 {
                     if (audioIn.get())
                     {
@@ -110,11 +110,11 @@ impulseResponse.onChange = () =>
                     {
                         scheduleConnection = true;
                     }
-        		}
+                }
                 catch (e)
                 {
-        		    op.log("[audio in] Could not connect audio in to convolver" + e);
-        		}
+                    op.log("[audio in] Could not connect audio in to convolver" + e);
+                }
 
                 op.log("[impulse response] Impulse Response (" + impulseUrl + ") loaded");
 

@@ -1,4 +1,3 @@
-
 function Light(config)
 {
     this.type = config.type || "point";
@@ -14,7 +13,6 @@ function Light(config)
     this.conePointAt = config.conePointAt || [0, 0, 0];
     return this;
 }
-
 
 // * OP START *
 const inTrigger = op.inTrigger("Trigger In");
@@ -59,7 +57,6 @@ const inFalloff = op.inFloatSlider("Falloff", 0.00001);
 const lightAttribsIn = [inIntensity, inRadius];
 op.setPortGroup("Light Attributes", lightAttribsIn);
 
-
 const outTrigger = op.outTrigger("Trigger Out");
 
 const inLight = {
@@ -77,7 +74,8 @@ const inLight = {
 
 const cgl = op.patch.cgl;
 
-const light = new Light({
+const light = new Light(
+{
     "type": "spot",
     "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
@@ -147,7 +145,8 @@ inTrigger.onTriggered = function ()
 
     if (op.patch.isEditorMode() && cgl.shouldDrawHelpers(op))
     {
-        gui.setTransformGizmo({
+        gui.setTransformGizmo(
+        {
             "posX": inPosX,
             "posY": inPosY,
             "posZ": inPosZ,

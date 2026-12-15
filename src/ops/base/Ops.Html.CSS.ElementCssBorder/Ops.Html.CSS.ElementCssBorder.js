@@ -19,15 +19,15 @@ r.setUiAttribs({ "colorPick": true });
 let ele = null;
 
 borderTop.onChange =
-borderBottom.onChange =
-borderLeft.onChange =
-borderRight.onChange =
-inEle.onChange =
-inEle.onLinkChanged =
-inThick.onChange =
-inRadius.onChange =
+    borderBottom.onChange =
+    borderLeft.onChange =
+    borderRight.onChange =
+    inEle.onChange =
+    inEle.onLinkChanged =
+    inThick.onChange =
+    inRadius.onChange =
     r.onChange = g.onChange = b.onChange = a.onChange =
-         update;
+    update;
 
 op.onDelete = remove;
 
@@ -59,10 +59,10 @@ function update()
         }
         else
         {
-            if (borderTop.get())ele.style.borderTop = inThick.get() + "px solid " + rgbaText;
-            if (borderBottom.get())ele.style.borderBottom = inThick.get() + "px solid " + rgbaText;
-            if (borderLeft.get())ele.style.borderLeft = inThick.get() + "px solid " + rgbaText;
-            if (borderRight.get())ele.style.borderRight = inThick.get() + "px solid " + rgbaText;
+            if (borderTop.get()) ele.style.borderTop = inThick.get() + "px solid " + rgbaText;
+            if (borderBottom.get()) ele.style.borderBottom = inThick.get() + "px solid " + rgbaText;
+            if (borderLeft.get()) ele.style.borderLeft = inThick.get() + "px solid " + rgbaText;
+            if (borderRight.get()) ele.style.borderRight = inThick.get() + "px solid " + rgbaText;
         }
 
         ele.style["border-radius"] = inRadius.get() + "px";

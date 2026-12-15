@@ -83,7 +83,7 @@ function reload(addCachebuster, force = false)
     if (jsonp.get()) httpClient = CABLES.jsonp;
 
     let url = op.patch.getFilePath(filename.get());
-    if (addCachebuster)url += "?rnd=" + CABLES.generateUUID();
+    if (addCachebuster) url += "?rnd=" + CABLES.generateUUID();
 
     op.patch.loading.addAssetLoadingTask(() =>
     {

@@ -70,13 +70,13 @@ volume.onChange =
 
 tfilter.onChange = wrap.onChange = () =>
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
     tex = null;
 };
 
 op.onDelete = () =>
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
     videoElement.remove();
 };
 
@@ -102,7 +102,7 @@ inExec.onTriggered = () =>
 
 function reInitTexture()
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
 
     cgl_filter = CGL.Texture.FILTER_NEAREST;
     if (tfilter.get() == "linear") cgl_filter = CGL.Texture.FILTER_LINEAR;
@@ -112,10 +112,10 @@ function reInitTexture()
     if (wrap.get() == "clamp to edge") cgl_wrap = CGL.Texture.WRAP_CLAMP_TO_EDGE;
 
     tex = new CGL.Texture(cgl,
-        {
-            "wrap": cgl_wrap,
-            "filter": cgl_filter
-        });
+    {
+        "wrap": cgl_wrap,
+        "filter": cgl_filter
+    });
 }
 
 rewind.onTriggered = function ()
@@ -220,7 +220,7 @@ function updateTexture()
 
     if (!videoElementPlaying) return;
 
-    if (!tex)reInitTexture();
+    if (!tex) reInitTexture();
     if (tex.width != videoElement.videoWidth || tex.height != videoElement.videoHeight)
     {
         // op.log("video size", videoElement.videoWidth, videoElement.videoHeight);
