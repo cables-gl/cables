@@ -37,7 +37,7 @@ let shader = null;
 
 function renderMesh()
 {
-    if (rebuildLater) rebuild();
+    if (rebuildLater)rebuild();
     if (mesh && inRenderMesh.get())
     {
         if (shader != cgl.getShader())
@@ -99,7 +99,7 @@ function rebuild()
         {
             for (let j = 0; j < inpoints[i].length / 3; j++)
             {
-                splineIndex[(count - 3) / 3] = i; // (i) / inpoints.length;
+                splineIndex[(count - 3) / 3] = i;// (i) / inpoints.length;
 
                 arr[count++] = inpoints[i][j * 3 + 0];
                 arr[count++] = inpoints[i][j * 3 + 1];

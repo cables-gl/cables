@@ -27,8 +27,8 @@ const textureUniform = new CGL.Uniform(shader, "t", "tex", 0),
     uniModZ = new CGL.Uniform(shader, "f", "modZ", inModZ);
 
 inDoModX.onChange =
-    inDoModY.onChange =
-    inDoModZ.onChange = updateDefines;
+inDoModY.onChange =
+inDoModZ.onChange = updateDefines;
 
 updateDefines();
 

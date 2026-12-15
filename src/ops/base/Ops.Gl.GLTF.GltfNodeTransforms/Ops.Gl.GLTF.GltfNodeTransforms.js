@@ -18,7 +18,6 @@ inStr.onChange = function ()
 {
     needsupdate = true;
 };
-
 function exec()
 {
     // if (needsupdate)
@@ -59,8 +58,7 @@ function update()
     {
         let list = [];
         for (let j = 0; j < arrNames.length; j++)
-            list.push(
-            {
+            list.push({
                 "name": arrNames[j],
                 "pos": [arrPos[j * 3 + 0], arrPos[j * 3 + 1], arrPos[j * 3 + 2]],
                 "scale": [arrScale[j * 3 + 0], arrScale[j * 3 + 1], arrScale[j * 3 + 2]]

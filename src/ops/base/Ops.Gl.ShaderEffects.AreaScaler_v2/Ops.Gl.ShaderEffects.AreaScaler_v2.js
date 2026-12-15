@@ -29,7 +29,7 @@ let moduleVert = null;
 
 op.onDelete = exec.onLinkChanged = removeModule;
 inToZero.onChange = inSrc.onChange =
-    inClampBool.onChange = updateToZero;
+inClampBool.onChange = updateToZero;
 
 function removeModule()
 {
@@ -63,6 +63,7 @@ function updateToZero()
     }
 }
 
+
 exec.onTriggered = function ()
 {
     if (!cgl.getShader())
@@ -90,12 +91,12 @@ exec.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.areascale_vert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.areascale_vert,
+                "srcBodyVert": srcBodyVert
+            });
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         inStrength.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "strength", inStrength);
@@ -109,7 +110,7 @@ exec.onTriggered = function ()
         inClampMax.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "clampMax", inClampMax);
     }
 
-    if (needsUpdateToZero) updateToZero();
+    if (needsUpdateToZero)updateToZero();
     if (!shader) return;
 
     next.trigger();

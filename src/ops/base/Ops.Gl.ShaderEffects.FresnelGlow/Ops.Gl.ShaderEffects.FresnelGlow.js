@@ -23,11 +23,11 @@ inActive.onChange = () =>
 
 const outTrigger = op.outTrigger("Trigger Out");
 
+
 const mod = new CGL.ShaderModifier(cgl, "fresnelGlow");
 mod.toggleDefine("ENABLE_FRESNEL_MOD", inActive);
 
-mod.addModule(
-{
+mod.addModule({
     "priority": 2,
     "title": "fresnelGlow",
     "name": "MODULE_VERTEX_POSITION",
@@ -35,8 +35,7 @@ mod.addModule(
     "srcBodyVert": attachments.fresnel_body_vert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": "fresnelGlow",
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.fresnel_head_frag,

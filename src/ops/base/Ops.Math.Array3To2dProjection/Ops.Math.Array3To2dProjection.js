@@ -83,8 +83,8 @@ function update()
 
         let x = vv[0];
         let y = vv[1];
-        if (x == null) x = 0;
-        if (y == null) y = 0;
+        if (x == null)x = 0;
+        if (y == null)y = 0;
 
         x += w.get() / 2;
         y += h.get() / 2;

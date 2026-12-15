@@ -16,10 +16,10 @@ function update()
     if (CABLES.UI)
     {
         op.setUiAttribs(
-        {
-            "comment_title": inTitle.get(),
-            "comment_text": inText.get(),
-            "extendTitle": inTitle.get()
-        });
+            {
+                "comment_title": inTitle.get(),
+                "comment_text": inText.get(),
+                "extendTitle": inTitle.get()
+            });
     }
 }

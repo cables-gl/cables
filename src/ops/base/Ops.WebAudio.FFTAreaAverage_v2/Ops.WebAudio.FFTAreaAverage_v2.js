@@ -85,7 +85,7 @@ refresh.onTriggered = function ()
     areaW = w.get() * size / 2;
     areaH = h.get() * size / 2;
 
-    if (draw) ctx.rect(areaX, areaY, areaW, areaH);
+    if (draw)ctx.rect(areaX, areaY, areaW, areaH);
     if (draw)
     {
         ctx.lineWidth = 2 * multiplier;
@@ -96,9 +96,9 @@ refresh.onTriggered = function ()
     let count = 0;
     for (let xc = areaX; xc < areaX + areaW; xc++)
         for (let yc = areaY; yc < areaY + areaH; yc++)
-            if (arr[Math.round(xc)] * multiplier > size - yc) count++;
+            if (arr[Math.round(xc)] * multiplier > size - yc)count++;
 
-    if (amount != amount) amount = 0;
+    if (amount != amount)amount = 0;
     amount += count / (areaW * areaH);
     amount /= 2;
     value.set(amount);

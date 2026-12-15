@@ -22,7 +22,7 @@ const
     next = op.outTrigger("Next");
 
 inAxisX.onChange =
-    inTex.onChange =
+inTex.onChange =
     inAxisY.onChange =
     inAxisZ.onChange =
     inClamp.onChange =
@@ -37,16 +37,14 @@ inTrigger.onTriggered = render;
 const cgl = op.patch.cgl;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.displace_head_vert || "",
     "srcBodyVert": attachments.displace_vert || ""
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": "#ifdef MOD_COLORIZE\nIN vec3 MOD_dispColor;\n#endif",

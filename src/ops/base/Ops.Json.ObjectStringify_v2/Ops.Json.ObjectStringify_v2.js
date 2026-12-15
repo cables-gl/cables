@@ -18,7 +18,7 @@ function update()
 
     try
     {
-        if (!inBeautify.get()) outString.set(JSON.stringify(obj));
+        if (!inBeautify.get())outString.set(JSON.stringify(obj));
         else outString.set(JSON.stringify(obj, false, 4));
         outError.set(0);
     }

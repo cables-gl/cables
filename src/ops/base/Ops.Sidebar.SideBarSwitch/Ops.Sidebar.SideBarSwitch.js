@@ -67,7 +67,7 @@ function rebuildHtml()
     for (let i = 0; i < arr.length; i++)
     {
         const el = addTab(String(arr[i]));
-        if (i == inDefault.get()) setActiveTab(el);
+        if (i == inDefault.get())setActiveTab(el);
     }
 }
 

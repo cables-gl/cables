@@ -1,3 +1,4 @@
+
 const
     NUM_PORTS = 10,
     DEFAULT_ARRAY_DEFAULT = [],
@@ -14,7 +15,7 @@ update();
 function createOutPorts()
 {
     var arr = [];
-    for (var i = 0; i < NUM_PORTS; i++)
+    for(var i=0; i<NUM_PORTS; i++)
     {
         var port = op.outArray('Index ' + i + ' array');
         arr.push(port);
@@ -28,7 +29,7 @@ function setDefaultValues()
     var defaultValue = defaultArrayPort.get();
 
     arrayPorts.forEach(port => port.set(null));
-    if (defaultArrayPort.get())
+    if(defaultArrayPort.get())
     {
         arrayPorts.forEach(port => port.set(defaultValue));
     }
@@ -41,11 +42,11 @@ function update()
     var value = arrayPort.get();
 
     index = Math.floor(index);
-    index = clamp(index, 0, NUM_PORTS - 1);
+    index = clamp(index, 0, NUM_PORTS-1);
     arrayPorts[index].set(value);
 };
 
 function clamp(value, min, max)
 {
-    return Math.min(Math.max(value, min), max);
+  return Math.min(Math.max(value, min), max);
 };

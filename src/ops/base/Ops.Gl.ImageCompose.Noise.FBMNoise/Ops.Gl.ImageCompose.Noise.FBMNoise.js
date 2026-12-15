@@ -33,10 +33,9 @@ const amountUniform = new CGL.Uniform(shader, "f", "amount", amount);
 
 const tile = op.inBool("Tileable", false);
 tile.onChange = updateTileable;
-
 function updateTileable()
 {
-    if (tile.get()) shader.define("DO_TILEABLE");
+    if (tile.get())shader.define("DO_TILEABLE");
     else shader.removeDefine("DO_TILEABLE");
 }
 

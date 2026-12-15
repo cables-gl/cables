@@ -58,7 +58,7 @@ active.onChange = function ()
         textureOut.setRef(CGL.Texture.getEmptyTexture(cgl));
         width.set(CGL.Texture.getEmptyTexture(cgl).width);
         height.set(CGL.Texture.getEmptyTexture(cgl).height);
-        if (tex) tex.delete();
+        if (tex)tex.delete();
 
         op.setUiAttrib({ "extendTitle": "x" });
         tex = null;
@@ -94,7 +94,7 @@ function realReload(nocache)
 {
     op.checkMainloopExists();
     if (!active.get()) return;
-    if (loadingId) loadingId = op.patch.loading.finished(loadingId);
+    if (loadingId)loadingId = op.patch.loading.finished(loadingId);
 
     loadingId = op.patch.loading.start(op.objName, filename.get(), op);
 
@@ -128,7 +128,7 @@ function realReload(nocache)
                     return;
                 }
 
-                if (tex) tex.delete();
+                if (tex)tex.delete();
 
                 if (err)
                 {
@@ -157,8 +157,7 @@ function realReload(nocache)
                     loadingId = op.patch.loading.finished(loadingId);
                 }
                 op.checkMainloopExists();
-            },
-            {
+            }, {
                 "anisotropic": cgl_aniso,
                 "wrap": cgl_wrap,
                 "flip": flip.get(),

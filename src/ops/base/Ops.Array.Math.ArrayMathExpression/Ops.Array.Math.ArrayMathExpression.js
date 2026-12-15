@@ -23,7 +23,8 @@ let currentFunction = inExpression.get();
 let functionValid = false;
 let showingError = false;
 
-inA.onChange = inB.onChange = inC.onChange = inX.onChange = inY.onChange = inZ.onChange = evaluateFunction;
+inA.onChange = inB.onChange = inC.onChange
+    = inX.onChange = inY.onChange = inZ.onChange = evaluateFunction;
 inExpression.onChange = createFunction;
 
 function createFunction()

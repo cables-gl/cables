@@ -38,13 +38,13 @@ const
 
 inLoop.onChange = function ()
 {
-    if (inLoop.get()) shader.define("LOOP");
+    if (inLoop.get())shader.define("LOOP");
     else shader.removeDefine("LOOP");
 };
 
 inRGB.onChange = function ()
 {
-    if (inRGB.get()) shader.define("RGB");
+    if (inRGB.get())shader.define("RGB");
     else shader.removeDefine("RGB");
 };
 

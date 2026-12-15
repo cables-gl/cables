@@ -57,7 +57,7 @@ render.onLinkChanged = function ()
 
 function renderMesh()
 {
-    if (needsCalc) calc();
+    if (needsCalc)calc();
 
     if (!CGL.TextureEffect.checkOpNotInTextureEffect(op)) return;
 
@@ -67,7 +67,7 @@ function renderMesh()
 
     if (drawSpline.get()) shader.glPrimitive = cgl.gl.LINE_STRIP;
 
-    if (inDraw.get() && mesh) mesh.render(shader);
+    if (inDraw.get() && mesh)mesh.render(shader);
     trigger.trigger();
 
     shader.glPrimitive = oldPrim;
@@ -85,24 +85,16 @@ function calc()
     const tangents = [];
     const biTangents = [];
 
-    let i = 0,
-        degInRad = 0;
-    let oldPosX = 0,
-        oldPosY = 0;
-    let oldPosXTexCoord = 0,
-        oldPosYTexCoord = 0;
+    let i = 0, degInRad = 0;
+    let oldPosX = 0, oldPosY = 0;
+    let oldPosXTexCoord = 0, oldPosYTexCoord = 0;
 
-    let oldPosXIn = 0,
-        oldPosYIn = 0;
-    let oldPosXTexCoordIn = 0,
-        oldPosYTexCoordIn = 0;
+    let oldPosXIn = 0, oldPosYIn = 0;
+    let oldPosXTexCoordIn = 0, oldPosYTexCoordIn = 0;
 
-    let posxTexCoordIn = 0,
-        posyTexCoordIn = 0;
-    let posxTexCoord = 0,
-        posyTexCoord = 0;
-    let posx = 0,
-        posy = 0;
+    let posxTexCoordIn = 0, posyTexCoordIn = 0;
+    let posxTexCoord = 0, posyTexCoord = 0;
+    let posx = 0, posy = 0;
 
     const perc = Math.max(0.0, percent.get());
     const verts = [];
@@ -281,5 +273,5 @@ function calcLater()
 
 op.onDelete = function ()
 {
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
 };

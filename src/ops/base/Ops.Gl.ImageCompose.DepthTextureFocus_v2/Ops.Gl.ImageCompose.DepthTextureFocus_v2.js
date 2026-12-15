@@ -27,7 +27,7 @@ const uniAspect = new CGL.Uniform(shader, "f", "aspectRatio", 0);
 
 inInv.onChange = function ()
 {
-    if (inInv.get()) shader.define("INVERT");
+    if (inInv.get())shader.define("INVERT");
     else shader.removeDefine("INVERT");
 };
 
@@ -38,8 +38,8 @@ render.onTriggered = function ()
     if (depthTexture.get() && depthTexture.get().tex)
     {
         const a =
-            cgl.currentTextureEffect.getCurrentSourceTexture().height /
-            cgl.currentTextureEffect.getCurrentSourceTexture().width;
+            cgl.currentTextureEffect.getCurrentSourceTexture().height
+            / cgl.currentTextureEffect.getCurrentSourceTexture().width;
 
         uniAspect.set(a);
 

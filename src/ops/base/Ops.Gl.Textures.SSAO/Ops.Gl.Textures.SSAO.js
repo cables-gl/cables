@@ -31,14 +31,14 @@ function init()
     if (tfilter.get() == "mipmap") filter = CGL.Texture.FILTER_MIPMAP;
     if (tfilter.get() == "nearest") filter = CGL.Texture.FILTER_NEAREST;
 
-    if (tc) tc.dispose();
+    if (tc)tc.dispose();
     tc = new CGL.CopyTexture(op.patch.cgl, "ssao3",
-    {
-        "shader": attachments.ssao_frag,
-        "isFloatingPointTexture": false,
-        "filter": filter,
-        "wrap": wrap
-    });
+        {
+            "shader": attachments.ssao_frag,
+            "isFloatingPointTexture": false,
+            "filter": filter,
+            "wrap": wrap
+        });
 
     new CGL.Uniform(tc.bgShader, "f", "radius", inRadius);
     new CGL.Uniform(tc.bgShader, "f", "strength", inStrength);

@@ -14,8 +14,8 @@ function setup()
     if (screen.lockOrientationUniversal)
     {
         let orientations = [];
-        if (inPortrait.get()) orientations.push("portrait");
-        if (inLandscape.get()) orientations.push("landscape");
+        if (inPortrait.get())orientations.push("portrait");
+        if (inLandscape.get())orientations.push("landscape");
 
         if (screen.lockOrientationUniversal(orientations)) locked.set(true);
         else locked.set(false);

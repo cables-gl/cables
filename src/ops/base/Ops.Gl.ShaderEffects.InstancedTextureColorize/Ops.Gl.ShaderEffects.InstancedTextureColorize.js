@@ -19,16 +19,14 @@ inTrigger.onTriggered = render;
 const cgl = op.patch.cgl;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.displace_head_vert || "",
     "srcBodyVert": attachments.displace_vert || ""
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.colorize_head_frag,

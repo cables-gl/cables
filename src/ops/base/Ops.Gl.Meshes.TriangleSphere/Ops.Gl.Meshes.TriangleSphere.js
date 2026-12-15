@@ -7,7 +7,7 @@ const
     render = op.inTrigger("render"),
     next = op.outTrigger("next"),
     inIterations = op.inInt("Iterations", 4),
-    geomOut = op.outObject("Geometry", null, "geometry"),
+    geomOut = op.outObject("Geometry",null,"geometry"),
     flat = op.inBool("Flat", false),
     inDraw = op.inBool("Draw", true);
 
@@ -16,13 +16,13 @@ let verts = [];
 let geom = null;
 let mesh = null;
 let needsUpdate = true;
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 flat.onChange =
-    inIterations.onChange = () =>
-    {
-        needsUpdate = true;
-    };
+inIterations.onChange = () =>
+{
+    needsUpdate = true;
+};
 
 render.onTriggered = function ()
 {
@@ -45,8 +45,7 @@ function index(verts, geom)
 {
     const num = verts.length / 3;
     const arr = [];
-    const ind = [],
-        tc = [];
+    const ind = [], tc = [];
 
     for (let i = 0; i < num; i++)
     {
@@ -91,8 +90,7 @@ function generate()
     let i, it;
     const p = [[0, 0, 1], [0, 0, -1], [-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]];
 
-    let nt = 0,
-        ntold;
+    let nt = 0, ntold;
 
     /* Create the level 0 object */
     const a = 1 / Math.sqrt(2.0);
@@ -106,30 +104,14 @@ function generate()
     {
         f[i] = [[], [], []];
     }
-    f[0][0] = p[0];
-    f[0][1] = p[3];
-    f[0][2] = p[4];
-    f[1][0] = p[0];
-    f[1][1] = p[4];
-    f[1][2] = p[5];
-    f[2][0] = p[0];
-    f[2][1] = p[5];
-    f[2][2] = p[2];
-    f[3][0] = p[0];
-    f[3][1] = p[2];
-    f[3][2] = p[3];
-    f[4][0] = p[1];
-    f[4][1] = p[4];
-    f[4][2] = p[3];
-    f[5][0] = p[1];
-    f[5][1] = p[5];
-    f[5][2] = p[4];
-    f[6][0] = p[1];
-    f[6][1] = p[2];
-    f[6][2] = p[5];
-    f[7][0] = p[1];
-    f[7][1] = p[3];
-    f[7][2] = p[2];
+    f[0][0] = p[0]; f[0][1] = p[3]; f[0][2] = p[4];
+    f[1][0] = p[0]; f[1][1] = p[4]; f[1][2] = p[5];
+    f[2][0] = p[0]; f[2][1] = p[5]; f[2][2] = p[2];
+    f[3][0] = p[0]; f[3][1] = p[2]; f[3][2] = p[3];
+    f[4][0] = p[1]; f[4][1] = p[4]; f[4][2] = p[3];
+    f[5][0] = p[1]; f[5][1] = p[5]; f[5][2] = p[4];
+    f[6][0] = p[1]; f[6][1] = p[2]; f[6][2] = p[5];
+    f[7][0] = p[1]; f[7][1] = p[3]; f[7][2] = p[2];
     nt = 8;
 
     if (iterations > 1)
@@ -141,9 +123,7 @@ function generate()
             ntold = nt;
             for (i = 0; i < ntold; i++)
             {
-                const pa = [],
-                    pb = [],
-                    pc = [];
+                const pa = [], pb = [], pc = [];
                 pa[0] = (f[i][0][0] + f[i][1][0]) / 2;
                 pa[1] = (f[i][0][1] + f[i][1][1]) / 2;
                 pa[2] = (f[i][0][2] + f[i][1][2]) / 2;
@@ -159,20 +139,11 @@ function generate()
                 normalize(pc);
 
                 f.push([]);
-                f[nt][0] = f[i][0];
-                f[nt][1] = pa;
-                f[nt][2] = pc;
-                nt++;
+                f[nt][0] = f[i][0]; f[nt][1] = pa; f[nt][2] = pc; nt++;
                 f.push([]);
-                f[nt][0] = pa;
-                f[nt][1] = f[i][1];
-                f[nt][2] = pb;
-                nt++;
+                f[nt][0] = pa; f[nt][1] = f[i][1]; f[nt][2] = pb; nt++;
                 f.push([]);
-                f[nt][0] = pb;
-                f[nt][1] = f[i][2];
-                f[nt][2] = pc;
-                nt++;
+                f[nt][0] = pb; f[nt][1] = f[i][2]; f[nt][2] = pc; nt++;
 
                 f[i][0] = pa;
                 f[i][1] = pb;
@@ -181,7 +152,7 @@ function generate()
         }
     }
 
-    if (!geom) geom = new CGL.Geometry(op.name);
+    if (!geom)geom = new CGL.Geometry(op.name);
     geom.clear();
 
     verts = f.flat(Infinity);
@@ -191,7 +162,7 @@ function generate()
     {
         geom.unIndex();
         const indices = [];
-        for (i = 0; i < verts.length / 3; i++) indices.push(i);
+        for (i = 0; i < verts.length / 3; i++)indices.push(i);
         geom.vertices = verts;
         geom.verticesIndices = indices;
     }

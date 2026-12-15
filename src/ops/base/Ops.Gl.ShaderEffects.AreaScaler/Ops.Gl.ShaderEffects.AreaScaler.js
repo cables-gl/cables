@@ -1,3 +1,4 @@
+
 op.render = op.inTrigger("render");
 op.trigger = op.outTrigger("trigger");
 
@@ -46,6 +47,7 @@ function updateToZero()
     needsUpdateToZero = false;
 }
 
+
 op.render.onLinkChanged = removeModule;
 
 op.render.onTriggered = function ()
@@ -56,15 +58,16 @@ op.render.onTriggered = function ()
         return;
     }
 
+
     if (CABLES.UI)
     {
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
 
         if (cgl.shouldDrawHelpers(op))
         {
@@ -75,18 +78,20 @@ op.render.onTriggered = function ()
         }
     }
 
+
     if (cgl.getShader() != shader)
     {
         if (shader) removeModule();
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": srcHeadVert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
+
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         inStrength.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "strength", inStrength);
@@ -97,7 +102,8 @@ op.render.onTriggered = function ()
         z.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "z", z);
     }
 
-    if (needsUpdateToZero) updateToZero();
+
+    if (needsUpdateToZero)updateToZero();
 
     if (!shader) return;
 

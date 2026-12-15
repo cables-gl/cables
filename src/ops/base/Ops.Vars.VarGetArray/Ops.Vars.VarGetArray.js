@@ -17,8 +17,7 @@ function updateVarNamesDropdown()
         const varnames = [];
         const vars = op.patch.getVars();
 
-        for (const i in vars)
-            if (i != "0" && vars[i].type == "array") varnames.push(i);
+        for (const i in vars) if (i != "0" && vars[i].type == "array") varnames.push(i);
 
         // varnames.push('+ create new one');
         op.varName.uiAttribs.values = varnames;
@@ -63,6 +62,7 @@ function init()
         op.setTitle("#invalid");
     }
 }
+
 
 function onChange(v)
 {

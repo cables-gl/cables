@@ -3,7 +3,7 @@ let valuePorts = [];
 let result = op.outArray("Result");
 
 idx.onChange =
-    idx.onLinkChanged = update;
+idx.onLinkChanged = update;
 op.on("init", update);
 
 for (let i = 0; i < 10; i++)
@@ -24,12 +24,14 @@ function update()
         result.setRef([]);
 }
 
+
 /* minimalcore:start */
 function updateUi()
 {
-    if (!CABLES.UI) return;
-    for (let i = 0; i < valuePorts.length; i++) valuePorts[i].setUiAttribs({ arrow: i == idx.get() })
+  if(!CABLES.UI)return;
+  for (let i = 0; i < valuePorts.length; i++) valuePorts[i].setUiAttribs({arrow:i==idx.get()})
 }
-idx.on("change", updateUi);
+idx.on("change",updateUi);
 updateUi();
 /* minimalcore:end */
+

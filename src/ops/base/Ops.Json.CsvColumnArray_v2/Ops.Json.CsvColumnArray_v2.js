@@ -5,7 +5,7 @@ const
     result = op.outArray("Result");
 
 colName.onChange =
-    inNumbers.onChange =
+inNumbers.onChange =
     inArr.onChange = update;
 
 function update()

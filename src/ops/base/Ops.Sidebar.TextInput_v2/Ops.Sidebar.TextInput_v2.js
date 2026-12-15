@@ -54,7 +54,7 @@ function setAttribs()
 
 function creatElement()
 {
-    if (input) input.remove();
+    if (input)input.remove();
     if (!inTextArea.get())
     {
         input = document.createElement("input");
@@ -78,7 +78,7 @@ function creatElement()
         if (event.key === "Enter")
         {
             outKeyEnter.trigger();
-            if (inEnterPd.get()) event.preventDefault();
+            if (inEnterPd.get())event.preventDefault();
         }
 
         if (event.key === "Escape")
@@ -191,7 +191,7 @@ function showElement(el)
 
 function hideElement(el)
 {
-    if (el) el.style.display = "none";
+    if (el)el.style.display = "none";
 }
 
 function onDelete()

@@ -6,17 +6,17 @@ let newArr = [];
 outArray.set(newArr);
 
 count.onChange =
-    inArray.onChange = function ()
-    {
-        let arr = inArray.get();
-        if (!arr) return;
+inArray.onChange = function ()
+{
+    let arr = inArray.get();
+    if (!arr) return;
 
-        let rotateIndex = -count.get();
+    let rotateIndex = -count.get();
 
-        newArr = rotate(inArray.get(), rotateIndex, 0);
-        outArray.set(null);
-        outArray.set(newArr);
-    };
+    newArr = rotate(inArray.get(), rotateIndex, 0);
+    outArray.set(null);
+    outArray.set(newArr);
+};
 
 // https://gist.github.com/aubergene/7ecfe624199e68f60258
 function rotate(array, n, guard)

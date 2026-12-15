@@ -45,9 +45,9 @@ function doTransform()
 
     mat4.translate(myMat, myMat, [transX.get(), transY.get(), transZ.get()]);
 
-    if (rotX.get() !== 0) mat4.rotateX(myMat, myMat, rotX.get() * CGL.DEG2RAD);
-    if (rotY.get() !== 0) mat4.rotateY(myMat, myMat, rotY.get() * CGL.DEG2RAD);
-    if (rotZ.get() !== 0) mat4.rotateZ(myMat, myMat, rotZ.get() * CGL.DEG2RAD);
+    if (rotX.get() !== 0)mat4.rotateX(myMat, myMat, rotX.get() * CGL.DEG2RAD);
+    if (rotY.get() !== 0)mat4.rotateY(myMat, myMat, rotY.get() * CGL.DEG2RAD);
+    if (rotZ.get() !== 0)mat4.rotateZ(myMat, myMat, rotZ.get() * CGL.DEG2RAD);
 
     mat4.scale(myMat, myMat, [scaleX.get(), scaleY.get(), scaleZ.get()]);
 

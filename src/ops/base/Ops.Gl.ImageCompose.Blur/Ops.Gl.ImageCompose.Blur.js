@@ -49,9 +49,9 @@ function fullScreenBlurWarning()
 let dir = 0;
 direction.onChange = function ()
 {
-    if (direction.get() == "both") dir = 0;
-    if (direction.get() == "horizontal") dir = 1;
-    if (direction.get() == "vertical") dir = 2;
+    if (direction.get() == "both")dir = 0;
+    if (direction.get() == "horizontal")dir = 1;
+    if (direction.get() == "vertical")dir = 2;
 };
 
 let mask = op.inTexture("mask");

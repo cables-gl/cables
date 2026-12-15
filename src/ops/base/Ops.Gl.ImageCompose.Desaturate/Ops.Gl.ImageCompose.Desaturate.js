@@ -14,13 +14,13 @@ let amountUniform = new CGL.Uniform(shader, "f", "amount", amount);
 
 invertMask.onChange = function ()
 {
-    if (invertMask.get()) shader.define("INVERTMASK");
+    if (invertMask.get())shader.define("INVERTMASK");
     else shader.removeDefine("INVERTMASK");
 };
 
 inMask.onChange = function ()
 {
-    if (inMask.get()) shader.define("MASK");
+    if (inMask.get())shader.define("MASK");
     else shader.removeDefine("MASK");
 };
 

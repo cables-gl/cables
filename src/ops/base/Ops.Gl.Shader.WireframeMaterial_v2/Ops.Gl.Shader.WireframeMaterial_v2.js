@@ -33,6 +33,8 @@ function setDefines()
     fa.setUiAttribs({ "greyout": !fill.get() });
 }
 
+
+
 let doRender = function ()
 {
     cgl.pushDepthTest(enableDepth.get());

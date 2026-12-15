@@ -36,34 +36,34 @@ const isChromeBool = pf.name === "Chrome" || pf.name === "Chrome Mobile";
 const isBlinkBool = pf.layout === "Blink";
 const isFirefoxBool = pf.name === "Firefox" || pf.name === "Firefox Mobile" || pf.name === "Firefox for iOS";
 
-const isLinuxBool = osFamily === "Linux" ||
-    osFamily === "Ubuntu" ||
-    osFamily === "SuSE" ||
-    osFamily === "Fedora" ||
-    osFamily === "OpenBSD" ||
-    osFamily === "Debian" ||
-    osFamily === "Red Hat";
+const isLinuxBool = osFamily === "Linux"
+    || osFamily === "Ubuntu"
+    || osFamily === "SuSE"
+    || osFamily === "Fedora"
+    || osFamily === "OpenBSD"
+    || osFamily === "Debian"
+    || osFamily === "Red Hat";
 
 const isMacBool = osFamily === "Mac" || osFamily === "Macintosh" || osFamily === "Mac OS X" || osFamily === "OS X";
 const isWindowsBool = osFamily === "Windows" || osFamily === "Windows 98;";
 const isAndroidBool = osFamily === "Android";
 const isIosBool = osFamily === "iOS";
 const isMobileBool = (osFamily === "webOS" // LG mobile phones
-        ||
-        osFamily === "Windows Phone" ||
-        osFamily === "Android" ||
-        osFamily === "iOS") ||
-    (pf.name === "Chrome Mobile" ||
-        pf.name === "Firefox for iOS" ||
-        pf.name === "Firefox Mobile" ||
-        pf.name === "IE Mobile" ||
-        pf.name === "Opera Mobile");
+    || osFamily === "Windows Phone"
+    || osFamily === "Android"
+    || osFamily === "iOS")
+    ||
+    (pf.name === "Chrome Mobile"
+    || pf.name === "Firefox for iOS"
+    || pf.name === "Firefox Mobile"
+    || pf.name === "IE Mobile"
+    || pf.name === "Opera Mobile");
 const isElectronBool = pf.name === "Electron";
 
 const isTouchDevice = (
     ("ontouchstart" in window) ||
-    (navigator.maxTouchPoints > 0) ||
-    (navigator.msMaxTouchPoints > 0));
+        (navigator.maxTouchPoints > 0) ||
+        (navigator.msMaxTouchPoints > 0));
 
 isMobile.set(isMobileBool);
 isTouch.set(isTouchDevice);

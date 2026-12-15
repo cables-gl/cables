@@ -15,8 +15,8 @@ exec.onTriggered = calc;
 let inp = 0;
 inputType.onChange = () =>
 {
-    if (inputType.get() == "Pixel") inp = 0;
-    else if (inputType.get() == "-1 to 1") inp = 1;
+    if (inputType.get() == "Pixel")inp = 0;
+    else if (inputType.get() == "-1 to 1")inp = 1;
 };
 
 function calc()

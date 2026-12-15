@@ -78,17 +78,16 @@ function loadAnims(gltf)
             const bufferOut = gltf.accBuffers[sampler.output];
 
             let numComps = 1;
-            if (accOut.type == "VEC2") numComps = 2;
-            else if (accOut.type == "VEC3") numComps = 3;
-            else if (accOut.type == "VEC4") numComps = 4;
+            if (accOut.type == "VEC2")numComps = 2;
+            else if (accOut.type == "VEC3")numComps = 3;
+            else if (accOut.type == "VEC4")numComps = 4;
 
             const anims = [];
 
             for (let k = 0; k < numComps; k++) anims.push(new CABLES.Anim());
 
             if (sampler.interpolation == "LINEAR") {}
-            else if (sampler.interpolation == "STEP")
-                for (k = 0; k < numComps; k++) anims[k].defaultEasing = 1;
+            else if (sampler.interpolation == "STEP") for (k = 0; k < numComps; k++) anims[k].defaultEasing = 1;
             else console.warn("[gltf] unknown interpolation", sampler.interpolation);
 
             for (let j = 0; j < bufferIn.length; j++)
@@ -108,8 +107,7 @@ function loadAnims(gltf)
 
 function parseGltf(arrayBuffer)
 {
-    let j = 0,
-        i = 0;
+    let j = 0, i = 0;
 
     const gltf = new Gltf();
 
@@ -158,10 +156,10 @@ function parseGltf(arrayBuffer)
             const view = views[acc.bufferView];
 
             let numComps = 0;
-            if (acc.type == "SCALAR") numComps = 1;
-            else if (acc.type == "VEC2") numComps = 2;
-            else if (acc.type == "VEC3") numComps = 3;
-            else if (acc.type == "VEC4") numComps = 4;
+            if (acc.type == "SCALAR")numComps = 1;
+            else if (acc.type == "VEC2")numComps = 2;
+            else if (acc.type == "VEC3")numComps = 3;
+            else if (acc.type == "VEC4")numComps = 4;
             else console.error("unknown accessor type", acc.type);
 
             const num = acc.count * numComps;
@@ -181,7 +179,7 @@ function parseGltf(arrayBuffer)
                 {
                     dataBuff[j] = chunks[1].dataView.getFloat32(accPos, le);
 
-                    if (stride != 4 && (j + 1) % numComps === 0) accPos += stride - (numComps * 4);
+                    if (stride != 4 && (j + 1) % numComps === 0)accPos += stride - (numComps * 4);
                     accPos += 4;
                 }
             }

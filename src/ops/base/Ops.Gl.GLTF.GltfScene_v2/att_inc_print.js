@@ -2,7 +2,7 @@ let tab = null;
 
 function closeTab()
 {
-    if (tab) gui.mainTabs.closeTab(tab.id);
+    if (tab)gui.mainTabs.closeTab(tab.id);
 }
 
 function printNode(html, node, level)
@@ -19,7 +19,7 @@ function printNode(html, node, level)
         // var identClass=last?"identnormal":"identlast";
 
         let identClass = "identBg";
-        if (i == 0) identClass = "identBgLevel0";
+        if (i == 0)identClass = "identBgLevel0";
         // if(i==level-1)identClass="identBgLast";
         ident += "<td class=\"ident  " + identClass + "\" ><div style=\"\"></div></td>";
     }
@@ -27,7 +27,7 @@ function printNode(html, node, level)
     html += ident;
     html += "<td colspan=\"" + (20 - level) + "\">";
 
-    if (node.mesh && node.mesh.meshes.length) html += "<span class=\"icon icon-cube\"></span>&nbsp;";
+    if (node.mesh && node.mesh.meshes.length)html += "<span class=\"icon icon-cube\"></span>&nbsp;";
     else html += "<span class=\"icon icon-circle\"></span> &nbsp;";
 
     html += node.name;
@@ -65,7 +65,7 @@ function printNode(html, node, level)
     html += "</td>";
     html += "<td>";
     let hideclass = "";
-    if (node.hidden) hideclass = "node-hidden";
+    if (node.hidden)hideclass = "node-hidden";
 
     html += "Expose: ";
     html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeNode('" + node.name + "',true)\" class=\"treebutton\">Hierarchy</a>";
@@ -91,6 +91,7 @@ function printMaterial(mat, idx)
     html += " <td>" + mat.name + "</td>";
     // html+=' <td><a onclick="" class="treebutton">Assign</a><td>';
 
+
     html += " <td>";
     if (mat.pbrMetallicRoughness && mat.pbrMetallicRoughness.baseColorFactor)
     {
@@ -106,7 +107,9 @@ function printMaterial(mat, idx)
     html += " <td style=\"\">" + (gltf.shaders[idx] ? "-" : "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').assignMaterial('" + mat.name + "')\" class=\"treebutton\">Assign</a>") + "<td>";
     html += "<td>";
 
+
     // console.log();
+
 
     html += "</tr>";
     return html;
@@ -122,7 +125,9 @@ function printInfo()
 
     let html = "<div style=\"overflow:scroll;width:100%;height:100%\">";
 
+
     html += "generator:" + gltf.json.asset.generator;
+
 
     if (!gltf.json.materials || gltf.json.materials.length == 0)
     {
@@ -175,6 +180,7 @@ function printInfo()
     html += " <th>Attributes</th>";
     html += "</tr>";
 
+
     let sizeBufferViews = [];
     sizes.meshes = 0;
 
@@ -210,6 +216,7 @@ function printInfo()
 
         html += "</tr>";
 
+
         for (var j = 0; j < gltf.json.meshes[i].primitives.length; j++)
         {
             var bufView = gltf.json.accessors[gltf.json.meshes[i].primitives[j].indices].bufferView;
@@ -219,6 +226,7 @@ function printInfo()
                 sizeBufferViews.push(bufView);
                 sizes.meshes += gltf.json.bufferViews[bufView].byteLength;
             }
+
 
             for (let k in gltf.json.meshes[i].primitives[j].attributes)
             {
@@ -234,6 +242,7 @@ function printInfo()
         }
     }
     html += "</table>";
+
 
     if (gltf.json.animations)
     {
@@ -268,6 +277,7 @@ function printInfo()
                 }
             }
 
+
             for (var j = 0; j < gltf.json.animations[i].channels.length; j++)
             {
                 html += "<tr>";
@@ -283,7 +293,9 @@ function printInfo()
 
                 html += "  <td>" + smplr.interpolation + "</td>";
 
-                html += "  <td>" + gltf.json.accessors[smplr.output].count; + "</td>";
+
+                html += "  <td>" + gltf.json.accessors[smplr.output].count; +"</td>";
+
 
                 html += "</tr>";
             }
@@ -320,7 +332,7 @@ function printInfo()
             html += "<td>";
 
             let name = gltf.json.images[i].name;
-            if (name === undefined) name = gltf.json.images[i].bufferView;
+            if (name === undefined)name = gltf.json.images[i].bufferView;
 
             html += "<a onclick=\"gui.corePatch().getOpById('" + op.id + "').exposeTexture('" + name + "')\" class=\"treebutton\">Expose</a>";
             html += "</td>";
@@ -329,6 +341,7 @@ function printInfo()
         }
         html += "</table>";
     }
+
 
     if (gltf.json.cameras)
     {
@@ -359,9 +372,11 @@ function printInfo()
         html += "</table>";
     }
 
+
     // html+='data size: '+;
     const sizeBin = gltf.json.buffers[0].byteLength;
     html += "<h3>Binary Data (" + readableSize(sizeBin) + ")</h3>";
+
 
     html += "<table class=\"table treetable\">";
     html += "<tr>";

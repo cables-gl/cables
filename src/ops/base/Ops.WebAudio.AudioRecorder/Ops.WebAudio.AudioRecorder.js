@@ -114,16 +114,16 @@ inStartRecording.onTriggered = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            return;
-        case STATES.PROCESSING:
-            return;
-        case STATES.PLAYING:
-            return;
-        case STATES.READY:
-            break;
-        case STATES.IDLING:
-            break;
+    case STATES.RECORDING:
+        return;
+    case STATES.PROCESSING:
+        return;
+    case STATES.PLAYING:
+        return;
+    case STATES.READY:
+        break;
+    case STATES.IDLING:
+        break;
     }
 
     if (!inAudio.get())
@@ -147,16 +147,16 @@ inStopRecording.onTriggered = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            break;
-        case STATES.PROCESSING:
-            return;
-        case STATES.PLAYING:
-            return;
-        case STATES.READY:
-            return;
-        case STATES.IDLING:
-            return;
+    case STATES.RECORDING:
+        break;
+    case STATES.PROCESSING:
+        return;
+    case STATES.PLAYING:
+        return;
+    case STATES.READY:
+        return;
+    case STATES.IDLING:
+        return;
     }
 
     op.setUiError("recording", null);
@@ -173,17 +173,17 @@ inStartPlayback.onTriggered = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            return;
-        case STATES.PROCESSING:
-            return;
-        case STATES.PLAYING:
-            return;
-        case STATES.READY:
-            break;
-        case STATES.IDLING:
-            // if (loopSource) break;
-            return;
+    case STATES.RECORDING:
+        return;
+    case STATES.PROCESSING:
+        return;
+    case STATES.PLAYING:
+        return;
+    case STATES.READY:
+        break;
+    case STATES.IDLING:
+        // if (loopSource) break;
+        return;
     }
 
     op.setUiError("readyPlayback", null);
@@ -199,16 +199,16 @@ inStopPlayback.onTriggered = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            return;
-        case STATES.PROCESSING:
-            return;
-        case STATES.PLAYING:
-            break;
-        case STATES.READY:
-            return;
-        case STATES.IDLING:
-            return;
+    case STATES.RECORDING:
+        return;
+    case STATES.PROCESSING:
+        return;
+    case STATES.PLAYING:
+        break;
+    case STATES.READY:
+        return;
+    case STATES.IDLING:
+        return;
     }
 
     op.setUiError("playingLoop", null);
@@ -270,17 +270,17 @@ inClearBuffer.onTriggered = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            return;
-        case STATES.PROCESSING:
-            return;
-        case STATES.PLAYING:
-            op.setUiError("playingLoop", null);
-            break;
-        case STATES.READY:
-            break;
-        case STATES.IDLING:
-            break;
+    case STATES.RECORDING:
+        return;
+    case STATES.PROCESSING:
+        return;
+    case STATES.PLAYING:
+        op.setUiError("playingLoop", null);
+        break;
+    case STATES.READY:
+        break;
+    case STATES.IDLING:
+        break;
     }
 
     if (!audioBuffer) return;
@@ -323,16 +323,16 @@ inAudio.onLinkChanged = () =>
     {
         switch (state)
         {
-            case STATES.RECORDING:
-                break;
-            case STATES.PROCESSING:
-                return;
-            case STATES.PLAYING:
-                return;
-            case STATES.READY:
-                return;
-            case STATES.IDLING:
-                return;
+        case STATES.RECORDING:
+            break;
+        case STATES.PROCESSING:
+            return;
+        case STATES.PLAYING:
+            return;
+        case STATES.READY:
+            return;
+        case STATES.IDLING:
+            return;
         }
 
         mediaRecorder.stop();
@@ -346,17 +346,17 @@ op.onDelete = () =>
 {
     switch (state)
     {
-        case STATES.RECORDING:
-            mediaRecorder.stop();
-            break;
-        case STATES.PROCESSING:
-            break;
-        case STATES.PLAYING:
-            break;
-        case STATES.READY:
-            break;
-        case STATES.IDLING:
-            break;
+    case STATES.RECORDING:
+        mediaRecorder.stop();
+        break;
+    case STATES.PROCESSING:
+        break;
+    case STATES.PLAYING:
+        break;
+    case STATES.READY:
+        break;
+    case STATES.IDLING:
+        break;
     }
     if (isIOS) mediaRecorder.terminateWorker();
 };

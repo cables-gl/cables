@@ -23,8 +23,7 @@ function generate()
     {
         parentEle.removeChild(parentEle.lastChild);
     }
-    const q = new QRCode(parentEle,
-    {
+    const q = new QRCode(parentEle, {
         "text": text.get(),
         "width": 256,
         "height": 256,

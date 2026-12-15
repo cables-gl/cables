@@ -20,11 +20,11 @@ op.toWorkPortsNeedToBeLinked(trigger);
 trigger.onTriggered = doRender;
 
 trigger.onLinkChanged =
-    inName.onLinkChanged =
-    inName.onChange = () =>
-    {
-        testBody = null;
-    };
+inName.onLinkChanged =
+inName.onChange = () =>
+{
+    testBody = null;
+};
 
 function findbody(world)
 {

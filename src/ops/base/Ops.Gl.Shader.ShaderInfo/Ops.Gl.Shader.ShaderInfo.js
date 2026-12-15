@@ -42,8 +42,7 @@ function showCodeModal(title, code, type)
 
     html += "<pre><code class=\"" + (type || "javascript") + "\">" + code + "</code></pre>";
 
-    new CABLES.UI.ModalDialog(
-    {
+    new CABLES.UI.ModalDialog({
         "title": title,
         "html": html
     });
@@ -132,8 +131,7 @@ exec.onTriggered = function ()
         const json = [];
         for (let i = 0; i < shader._uniforms.length; i++)
         {
-            json.push(
-            {
+            json.push({
                 "validLoc": shader._uniforms[i]._isValidLoc(),
                 "name": shader._uniforms[i]._name,
                 "type": shader._uniforms[i]._type,

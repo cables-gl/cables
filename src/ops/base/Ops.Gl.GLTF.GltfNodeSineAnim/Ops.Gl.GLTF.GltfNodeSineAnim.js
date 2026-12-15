@@ -14,7 +14,7 @@ const cgl = op.patch.cgl;
 let scene = null;
 
 op.onDelete =
-    inExec.onLinkChanged = remove;
+inExec.onLinkChanged = remove;
 
 function remove()
 {

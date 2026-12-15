@@ -22,7 +22,7 @@ update();
 function update()
 {
     let div = 1;
-    if (inUnit.get() == "CSS") div = op.patch.cgl.pixelDensity;
+    if (inUnit.get() == "CSS")div = op.patch.cgl.pixelDensity;
     height.set(cgl.canvasHeight);
     width.set(cgl.canvasWidth);
 

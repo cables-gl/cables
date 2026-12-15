@@ -57,7 +57,7 @@ function testCollision(bodyA, bodyB)
     else
     if (
         (bodyB.type === SHAPE_SPHERE && bodyA.type === SHAPE_POINT) ||
-        (bodyA.type === SHAPE_SPHERE && bodyB.type === SHAPE_POINT)
+                    (bodyA.type === SHAPE_SPHERE && bodyB.type === SHAPE_POINT)
     )
     {
         let bodyPoint = bodyA;
@@ -80,14 +80,13 @@ function testCollision(bodyA, bodyB)
                 "body0": bodyA,
                 "name0": bodyA.name,
                 "body1": bodyB,
-                "name1": bodyB.name
-            };
+                "name1": bodyB.name };
         }
     }
     else
     if (
         (bodyB.type === SHAPE_AABB && bodyA.type === SHAPE_POINT) ||
-        (bodyA.type === SHAPE_AABB && bodyB.type === SHAPE_POINT)
+                    (bodyA.type === SHAPE_AABB && bodyB.type === SHAPE_POINT)
     )
     {
         let bodyPoint = bodyA;
@@ -109,8 +108,7 @@ function testCollision(bodyA, bodyB)
                 "body0": bodyA,
                 "name0": bodyA.name,
                 "body1": bodyB,
-                "name1": bodyB.name
-            };
+                "name1": bodyB.name };
         }
     }
     else
@@ -164,7 +162,7 @@ function checkCollisions()
             if (i != j)
             {
                 const c = testCollision(bodies[i], bodies[j]);
-                if (c) collisions.push(c);
+                if (c)collisions.push(c);
             }
         }
     }

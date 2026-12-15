@@ -1,130 +1,152 @@
-var cgl = op.patch.cgl;
 
-op.render = op.addInPort(new CABLES.Port(this, "render", CABLES.Port.TYPE_FUNCTION));
-op.trigger = op.addOutPort(new CABLES.Port(this, "trigger", CABLES.Port.TYPE_FUNCTION));
+var cgl=op.patch.cgl;
 
-var inScale = op.inFloat("Scale", 1);
-var inSize = op.inFloat("Size", 1);
-var inStrength = op.inFloat("Strength", 1);
-var inSmooth = op.inBool("Smooth", true);
+op.render=op.addInPort(new CABLES.Port(this,"render",CABLES.Port.TYPE_FUNCTION));
+op.trigger=op.addOutPort(new CABLES.Port(this,"trigger",CABLES.Port.TYPE_FUNCTION));
 
-var x = op.inFloat("x");
-var y = op.inFloat("y");
-var z = op.inFloat("z");
+var inScale=op.inFloat("Scale",1);
+var inSize=op.inFloat("Size",1);
+var inStrength=op.inFloat("Strength",1);
+var inSmooth=op.inBool("Smooth",true);
 
-var scrollx = op.inFloat("Scroll X");
-var scrolly = op.inFloat("Scroll Y");
-var scrollz = op.inFloat("Scroll Z");
+var x=op.inFloat("x");
+var y=op.inFloat("y");
+var z=op.inFloat("z");
 
-var doX = op.inBool("Deform X", true);
-var doY = op.inBool("Deform Y", true);
-var doZ = op.inBool("Deform Z", true);
+var scrollx=op.inFloat("Scroll X");
+var scrolly=op.inFloat("Scroll Y");
+var scrollz=op.inFloat("Scroll Z");
 
-var shader = null;
+var doX=op.inBool("Deform X",true);
+var doY=op.inBool("Deform Y",true);
+var doZ=op.inBool("Deform Z",true);
 
-var inWorldSpace = op.inBool("WorldSpace");
 
-var srcHeadVert = attachments.perlin_deformer_vert;
+var shader=null;
 
-doX.onChange = updateAxis;
-doY.onChange = updateAxis;
-doZ.onChange = updateAxis;
+var inWorldSpace=op.inBool("WorldSpace");
 
-var srcBodyVert = attachments.perlin_deformer_body_vert;
-// .endl()+'#ifndef MOD_WORLDSPACE'
-// .endl()+'   pos=MOD_deform(pos);'
-// .endl()+'#endif'
-// .endl()+'#ifdef MOD_WORLDSPACE'
-// .endl()+'   pos=MOD_deform(mMatrix*pos);'
-// .endl()+'#endif'
-// .endl();
 
-var moduleVert = null;
+var srcHeadVert=attachments.perlin_deformer_vert;
+
+doX.onChange=updateAxis;
+doY.onChange=updateAxis;
+doZ.onChange=updateAxis;
+
+
+var srcBodyVert=attachments.perlin_deformer_body_vert;
+    // .endl()+'#ifndef MOD_WORLDSPACE'
+    // .endl()+'   pos=MOD_deform(pos);'
+    // .endl()+'#endif'
+    // .endl()+'#ifdef MOD_WORLDSPACE'
+    // .endl()+'   pos=MOD_deform(mMatrix*pos);'
+    // .endl()+'#endif'
+    // .endl();
+
+var moduleVert=null;
 
 function removeModule()
 {
-    if (shader && moduleVert) shader.removeModule(moduleVert);
-    shader = null;
+    if(shader && moduleVert) shader.removeModule(moduleVert);
+    shader=null;
 }
 
-op.render.onLinkChanged = removeModule;
 
-inWorldSpace.onChange = updateWorldspace;
+op.render.onLinkChanged=removeModule;
+
+
+inWorldSpace.onChange=updateWorldspace;
 
 function updateWorldspace()
 {
-    if (!shader) return;
-    if (inWorldSpace.get()) shader.define(moduleVert.prefix + "WORLDSPACE");
-    else shader.removeDefine(moduleVert.prefix + "WORLDSPACE");
+    if(!shader)return;
+    if(inWorldSpace.get()) shader.define(moduleVert.prefix+"WORLDSPACE");
+        else shader.removeDefine(moduleVert.prefix+"WORLDSPACE");
 }
 
 function updateAxis()
 {
-    if (!shader) return;
-    shader.removeDefine(moduleVert.prefix + "DO_X");
-    shader.removeDefine(moduleVert.prefix + "DO_Y");
-    shader.removeDefine(moduleVert.prefix + "DO_Z");
-    if (doX.get()) shader.define(moduleVert.prefix + "DO_X");
-    if (doY.get()) shader.define(moduleVert.prefix + "DO_Y");
-    if (doZ.get()) shader.define(moduleVert.prefix + "DO_Z");
+    if(!shader)return;
+    shader.removeDefine(moduleVert.prefix+"DO_X");
+    shader.removeDefine(moduleVert.prefix+"DO_Y");
+    shader.removeDefine(moduleVert.prefix+"DO_Z");
+    if(doX.get()) shader.define(moduleVert.prefix+"DO_X");
+    if(doY.get()) shader.define(moduleVert.prefix+"DO_Y");
+    if(doZ.get()) shader.define(moduleVert.prefix+"DO_Z");
 
 }
 
-op.render.onTriggered = function ()
+
+op.render.onTriggered=function()
 {
-    if (!cgl.getShader())
+    if(!cgl.getShader())
     {
-        op.trigger.trigger();
-        return;
+         op.trigger.trigger();
+         return;
     }
 
     if (cgl.shouldDrawHelpers(op))
     {
         cgl.pushModelMatrix();
-        mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
-        CABLES.GL_MARKER.drawSphere(op, inSize.get());
+        mat4.translate(cgl.mMatrix,cgl.mMatrix,[x.get(),y.get(),z.get()]);
+        CABLES.GL_MARKER.drawSphere(op,inSize.get());
         cgl.popModelMatrix();
     }
 
-    if (op.isCurrentUiOp())
+
+    if(op.isCurrentUiOp())
         gui.setTransformGizmo(
-        {
-            posX: x,
-            posY: y,
-            posZ: z
-        });
+            {
+                posX:x,
+                posY:y,
+                posZ:z
+            });
 
-    if (cgl.getShader() != shader)
+    if(cgl.getShader()!=shader)
     {
-        if (shader) removeModule();
-        shader = cgl.getShader();
+        if(shader) removeModule();
+        shader=cgl.getShader();
 
-        moduleVert = shader.addModule(
-        {
-            title: op.objName,
-            name: 'MODULE_VERTEX_POSITION',
-            srcHeadVert: srcHeadVert,
-            srcBodyVert: srcBodyVert
-        });
+        moduleVert=shader.addModule(
+            {
+                title:op.objName,
+                name:'MODULE_VERTEX_POSITION',
+                srcHeadVert:srcHeadVert,
+                srcBodyVert:srcBodyVert
+            });
 
-        inSize.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'size', inSize);
-        inStrength.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'strength', inStrength);
-        inSmooth.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'smooth', inSmooth);
-        inScale.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'scale', inScale);
+        inSize.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'size',inSize);
+        inStrength.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'strength',inStrength);
+        inSmooth.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'smooth',inSmooth);
+        inScale.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'scale',inScale);
 
-        scrollx.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'scrollx', scrollx);
-        scrolly.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'scrolly', scrolly);
-        scrollz.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'scrollz', scrollz);
+        scrollx.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'scrollx',scrollx);
+        scrolly.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'scrolly',scrolly);
+        scrollz.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'scrollz',scrollz);
 
-        x.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'x', x);
-        y.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'y', y);
-        z.uniform = new CGL.Uniform(shader, 'f', moduleVert.prefix + 'z', z);
+        x.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'x',x);
+        y.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'y',y);
+        z.uniform=new CGL.Uniform(shader,'f',moduleVert.prefix+'z',z);
 
         updateWorldspace();
         updateAxis();
     }
 
-    if (!shader) return;
+
+    if(!shader)return;
 
     op.trigger.trigger();
 };
+
+
+
+
+
+
+
+
+
+
+
+
+

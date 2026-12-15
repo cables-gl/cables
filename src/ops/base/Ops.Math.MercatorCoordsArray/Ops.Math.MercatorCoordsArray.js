@@ -29,8 +29,8 @@ function calcLat(lat, mapWidth, mapHeight)
 
 function update()
 {
-    const mapWidth = inMapWidth.get(); // 1.289672544080605;
-    const mapHeight = 1; // inMapHeight.get();// 1;
+    const mapWidth = inMapWidth.get();// 1.289672544080605;
+    const mapHeight = 1;// inMapHeight.get();// 1;
 
     const centerLon = calcLon(inCenterLon.get(), mapWidth, mapHeight);
     const centerLat = calcLat(inCenterLat.get(), mapWidth, mapHeight);
@@ -47,8 +47,8 @@ function update()
 
     for (let i = 0; i < arr.length; i += 2)
     {
-        const latitude = arr[i]; // inLat.get();
-        const longitude = arr[i + 1]; // inLon.get();
+        const latitude = arr[i];// inLat.get();
+        const longitude = arr[i + 1];// inLon.get();
 
         let lon = calcLon(longitude, mapWidth, mapHeight);
         let lat = calcLat(latitude, mapWidth, mapHeight);

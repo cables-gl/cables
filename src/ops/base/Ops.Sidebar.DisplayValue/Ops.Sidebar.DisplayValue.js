@@ -28,64 +28,49 @@ op.onDelete = onDelete;
 
 // functions
 
-function onValueChanged()
-{
+function onValueChanged() {
     value.textContent = valuePort.get();
 }
 
-function onLabelTextChanged()
-{
+function onLabelTextChanged() {
     var labelText = labelPort.get();
     label.textContent = labelText;
-    if (CABLES.UI)
-    {
-        op.setTitle('Value: ' + labelText);
+    if(CABLES.UI) {
+        op.setTitle('Value: ' + labelText);    
     }
 }
 
-function onParentChanged()
-{
+function onParentChanged() {
     var parent = parentPort.get();
-    if (parent && parent.parentElement)
-    {
+    if(parent && parent.parentElement) {
         parent.parentElement.appendChild(el);
         siblingsPort.set(null);
         siblingsPort.set(parent);
-    }
-    else
-    { // detach
-        if (el.parentElement)
-        {
-            el.parentElement.removeChild(el);
+    } else { // detach
+        if(el.parentElement) {
+            el.parentElement.removeChild(el);    
         }
     }
 }
 
-function showElement(el)
-{
-    if (el)
-    {
+function showElement(el) {
+    if(el) {
         el.style.display = 'block';
     }
 }
 
-function hideElement(el)
-{
-    if (el)
-    {
+function hideElement(el) {
+    if(el) {
         el.style.display = 'none';
     }
 }
 
-function onDelete()
-{
+function onDelete() {
     removeElementFromDOM(el);
 }
 
-function removeElementFromDOM(el)
-{
-    if (el && el.parentNode && el.parentNode.removeChild)
-    {
-        el.parentNode.removeChild(el);
+function removeElementFromDOM(el) {
+    if(el && el.parentNode && el.parentNode.removeChild) {
+        el.parentNode.removeChild(el);    
     }
 }

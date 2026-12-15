@@ -22,13 +22,13 @@ updateRepeat();
 
 textureMask.onChange = function ()
 {
-    if (textureMask.get()) shader.define("MASK");
+    if (textureMask.get())shader.define("MASK");
     else shader.removeDefine("MASK");
 };
 
 function updateRepeat()
 {
-    if (!repeat.get()) shader.define("NO_REPEAT");
+    if (!repeat.get())shader.define("NO_REPEAT");
     else shader.removeDefine("NO_REPEAT");
 }
 

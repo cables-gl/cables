@@ -4,7 +4,7 @@ const
     result = op.outBoolNum("result");
 
 bool0.onChange =
-    bool1.onChange = exec;
+bool1.onChange = exec;
 
 function exec()
 {

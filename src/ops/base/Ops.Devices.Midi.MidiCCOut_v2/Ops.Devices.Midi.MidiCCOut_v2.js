@@ -13,7 +13,7 @@ inExec.onTriggered = send;
 
 inCCValue.onChange = () =>
 {
-    if (inAuto.get()) send();
+    if (inAuto.get())send();
 };
 
 function send()

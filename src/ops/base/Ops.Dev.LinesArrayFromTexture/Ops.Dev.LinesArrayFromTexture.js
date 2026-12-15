@@ -13,8 +13,7 @@ let mesh = null;
 let numVerts = 0;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": 0,
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -50,7 +49,7 @@ function doRender()
 {
     mod.bind();
     if (!inTex.get() || !inTex.get().tex) return;
-    if (inTex.get()) mod.pushTexture("MOD_tex", inTex.get().tex);
+    if (inTex.get())mod.pushTexture("MOD_tex", inTex.get().tex);
 
     mod.setUniformValue("MOD_texSize", inTex.get().width + 1);
 
@@ -155,7 +154,7 @@ function setupMesh()
     // console.log("numVerts",numVerts);
     console.log("lines  numVerts", numVerts, texCoords.length / 2);
 
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
 
     // if (strip.get()) shader.glPrimitive = cgl.gl.LINES;
     // else

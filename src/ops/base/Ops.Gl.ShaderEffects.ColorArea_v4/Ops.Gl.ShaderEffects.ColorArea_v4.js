@@ -54,8 +54,7 @@ render.onTriggered = doRender;
 
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": 2,
     "title": vertModTitle,
     "name": "MODULE_VERTEX_POSITION",
@@ -63,8 +62,7 @@ mod.addModule(
     "srcBodyVert": srcBodyVert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.colorarea_head_frag,

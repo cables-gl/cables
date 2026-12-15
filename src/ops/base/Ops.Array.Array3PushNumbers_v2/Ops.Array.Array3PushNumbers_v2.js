@@ -12,23 +12,23 @@ const newArr = [];
 exePort.onTriggered = update;
 
 inReset.onTriggered =
-    inArrayPort.onChange = function ()
+inArrayPort.onChange = function ()
+{
+    let arr = inArrayPort.get();
+    if (!arr)
     {
-        let arr = inArrayPort.get();
-        if (!arr)
-        {
-            newArr.length = 0;
-            outArray.setRef([]);
-            return;
-        }
-        newArr.length = arr.length;
-        for (let i = 0; i < arr.length; i++)
-        {
-            newArr[i] = arr[i];
-        }
+        newArr.length = 0;
+        outArray.setRef([]);
+        return;
+    }
+    newArr.length = arr.length;
+    for (let i = 0; i < arr.length; i++)
+    {
+        newArr[i] = arr[i];
+    }
 
-        outArray.setRef(newArr);
-    };
+    outArray.setRef(newArr);
+};
 
 function update()
 {

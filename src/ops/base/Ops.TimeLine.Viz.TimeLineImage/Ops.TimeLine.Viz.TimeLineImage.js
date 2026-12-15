@@ -44,7 +44,8 @@ animPort.renderTimeLine = (tl) =>
             op.patch.loading.finished(loadingId);
         }, { "flip": false, "filter": CGL.Texture.FILTER_LINEAR });
     }
-    else {}
+    else
+    {}
 
     tl.rectInstancer.setTexture(texSlot, tex);
     rect.setTexture(texSlot);

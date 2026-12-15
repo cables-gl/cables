@@ -5,11 +5,11 @@ const
     outTex = op.outTexture("Result", CGL.Texture.getEmptyTexture(op.patch.cgl));
 
 inval.onLinkChanged =
-    inval.onChange = function ()
-    {
-        const v = inval.get();
-        if (inFilter.get() && (v == CGL.Texture.getEmptyTexture(op.patch.cgl) || v == null)) return;
+inval.onChange = function ()
+{
+    const v = inval.get();
+    if (inFilter.get() && (v == CGL.Texture.getEmptyTexture(op.patch.cgl) || v == null)) return;
 
-        outTex.set(v || CGL.Texture.getEmptyTexture(op.patch.cgl));
-        next.trigger();
-    };
+    outTex.set(v || CGL.Texture.getEmptyTexture(op.patch.cgl));
+    next.trigger();
+};

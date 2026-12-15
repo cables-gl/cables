@@ -26,8 +26,8 @@ inFftSize.onChange = function ()
 
 anData.onChange = function ()
 {
-    if (anData.get() == "Frequency") getFreq = true;
-    if (anData.get() == "Time Domain") getFreq = false;
+    if (anData.get() == "Frequency")getFreq = true;
+    if (anData.get() == "Time Domain")getFreq = false;
 };
 
 refresh.onTriggered = function ()

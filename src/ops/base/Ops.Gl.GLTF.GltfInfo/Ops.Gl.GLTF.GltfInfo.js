@@ -21,7 +21,7 @@ exec.onTriggered = () =>
         }
         outCamNames.set(arrCamNames);
     }
-    if (gltf.nodes) outNumNodes.set(gltf.nodes.length);
+    if (gltf.nodes)outNumNodes.set(gltf.nodes.length);
 
     outFileUrl.set(gltf.cables.fileUrl);
     outFilenameShort.set(gltf.cables.shortFileName);

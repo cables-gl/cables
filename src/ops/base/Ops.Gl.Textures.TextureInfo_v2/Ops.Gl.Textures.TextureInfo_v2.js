@@ -29,9 +29,9 @@ inTex.onChange = function ()
         outRatio.set(inTex.get().width / inTex.get().height);
 
         let strFilter = "unknown";
-        if (inTex.get().filter == CGL.Texture.FILTER_NEAREST) strFilter = "nearest";
-        else if (inTex.get().filter == CGL.Texture.FILTER_LINEAR) strFilter = "linear";
-        else if (inTex.get().filter == CGL.Texture.FILTER_MIPMAP) strFilter = "mipmap";
+        if (inTex.get().filter == CGL.Texture.FILTER_NEAREST)strFilter = "nearest";
+        else if (inTex.get().filter == CGL.Texture.FILTER_LINEAR)strFilter = "linear";
+        else if (inTex.get().filter == CGL.Texture.FILTER_MIPMAP)strFilter = "mipmap";
 
         outFilter.set(inTex.get().filter + " " + strFilter);
 

@@ -26,7 +26,7 @@ const
 
 textureLookup.onChange = function ()
 {
-    if (textureLookup.get()) shader.define("TEX_LOOPUP");
+    if (textureLookup.get())shader.define("TEX_LOOPUP");
     else shader.removeDefine("TEX_LOOPUP");
 };
 

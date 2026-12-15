@@ -10,7 +10,7 @@ inArray.onChange = function ()
 
     if (!arr) return;
 
-    if (newArr.length != arr.length) newArr.length = arr.length;
+    if (newArr.length != arr.length)newArr.length = arr.length;
 
     for (let i = 0; i < arr.length; i++)
     {

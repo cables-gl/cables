@@ -4,8 +4,8 @@ const
     outMat = op.outObject("Material");
 
 inName.onChange =
-    inShader.onChange = function ()
-    {
-        op.setUiAttrib({ "extendTitle": inName.get() });
-        outMat.setRef(inShader.get() || op.patch.cgl.getDefaultShader());
-    };
+inShader.onChange = function ()
+{
+    op.setUiAttrib({ "extendTitle": inName.get() });
+    outMat.setRef(inShader.get() || op.patch.cgl.getDefaultShader());
+};

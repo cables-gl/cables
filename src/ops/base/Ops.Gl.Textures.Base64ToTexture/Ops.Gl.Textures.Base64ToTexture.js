@@ -17,13 +17,13 @@ let selectedFilter = CGL.Texture.FILTER_LINEAR;
 function createTex()
 {
     const tex = CGL.Texture.createFromImage(op.patch.cgl, image,
-    {
-        "filter": selectedFilter,
-        "wrap": selectedWrap,
-        "unpackAlpha": unpackAlpha.get(),
-        "anisotropic": parseFloat(aniso.get())
+        {
+            "filter": selectedFilter,
+            "wrap": selectedWrap,
+            "unpackAlpha": unpackAlpha.get(),
+            "anisotropic": parseFloat(aniso.get())
 
-    });
+        });
     textureOut.setRef(tex);
     loadingOut.set(false);
 }
@@ -42,11 +42,11 @@ image.onerror = function (e)
 };
 
 aniso.onChange =
-    unpackAlpha.onChange =
-    dataIn.onChange = () =>
-    {
-        updateTex();
-    };
+unpackAlpha.onChange =
+dataIn.onChange = () =>
+{
+    updateTex();
+};
 
 twrap.onChange =
     tfilter.onChange = () =>

@@ -27,7 +27,7 @@ CORNER_PORTS.forEach((port) =>
 
 op.setPortGroup("Round Corner", CORNER_PORTS);
 
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 const cgl = op.patch.cgl;
 let mesh = null;
@@ -104,7 +104,7 @@ function create()
 
     if (inTopRightCorner.get())
     {
-        // top right circle
+    // top right circle
         for (let i = 0; i <= segments; i += 1)
         {
             const x = topRightCircleMiddle[0] + r * Math.cos((i * Math.PI) / 2 / segments);
@@ -136,7 +136,7 @@ function create()
 
     if (inBottomRightCorner.get())
     {
-        // bottom right circle
+    // bottom right circle
         for (let i = 0; i <= segments; i += 1)
         {
             const x = bottomRightCircleMiddle[0] + r * Math.cos((i * Math.PI) / 2 / segments);
@@ -268,7 +268,7 @@ function create()
     if (geom.vertices.length == 0) return;
     if (mesh) mesh.dispose();
 
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
     mesh = (op.patch.cg || op.patch.cgl).createMesh(geom, { "opId": op.id });
     geomOut.setRef(geom);
 }

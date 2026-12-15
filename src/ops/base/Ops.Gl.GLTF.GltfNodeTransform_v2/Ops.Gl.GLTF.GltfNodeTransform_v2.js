@@ -14,12 +14,12 @@ let currentSceneLoaded = null;
 const m = mat4.create();
 
 inSpace.onChange =
-    inNodeName.onChange = function ()
-    {
-        node = null;
-        outFound.set(false);
-        op.setUiAttrib({ "extendTitle": inNodeName.get() });
-    };
+inNodeName.onChange = function ()
+{
+    node = null;
+    outFound.set(false);
+    op.setUiAttrib({ "extendTitle": inNodeName.get() });
+};
 
 inExec.onTriggered = function ()
 {

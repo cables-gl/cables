@@ -69,7 +69,7 @@ inUpdate.onTriggered = function ()
         {
             let newindex = alphab.indexOf(resultString[i]) + 1;
 
-            if (newindex > alphab.length - 1) newindex = 0;
+            if (newindex > alphab.length - 1)newindex = 0;
             newStr += alphab[newindex];
         }
         else

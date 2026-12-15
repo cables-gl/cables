@@ -71,13 +71,11 @@ FILTER_TYPES.forEach((obj, index) =>
     /* initial greyout-ing */
     const type = obj.port.get();
 
-    FILTER_GAINS[index].port.setUiAttribs(
-    {
+    FILTER_GAINS[index].port.setUiAttribs({
         "greyout": ["lowpass", "highpass", "bandpass", "notch", "allpass"].includes(type)
     });
 
-    FILTER_QS[index].port.setUiAttribs(
-    {
+    FILTER_QS[index].port.setUiAttribs({
         "greyout": ["lowshelf", "highshelf"].includes(type)
     });
 
@@ -85,13 +83,11 @@ FILTER_TYPES.forEach((obj, index) =>
     obj.port.onChange = () =>
     {
         const type = obj.port.get();
-        FILTER_GAINS[index].port.setUiAttribs(
-        {
+        FILTER_GAINS[index].port.setUiAttribs({
             "greyout": ["lowpass", "highpass", "bandpass", "notch", "allpass"].includes(type)
         });
 
-        FILTER_QS[index].port.setUiAttribs(
-        {
+        FILTER_QS[index].port.setUiAttribs({
             "greyout": ["lowshelf", "highshelf"].includes(type)
         });
 

@@ -1,7 +1,7 @@
 const gl = op.patch.cgl.gl;
 
 let mxsmpl = 0;
-if (gl.MAX_SAMPLES !== undefined) mxsmpl = gl.getParameter(gl.MAX_SAMPLES);
+if (gl.MAX_SAMPLES !== undefined)mxsmpl = gl.getParameter(gl.MAX_SAMPLES);
 
 const
     outGlVersionShort = op.outNumber("WebGl Version Short", op.patch.cgl.glVersion),

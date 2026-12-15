@@ -26,7 +26,7 @@ let needsRebuild = true;
 let mesh = null;
 
 inUVMode.setUiAttribs({ "hidePort": true });
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 op.preRender = buildMesh;
 
@@ -57,12 +57,16 @@ function buildMesh()
 
     // for each stack
     for (
-        i = 0, z = -length / 2; i <= stacks; i++, z += stackLength
+        i = 0, z = -length / 2;
+        i <= stacks;
+        i++, z += stackLength
     )
     {
         // for each segment
         for (
-            j = a = 0; j <= segments; j++, a += segmentRadians
+            j = a = 0;
+            j <= segments;
+            j++, a += segmentRadians
         )
         {
             positions.push(
@@ -95,7 +99,9 @@ function buildMesh()
     for (j = 0; j < stacks; j++)
     {
         for (
-            i = 0, d = j * (segments + 1); i < segments; i++, d++
+            i = 0, d = j * (segments + 1);
+            i < segments;
+            i++, d++
         )
         {
             a = d + 1;
@@ -201,7 +207,9 @@ function buildMesh()
 
             // cap indices
             for (
-                i = 0, o = a / 3 + x; i < segments - 1; i++, o++
+                i = 0, o = a / 3 + x;
+                i < segments - 1;
+                i++, o++
             )
             {
                 indices.push(
@@ -213,7 +221,9 @@ function buildMesh()
             );
             x += segments * 2;
             for (
-                i = 0, o = a / 3 + x; i < segments - 1; i++, o++
+                i = 0, o = a / 3 + x;
+                i < segments - 1;
+                i++, o++
             )
             {
                 indices.push(
@@ -293,15 +303,15 @@ inRender.onTriggered = function ()
 };
 
 inSegments.onChange =
-    inOuterRadius.onChange =
-    inInnerRadius.onChange =
-    inCaps.onChange =
-    inLength.onChange =
-    flipSideMapping.onChange =
-    inStacks.onChange =
-    inFlat.onChange =
-    inUVMode.onChange = function ()
-    {
-        // only calculate once, even after multiple settings could were changed
-        needsRebuild = true;
-    };
+inOuterRadius.onChange =
+inInnerRadius.onChange =
+inCaps.onChange =
+inLength.onChange =
+flipSideMapping.onChange =
+inStacks.onChange =
+inFlat.onChange =
+inUVMode.onChange = function ()
+{
+    // only calculate once, even after multiple settings could were changed
+    needsRebuild = true;
+};

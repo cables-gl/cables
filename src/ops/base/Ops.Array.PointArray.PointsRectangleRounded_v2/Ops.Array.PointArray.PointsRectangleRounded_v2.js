@@ -21,7 +21,7 @@ CORNER_PORTS.forEach((port) =>
 
 op.setPortGroup("Round Corner", CORNER_PORTS);
 
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 const draw = op.inBool("Draw", true);
 op.setPortGroup("Draw", [draw]);
@@ -37,7 +37,7 @@ create();
 
 render.onTriggered = function ()
 {
-    if (draw.get() && mesh) mesh.render(cgl.getShader());
+    if (draw.get()&&mesh) mesh.render(cgl.getShader());
     trigger.trigger();
 };
 
@@ -82,7 +82,7 @@ function create()
 
     if (inTopRightCorner.get())
     {
-        // top right circle
+    // top right circle
         for (let i = segments; i >= 0; i--)
         {
             const x = topRightCircleMiddle[0] + r * Math.cos((i * Math.PI) / 2 / segments);
@@ -98,7 +98,7 @@ function create()
 
     if (inBottomRightCorner.get())
     {
-        // bottom right circle
+    // bottom right circle
         for (let i = 0; i <= segments; i += 1)
         {
             const x = bottomRightCircleMiddle[0] + r * Math.cos((i * Math.PI) / 2 / segments);

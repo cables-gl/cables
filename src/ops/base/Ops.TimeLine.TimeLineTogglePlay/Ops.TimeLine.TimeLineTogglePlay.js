@@ -1,7 +1,7 @@
-const play = op.inBool("Play", false);
+const play=op.inBool("Play",false);
 
-play.onChange = function ()
+play.onChange=function()
 {
-    if (play.get()) op.patch.timer.play();
+    if(play.get()) op.patch.timer.play();
     else op.patch.timer.pause();
 }

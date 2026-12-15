@@ -27,10 +27,9 @@ let selectIndex = 0;
 mathSelect.onChange = onFilterChange;
 
 inArray_0.onChange = inArray_1.onChange =
-    inValueIfTrue.onChange = inValueIfFalse.onChange = update;
+inValueIfTrue.onChange = inValueIfFalse.onChange = update;
 
 onFilterChange();
-
 function onFilterChange()
 {
     let mathSelectValue = mathSelect.get();

@@ -10,7 +10,7 @@ const canvas = op.patch.cgl.canvas.parentElement;
 const outEle = op.outObject("Elment", div, "element");
 
 inCenter.onChange =
-    inStyle.onChange = updateStyle;
+inStyle.onChange = updateStyle;
 
 div.appendChild(document.createElement("div"));
 div.appendChild(document.createElement("div"));
@@ -39,7 +39,7 @@ head.appendChild(styleEle);
 op.onDelete = () =>
 {
     remove();
-    if (styleEle) styleEle.remove();
+    if (styleEle)styleEle.remove();
 };
 
 canvas.appendChild(div);

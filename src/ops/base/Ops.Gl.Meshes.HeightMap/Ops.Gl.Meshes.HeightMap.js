@@ -21,7 +21,7 @@ let image = new Image();
 
 render.onTriggered = function ()
 {
-    if (!mesh) rebuildGeom();
+    if (!mesh)rebuildGeom();
     if (mesh) mesh.render(cgl.getShader());
     trigger.trigger();
 };
@@ -125,7 +125,7 @@ function rebuildGeom()
     geom.vertices = verts;
     geom.texCoords = tc;
     geom.verticesIndices = indices;
-    if (flat.get()) geom.unIndex();
+    if (flat.get())geom.unIndex();
     geom.calculateNormals({ "forceZUp": true });
 
     if (!mesh) mesh = new CGL.Mesh(cgl, geom);

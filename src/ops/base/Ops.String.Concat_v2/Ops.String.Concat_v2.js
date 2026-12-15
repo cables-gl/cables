@@ -26,10 +26,10 @@ function exec()
         result.set("");
         return;
     }
-    if (!s1) s1 = "";
-    if (!s2) s2 = "";
+    if (!s1)s1 = "";
+    if (!s2)s2 = "";
 
     let nl = "";
-    if (s1 && s2 && newLine.get()) nl = "\n";
+    if (s1 && s2 && newLine.get())nl = "\n";
     result.set(String(s1) + nl + String(s2));
 }

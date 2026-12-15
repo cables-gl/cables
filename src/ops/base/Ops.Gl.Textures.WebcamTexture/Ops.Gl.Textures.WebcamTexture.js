@@ -66,7 +66,7 @@ inActive.onChange = function ()
 
 fps.onChange = function ()
 {
-    if (fps.get() < 1) fps.set(1);
+    if (fps.get() < 1)fps.set(1);
     clearTimeout(timeout);
     timeout = setTimeout(updateTexture, 1000 / fps.get());
 };

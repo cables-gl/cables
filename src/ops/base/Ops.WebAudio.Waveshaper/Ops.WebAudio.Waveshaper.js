@@ -25,8 +25,7 @@ const waveshaperNode = audioContext.createWaveShaper();
 
 function makeDefaultDistortionCurve(amount)
 {
-    let n_samples = 256,
-        curve = new Float32Array(n_samples);
+    let n_samples = 256, curve = new Float32Array(n_samples);
     for (let i = 0; i < n_samples; ++i)
     {
         // normalize [-1,1];

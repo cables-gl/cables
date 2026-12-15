@@ -27,7 +27,7 @@ audioBufferPort.onChange = function ()
     outEnded.set(false);
     if (
         (autoPlayPort.get() && audioBufferPort.get()) ||
-        (playPort.get() && audioBufferPort.get())
+    (playPort.get() && audioBufferPort.get())
     )
     {
         start(startTimePort.get());
@@ -109,7 +109,7 @@ inResetStart.onTriggered = function ()
 // functions
 function createAudioBufferSource()
 {
-    if (source) stop(0);
+    if (source)stop(0);
     source = audioCtx.createBufferSource();
     sourceStarted = false;
     const buffer = audioBufferPort.get();

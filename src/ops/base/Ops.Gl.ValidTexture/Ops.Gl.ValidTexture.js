@@ -10,7 +10,7 @@ inTex.onChange = update;
 
 inWhich.onChange = function ()
 {
-    if (inWhich.get() == "Empty") tex = CGL.Texture.getEmptyTexture(op.patch.cgl);
+    if (inWhich.get() == "Empty")tex = CGL.Texture.getEmptyTexture(op.patch.cgl);
     else tex = CGL.Texture.getTempTexture(op.patch.cgl);
     update();
 };

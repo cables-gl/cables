@@ -14,7 +14,7 @@ axis.onChange =
     inNum.onChange =
     inSpacing.onChange = function ()
     {
-        if (mesh) mesh.dispose();
+        if (mesh)mesh.dispose();
         mesh = null;
     };
 
@@ -71,7 +71,7 @@ function init()
 
 render.onTriggered = function ()
 {
-    if (!mesh) init();
+    if (!mesh)init();
     let shader = cgl.getShader();
     if (!shader) return;
 

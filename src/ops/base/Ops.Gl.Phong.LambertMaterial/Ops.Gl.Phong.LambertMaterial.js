@@ -148,7 +148,7 @@ const updateLights = function ()
 
 function updateSpecular()
 {
-    if (inSpecular.get() == 1) inSpecular.uniform.setValue(99999);
+    if (inSpecular.get() == 1)inSpecular.uniform.setValue(99999);
     else inSpecular.uniform.setValue(Math.exp(inSpecular.get() * 8, 2));
 }
 

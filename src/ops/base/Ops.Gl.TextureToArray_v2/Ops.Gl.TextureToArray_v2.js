@@ -12,11 +12,7 @@ const
 let
     fb = null,
     texChanged = false;
-tex.onChange = function ()
-{
-    needsUpdate = true;
-    texChanged = true;
-};
+tex.onChange = function () { needsUpdate = true; texChanged = true; };
 
 let isFloatingPoint = false;
 let channelType = op.patch.cgl.gl.UNSIGNED_BYTE;
@@ -42,11 +38,11 @@ function getNumChannels()
 }
 
 inForceFloats.onChange =
-    inFormat.onChange = () =>
-    {
-        outColors.setUiAttribs({ "stride": getNumChannels() });
-        needsUpdate = true;
-    };
+inFormat.onChange = () =>
+{
+    outColors.setUiAttribs({ "stride": getNumChannels() });
+    needsUpdate = true;
+};
 
 pUpdate.onLinkChanged = () =>
 {
@@ -61,8 +57,7 @@ pUpdate.onTriggered = function ()
 
 function updateArray()
 {
-    const realTexture = tex.get(),
-        gl = cgl.gl;
+    const realTexture = tex.get(), gl = cgl.gl;
 
     if (op.patch.cgl.currentTextureEffect) op.setUiError("texeffect", "texcture2colorArray should not be in an imagecompose", 1);
 
@@ -172,8 +167,7 @@ function updateArray()
 
         if (!isFloatingPoint && convertedpixel)
         {
-            if (inForceFloats.get())
-                for (let i = 0; i < convertedpixel.length; i++) convertedpixel[i] /= 255;
+            if (inForceFloats.get()) for (let i = 0; i < convertedpixel.length; i++)convertedpixel[i] /= 255;
         }
 
         outColors.setRef(convertedpixel || pixel);

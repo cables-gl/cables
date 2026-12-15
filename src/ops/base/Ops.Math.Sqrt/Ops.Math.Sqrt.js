@@ -5,6 +5,6 @@ const
 number.onChange = function ()
 {
     let r = Math.sqrt(number.get());
-    if (isNaN(r)) r = 0;
+    if (isNaN(r))r = 0;
     result.set(r);
 };

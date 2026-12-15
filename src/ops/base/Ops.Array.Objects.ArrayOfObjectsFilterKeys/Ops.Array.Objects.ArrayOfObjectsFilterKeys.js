@@ -8,41 +8,38 @@ const COMPARATOR_FUNC = (arr, key) => { return arr.includes(key); };
 const INV_COMPARATOR_FUNC = (arr, key) => { return !(arr.includes(key)); };
 
 inArray.onChange = inKeysToKeep.onChange = inInvert.onChange = inSeperator.onChange =
-    function ()
+function ()
+{
+    if (!inKeysToKeep.get()) return;
+    const keys = inKeysToKeep.get().split(inSeperator.get());
+    const inValue = inArray.get();
+    if (inValue == null || inValue == undefined) return outArray.set(null);
+
+    if (Array.isArray(inValue))
     {
-        if (!inKeysToKeep.get()) return;
-        const keys = inKeysToKeep.get().split(inSeperator.get());
-        const inValue = inArray.get();
-        if (inValue == null || inValue == undefined) return outArray.set(null);
+        const newArray = [];
+        const comparatorFunc = !inInvert.get() ? COMPARATOR_FUNC : INV_COMPARATOR_FUNC;
 
-        if (Array.isArray(inValue))
+        for (let i = 0, len = inValue.length; i < len; i += 1)
         {
-            const newArray = [];
-            const comparatorFunc = !inInvert.get() ? COMPARATOR_FUNC : INV_COMPARATOR_FUNC;
+            const obj = inValue[i];
+            const objKeys = obj ? Object.keys(obj) : [];
+            const newObj = {};
 
-            for (let i = 0, len = inValue.length; i < len; i += 1)
+            for (let j = 0, len2 = objKeys.length; j < len2; j += 1)
             {
-                const obj = inValue[i];
-                const objKeys = obj ? Object.keys(obj) : [];
-                const newObj = {};
-
-                for (let j = 0, len2 = objKeys.length; j < len2; j += 1)
-                {
-                    const key = objKeys[j];
-                    if (comparatorFunc(keys, key))
-                        Object.assign(newObj,
-                        {
-                            [key]: obj[key]
-                        });
-                }
-
-                newArray.push(newObj);
+                const key = objKeys[j];
+                if (comparatorFunc(keys, key))
+                    Object.assign(newObj, { [key]: obj[key] });
             }
 
-            outArray.setRef(newArray);
+            newArray.push(newObj);
         }
-        else
-        {
-            outArray.set(null);
-        }
-    };
+
+        outArray.setRef(newArray);
+    }
+    else
+    {
+        outArray.set(null);
+    }
+};

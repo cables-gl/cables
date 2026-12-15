@@ -25,7 +25,7 @@ arr.onChange = function ()
 function changeStep()
 {
     vstep = pStep.get() || 1;
-    if (vstep < 1.0) vstep = 1.0;
+    if (vstep < 1.0)vstep = 1.0;
     vstep = 3 * vstep;
 }
 

@@ -76,7 +76,6 @@ equiToCubeShader.offScreenPass = true;
 inTexture.onChange = inSize.onChange = inTextureFilter.onChange = resetCubemap;
 
 let reinitCubemap = true;
-
 function resetCubemap()
 {
     reinitCubemap = true;

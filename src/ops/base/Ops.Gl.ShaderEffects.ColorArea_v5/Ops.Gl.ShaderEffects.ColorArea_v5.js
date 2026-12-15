@@ -62,21 +62,21 @@ render.onTriggered = doRender;
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 mod.addModule(
-{
-    "priority": 2,
-    "title": vertModTitle,
-    "name": "MODULE_VERTEX_POSITION",
-    "srcHeadVert": srcHeadVert,
-    "srcBodyVert": srcBodyVert
-});
+    {
+        "priority": 2,
+        "title": vertModTitle,
+        "name": "MODULE_VERTEX_POSITION",
+        "srcHeadVert": srcHeadVert,
+        "srcBodyVert": srcBodyVert
+    });
 
 mod.addModule(
-{
-    "title": op.name,
-    "name": "MODULE_COLOR",
-    "srcHeadFrag": attachments.colorarea_head_frag,
-    "srcBodyFrag": attachments.colorarea_frag
-});
+    {
+        "title": op.name,
+        "name": "MODULE_COLOR",
+        "srcHeadFrag": attachments.colorarea_head_frag,
+        "srcBodyFrag": attachments.colorarea_frag
+    });
 
 mod.addUniform("4f", "MOD_inSizeAmountFalloffSizeX", inSize, inAmount, inFalloff, inFalloff);
 mod.addUniform("3f", "MOD_color", r, g, b);

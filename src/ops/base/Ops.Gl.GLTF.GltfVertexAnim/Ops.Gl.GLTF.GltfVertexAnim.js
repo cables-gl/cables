@@ -48,16 +48,17 @@ function morph(finalGeom, mt, mt2, fract)
         for (let i = 0; i < finalGeom.vertices.length; i++)
         {
             finalGeom.vertices[i] =
-                origGeom.vertices[i] +
-                (1.0 - fract) * mt.vertices[i] +
-                fract * mt2.vertices[i];
+                    origGeom.vertices[i] +
+                    (1.0 - fract) * mt.vertices[i] +
+                    fract * mt2.vertices[i];
 
             finalGeom.vertexNormals[i] =
-                (1.0 - fract) * mt.vertexNormals[i] +
-                fract * mt2.vertexNormals[i];
+                    (1.0 - fract) * mt.vertexNormals[i] +
+                    fract * mt2.vertexNormals[i];
         }
     }
 }
+
 
 function update()
 {
@@ -110,7 +111,7 @@ function render()
     if (!mesh) return;
 
     let time = cgl.tempData.currentScene.time;
-    if (!inSceneTime.get()) time = inTime.get();
+    if (!inSceneTime.get())time = inTime.get();
 
     if (time >= geom.morphTargets.length - 1) time = geom.morphTargets.length - 1;
 

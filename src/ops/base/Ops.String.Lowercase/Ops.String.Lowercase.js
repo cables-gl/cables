@@ -1,8 +1,9 @@
-var inStr = op.inValueString("String");
-var outStr = op.outNumber("Result");
 
-inStr.onChange = function ()
+var inStr=op.inValueString("String");
+var outStr=op.outNumber("Result");
+
+inStr.onChange=function()
 {
-    if (!inStr.get()) outStr.set('');
+    if(!inStr.get())outStr.set('');
     else outStr.set(inStr.get().toLowerCase());
 };

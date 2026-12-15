@@ -17,8 +17,7 @@ function updateVarNamesDropdown()
         let varnames = [];
         let vars = op.patch.getVars();
 
-        for (let i in vars)
-            if (i != "0" && vars[i].type == "object") varnames.push(i);
+        for (let i in vars) if (i != "0" && vars[i].type == "object") varnames.push(i);
 
         op.varName.uiAttribs.values = varnames;
     }
@@ -52,6 +51,7 @@ function init()
         op.setTitle("#invalid");
     }
 }
+
 
 function onChange(v)
 {

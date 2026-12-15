@@ -276,7 +276,6 @@ function currentValueChange()
 }
 
 let lasttime = 0;
-
 function updateProgressDisplay(currentValue = null)
 {
     let displayValue = currentValue || inCurrent.get();

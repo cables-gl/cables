@@ -1,17 +1,17 @@
 // vars
-var arr = [];
+var arr=[];
 
 // inputs
 var exePort = op.inTriggerButton('Execute');
 var inTrigShuffle = op.inTriggerButton("Shuffle array");
-var array = op.inArray("array");
+var array=op.inArray("array");
 
 // outputs
 var nextPort = op.outTrigger('Next');
-var arrayOut = op.outArray("shuffled array");
+var arrayOut=op.outArray("shuffled array");
 
-array.ignoreValueSerialize = true;
-arrayOut.ignoreValueSerialize = true;
+array.ignoreValueSerialize=true;
+arrayOut.ignoreValueSerialize=true;
 
 /*
  * Taken from https://www.frankmitchell.org/2015/01/fisher-yates/
@@ -31,21 +31,19 @@ function fisherYatesShuffle(array)
     }
 }
 
-function update()
-{
-    var a = array.get();
+function update() {
+    var a=array.get();
 
-    if (!a) return;
-    if (arr.length != a.length)
+    if(!a)return;
+    if(arr.length!=a.length)
     {
-        arr.length = a.length;
+        arr.length=a.length;
     }
 
     var i;
 
-    for (i = 0; i < a.length; i++)
-    {
-        arr[i] = a[i];
+    for (i=0;i<a.length;i++) {
+        arr[i]=a[i];
     }
 
     fisherYatesShuffle(arr);
@@ -54,12 +52,11 @@ function update()
     arrayOut.set(arr);
 }
 
-exePort.onTriggered = function ()
-{
+exePort.onTriggered = function() {
     //update();
     nextPort.trigger();
 };
-inTrigShuffle.onTriggered = function ()
+inTrigShuffle.onTriggered = function()
 {
     update();
 }

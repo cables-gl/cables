@@ -21,7 +21,7 @@ inTrigger.onTriggered =
         const arr = inArray.get();
 
         if (!arr) return;
-        if (newArr.length != arr.length) newArr.length = arr.length;
+        if (newArr.length != arr.length)newArr.length = arr.length;
 
         const idx = Math.floor(inIndex.get());
 

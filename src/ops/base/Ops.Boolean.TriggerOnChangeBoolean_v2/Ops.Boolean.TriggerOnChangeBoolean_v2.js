@@ -13,5 +13,5 @@ function update()
 
 op.init = () =>
 {
-    if (inBool.isLinked()) update();
+    if (inBool.isLinked())update();
 };

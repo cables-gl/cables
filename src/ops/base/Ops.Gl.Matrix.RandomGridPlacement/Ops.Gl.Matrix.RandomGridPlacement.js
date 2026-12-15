@@ -22,7 +22,7 @@ function drawSquare(x, y, depth, scale)
 {
     let godeeper = Math.seededRandom() > deeper.get() * 0.9;
 
-    if (depth > maxDepth.get()) godeeper = false;
+    if (depth > maxDepth.get())godeeper = false;
 
     if (godeeper)
     {

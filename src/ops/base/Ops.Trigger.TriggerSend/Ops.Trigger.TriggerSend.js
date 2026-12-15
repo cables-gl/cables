@@ -33,8 +33,7 @@ function updateName()
     {
         if (op.varName.get() == "+ create new one")
         {
-            new CABLES.UI.ModalDialog(
-            {
+            new CABLES.UI.ModalDialog({
                 "prompt": true,
                 "title": "New Trigger",
                 "text": "Enter a name for the new trigger",

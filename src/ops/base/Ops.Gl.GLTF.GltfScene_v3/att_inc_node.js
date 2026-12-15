@@ -200,7 +200,7 @@ const gltfNode = class
 
     transform(cgl, _time)
     {
-        if (!_time && _time != 0) _time = time;
+        if (!_time && _time != 0)_time = time;
 
         this._lastTimeTrans = _time;
 
@@ -282,7 +282,9 @@ const gltfNode = class
 
         if (!dontTransform || this.skinRenderer) this.transform(cgl, _time);
 
-        if (this.hidden && !drawHidden) {}
+        if (this.hidden && !drawHidden)
+        {
+        }
         else
         {
             if (this.skinRenderer)
@@ -303,6 +305,6 @@ const gltfNode = class
                 if (gltf.nodes[this.children[i]])
                     gltf.nodes[this.children[i]].render(cgl, dontTransform, dontDrawMesh, ignoreMaterial, ignoreChilds, drawHidden, _time);
 
-        if (!dontTransform) cgl.popModelMatrix();
+        if (!dontTransform)cgl.popModelMatrix();
     }
 };

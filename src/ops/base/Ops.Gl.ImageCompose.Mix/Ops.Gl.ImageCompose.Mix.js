@@ -16,7 +16,7 @@ const
     uniFade = new CGL.Uniform(shader, "f", "fade", inFade);
 
 inTex1.onLinkChanged =
-    inTex2.onLinkChanged =
+inTex2.onLinkChanged =
     updateDefines;
 
 updateDefines();
@@ -46,8 +46,8 @@ render.onTriggered = function ()
     cgl.currentTextureEffect.bind();
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (inTex1.get()) cgl.setTexture(1, inTex1.get().tex);
-    if (inTex2.get()) cgl.setTexture(2, inTex2.get().tex);
+    if (inTex1.get())cgl.setTexture(1, inTex1.get().tex);
+    if (inTex2.get())cgl.setTexture(2, inTex2.get().tex);
 
     cgl.currentTextureEffect.finish();
     cgl.popShader();

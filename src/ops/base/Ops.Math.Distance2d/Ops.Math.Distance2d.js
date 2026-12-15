@@ -6,9 +6,9 @@ const
     dist = op.outNumber("distance");
 
 x1.onChange =
-    y1.onChange =
-    x2.onChange =
-    y2.onChange = calc;
+y1.onChange =
+x2.onChange =
+y2.onChange = calc;
 
 function calc()
 {

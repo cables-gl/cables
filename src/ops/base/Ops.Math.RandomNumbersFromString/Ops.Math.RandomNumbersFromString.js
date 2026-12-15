@@ -5,16 +5,14 @@ const
     outArr = op.outArray("Random Numbers");
 
 inHash.onChange =
-    inNum.onChange = generate;
+inNum.onChange = generate;
 
 generate();
 
 function cyrb128(str)
 {
-    let h1 = 1779033703,
-        h2 = 3144134277,
-        h3 = 1013904242,
-        h4 = 2773480762;
+    let h1 = 1779033703, h2 = 3144134277,
+        h3 = 1013904242, h4 = 2773480762;
     for (let i = 0, k; i < str.length; i++)
     {
         k = str.charCodeAt(i);
@@ -35,10 +33,7 @@ function sfc32(a, b, c, d)
 {
     return function ()
     {
-        a >>>= 0;
-        b >>>= 0;
-        c >>>= 0;
-        d >>>= 0;
+        a >>>= 0; b >>>= 0; c >>>= 0; d >>>= 0;
         let t = (a + b) | 0;
         a = b ^ b >>> 9;
         b = c + (c << 3) | 0;

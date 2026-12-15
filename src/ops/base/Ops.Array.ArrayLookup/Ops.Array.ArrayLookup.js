@@ -5,8 +5,8 @@ const
     outArr = op.outArray("Result");
 
 inStride.onChange =
-    inArrayValues.onChange =
-    inArrayIndices.onChange = update;
+inArrayValues.onChange =
+inArrayIndices.onChange = update;
 
 function update()
 {

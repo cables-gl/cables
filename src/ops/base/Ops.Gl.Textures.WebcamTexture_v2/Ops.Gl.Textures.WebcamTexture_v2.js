@@ -89,7 +89,7 @@ function resetTimeout()
 
 fps.onChange = function ()
 {
-    if (fps.get() < 1) fps.set(1);
+    if (fps.get() < 1)fps.set(1);
     resetTimeout();
 };
 

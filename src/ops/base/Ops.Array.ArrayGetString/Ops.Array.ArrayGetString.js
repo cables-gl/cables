@@ -7,7 +7,7 @@ array.ignoreValueSerialize = true;
 op.toWorkPortsNeedToBeLinked(array);
 
 array.onChange =
-    index.onChange = update;
+index.onChange = update;
 
 function update()
 {

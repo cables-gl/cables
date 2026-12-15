@@ -1,20 +1,22 @@
-var obj = op.inObject("Object");
-var result = op.outNumber("Result");
 
-var pretty = op.inBool("Pretty Print", true);
+var obj=op.inObject("Object");
+var result=op.outNumber("Result");
 
-pretty.onChange = update;
-obj.onChange = update;
+var pretty=op.inBool("Pretty Print",true);
+
+pretty.onChange=update;
+obj.onChange=update;
 
 function update()
 {
     try
     {
-        if (pretty.get()) result.set(JSON.stringify(obj.get(), null, 4));
-        else result.set(JSON.stringify(obj.get()));
+        if(pretty.get()) result.set(JSON.stringify(obj.get(),null,4));
+            else result.set(JSON.stringify(obj.get()));
     }
-    catch (e)
+    catch(e)
     {
         result.set("error");
     }
 }
+

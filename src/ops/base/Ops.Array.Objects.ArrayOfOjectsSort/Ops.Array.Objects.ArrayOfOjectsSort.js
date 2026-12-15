@@ -12,8 +12,8 @@ inKey.onChange = () =>
 };
 
 inReverse.onChange =
-    inType.onChange =
-    inArr.onChange = doSort;
+inType.onChange =
+inArr.onChange = doSort;
 
 function doSort()
 {
@@ -31,6 +31,6 @@ function doSort()
             return (a[k] || 0) - ((b[k] || 0));
         });
 
-    if (arr && inReverse.get()) arr.reverse();
+    if (arr && inReverse.get())arr.reverse();
     outArr.set(arr);
 }

@@ -23,7 +23,7 @@ exec.onTriggered = function ()
     let l = end - start;
     times[count] = l;
     count++;
-    if (count >= 100) count = 0;
+    if (count >= 100)count = 0;
 
     timeUsed.set(l);
     outTImes.set(null);

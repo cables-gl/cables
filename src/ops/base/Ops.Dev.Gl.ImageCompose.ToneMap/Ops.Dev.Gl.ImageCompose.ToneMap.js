@@ -20,32 +20,32 @@ const adjustUni = new CGL.Uniform(shader, "f", "adjust", inAdjust);
 const gammaUni = new CGL.Uniform(shader, "f", "gamma", inGamma);
 
 inAct.onChange =
-    inGammaCorrect.onChange =
-    inMap.onChange = () =>
-    {
-        const m = inMap.get() || "";
-        shader.toggleDefine("MAP_NONE", m == "None");
-        shader.toggleDefine("MAP_ACES", m == "ACES");
-        shader.toggleDefine("MAP_AGX", m.indexOf("AGX") > -1);
-        shader.toggleDefine("AGX_LOOK_1", m == "AGX Golden");
-        shader.toggleDefine("AGX_LOOK_2", m == "AGX Punchy");
-        shader.toggleDefine("MAP_UNCHARTED", m == "Uncharted");
-        shader.toggleDefine("MAP_UNREAL", m == "Unreal");
-        shader.toggleDefine("MAP_TANH", m == "Tanh");
-        shader.toggleDefine("MAP_REINHARD", m == "Reinhard");
-        shader.toggleDefine("MAP_PHOTO", m == "Photographic");
-        shader.toggleDefine("MAP_HEJ", m == "HejiDawson");
+inGammaCorrect.onChange =
+inMap.onChange = () =>
+{
+    const m = inMap.get() || "";
+    shader.toggleDefine("MAP_NONE", m == "None");
+    shader.toggleDefine("MAP_ACES", m == "ACES");
+    shader.toggleDefine("MAP_AGX", m.indexOf("AGX") > -1);
+    shader.toggleDefine("AGX_LOOK_1", m == "AGX Golden");
+    shader.toggleDefine("AGX_LOOK_2", m == "AGX Punchy");
+    shader.toggleDefine("MAP_UNCHARTED", m == "Uncharted");
+    shader.toggleDefine("MAP_UNREAL", m == "Unreal");
+    shader.toggleDefine("MAP_TANH", m == "Tanh");
+    shader.toggleDefine("MAP_REINHARD", m == "Reinhard");
+    shader.toggleDefine("MAP_PHOTO", m == "Photographic");
+    shader.toggleDefine("MAP_HEJ", m == "HejiDawson");
 
-        shader.toggleDefine("DO_MAP", inAct.get());
-        shader.toggleDefine("GAMMA_CORRECT", inGammaCorrect.get());
+    shader.toggleDefine("DO_MAP", inAct.get());
+    shader.toggleDefine("GAMMA_CORRECT", inGammaCorrect.get());
 
-        inGamma.setUiAttribs({ "greyout": !inGammaCorrect.get() });
+    inGamma.setUiAttribs({ "greyout": !inGammaCorrect.get() });
 
-        inMap.setUiAttribs({ "greyout": !inAct.get() });
-        inAdjust.setUiAttribs({ "greyout": !inAct.get() });
+    inMap.setUiAttribs({ "greyout": !inAct.get() });
+    inAdjust.setUiAttribs({ "greyout": !inAct.get() });
 
-        outSelected.set(m);
-    };
+    outSelected.set(m);
+};
 
 render.onTriggered = function ()
 {

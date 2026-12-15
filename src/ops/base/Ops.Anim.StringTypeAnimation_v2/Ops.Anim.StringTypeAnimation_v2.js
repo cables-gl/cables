@@ -18,7 +18,7 @@ function setNewTimeout()
 {
     clearTimeout(updateInterval);
     let ms = speed.get() * (Math.random() * (speedVariation.get() * 2 - 1));
-    if (text.get() && pos > text.get().length) ms = speed.get();
+    if (text.get() && pos > text.get().length)ms = speed.get();
     updateInterval = setTimeout(update, speed.get() + ms);
 }
 

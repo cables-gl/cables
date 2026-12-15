@@ -4,15 +4,15 @@ const inEle = op.inObject("Element", null, "element"),
     outFound = op.outBoolNum("Has Class");
 
 inUpdate.onTriggered =
-    inEle.onChange =
-    inClassName.onChange = () =>
+inEle.onChange =
+inClassName.onChange = () =>
+{
+    const ele = inEle.get();
+    if (!ele || !ele.classList)
     {
-        const ele = inEle.get();
-        if (!ele || !ele.classList)
-        {
-            outFound.set(false);
-            return;
-        }
+        outFound.set(false);
+        return;
+    }
 
-        outFound.set(ele.classList.contains(inClassName.get()));
-    };
+    outFound.set(ele.classList.contains(inClassName.get()));
+};

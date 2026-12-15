@@ -17,7 +17,7 @@ updateClear();
 
 function updateClear()
 {
-    if (clear.get()) shader.define("CLEAR");
+    if (clear.get())shader.define("CLEAR");
     else shader.removeDefine("CLEAR");
 }
 

@@ -100,7 +100,6 @@ inScale.onChange =
     inScrollX.onChange =
     inScrollY.onChange =
     inScrollZ.onChange = update;
-
 function update()
 {
     needsUpdate = true;

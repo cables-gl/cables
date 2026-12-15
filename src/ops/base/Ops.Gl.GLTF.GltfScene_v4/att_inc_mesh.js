@@ -58,7 +58,7 @@ let gltfMesh = class
             const view = gltf.chunks[0].data.bufferViews[prim.extensions.KHR_draco_mesh_compression.bufferView];
             const num = view.byteLength;
             const dataBuff = new Int8Array(num);
-            let accPos = (view.byteOffset || 0); // + (acc.byteOffset || 0);
+            let accPos = (view.byteOffset || 0);// + (acc.byteOffset || 0);
             for (let j = 0; j < num; j++)
             {
                 dataBuff[j] = gltf.chunks[1].dataView.getInt8(accPos, le);
@@ -103,7 +103,7 @@ let gltfMesh = class
                 gltf.loadingMeshes--;
                 gltf.timing.push(["draco decode", Math.round((performance.now() - gltf.startTime))]);
 
-                if (finished) finished(this);
+                if (finished)finished(this);
             }, (error) => { op.logError(error); });
         }
         else
@@ -130,7 +130,7 @@ let gltfMesh = class
                     this.geom.morphTargets.push(tgeom);
                 }
             }
-            if (finished) finished(this);
+            if (finished)finished(this);
         }
     }
 
@@ -224,7 +224,7 @@ let gltfMesh = class
         }
         if (attribs.hasOwnProperty("JOINTS_0"))
         {
-            if (!gltf.accBuffers[attribs.JOINTS_0]) console.log("no !gltf.accBuffers[attribs.JOINTS_0]");
+            if (!gltf.accBuffers[attribs.JOINTS_0])console.log("no !gltf.accBuffers[attribs.JOINTS_0]");
             tgeom.setAttribute("attrJoints", gltf.accBuffers[attribs.JOINTS_0], 4);
         }
 
@@ -232,19 +232,18 @@ let gltfMesh = class
         if (attribs.hasOwnProperty("NORMAL")) gltf.accBuffersDelete.push(attribs.NORMAL);
         if (attribs.hasOwnProperty("TEXCOORD_0")) gltf.accBuffersDelete.push(attribs.TEXCOORD_0);
         if (attribs.hasOwnProperty("TANGENT")) gltf.accBuffersDelete.push(attribs.TANGENT);
-        if (attribs.hasOwnProperty("COLOR_0")) gltf.accBuffersDelete.push(attribs.COLOR_0);
-        if (attribs.hasOwnProperty("COLOR_0")) gltf.accBuffersDelete.push(attribs.COLOR_0);
-        if (attribs.hasOwnProperty("COLOR_1")) gltf.accBuffersDelete.push(attribs.COLOR_1);
-        if (attribs.hasOwnProperty("COLOR_2")) gltf.accBuffersDelete.push(attribs.COLOR_2);
-        if (attribs.hasOwnProperty("COLOR_3")) gltf.accBuffersDelete.push(attribs.COLOR_3);
+        if (attribs.hasOwnProperty("COLOR_0"))gltf.accBuffersDelete.push(attribs.COLOR_0);
+        if (attribs.hasOwnProperty("COLOR_0"))gltf.accBuffersDelete.push(attribs.COLOR_0);
+        if (attribs.hasOwnProperty("COLOR_1"))gltf.accBuffersDelete.push(attribs.COLOR_1);
+        if (attribs.hasOwnProperty("COLOR_2"))gltf.accBuffersDelete.push(attribs.COLOR_2);
+        if (attribs.hasOwnProperty("COLOR_3"))gltf.accBuffersDelete.push(attribs.COLOR_3);
 
         if (attribs.hasOwnProperty("TEXCOORD_1")) gltf.accBuffersDelete.push(attribs.TEXCOORD_1);
         if (attribs.hasOwnProperty("TEXCOORD_2")) gltf.accBuffersDelete.push(attribs.TEXCOORD_2);
         if (attribs.hasOwnProperty("TEXCOORD_3")) gltf.accBuffersDelete.push(attribs.TEXCOORD_3);
         if (attribs.hasOwnProperty("TEXCOORD_4")) gltf.accBuffersDelete.push(attribs.TEXCOORD_4);
 
-        if (setGeom !== false)
-            if (tgeom && tgeom.verticesIndices) this.setGeom(tgeom);
+        if (setGeom !== false) if (tgeom && tgeom.verticesIndices) this.setGeom(tgeom);
     }
 
     setGeom(geom)
@@ -311,7 +310,7 @@ let gltfMesh = class
 
                 if (geom.tangents.length === 0 || inCalcNormals.get() != "Never")
                 {
-                    // console.log("[gltf ]no tangents... calculating tangents...");
+                // console.log("[gltf ]no tangents... calculating tangents...");
                     geom.calcTangentsBitangents();
                 }
             }
@@ -350,10 +349,10 @@ let gltfMesh = class
 
             if (cgl.gl)
             {
-                if (this.primitive == this.TRIANGLES) glprim = cgl.gl.TRIANGLES;
-                else if (this.primitive == this.LINES) glprim = cgl.gl.LINES;
-                else if (this.primitive == this.LINE_STRIP) glprim = cgl.gl.LINE_STRIP;
-                else if (this.primitive == this.POINTS) glprim = cgl.gl.POINTS;
+                if (this.primitive == this.TRIANGLES)glprim = cgl.gl.TRIANGLES;
+                else if (this.primitive == this.LINES)glprim = cgl.gl.LINES;
+                else if (this.primitive == this.LINE_STRIP)glprim = cgl.gl.LINE_STRIP;
+                else if (this.primitive == this.POINTS)glprim = cgl.gl.POINTS;
                 else
                 {
                     op.logWarn("unknown primitive type", this);
@@ -373,7 +372,7 @@ let gltfMesh = class
             }
 
             let useMat = !ignoreMaterial && this.material != -1 && gltf.shaders[this.material];
-            if (skinRenderer) useMat = false;
+            if (skinRenderer)useMat = false;
 
             if (useMat) cgl.pushShader(gltf.shaders[this.material]);
 
@@ -402,8 +401,8 @@ let gltfMesh = class
                         this._matPbrMetalnessOrig = uniPbrMetalness.getValue();
                         uniPbrMetalness.setValue(this._matPbrMetalness);
                     }
-                else
-                    uniPbrMetalness.setValue(0);
+                    else
+                        uniPbrMetalness.setValue(0);
 
                 if (uniPbrRoughness)
                     if (this._matPbrRoughness != null)
@@ -411,10 +410,10 @@ let gltfMesh = class
                         this._matPbrRoughnessOrig = uniPbrRoughness.getValue();
                         uniPbrRoughness.setValue(this._matPbrRoughness);
                     }
-                else
-                {
-                    uniPbrRoughness.setValue(0);
-                }
+                    else
+                    {
+                        uniPbrRoughness.setValue(0);
+                    }
             }
 
             if (this.morphTargetsRenderMod) this.morphTargetsRenderMod.renderStart(cgl, 0);

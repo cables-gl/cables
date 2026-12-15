@@ -26,7 +26,7 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 inInv.onChange = function ()
 {
-    if (inInv.get()) shader.define("INVERT");
+    if (inInv.get())shader.define("INVERT");
     else shader.removeDefine("INVERT");
 };
 

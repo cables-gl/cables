@@ -36,12 +36,12 @@ op.onLoaded = function ()
 };
 
 inEle.onChange =
-    outEle.onLinkChanged =
-    inEle.onLinkChanged = () =>
-    {
-        outEle.setRef(inEle.get());
-        updateVisibility();
-    };
+outEle.onLinkChanged =
+inEle.onLinkChanged = () =>
+{
+    outEle.setRef(inEle.get());
+    updateVisibility();
+};
 
 function updateVisibility()
 {
@@ -99,9 +99,9 @@ function getCssContent()
 {
     let css = attachments.fadeInOut_css;
 
-    while (css.indexOf("$LENGTH") > -1) css = css.replace("$LENGTH", inDuration.get());
-    while (css.indexOf("$FULLOPACITY") > -1) css = css.replace("$FULLOPACITY", inOpacity.get());
-    while (css.indexOf("$CLASSES_ID") > -1) css = css.replace("$CLASSES_ID", cssClassesId);
+    while (css.indexOf("$LENGTH") > -1)css = css.replace("$LENGTH", inDuration.get());
+    while (css.indexOf("$FULLOPACITY") > -1)css = css.replace("$FULLOPACITY", inOpacity.get());
+    while (css.indexOf("$CLASSES_ID") > -1)css = css.replace("$CLASSES_ID", cssClassesId);
 
     return css;
 }
@@ -139,5 +139,5 @@ op.onDelete = function ()
     }
 
     styleEle = document.getElementById(eleId);
-    if (styleEle) styleEle.remove();
+    if (styleEle)styleEle.remove();
 };

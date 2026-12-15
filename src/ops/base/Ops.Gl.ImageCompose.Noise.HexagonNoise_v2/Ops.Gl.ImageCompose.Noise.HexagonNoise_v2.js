@@ -38,8 +38,8 @@ const
     uni_asp = new CGL.Uniform(shader, "f", "aspect", 1);
 
 inLoop.onChange =
-    inRGB.onChange =
-    orientation.onChange = updateDefines;
+inRGB.onChange =
+orientation.onChange = updateDefines;
 
 function updateDefines()
 {

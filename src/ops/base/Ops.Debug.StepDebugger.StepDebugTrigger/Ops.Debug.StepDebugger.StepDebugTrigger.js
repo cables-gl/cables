@@ -16,8 +16,7 @@ exec.onTriggered = () =>
     gui.corePatch().startStepDebug();
     op.patch.tempData.continueStepDebugLog = op.patch.tempData.continueStepDebugLog || [];
 
-    op.patch.tempData.continueStepDebugLog.push(
-    {
+    op.patch.tempData.continueStepDebugLog.push({
         "time": performance.now(),
         "port": exec,
         "action": "Start stepDebugTrigger " + inTitle.get()

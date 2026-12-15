@@ -7,6 +7,6 @@ exec.onTriggered = function ()
 {
     let str = "mailto:";
     str += inEmail.get();
-    if (inSubject.get()) str += "?subject=" + inSubject.get();
+    if (inSubject.get())str += "?subject=" + inSubject.get();
     window.location.href = str;
 };

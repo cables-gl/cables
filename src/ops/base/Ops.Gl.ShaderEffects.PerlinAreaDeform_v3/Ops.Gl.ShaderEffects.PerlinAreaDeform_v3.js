@@ -72,7 +72,7 @@ render.onTriggered = function ()
     }
 
     let modelScale = getScaling(cgl.mMatrix);
-    if (mscaleUni) mscaleUni.setValue(modelScale);
+    if (mscaleUni)mscaleUni.setValue(modelScale);
 
     if (CABLES.UI)
     {
@@ -88,11 +88,11 @@ render.onTriggered = function ()
 
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
 
         cgl.popModelMatrix();
     }
@@ -103,12 +103,12 @@ render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.perlindeform_vert,
-            "srcBodyVert": attachments.perlindeform_body_vert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.perlindeform_vert,
+                "srcBodyVert": attachments.perlindeform_body_vert
+            });
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         inStrength.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "strength", inStrength);

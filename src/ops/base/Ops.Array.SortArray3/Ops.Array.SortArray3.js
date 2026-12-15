@@ -49,7 +49,7 @@ function recalc()
 
     arrArr.sort(comparator);
 
-    if (arrArr.flat) arrArr = arrArr.flat();
+    if (arrArr.flat)arrArr = arrArr.flat();
     else arrArr = [].concat.apply([], arrArr);
 
     outArr.setRef(arrArr);
@@ -58,9 +58,9 @@ function recalc()
 what.onChange = function ()
 {
     // if(what.get()=='None')comparator=null;
-    if (what.get() == "X") comparator = compareX;
-    if (what.get() == "Y") comparator = compareY;
-    if (what.get() == "Z") comparator = compareZ;
-    if (what.get() == "XYZ") comparator = compareXYZ;
+    if (what.get() == "X")comparator = compareX;
+    if (what.get() == "Y")comparator = compareY;
+    if (what.get() == "Z")comparator = compareZ;
+    if (what.get() == "XYZ")comparator = compareXYZ;
     recalc();
 };

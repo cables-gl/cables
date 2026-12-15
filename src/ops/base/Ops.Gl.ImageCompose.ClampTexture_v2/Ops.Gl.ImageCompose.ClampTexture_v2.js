@@ -39,9 +39,9 @@ new CGL.Uniform(shader, "f", "maxB", inMaxB);
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 inActiveR.onChange =
-    inActiveG.onChange =
-    inActiveB.onChange =
-    modeSelect.onChange = updateDefines;
+inActiveG.onChange =
+inActiveB.onChange =
+modeSelect.onChange = updateDefines;
 
 updateDefines();
 

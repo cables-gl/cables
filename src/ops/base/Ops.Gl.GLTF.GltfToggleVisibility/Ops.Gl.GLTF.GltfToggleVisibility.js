@@ -22,7 +22,7 @@ inNodeName.onChange = function ()
     needsUpdate = true;
     node = null;
     outFound.set(false);
-    if (!inNodeName.isLinked()) op.setUiAttrib({ "extendTitle": inNodeName.get() });
+    if (!inNodeName.isLinked())op.setUiAttrib({ "extendTitle": inNodeName.get() });
 };
 
 inExec.onTriggered = function ()

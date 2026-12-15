@@ -15,10 +15,7 @@ inDraw.onChange = () => { op.setUiAttrib({ "extendTitle": inDraw.get() ? "" : "x
 const cgl = op.patch.cgl;
 let mesh = null;
 const geom = null;
-let i = 0,
-    j = 0,
-    idx = 0,
-    offset = 0;
+let i = 0, j = 0, idx = 0, offset = 0;
 
 let needsRebuild = true;
 
@@ -49,8 +46,8 @@ function updateMesh()
 {
     let nstacks = Math.round(stacks.get());
     let nslices = Math.round(slices.get());
-    if (nstacks < 1) nstacks = 1;
-    if (nslices < 3) nslices = 3;
+    if (nstacks < 1)nstacks = 1;
+    if (nslices < 3)nslices = 3;
     const r = radius.get();
     generateCone(r, Math.max(0.01, height.get()), nstacks, nslices);
     needsRebuild = false;
@@ -63,7 +60,7 @@ function circleTable(n, halfCircle)
     const size = Math.abs(n);
 
     /* Determine the angle between samples */
-    const angle = (halfCircle ? 1 : 2) * Math.PI / n; // ( n === 0 ) ? 1 : n ;
+    const angle = (halfCircle ? 1 : 2) * Math.PI / n;// ( n === 0 ) ? 1 : n ;
 
     /* Allocate memory for n samples, plus duplicate of first entry at the end */
     const sint = [];

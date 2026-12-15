@@ -23,7 +23,7 @@ setAnim();
 
 function setAnim()
 {
-    if (dir.get() == "Animate Both") dir.set("Both");
+    if (dir.get() == "Animate Both")dir.set("Both");
     finished.set(false);
     const now = (CABLES.now() - startTime) / 1000;
     const oldValue = anim.getValue(now);

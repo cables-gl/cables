@@ -6,7 +6,7 @@ const
     outValid = op.outBoolNum("Is Valid");
 
 inLength.onChange =
-    inArr.onChange =
+inArr.onChange =
     update;
 
 function update()

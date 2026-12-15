@@ -17,7 +17,7 @@ update.onTriggered = () =>
 {
     op.patch.tempData.compObject = op.patch.tempData.compObject || [];
 
-    if (inClear.get()) obj = {};
+    if (inClear.get())obj = {};
     op.patch.tempData.compObject.push(obj);
     next.trigger();
 

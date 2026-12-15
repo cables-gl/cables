@@ -54,7 +54,7 @@ function update()
             op.setUiAttribs({ "error": null });
         }
 
-        if (newArr.length != arr.length) newArr.length = arr.length;
+        if (newArr.length != arr.length)newArr.length = arr.length;
 
         for (var i = 0; i < arr.length; i++)
         {
@@ -69,7 +69,7 @@ function update()
             return;
         }
 
-        if (newArr.length != arr.length) newArr.length = arr.length;
+        if (newArr.length != arr.length)newArr.length = arr.length;
 
         for (var i = 0; i < arr.length; i++)
         {

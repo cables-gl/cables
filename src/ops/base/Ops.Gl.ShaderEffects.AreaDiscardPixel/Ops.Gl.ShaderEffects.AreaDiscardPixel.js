@@ -21,6 +21,7 @@ op.trigger = op.outTrigger("trigger");
 op.setPortGroup("Size", [inSize, inSizeY, inSizeX, inSizeZ]);
 op.setPortGroup("Position", [x, y, z, inWorldSpace]);
 
+
 let shader = null;
 
 const srcHeadVert = ""
@@ -44,6 +45,7 @@ inWorldSpace.onChange = updateWorldspace;
 inArea.onChange = updateArea;
 inInvert.onChange = updateInvert;
 inRepeat.onChange = updateRepeat;
+
 
 function updateInvert()
 {
@@ -95,11 +97,11 @@ op.render.onTriggered = function ()
 {
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-        {
-            "posX": x,
-            "posY": y,
-            "posZ": z
-        });
+            {
+                "posX": x,
+                "posY": y,
+                "posZ": z
+            });
 
     if (cgl.shouldDrawHelpers(op))
     {
@@ -118,21 +120,21 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "priority": 2,
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": srcHeadVert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "priority": 2,
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
         moduleFrag = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_COLOR",
-            "srcHeadFrag": attachments.areadiscard_head_frag || "",
-            "srcBodyFrag": attachments.areadiscard_frag || ""
-        }, moduleVert);
+            {
+                "title": op.objName,
+                "name": "MODULE_COLOR",
+                "srcHeadFrag": attachments.areadiscard_head_frag || "",
+                "srcBodyFrag": attachments.areadiscard_frag || ""
+            }, moduleVert);
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleFrag.prefix + "size", inSize);
 

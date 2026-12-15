@@ -12,11 +12,7 @@ let lastIndex = -1;
 let tempTexture = CGL.Texture.getEmptyTexture(cgl);
 
 op.toWorkPortsNeedToBeLinked(exec);
-exec.onTriggered = function ()
-{
-    updateTexture();
-    next.trigger();
-};
+exec.onTriggered = function () { updateTexture(); next.trigger(); };
 
 defaultTransparent.onChange = function ()
 {
@@ -47,9 +43,9 @@ function updateTexture(force)
         if (index != index) return;
     }
     if (
-        isNaN(index) ||
-        index < 0 ||
-        index > texturePorts.length - 1
+	    isNaN(index) ||
+	    index < 0 ||
+	    index > texturePorts.length - 1
     )
         index = 0;
 

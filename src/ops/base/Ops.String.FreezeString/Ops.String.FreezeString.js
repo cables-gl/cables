@@ -5,7 +5,7 @@ const
     outString = op.outString("Frozen String");
 
 inFreeze.onTriggered =
-    inHidden.onTriggered = update;
+inHidden.onTriggered = update;
 
 outString.ignoreValueSerialize = true;
 

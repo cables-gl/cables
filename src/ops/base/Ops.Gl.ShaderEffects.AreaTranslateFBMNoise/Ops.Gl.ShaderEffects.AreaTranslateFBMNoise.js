@@ -69,12 +69,12 @@ render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": srcHeadVert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
         updateMode();
 
@@ -91,6 +91,7 @@ render.onTriggered = function ()
         uniforms.tyUniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "ty", ty);
         uniforms.tzUniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "tz", tz);
     }
+
 
     if (!shader) return;
 

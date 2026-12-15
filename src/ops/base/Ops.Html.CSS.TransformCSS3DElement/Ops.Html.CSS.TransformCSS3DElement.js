@@ -105,31 +105,31 @@ trigger.onTriggered = function ()
         );
 
         if (el.parentElement)
-            el.parentElement.style.transform = "translateZ(" + (pxfov) + "px) matrix3d(" +
-            sCSSMatrix[0] + "," +
-            -sCSSMatrix[1] + "," +
-            sCSSMatrix[2] + "," +
-            sCSSMatrix[3] + "," +
+    		el.parentElement.style.transform = "translateZ(" + (pxfov) + "px) matrix3d(" +
+    			sCSSMatrix[0] + "," +
+    			-sCSSMatrix[1] + "," +
+    			sCSSMatrix[2] + "," +
+    			sCSSMatrix[3] + "," +
 
-            sCSSMatrix[4] + "," +
-            -sCSSMatrix[5] + "," +
-            sCSSMatrix[6] + "," +
-            sCSSMatrix[7] + "," +
+    			sCSSMatrix[4] + "," +
+    			-sCSSMatrix[5] + "," +
+    			sCSSMatrix[6] + "," +
+    			sCSSMatrix[7] + "," +
 
-            sCSSMatrix[8] + "," +
-            -sCSSMatrix[9] + "," +
-            sCSSMatrix[10] + "," +
-            sCSSMatrix[11] + "," +
+    			sCSSMatrix[8] + "," +
+    			-sCSSMatrix[9] + "," +
+    			sCSSMatrix[10] + "," +
+    			sCSSMatrix[11] + "," +
 
-            sCSSMatrix[12] + "," +
-            -sCSSMatrix[13] + "," +
-            sCSSMatrix[14] + "," +
-            sCSSMatrix[15] +
-            ") scaleX(-1) translate3d(" +
-            (cgl.gl.drawingBufferWidth / 2 / op.patch.cgl.pixelDensity) + "px," +
-            (cgl.gl.drawingBufferHeight / 2 / op.patch.cgl.pixelDensity) + "px" +
-            ",0" +
-            ")";
+    			sCSSMatrix[12] + "," +
+    			-sCSSMatrix[13] + "," +
+    			sCSSMatrix[14] + "," +
+    			sCSSMatrix[15] +
+    		") scaleX(-1) translate3d(" +
+    			(cgl.gl.drawingBufferWidth / 2 / op.patch.cgl.pixelDensity) + "px," +
+    			(cgl.gl.drawingBufferHeight / 2 / op.patch.cgl.pixelDensity) + "px" +
+    			",0" +
+    		")";
     }
     next.trigger();
     oldEle = el;
@@ -138,8 +138,8 @@ inOrigin.onChange();
 
 function removeProperties(el)
 {
-    if (!el) el = inElement.get();
-    if (el && el.parentElement) el.parentElement.style.transform = "";
+    if (!el)el = inElement.get();
+    if (el && el.parentElement)el.parentElement.style.transform = "";
 }
 
 op.onDelete = function ()

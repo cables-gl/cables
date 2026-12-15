@@ -14,7 +14,7 @@ op.toWorkPortsNeedsString(inKey);
 function update()
 {
     let obj = inObject.get();
-    if (!obj) obj = {};
+    if (!obj)obj = {};
 
     let newObj = null;
     try
@@ -29,7 +29,7 @@ function update()
     let v = inValue.get();
     if (!CABLES.isNumeric(v))
     {
-        if (v === "" || v === false || v === "false" || v === null || v === undefined) v = 0;
+        if (v === "" || v === false || v === "false" || v === null || v === undefined)v = 0;
         else v = 1;
 
     }

@@ -17,7 +17,7 @@ op.onFileChanged = (fn) =>
 
 inActive.onChange = () =>
 {
-    if (!inActive.get()) remove();
+    if (!inActive.get())remove();
     else create(true);
     updateUi();
 };
@@ -49,7 +49,7 @@ function create(refresh)
 
 function setAttribs()
 {
-    if (!element) create();
+    if (!element)create();
     if (element)
     {
         element.setAttribute("rel", "stylesheet");
@@ -60,6 +60,6 @@ function setAttribs()
 
 function remove()
 {
-    if (element) element.remove();
+    if (element)element.remove();
     element = null;
 }

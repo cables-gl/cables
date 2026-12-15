@@ -13,25 +13,25 @@ const srcBodyVert = ""
     .endl() + "   vertColor=attrVertColor;"
     .endl();
 
+
 render.onTriggered = doRender;
 
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "title": vertModTitle,
     "name": "MODULE_VERTEX_POSITION",
     srcHeadVert,
     srcBodyVert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_BASE_COLOR",
     "srcHeadFrag": attachments.colorarea_head_frag,
     "srcBodyFrag": attachments.colorarea_frag
 });
+
 
 function doRender()
 {

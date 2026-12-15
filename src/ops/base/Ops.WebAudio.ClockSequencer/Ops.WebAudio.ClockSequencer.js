@@ -110,7 +110,6 @@ function scheduleNote()
         if (tickCount % MODULO_PER_NOTE[i] === 0) outTriggers[i].trigger();
     }
 }
-
 function startScheduling()
 {
     if (changeWhileRunning)
@@ -138,11 +137,11 @@ inStart.onTriggered = () =>
 
         worker = new Worker(fileURL, { "name": "ClockSequencer with op-id: " + op.id });
         worker.addEventListener("message", (e) =>
-            {
-                if (e.data === "tick") startScheduling();
-                if (e.data === "stopped") workerRunning = false;
-            },
-            false);
+        {
+            if (e.data === "tick") startScheduling();
+            if (e.data === "stopped") workerRunning = false;
+        },
+        false);
 
         nextNoteTime = audioCtx.currentTime;
         /* dummy buffer source for time */

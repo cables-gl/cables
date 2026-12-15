@@ -64,7 +64,7 @@ let needsUpdate = true;
 textureOut.setRef(emptyTexture);
 
 flipX.onChange =
-    flipY.onChange = initCopyShader;
+flipY.onChange = initCopyShader;
 
 inInputDevices.onChange =
     inWidth.onChange =
@@ -80,7 +80,6 @@ op.on("loadedValueSet", delayedInitDevices);
 inActive.onChange = delayedInitDevices;
 
 delayedInitDevices();
-
 function delayedInitDevices()
 {
     setTimeout(() =>
@@ -91,14 +90,14 @@ function delayedInitDevices()
 
 function initCopyShader()
 {
-    if (!tc) tc = new CGL.CopyTexture(cgl, "webcamFlippedTexture", { "shader": attachments.texcopy_frag });
+    if (!tc)tc = new CGL.CopyTexture(cgl, "webcamFlippedTexture", { "shader": attachments.texcopy_frag });
     tc.bgShader.toggleDefine("FLIPX", flipX.get());
     tc.bgShader.toggleDefine("FLIPY", !flipY.get());
 }
 
 function initTexture()
 {
-    if (tex) tex.delete();
+    if (tex)tex.delete();
     tex = new CGL.Texture(cgl, { "name": "webcam" });
     if (videoElement) tex.setSize(videoElement.videoWidth, videoElement.videoHeight);
 }
@@ -156,8 +155,8 @@ function updateTexture()
     cgl.gl.bindTexture(cgl.gl.TEXTURE_2D, null);
     // textureOut.set(emptyTexture);
 
-    if (!tc) initCopyShader();
-    if (tc) textureOut.setRef(tc.copy(tex));
+    if (!tc)initCopyShader();
+    if (tc)textureOut.setRef(tc.copy(tex));
 }
 
 function stopStream()
@@ -301,7 +300,7 @@ function initDevices()
 {
     if (!inActive.get()) return;
     initingDevices = true;
-    if (loadingId) cgl.patch.loading.finished(loadingId);
+    if (loadingId)cgl.patch.loading.finished(loadingId);
     loadingId = cgl.patch.loading.start("Webcam inputs", "", op);
     const constraints = getCamConstraints();
 

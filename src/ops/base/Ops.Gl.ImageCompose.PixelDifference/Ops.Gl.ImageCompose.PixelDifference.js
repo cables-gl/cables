@@ -22,9 +22,9 @@ const
 op.setPortGroup("Method", [rFlip, gFlip, bFlip, rMeth, gMeth, bMeth]);
 
 rFlip.onChange =
-    gFlip.onChange =
-    bFlip.onChange =
-    rMeth.onChange =
+gFlip.onChange =
+bFlip.onChange =
+rMeth.onChange =
     gMeth.onChange =
     bMeth.onChange = updateDefines;
 

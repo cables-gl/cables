@@ -61,15 +61,16 @@ function checkFont()
 
 let canvasid = null;
 
+
 CABLES.OpTextureMeshCanvas = {};
 
 let valignMode = 0;
 
 valign.onChange = function ()
 {
-    if (valign.get() == "Middle") valignMode = 0;
-    if (valign.get() == "Top") valignMode = 1;
-    if (valign.get() == "Bottom") valignMode = 2;
+    if (valign.get() == "Middle")valignMode = 0;
+    if (valign.get() == "Top")valignMode = 1;
+    if (valign.get() == "Bottom")valignMode = 2;
 };
 
 function getFont()
@@ -87,13 +88,14 @@ function getFont()
     const body = document.getElementsByTagName("body")[0];
     body.appendChild(fontImage);
     const _ctx = fontImage.getContext("2d");
-    CABLES.OpTextureMeshCanvas[canvasid] = {
-        "ctx": _ctx,
-        "canvas": fontImage,
-        "chars": {},
-        "characters": "?",
-        "fontSize": 320
-    };
+    CABLES.OpTextureMeshCanvas[canvasid] =
+        {
+            "ctx": _ctx,
+            "canvas": fontImage,
+            "chars": {},
+            "characters": "?",
+            "fontSize": 320
+        };
     return CABLES.OpTextureMeshCanvas[canvasid];
 }
 
@@ -108,6 +110,7 @@ const shader = new CGL.Shader(cgl, "TextMesh", this);
 shader.setSource(attachments.textmesh_vert, attachments.textmesh_frag);
 const uniTex = new CGL.Uniform(shader, "t", "tex", 0);
 const uniScale = new CGL.Uniform(shader, "f", "scale", scale);
+
 
 const r = op.inFloatSlider("r", 1);
 const g = op.inFloatSlider("g", 1);
@@ -138,7 +141,7 @@ render.onTriggered = function ()
     }
 
     if (createTexture) generateTexture();
-    if (createMesh) generateMesh();
+    if (createMesh)generateMesh();
 
     if (mesh && mesh.numInstances > 0)
     {
@@ -153,7 +156,7 @@ render.onTriggered = function ()
         vec[1] -= lineHeight.get();
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, vec);
-        if (!disabled) mesh.render(cgl.getShader());
+        if (!disabled)mesh.render(cgl.getShader());
 
         cgl.popModelMatrix();
 
@@ -169,6 +172,7 @@ letterSpace.onChange = function ()
 {
     createMesh = true;
 };
+
 
 function generateMesh()
 {
@@ -200,16 +204,17 @@ function generateMesh()
         ];
     }
 
-    if (!mesh) mesh = new CGL.Mesh(cgl, font.geom);
+    if (!mesh)mesh = new CGL.Mesh(cgl, font.geom);
 
     const strings = (theString).split("\n");
 
     const transformations = [];
-    const tcOffsets = []; // new Float32Array(str.get().length*2);
-    const tcSize = []; // new Float32Array(str.get().length*2);
+    const tcOffsets = [];// new Float32Array(str.get().length*2);
+    const tcSize = [];// new Float32Array(str.get().length*2);
     let charCounter = 0;
     createTexture = false;
     const m = mat4.create();
+
 
     for (let s = 0; s < strings.length; s++)
     {
@@ -240,6 +245,7 @@ function generateMesh()
             var chStr = txt.substring(i, i + 1);
             var char = font.chars[String(chStr)];
 
+
             if (!char)
             {
                 createTexture = true;
@@ -264,7 +270,7 @@ function generateMesh()
     const transMats = [].concat.apply([], transformations);
 
     disabled = false;
-    if (transMats.length == 0) disabled = true;
+    if (transMats.length == 0)disabled = true;
 
     mesh.numInstances = transMats.length / 16;
 
@@ -293,13 +299,13 @@ function printChars(fontSize, simulate)
     ctx.font = fontSize + "px " + inFont.get();
     ctx.textAlign = "left";
 
-    var posy = 0,
-        i = 0;
+    var posy = 0, i = 0;
     let posx = 0;
     const lineHeight = fontSize * 1.4;
-    const result = {
-        "fits": true
-    };
+    const result =
+        {
+            "fits": true
+        };
 
     for (var i = 0; i < font.characters.length; i++)
     {
@@ -314,13 +320,14 @@ function printChars(fontSize, simulate)
 
         if (!simulate)
         {
-            font.chars[chStr] = {
-                "str": chStr,
-                "texCoordX": posx / textureSize,
-                "texCoordY": posy / textureSize,
-                "texCoordWidth": chWidth / textureSize,
-                "texCoordHeight": lineHeight / textureSize,
-            };
+            font.chars[chStr] =
+                {
+                    "str": chStr,
+                    "texCoordX": posx / textureSize,
+                    "texCoordY": posy / textureSize,
+                    "texCoordWidth": chWidth / textureSize,
+                    "texCoordHeight": lineHeight / textureSize,
+                };
 
             ctx.fillText(chStr, posx, posy + fontSize);
         }
@@ -342,7 +349,7 @@ function generateTexture()
 {
     const font = getFont();
     let string = String(str.get());
-    if (string == null || string == undefined) string = "";
+    if (string == null || string == undefined)string = "";
     for (let i = 0; i < string.length; i++)
     {
         const ch = string.substring(i, i + 1);
@@ -357,8 +364,7 @@ function generateTexture()
     font.canvas.width = font.canvas.height = textureSize;
 
     if (!font.texture)
-        font.texture = CGL.Texture.createFromImage(cgl, font.canvas,
-        {
+        font.texture = CGL.Texture.createFromImage(cgl, font.canvas, {
             "filter": CGL.Texture.FILTER_MIPMAP
         });
 

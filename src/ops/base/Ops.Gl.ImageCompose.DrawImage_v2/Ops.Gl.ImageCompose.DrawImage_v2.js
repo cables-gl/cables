@@ -62,7 +62,6 @@ invAlphaChannel.onChange = function ()
 inAspect.onChange = updateAspectRatio;
 inAspectCrop.onChange = updateAspectRatio;
 inAspectAxis.onChange = updateAspectRatio;
-
 function updateAspectRatio()
 {
     shader.removeDefine("ASPECT_AXIS_X");
@@ -149,7 +148,6 @@ alphaSrc.set("alpha channel");
     let inClipRepeat = op.inBool("Clip Repeat", false);
 
     inClipRepeat.onChange = updateClip;
-
     function updateClip()
     {
         if (inClipRepeat.get()) shader.define("CLIP_REPEAT");

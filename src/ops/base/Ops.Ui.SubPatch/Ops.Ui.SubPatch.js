@@ -37,7 +37,9 @@ op.patchId.onChange = function ()
     }
 };
 
-op.onLoaded = function () {};
+op.onLoaded = function ()
+{
+};
 
 op.onLoadedValueSet = function ()
 {
@@ -49,7 +51,9 @@ op.onLoadedValueSet = function ()
     setupPorts();
 };
 
-function loadData() {}
+function loadData()
+{
+}
 
 dataStr.onChange = function ()
 {
@@ -80,7 +84,6 @@ function saveData()
 }
 
 op.addPortListener = addPortListener;
-
 function addPortListener(newPort, newPortInPatch)
 {
     if (!newPort.hasSubpatchLstener)
@@ -136,7 +139,6 @@ function addPortListener(newPort, newPortInPatch)
 }
 
 op.setupPorts = setupPorts;
-
 function setupPorts()
 {
     if (!op.patchId.get()) return;
@@ -209,7 +211,7 @@ op.addNewInPort = function (otherPort, type, objType)
     const newName = "in" + data.ports.length + " " + otherPort.op.name + " " + otherPort.name;
 
     const o = { "name": newName, "type": otherPort.type };
-    if (otherPort.uiAttribs.objType) o.objType = otherPort.uiAttribs.objType;
+    if (otherPort.uiAttribs.objType)o.objType = otherPort.uiAttribs.objType;
 
     data.ports.push(o);
     setupPorts();
@@ -260,7 +262,7 @@ op.addNewOutPort = function (otherPort, type, objType)
     const newName = "out" + data.portsOut.length + " " + otherPort.op.name + " " + otherPort.name;
 
     const o = { "name": newName, "type": otherPort.type };
-    if (otherPort.uiAttribs.objType) o.objType = otherPort.uiAttribs.objType;
+    if (otherPort.uiAttribs.objType)o.objType = otherPort.uiAttribs.objType;
 
     data.portsOut.push(o);
     setupPorts();
@@ -356,22 +358,22 @@ op.addSubLink = function (p, p2)
     const bounds = gui.patchView.getSubPatchBounds(op.patchId.get());
 
     getSubPatchInputOp().setUiAttribs(
-    {
-        "translate":
         {
-            "x": bounds.minx,
-            "y": bounds.miny - 100
-        }
-    });
+            "translate":
+            {
+                "x": bounds.minx,
+                "y": bounds.miny - 100
+            }
+        });
 
     getSubPatchOutputOp().setUiAttribs(
-    {
-        "translate":
         {
-            "x": bounds.minx,
-            "y": bounds.maxy + 100
-        }
-    });
+            "translate":
+            {
+                "x": bounds.minx,
+                "y": bounds.maxy + 100
+            }
+        });
     saveData();
     return sublPortname;
 };

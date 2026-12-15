@@ -31,12 +31,12 @@ const srcHeadVert = ""
 
 const srcBodyVert = ""
 
-    // .endl() + "#ifndef MOD_POS_ABS"
-    // .endl() + "   MOD_pos=(mMatrix*vec4(MOD_posi,1.0)).xyz;"
-    // .endl() + "#endif"
-    // .endl() + "#ifdef MOD_POS_ABS"
-    // .endl() + "   MOD_pos=MOD_posi;"
-    // .endl() + "#endif"
+// .endl() + "#ifndef MOD_POS_ABS"
+// .endl() + "   MOD_pos=(mMatrix*vec4(MOD_posi,1.0)).xyz;"
+// .endl() + "#endif"
+// .endl() + "#ifdef MOD_POS_ABS"
+// .endl() + "   MOD_pos=MOD_posi;"
+// .endl() + "#endif"
 
     .endl() + "#ifndef MOD_WORLDSPACE"
     .endl() + "   MOD_vertPos=vec4(vPosition,1.0);"
@@ -57,8 +57,7 @@ render.onTriggered = doRender;
 
 const vertModTitle = "vert_" + op.name;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": 2,
     "title": vertModTitle,
     "name": "MODULE_VERTEX_POSITION",
@@ -66,8 +65,7 @@ mod.addModule(
     srcBodyVert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.colorarea_head_frag,

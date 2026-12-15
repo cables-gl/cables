@@ -5,7 +5,7 @@ const
     outNum = op.outNumber("Frozen Number");
 
 inFreeze.onTriggered =
-    inHidden.onTriggered = update;
+inHidden.onTriggered = update;
 
 inHidden.setUiAttribs({ "hideParam": true, "hidePort": true });
 

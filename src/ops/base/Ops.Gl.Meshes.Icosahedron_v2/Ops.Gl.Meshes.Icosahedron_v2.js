@@ -17,7 +17,7 @@ let mesh = null;
 
 generate();
 
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 render.onTriggered = function ()
 {
@@ -81,7 +81,7 @@ function generate()
 
     geom.texCoords = tc;
 
-    if (!smooth.get()) geom.unIndex();
+    if (!smooth.get())geom.unIndex();
     geom.calculateNormals({ "smooth": smooth.get() });
 
     mesh = null;

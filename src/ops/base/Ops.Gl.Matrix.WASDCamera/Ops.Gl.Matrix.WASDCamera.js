@@ -1,38 +1,39 @@
-var render = op.inTrigger('render');
-var trigger = op.outTrigger('trigger');
 
-var isLocked = op.outNumber("isLocked", false);
+var render=op.inTrigger('render');
+var trigger=op.outTrigger('trigger');
 
-var vPos = vec3.create();
-var speedx = 0,
-    speedy = 0,
-    speedz = 0;
+var isLocked=op.outNumber("isLocked",false);
+
+var vPos=vec3.create();
+var speedx=0,speedy=0,speedz=0;
 var movementSpeedFactor = 0.5;
 
-var posX = op.inFloat("posX");
-var posY = op.inFloat("posY");
-var posZ = op.inFloat("posZ");
+var posX=op.inFloat("posX");
+var posY=op.inFloat("posY");
+var posZ=op.inFloat("posZ");
 
-var rotX = op.inFloat("rotX");
-var rotY = op.inFloat("rotY");
+var rotX=op.inFloat("rotX");
+var rotY=op.inFloat("rotY");
 
-var outPosX = op.outNumber("posX");
-var outPosY = op.outNumber("posY");
-var outPosZ = op.outNumber("posZ");
+var outPosX=op.outNumber("posX");
+var outPosY=op.outNumber("posY");
+var outPosZ=op.outNumber("posZ");
 outPosX.set(-posX.get());
 outPosY.set(-posY.get());
 outPosZ.set(-posZ.get());
 
-var cgl = op.patch.cgl;
-var DEG2RAD = 3.14159 / 180.0;
+
+var cgl=op.patch.cgl;
+var DEG2RAD=3.14159/180.0;
 var viewMatrix = mat4.create();
 
-render.onTriggered = function ()
+
+render.onTriggered=function()
 {
     calcCameraMovement();
     move();
 
-    if (speedx !== 0.0 || speedy !== 0.0 || speedz !== 0)
+    if(speedx!==0.0 || speedy!==0.0 || speedz!==0)
     {
         outPosX.set(-posX.get());
         outPosY.set(-posY.get());
@@ -41,11 +42,11 @@ render.onTriggered = function ()
 
     cgl.pushViewMatrix();
 
-    vec3.set(vPos, -posX.get(), -posY.get(), -posZ.get());
+    vec3.set(vPos, -posX.get(),-posY.get(),-posZ.get());
 
-    mat4.rotateX(cgl.vMatrix, cgl.vMatrix, DEG2RAD * rotX.get());
-    mat4.rotateY(cgl.vMatrix, cgl.vMatrix, DEG2RAD * rotY.get());
-    mat4.translate(cgl.vMatrix, cgl.vMatrix, vPos);
+    mat4.rotateX( cgl.vMatrix ,cgl.vMatrix,DEG2RAD*rotX.get());
+    mat4.rotateY( cgl.vMatrix ,cgl.vMatrix,DEG2RAD*rotY.get());
+    mat4.translate( cgl.vMatrix ,cgl.vMatrix,vPos);
 
     trigger.trigger();
     cgl.popViewMatrix();
@@ -58,42 +59,42 @@ function calcCameraMovement()
     var camMovementXComponent = 0.0,
         camMovementYComponent = 0.0,
         camMovementZComponent = 0.0,
-        pitchFactor = 0,
-        yawFactor = 0;
+        pitchFactor=0,
+        yawFactor=0;
 
     if (pressedW)
     {
         // Control X-Axis movement
-        pitchFactor = Math.cos(DEG2RAD * rotX.get());
+        pitchFactor = Math.cos(DEG2RAD*rotX.get());
 
-        camMovementXComponent += (movementSpeedFactor * (Math.sin(DEG2RAD * rotY.get()))) * pitchFactor;
+        camMovementXComponent += ( movementSpeedFactor * (Math.sin(DEG2RAD*rotY.get())) ) * pitchFactor;
 
         // Control Y-Axis movement
-        camMovementYComponent += movementSpeedFactor * (Math.sin(DEG2RAD * rotX.get())) * -1.0;
+        camMovementYComponent += movementSpeedFactor * (Math.sin(DEG2RAD*rotX.get())) * -1.0;
 
         // Control Z-Axis movement
-        yawFactor = (Math.cos(DEG2RAD * rotX.get()));
-        camMovementZComponent += (movementSpeedFactor * (Math.cos(DEG2RAD * rotY.get())) * -1.0) * yawFactor;
+        yawFactor = (Math.cos(DEG2RAD*rotX.get()));
+        camMovementZComponent += ( movementSpeedFactor * (Math.cos(DEG2RAD*rotY.get())) * -1.0 ) * yawFactor;
     }
 
     if (pressedS)
     {
         // Control X-Axis movement
-        pitchFactor = Math.cos(DEG2RAD * rotX.get());
-        camMovementXComponent += (movementSpeedFactor * (Math.sin(DEG2RAD * rotY.get())) * -1.0) * pitchFactor;
+        pitchFactor = Math.cos(DEG2RAD*rotX.get());
+        camMovementXComponent += ( movementSpeedFactor * (Math.sin(DEG2RAD*rotY.get())) * -1.0) * pitchFactor;
 
         // Control Y-Axis movement
-        camMovementYComponent += movementSpeedFactor * (Math.sin(DEG2RAD * rotX.get()));
+        camMovementYComponent += movementSpeedFactor * (Math.sin(DEG2RAD*rotX.get()));
 
         // Control Z-Axis movement
-        yawFactor = (Math.cos(DEG2RAD * rotX.get()));
-        camMovementZComponent += (movementSpeedFactor * (Math.cos(DEG2RAD * rotY.get()))) * yawFactor;
+        yawFactor = (Math.cos(DEG2RAD*rotX.get()));
+        camMovementZComponent += ( movementSpeedFactor * (Math.cos(DEG2RAD*rotY.get())) ) * yawFactor;
     }
 
     if (pressedA)
     {
         // Calculate our Y-Axis rotation in radians once here because we use it twice
-        var yRotRad = DEG2RAD * rotY.get();
+        var yRotRad = DEG2RAD*rotY.get();
 
         camMovementXComponent += -movementSpeedFactor * (Math.cos(yRotRad));
         camMovementZComponent += -movementSpeedFactor * (Math.sin(yRotRad));
@@ -102,7 +103,7 @@ function calcCameraMovement()
     if (pressedD)
     {
         // Calculate our Y-Axis rotation in radians once here because we use it twice
-        var yRotRad = DEG2RAD * rotY.get();
+        var yRotRad = DEG2RAD*rotY.get();
 
         camMovementXComponent += movementSpeedFactor * (Math.cos(yRotRad));
         camMovementZComponent += movementSpeedFactor * (Math.sin(yRotRad));
@@ -124,14 +125,14 @@ function calcCameraMovement()
 
 function moveCallback(e)
 {
-    var mouseSensitivity = 0.1;
-    rotX.val += e.movementY * mouseSensitivity;
-    rotY.val += e.movementX * mouseSensitivity;
+    var mouseSensitivity=0.1;
+    rotX.val+=e.movementY*mouseSensitivity;
+    rotY.val+=e.movementX*mouseSensitivity;
 
-    if (rotX.get() < -90.0) rotX.set(-90.0);
+    if (rotX.get() < -90.0) rotX.set( -90.0);
     if (rotX.get() > 90.0) rotX.set(90.0);
-    if (rotY.get() < -180.0) rotY.set(rotY.get() + 360.0);
-    if (rotY.get() > 180.0) rotY.set(rotY.get() - 360.0);
+    if (rotY.get() < -180.0) rotY.set( rotY.get()+ 360.0);
+    if (rotY.get() > 180.0) rotY.set( rotY.get() - 360.0);
 }
 
 var canvas = document.getElementById("glcanvas");
@@ -139,8 +140,8 @@ var canvas = document.getElementById("glcanvas");
 function lockChangeCallback(e)
 {
     if (document.pointerLockElement === canvas ||
-        document.mozPointerLockElement === canvas ||
-        document.webkitPointerLockElement === canvas)
+            document.mozPointerLockElement === canvas ||
+            document.webkitPointerLockElement === canvas)
     {
         document.addEventListener("mousemove", moveCallback, false);
         document.addEventListener("keydown", keyDown, false);
@@ -154,10 +155,10 @@ function lockChangeCallback(e)
         document.removeEventListener("keydown", keyDown, false);
         document.removeEventListener("keyup", keyUp, false);
         isLocked.set(false);
-        pressedW = false;
-        pressedA = false;
-        pressedS = false;
-        pressedD = false;
+        pressedW=false;
+        pressedA=false;
+        pressedS=false;
+        pressedD=false;
     }
 }
 
@@ -165,72 +166,72 @@ document.addEventListener('pointerlockchange', lockChangeCallback, false);
 document.addEventListener('mozpointerlockchange', lockChangeCallback, false);
 document.addEventListener('webkitpointerlockchange', lockChangeCallback, false);
 
-document.getElementById('glcanvas').addEventListener('mousedown', function ()
+document.getElementById('glcanvas').addEventListener('mousedown',function()
 {
     document.addEventListener("mousemove", moveCallback, false);
     canvas.requestPointerLock = canvas.requestPointerLock ||
-        canvas.mozRequestPointerLock ||
-        canvas.webkitRequestPointerLock;
+                                canvas.mozRequestPointerLock ||
+                                canvas.webkitRequestPointerLock;
     canvas.requestPointerLock();
 
 });
 
-var lastMove = 0;
-
+var lastMove=0;
 function move()
 {
-    var timeOffset = window.performance.now() - lastMove;
+    var timeOffset = window.performance.now()-lastMove;
 
-    posX.set(posX.get() + speedx);
-    posY.set(posY.get() + speedy);
-    posZ.set(posZ.get() + speedz);
+    posX.set(posX.get()+speedx);
+    posY.set(posY.get()+speedy);
+    posZ.set(posZ.get()+speedz);
 
     lastMove = window.performance.now();
 }
 
-var pressedW = false;
-var pressedA = false;
-var pressedS = false;
-var pressedD = false;
+var pressedW=false;
+var pressedA=false;
+var pressedS=false;
+var pressedD=false;
 
 function keyDown(e)
 {
-    switch (e.which)
+    switch(e.which)
     {
         case 87:
-            pressedW = true;
-            break;
+            pressedW=true;
+        break;
         case 65:
-            pressedA = true;
-            break;
+            pressedA=true;
+        break;
         case 83:
-            pressedS = true;
-            break;
+            pressedS=true;
+        break;
         case 68:
-            pressedD = true;
-            break;
+            pressedD=true;
+        break;
 
         default:
 
-            break;
+        break;
     }
 }
 
 function keyUp(e)
 {
-    switch (e.which)
+    switch(e.which)
     {
         case 87:
-            pressedW = false;
-            break;
+            pressedW=false;
+        break;
         case 65:
-            pressedA = false;
-            break;
+            pressedA=false;
+        break;
         case 83:
-            pressedS = false;
-            break;
+            pressedS=false;
+        break;
         case 68:
-            pressedD = false;
-            break;
+            pressedD=false;
+        break;
     }
 }
+

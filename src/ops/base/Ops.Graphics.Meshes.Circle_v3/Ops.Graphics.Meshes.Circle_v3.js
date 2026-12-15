@@ -41,7 +41,7 @@ let shader = null;
 let needsCalc = true;
 
 render.onTriggered = renderMesh;
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 op.preRender = () =>
 {
@@ -57,7 +57,7 @@ render.onLinkChanged = function ()
 function renderMesh()
 {
     if (!op.patch.cg) return;
-    if (needsCalc) calc();
+    if (needsCalc)calc();
 
     if (!CGL.TextureEffect.checkOpNotInTextureEffect(op)) return;
 
@@ -89,24 +89,16 @@ function calc()
     const tangents = [];
     const biTangents = [];
 
-    let i = 0,
-        degInRad = 0;
-    let oldPosX = 0,
-        oldPosY = 0;
-    let oldPosXTexCoord = 0,
-        oldPosYTexCoord = 0;
+    let i = 0, degInRad = 0;
+    let oldPosX = 0, oldPosY = 0;
+    let oldPosXTexCoord = 0, oldPosYTexCoord = 0;
 
-    let oldPosXIn = 0,
-        oldPosYIn = 0;
-    let oldPosXTexCoordIn = 0,
-        oldPosYTexCoordIn = 0;
+    let oldPosXIn = 0, oldPosYIn = 0;
+    let oldPosXTexCoordIn = 0, oldPosYTexCoordIn = 0;
 
-    let posxTexCoordIn = 0,
-        posyTexCoordIn = 0;
-    let posxTexCoord = 0,
-        posyTexCoord = 0;
-    let posx = 0,
-        posy = 0;
+    let posxTexCoordIn = 0, posyTexCoordIn = 0;
+    let posxTexCoord = 0, posyTexCoord = 0;
+    let posx = 0, posy = 0;
 
     const perc = Math.max(0.0, percent.get());
     const verts = [];

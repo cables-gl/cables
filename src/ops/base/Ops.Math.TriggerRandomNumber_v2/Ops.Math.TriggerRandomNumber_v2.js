@@ -20,7 +20,7 @@ function genRandom()
 {
     let r = (Math.random() * (max.get() - min.get())) + min.get();
 
-    if (inInteger.get()) r = randInt();
+    if (inInteger.get())r = randInt();
 
     if (min.get() != max.get() && max.get() > min.get())
         while (noDupe.get() && r == result.get()) r = randInt();

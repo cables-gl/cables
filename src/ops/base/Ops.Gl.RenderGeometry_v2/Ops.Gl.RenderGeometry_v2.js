@@ -14,7 +14,7 @@ let mesh = null;
 let needsUpdate = true;
 
 geometry.onLinkChanged =
-    inVertNums.onChange =
+inVertNums.onChange =
     geometry.onChange = () => { needsUpdate = true; };
 
 render.onTriggered = function ()

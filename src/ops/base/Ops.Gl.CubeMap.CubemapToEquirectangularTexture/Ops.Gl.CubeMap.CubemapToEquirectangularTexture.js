@@ -23,8 +23,7 @@ const IS_WEBGL_1 = cgl.glVersion == 1;
 
 if (IS_WEBGL_1)
 {
-    fb = new CGL.Framebuffer(cgl, inWidth.get(), inHeight.get(),
-    {
+    fb = new CGL.Framebuffer(cgl, inWidth.get(), inHeight.get(), {
         "isFloatingPointTexture": true,
         "filter": CGL.Texture.FILTER_LINEAR,
         "wrap": CGL.Texture.WRAP_REPEAT
@@ -32,8 +31,7 @@ if (IS_WEBGL_1)
 }
 else
 {
-    fb = new CGL.Framebuffer2(cgl, inWidth.get(), inHeight.get(),
-    {
+    fb = new CGL.Framebuffer2(cgl, inWidth.get(), inHeight.get(), {
         "isFloatingPointTexture": true,
         "filter": CGL.Texture.FILTER_LINEAR,
         "wrap": CGL.Texture.WRAP_REPEAT,

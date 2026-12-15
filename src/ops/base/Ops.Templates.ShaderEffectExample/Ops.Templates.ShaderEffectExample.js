@@ -27,20 +27,20 @@ render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.shaderEffectExample_head_vert || "",
-            "srcBodyVert": attachments.shaderEffectExample_body_vert || ""
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.shaderEffectExample_head_vert || "",
+                "srcBodyVert": attachments.shaderEffectExample_body_vert || ""
+            });
 
         moduleFrag = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_COLOR",
-            "srcHeadFrag": attachments.shaderEffectExample_head_frag || "",
-            "srcBodyFrag": attachments.shaderEffectExample_body_frag || ""
-        }, moduleVert);
+            {
+                "title": op.objName,
+                "name": "MODULE_COLOR",
+                "srcHeadFrag": attachments.shaderEffectExample_head_frag || "",
+                "srcBodyFrag": attachments.shaderEffectExample_body_frag || ""
+            }, moduleVert);
 
         inWidth.uniform = new CGL.Uniform(shader, "f", moduleFrag.prefix + "width", inWidth);
     }

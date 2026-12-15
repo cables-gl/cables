@@ -88,7 +88,7 @@ function init()
 
 render.onTriggered = function ()
 {
-    if (!mesh) init();
+    if (!mesh)init();
 
     if (cgl.tempData.shadowPass) return next.trigger();
 

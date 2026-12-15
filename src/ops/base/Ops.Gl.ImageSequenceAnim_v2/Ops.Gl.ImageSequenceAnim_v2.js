@@ -50,7 +50,7 @@ function update()
     outProgress.set((frame) / (numFrames - 1));
 
     let y = texRepeatY.get() * row;
-    if (flipY.get()) y = 1.0 - y;
+    if (flipY.get())y = 1.0 - y;
 
     texU.set(texRepeatX.get() * col);
     texV.set(y);

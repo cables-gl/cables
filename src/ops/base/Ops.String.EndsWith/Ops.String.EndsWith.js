@@ -4,12 +4,12 @@ const
     outResult = op.outBoolNum("Ends with");
 
 inStr.onChange =
-    inSearch.onChange = () =>
+inSearch.onChange = () =>
+{
+    if (!inStr.get() || !inSearch.get())
     {
-        if (!inStr.get() || !inSearch.get())
-        {
-            outResult.set(false);
-            return;
-        }
-        outResult.set(inStr.get().endsWith(inSearch.get()));
-    };
+        outResult.set(false);
+        return;
+    }
+    outResult.set(inStr.get().endsWith(inSearch.get()));
+};

@@ -4,6 +4,7 @@ const
     inInvert = op.inBool("Invert", false),
     next = op.outTrigger("Next");
 
+
 const cgl = op.patch.cgl;
 
 const srcHeadVert = ""
@@ -22,8 +23,7 @@ inInput.onChange =
 render.onTriggered = doRender;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": 2,
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -31,8 +31,7 @@ mod.addModule(
     srcBodyVert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.colorarea_head_frag,
@@ -40,6 +39,7 @@ mod.addModule(
 });
 
 updateDefines();
+
 
 function updateDefines()
 {
@@ -49,6 +49,8 @@ function updateDefines()
     mod.toggleDefine("MOD_INPUT_LUMI", inInput.get() === "Luminance");
     mod.toggleDefine("MOD_INVERT", inInvert.get());
 }
+
+
 
 function doRender()
 {

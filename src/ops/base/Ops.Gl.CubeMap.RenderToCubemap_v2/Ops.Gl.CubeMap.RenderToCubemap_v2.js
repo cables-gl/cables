@@ -24,7 +24,7 @@ function createFbLater()
 
 function createFb()
 {
-    if (fb) fb.delete();
+    if (fb)fb.delete();
     fb = new CGL.CubemapFramebuffer(
         cgl,
         Number(inSize.get()),
@@ -36,7 +36,7 @@ function createFb()
 
 inTrigger.onTriggered = function ()
 {
-    if (recreateFb) createFb();
+    if (recreateFb)createFb();
     if (sizeChanged)
     {
         if (fb) fb.setSize(Number(inSize.get()), Number(inSize.get()));
@@ -53,7 +53,7 @@ inTrigger.onTriggered = function ()
             fb.renderEndCubemapFace();
         }
         fb.renderEnd();
-        if (!emptyCubemap) emptyCubemap = CGL.Texture.getEmptyCubemapTexture(cgl);
+        if (!emptyCubemap)emptyCubemap = CGL.Texture.getEmptyCubemapTexture(cgl);
         outTex.set(emptyCubemap);
         outTex.set(fb.getTextureColor());
     }

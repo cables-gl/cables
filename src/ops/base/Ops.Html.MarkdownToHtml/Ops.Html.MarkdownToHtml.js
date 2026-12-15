@@ -4,7 +4,7 @@ const
     outStr = op.outString("Html");
 
 inActive.onChange =
-    inStr.onChange = update;
+inStr.onChange = update;
 update();
 
 function update()

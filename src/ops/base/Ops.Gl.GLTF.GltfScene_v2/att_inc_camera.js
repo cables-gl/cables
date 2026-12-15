@@ -17,6 +17,7 @@ const gltfCamera = class
 
         if (!this.node) this.node = gltf.getNode(this.name);
 
+
         // this.nodeOrient=gltf.getNode(this.name+"_Orientation");
 
         this.pos = vec3.create();
@@ -25,6 +26,7 @@ const gltfCamera = class
         this.vCenter = vec3.create();
         this.vUp = vec3.create();
         this.transMatrix = mat4.create();
+
 
         if (!this.node)
         {
@@ -49,6 +51,7 @@ const gltfCamera = class
             this.node._node.rotation[1],
             this.node._node.rotation[2],
             this.node._node.rotation[3]);
+
 
         // vec3.set(this.quatOr,
         //     this.nodeOrient._node.rotation[0],
@@ -111,6 +114,8 @@ const gltfCamera = class
         // ])
         // }
 
+
+
         vec3.set(this.vUp, 0, 1, 0);
         vec3.set(this.vCenter, 0, -1, 0);
         // vec3.set(this.vCenter, 0, 1, 0);
@@ -118,7 +123,10 @@ const gltfCamera = class
         vec3.normalize(this.vCenter, this.vCenter);
         vec3.add(this.vCenter, this.vCenter, this.pos);
 
+
         mat4.lookAt(cgl.vMatrix, this.pos, this.vCenter, this.vUp);
+
+
 
         // mat4.multiply(cgl.vMatrix,cgl.vMatrix,this.transMatrix);
     }
@@ -130,6 +138,7 @@ const gltfCamera = class
         cgl.popViewMatrix();
     }
 };
+
 
 // cgl.pushViewMatrix();
 

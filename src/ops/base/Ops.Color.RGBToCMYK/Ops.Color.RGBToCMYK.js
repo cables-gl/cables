@@ -10,12 +10,12 @@ const
 inR.setUiAttribs({ "colorPick": true });
 
 inR.onChange =
-    inG.onChange =
-    inB.onChange = () =>
-    {
-        const cmyk = chroma(inR.get() * 255, inG.get() * 255, inB.get() * 255, "rgb").cmyk();
-        outC.set(cmyk[0]);
-        outM.set(cmyk[1]);
-        outY.set(cmyk[2]);
-        outK.set(cmyk[3]);
-    };
+inG.onChange =
+inB.onChange = () =>
+{
+    const cmyk = chroma(inR.get() * 255, inG.get() * 255, inB.get() * 255, "rgb").cmyk();
+    outC.set(cmyk[0]);
+    outM.set(cmyk[1]);
+    outY.set(cmyk[2]);
+    outK.set(cmyk[3]);
+};

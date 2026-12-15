@@ -15,8 +15,7 @@ inNum.onChange = () =>
 
     gui.corePatch().startStepDebug();
     op.patch.tempData.continueStepDebugLog = op.patch.tempData.continueStepDebugLog || [];
-    op.patch.tempData.continueStepDebugLog.push(
-    {
+    op.patch.tempData.continueStepDebugLog.push({
         "time": performance.now(),
         "action": "Start stepDebugNumber " + inTitle.get()
     });

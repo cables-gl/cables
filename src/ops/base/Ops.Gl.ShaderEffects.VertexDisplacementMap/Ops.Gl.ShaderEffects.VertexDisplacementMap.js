@@ -38,6 +38,7 @@ colorize.onChange = updateColorize;
 invert.onChange = updateInvert;
 removeZero.onChange = updateRemoveZero;
 
+
 const updateMethod = function ()
 {
     if (shader)
@@ -65,6 +66,7 @@ meth.set("normal");
 var shader = null;
 var uniExtrude, uniTexture;
 
+
 const srcHeadVert = ""
     .endl() + "UNI float MOD_extrude;"
     .endl() + "UNI sampler2D MOD_texture;"
@@ -76,12 +78,14 @@ const srcHeadVert = ""
 
 const srcBodyVert = ""
 
+
     .endl() + "vec2 MOD_tc=texCoord;"
-    // .endl()+'vec2 MOD_tc=vec2(pos.x,pos.y);'
+// .endl()+'vec2 MOD_tc=vec2(pos.x,pos.y);'
 
     .endl() + "#ifdef MOD_FLIPY"
     .endl() + "    MOD_tc.y=1.0-MOD_tc.y;"
     .endl() + "#endif"
+
 
     .endl() + "float MOD_texVal=texture2D( MOD_texture, vec2(MOD_tc.x+MOD_offsetX,MOD_tc.y+MOD_offsetY) ).b;"
 
@@ -103,6 +107,7 @@ const srcBodyVert = ""
     .endl() + "   pos.y+=(MOD_texVal * MOD_extrude);"
     .endl() + "#endif"
 
+
     .endl() + "#ifdef MOD_DISPLACE_METH_ADDX"
     .endl() + "   pos.x+=(MOD_texVal * MOD_extrude);"
     .endl() + "#endif"
@@ -110,6 +115,7 @@ const srcBodyVert = ""
     .endl() + "#ifdef MOD_DISPLACE_METH_SUBX"
     .endl() + "   pos.x-=(MOD_texVal * MOD_extrude);"
     .endl() + "#endif"
+
 
     .endl() + "#ifdef MOD_DISPLACE_METH_MULY"
     .endl() + "   pos.y+=((MOD_texVal-0.5) * MOD_extrude);"
@@ -128,6 +134,7 @@ const srcBodyVert = ""
     // .endl()+'   pos.x+=(norm*MOD_texVal*MOD_extrude).x;'
     .endl() + "#endif"
 
+
     .endl() + "MOD_displHeightMapColor=MOD_texVal;"
 
     .endl();
@@ -136,7 +143,7 @@ const srcHeadFrag = ""
     .endl() + "UNI float MOD_colorizeAdd;"
     .endl() + "IN float MOD_displHeightMapColor;"
     .endl() + "UNI sampler2D MOD_texture;"
-    // .endl()+'IN vec3 vViewPosition;'
+// .endl()+'IN vec3 vViewPosition;'
 
     .endl();
 
@@ -152,6 +159,7 @@ const srcBodyFrag = ""
     .endl() + "#endif"
     .endl();
 
+
 let moduleFrag = null;
 let moduleVert = null;
 
@@ -161,6 +169,7 @@ function removeModule()
     if (shader && moduleVert) shader.removeModule(moduleVert);
     shader = null;
 }
+
 
 var uniTexture = null;
 let uniTextureFrag = null;
@@ -179,6 +188,7 @@ op.render.onTriggered = function ()
         return;
     }
 
+
     if (cgl.getShader() != shader)
     {
         if (shader) removeModule();
@@ -186,12 +196,12 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": srcHeadVert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
         uniTexture = new CGL.Uniform(shader, "t", moduleVert.prefix + "texture", 0);
         uniExtrude = new CGL.Uniform(shader, "f", moduleVert.prefix + "extrude", extrude);
@@ -199,12 +209,12 @@ op.render.onTriggered = function ()
         uniOffsetY = new CGL.Uniform(shader, "f", moduleVert.prefix + "offsetY", offsetY);
 
         moduleFrag = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_COLOR",
-            "srcHeadFrag": srcHeadFrag,
-            "srcBodyFrag": srcBodyFrag
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_COLOR",
+                "srcHeadFrag": srcHeadFrag,
+                "srcBodyFrag": srcBodyFrag
+            });
         uniTextureFrag = new CGL.Uniform(shader, "t", moduleVert.prefix + "texture", 0);
         uniColorizeAdd = new CGL.Uniform(shader, "f", moduleVert.prefix + "colorizeAdd", colorizeAdd);
 
@@ -212,6 +222,7 @@ op.render.onTriggered = function ()
         updateInvert();
         updateColorize();
     }
+
 
     if (!shader) return;
     const texSlot = moduleVert.num + 7;

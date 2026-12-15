@@ -62,7 +62,7 @@ function updateAttribs()
 
 function removeEle()
 {
-    if (element && element.parentNode) element.parentNode.removeChild(element);
+    if (element && element.parentNode)element.parentNode.removeChild(element);
     element = null;
     outEle.set(element);
 }

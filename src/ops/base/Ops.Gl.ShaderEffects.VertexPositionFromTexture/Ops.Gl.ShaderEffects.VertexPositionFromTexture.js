@@ -26,12 +26,12 @@ function doRender()
         if (shader) removeModule();
         shader = cgl.getShader();
         mod = shader.addModule(
-        {
-            "priority": -4,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.bulge_head_vert || "",
-            "srcBodyVert": attachments.bulge_body_vert || ""
-        });
+            {
+                "priority": -4,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.bulge_head_vert || "",
+                "srcBodyVert": attachments.bulge_body_vert || ""
+            });
 
         inTexUniform = new CGL.Uniform(shader, "t", mod.prefix + "tex", 3);
     }

@@ -672,7 +672,7 @@ Object.keys(inObj).forEach((key) =>
 });
 
 shapes.set("Rectangle");
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 shapes.onChange = ({ value }) =>
 {
     const [shape] = parametricBodies.filter((s) => { return s.title === value; });
@@ -824,23 +824,23 @@ const setScale = () =>
 };
 
 draw.onChange =
-    inSegmentsU.onChange =
-    inSegmentsV.onChange =
-    inMaxU.onChange =
-    inMaxV.onChange =
-    inMinU.onChange =
-    inMinV.onChange =
-    inDisplaceV.onChange =
-    inDisplaceU.onChange =
-    multByPiV.onChange =
-    multByPiU.onChange =
-    inFunctionX.onChange =
-    inFunctionY.onChange =
-    inFunctionZ.onChange = setRender;
+ inSegmentsU.onChange =
+ inSegmentsV.onChange =
+ inMaxU.onChange =
+ inMaxV.onChange =
+ inMinU.onChange =
+ inMinV.onChange =
+ inDisplaceV.onChange =
+ inDisplaceU.onChange =
+ multByPiV.onChange =
+ multByPiU.onChange =
+ inFunctionX.onChange =
+ inFunctionY.onChange =
+ inFunctionZ.onChange = setRender;
 
 inScaleX.onChange =
-    inScaleY.onChange =
-    inScaleZ.onChange = setScale;
+inScaleY.onChange =
+inScaleZ.onChange = setScale;
 
 render.onTriggered = function ()
 {

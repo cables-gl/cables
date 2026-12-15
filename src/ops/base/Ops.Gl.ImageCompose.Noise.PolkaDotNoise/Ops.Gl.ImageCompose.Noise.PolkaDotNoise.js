@@ -32,7 +32,7 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 inBox.onChange = function ()
 {
-    if (inBox.get()) shader.define("BOX");
+    if (inBox.get())shader.define("BOX");
     else shader.removeDefine("BOX");
 };
 

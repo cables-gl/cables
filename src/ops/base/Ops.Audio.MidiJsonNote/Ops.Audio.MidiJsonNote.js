@@ -67,6 +67,7 @@ inData.onChange = function ()
     let prog = 0;
     let progCount = 0;
 
+
     for (let i = startChn; i < endChn; i++)
     {
         if (names[i] == note)
@@ -87,7 +88,7 @@ inData.onChange = function ()
         oldProgress[i] = progress[i];
     }
 
-    if (progCount == 0) notfound = true;
+    if (progCount == 0)notfound = true;
     else outProgress.set((prog / progCount) || 0);
 
     if (lastHit !== 0) outTimeSince.set((CABLES.now() - lastHit) / 1000);

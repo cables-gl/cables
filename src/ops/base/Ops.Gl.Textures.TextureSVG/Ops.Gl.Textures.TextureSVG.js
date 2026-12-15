@@ -11,6 +11,7 @@ const outLoaded = op.outBool("Loaded");
 tfilter.onChange = onFilterChange;
 wrap.onChange = onWrapChange;
 
+
 texWidth.set(1024);
 texHeight.set(1024);
 
@@ -27,7 +28,7 @@ function removeCanvas()
 
 function createCanvas()
 {
-    if (canvas) removeCanvas();
+    if (canvas)removeCanvas();
     canvas = document.createElement("canvas");
     canvas.id = "svgcanvas";
     ctx = canvas.getContext("2d", { "alpha": true });
@@ -35,10 +36,12 @@ function createCanvas()
     ctx.canvas.width = canvas.width = texWidth.get();
     ctx.canvas.height = canvas.height = texHeight.get();
 
+
     canvas.style.display = "none";
     const body = document.getElementsByTagName("body")[0];
     body.appendChild(canvas);
 }
+
 
 textureOut.set(new CGL.Texture(cgl));
 
@@ -48,12 +51,12 @@ function reSize()
 }
 
 let data = "data:image/svg+xml," +
-    "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\">" +
-    "<foreignObject width=\"100%\" height=\"100%\">" +
-    "<div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:40px\">" +
-    "</div>" +
-    "</foreignObject>" +
-    "</svg>";
+            "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\">" +
+           "<foreignObject width=\"100%\" height=\"100%\">" +
+           "<div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:40px\">" +
+           "</div>" +
+           "</foreignObject>" +
+           "</svg>";
 
 let cgl_filter = CGL.Texture.FILTER_MIPMAP;
 let cgl_wrap = CGL.Texture.WRAP_REPEAT;
@@ -75,6 +78,7 @@ function onWrapChange()
 
     reload();
 }
+
 
 function reload()
 {
@@ -116,13 +120,13 @@ function update()
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
         textureOut.set(new CGL.Texture.createFromImage(cgl, canvas,
-        {
-            "wrap": cgl_wrap,
-            "filter": cgl_filter,
-            "width": canvas.width,
-            "height": canvas.height,
-            "unpackAlpha": true
-        }));
+            {
+                "wrap": cgl_wrap,
+                "filter": cgl_filter,
+                "width": canvas.width,
+                "height": canvas.height,
+                "unpackAlpha": true
+            }));
         removeCanvas();
         outLoaded.set(true);
     };

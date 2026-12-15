@@ -66,7 +66,7 @@ op.renderVizLayer = (ctx, layer) =>
     if (inArr.links.length > 0 && inArr.links[0].getOtherPort(inArr))
         stride = inArr.links[0].getOtherPort(inArr).uiAttribs.stride || inStride.get() || 1;
 
-    if (arr.length % stride != 0) op.setUiError("stride", "stride does not fit length of array. some values may not be shown", 1);
+    if (arr.length % stride != 0)op.setUiError("stride", "stride does not fit length of array. some values may not be shown", 1);
     else op.setUiError("stride", null);
 
     let lines = Math.floor(layer.height / layer.scale / 10 - 1);
@@ -74,7 +74,7 @@ op.renderVizLayer = (ctx, layer) =>
     let offset = inOffset.get() * stride;
     let columnsWidth = [];
 
-    for (let i = 0; i < stride; i++) columnsWidth[i] = 0;
+    for (let i = 0; i < stride; i++)columnsWidth[i] = 0;
 
     for (let i = offset; i < offset + lines * stride; i += stride)
     {

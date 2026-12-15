@@ -11,8 +11,7 @@ let atc = false;
 
 inMeth.onChange = updateDefines;
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.alpha_head_frag,

@@ -4,10 +4,10 @@ const
     result = op.outString("Result");
 
 inMime.onChange =
-    inString.onChange = function ()
-    {
-        result.set("data:" + inMime.get() + ";base64," + b64EncodeUnicode(inString.get()));
-    };
+inString.onChange = function ()
+{
+    result.set("data:" + inMime.get() + ";base64," + b64EncodeUnicode(inString.get()));
+};
 
 // image/svg+xml;charset=utf8,
 

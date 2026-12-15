@@ -25,7 +25,7 @@ render.onTriggered = doRender;
 
 function doRender()
 {
-    if (needsCalc) calc();
+    if (needsCalc)calc();
 
     if (mesh)
     {
@@ -50,10 +50,9 @@ function calc()
     needsCalc = false;
     pos.length = 0;
 
-    let i = 0,
-        degInRad = 0;
+    let i = 0, degInRad = 0;
     let segs = Math.floor(segments.get());
-    if (segs < 1) segs = 1;
+    if (segs < 1)segs = 1;
 
     for (i = 0; i < segs; i++)
     {

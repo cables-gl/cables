@@ -15,12 +15,12 @@ function linkifyPrefix(markdown, prefix, baseUrl)
 }
 
 inActive.onChange =
-    inUrl.onChange =
-    inPrefix.onChange =
-    inStr.onChange = () =>
-    {
-        if (inActive.get() && inStr.get() && inPrefix.get() && inUrl.get())
-            outStr.set(linkifyPrefix(inStr.get() || "", inPrefix.get(), inUrl.get()));
-        else
-            outStr.set(inStr.get());
-    };
+inUrl.onChange =
+inPrefix.onChange =
+inStr.onChange = () =>
+{
+    if (inActive.get() && inStr.get() && inPrefix.get() && inUrl.get())
+        outStr.set(linkifyPrefix(inStr.get() || "", inPrefix.get(), inUrl.get()));
+    else
+        outStr.set(inStr.get());
+};

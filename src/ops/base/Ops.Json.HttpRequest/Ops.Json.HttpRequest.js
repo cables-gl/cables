@@ -50,7 +50,7 @@ function reload()
     isLoading.set(true);
 
     let f = CABLES.ajax;
-    if (jsonp.get()) f = CABLES.jsonp;
+    if (jsonp.get())f = CABLES.jsonp;
 
     f(
         op.patch.getFilePath(filename.get()),
@@ -61,7 +61,7 @@ function reload()
                 let data = _data;
                 if (typeof data === "string") data = JSON.parse(_data);
 
-                if (outData.get()) outData.set(null);
+                if (outData.get())outData.set(null);
                 outData.set(data);
                 op.setUiAttribs({ "error": "" });
                 op.patch.loading.finished(loadingId);

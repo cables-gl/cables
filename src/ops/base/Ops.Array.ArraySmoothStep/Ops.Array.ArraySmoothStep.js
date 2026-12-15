@@ -8,24 +8,24 @@ let newArr = [];
 outArray.set(newArr);
 
 inArray.onChange =
-    inMinimum.onChange =
-    inMaximum.onChange = inArray.onChange = function ()
+inMinimum.onChange =
+inMaximum.onChange = inArray.onChange = function ()
+{
+    let arr = inArray.get();
+    if (!arr) return;
+
+    let min = inMinimum.get();
+    let max = inMaximum.get();
+
+    if (newArr.length != arr.length)newArr.length = arr.length;
+
+    for (let i = 0; i < arr.length; i++)
     {
-        let arr = inArray.get();
-        if (!arr) return;
-
-        let min = inMinimum.get();
-        let max = inMaximum.get();
-
-        if (newArr.length != arr.length) newArr.length = arr.length;
-
-        for (let i = 0; i < arr.length; i++)
-        {
-            newArr[i] = smoothstep(min, max, arr[i]);
-        }
-        outArray.set(null);
-        outArray.set(newArr);
-    };
+        newArr[i] = smoothstep(min, max, arr[i]);
+    }
+    outArray.set(null);
+    outArray.set(newArr);
+};
 
 function smoothstep(min, max, value)
 {

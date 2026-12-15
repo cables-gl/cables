@@ -12,7 +12,7 @@ inValue.onChange = inArray.onChange = function ()
 
     let inMin = inValue.get();
 
-    if (newArr.length != arr.length) newArr.length = arr.length;
+    if (newArr.length != arr.length)newArr.length = arr.length;
 
     let i = 0;
     for (i = 0; i < arr.length; i++)

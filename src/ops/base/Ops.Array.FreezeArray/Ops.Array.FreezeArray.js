@@ -5,7 +5,7 @@ const
     outArr = op.outArray("Frozen Array");
 
 inFreeze.onTriggered =
-    inHidden.onTriggered = update;
+inHidden.onTriggered = update;
 
 inHidden.setUiAttribs({ "hideParam": true, "hidePort": true, "ignoreBigPort": true });
 

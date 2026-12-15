@@ -3,6 +3,7 @@ const
     exe = op.inTriggerButton("Screenshot"),
     outNext = op.outTrigger("Finished");
 
+
 const cgl = op.patch.cgl;
 
 exe.onTriggered = function ()
@@ -17,3 +18,4 @@ exe.onTriggered = function ()
         }
     );
 };
+

@@ -19,7 +19,7 @@ resetButton.onTriggered = function ()
 
 trigger.onTriggered = function ()
 {
-    if (result.get() == valueFalse.get()) outAct.trigger();
+    if (result.get() == valueFalse.get())outAct.trigger();
     result.set(valueTrue.get());
 
     clearTimeout(lastTimeout);

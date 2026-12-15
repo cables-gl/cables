@@ -29,7 +29,7 @@ updateState();
 
 inActive.onChange = () =>
 {
-    if (!inActive.get()) ele.style.display = "none";
+    if (!inActive.get())ele.style.display = "none";
     else ele.style.display = "block";
 };
 
@@ -80,7 +80,7 @@ inExec.onTriggered = function ()
 function clicked()
 {
     removeElements();
-    if (audioCtx && audioCtx.state == "suspended") audioCtx.resume();
+    if (audioCtx && audioCtx.state == "suspended")audioCtx.resume();
     wasClicked = true;
     outClicked.set(wasClicked);
     outClickedTrigger.trigger();

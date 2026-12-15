@@ -1,3 +1,4 @@
+
 // http://www.keithmcmillen.com/blog/making-music-in-the-browser-web-midi-api/
 
 // https://ccrma.stanford.edu/~craig/articles/linuxmidi/misc/essenmidi.html
@@ -21,8 +22,8 @@ deviceSelect.onChange = setDevice;
 if (navigator.requestMIDIAccess) navigator.requestMIDIAccess({ "sysex": false }).then(onMIDISuccess, onMIDIFailure);
 else onMIDIFailure();
 
-resetLights.onChange = doResetLights;
 
+resetLights.onChange = doResetLights;
 function doResetLights()
 {
     if (outputDevice && resetLights.get())
@@ -86,19 +87,20 @@ function onMIDISuccess(midiAccess)
 function onMIDIMessage(_event)
 {
     let data = _event.data;
-    let event = {
-        "deviceName": deviceSelect.get(),
-        "output": outputDevice,
-        "inputId": 0,
-        "cmd": data[0] >> 4,
-        "channel": data[0] & 0xf,
-        "type": data[0] & 0xf0,
-        "note": data[1],
-        "velocity": data[2],
-        "data": data
-    };
+    let event =
+        {
+            "deviceName": deviceSelect.get(),
+            "output": outputDevice,
+            "inputId": 0,
+            "cmd": data[0] >> 4,
+            "channel": data[0] & 0xf,
+            "type": data[0] & 0xf0,
+            "note": data[1],
+            "velocity": data[2],
+            "data": data
+        };
 
-    if (normalize.get()) event.velocity /= 127;
+    if (normalize.get())event.velocity /= 127;
 
     // with pressure and tilt off
     // note off: 128, cmd: 8

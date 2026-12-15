@@ -8,7 +8,9 @@ active.onChange = function ()
     clearTimeout(timeOutId);
     timeOutId = -1;
 
-    if (!active.get()) {}
+    if (!active.get())
+    {
+    }
     else exec();
 };
 
@@ -21,12 +23,12 @@ function exec()
     if (timeOutId != -1) return;
 
     timeOutId = setTimeout(function ()
-        {
-            timeOutId = -1;
-            trigger.trigger();
-            exec();
-        },
-        interval.get());
+    {
+        timeOutId = -1;
+        trigger.trigger();
+        exec();
+    },
+    interval.get());
 }
 
 interval.onChange = exec;

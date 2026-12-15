@@ -105,7 +105,7 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement) removeListeners();
+    if (listenerElement)removeListeners();
 
     listenerElement = cgl.canvas;
     if (area.get() == "Document") listenerElement = document.body;

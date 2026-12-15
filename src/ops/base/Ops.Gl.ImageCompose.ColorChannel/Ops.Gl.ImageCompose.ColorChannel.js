@@ -40,7 +40,7 @@ function updateChannels()
     if (channelR.get()) shader.define("CHANNEL_R");
     else shader.removeDefine("CHANNEL_R");
 
-    if (channelG.get()) shader.define("CHANNEL_G");
+    if (channelG.get())shader.define("CHANNEL_G");
     else shader.removeDefine("CHANNEL_G");
 
     if (channelB.get()) shader.define("CHANNEL_B");

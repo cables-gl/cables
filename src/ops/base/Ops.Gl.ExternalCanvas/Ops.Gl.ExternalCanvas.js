@@ -16,8 +16,7 @@ const
 
 let canvas = null;
 let ctx = null;
-let winWidth = 400,
-    winHeight = 400;
+let winWidth = 400, winHeight = 400;
 let origWidth, origHeight;
 let subWindow = null;
 let x = 0;
@@ -31,11 +30,7 @@ inClose.onTriggered = close;
 op.onDelete = close;
 window.addEventListener("beforeunload", close, false);
 
-if (CABLES.UI) gui.on("resizecanvas", () =>
-{
-    resize();
-    setTimeout(resize, 150);
-});
+if (CABLES.UI)gui.on("resizecanvas", () => { resize(); setTimeout(resize, 150); });
 
 inStretch.onChange = resize;
 
@@ -59,7 +54,7 @@ function move()
 
 inTitle.onChange = () =>
 {
-    if (subWindow) subWindow.document.title = inTitle.get();
+    if (subWindow)subWindow.document.title = inTitle.get();
 };
 
 inUpdate.onTriggered = () =>
@@ -81,7 +76,7 @@ inUpdate.onTriggered = () =>
 
 function close()
 {
-    if (subWindow) subWindow.close();
+    if (subWindow)subWindow.close();
 
     subWindow = null;
     canvas = null;
@@ -129,15 +124,15 @@ function fullscreen()
     const elem = subWindow.document.body;
     if (elem.requestFullScreen) elem.requestFullScreen();
     else if (elem.mozRequestFullScreen) elem.mozRequestFullScreen();
-    else if (elem.webkitRequestFullScreen) elem.webkitRequestFullScreen();
-    else if (elem.msRequestFullScreen) elem.msRequestFullScreen();
+    else if (elem.webkitRequestFullScreen)elem.webkitRequestFullScreen();
+    else if (elem.msRequestFullScreen)elem.msRequestFullScreen();
 
     resize();
 }
 
 inOpen.onTriggered = () =>
 {
-    if (subWindow) close();
+    if (subWindow)close();
     let id = CABLES.uuid();
     subWindow = window.open("", "view#" + id, "width=" + inSizeX.get() + ",height=" + inSizeY.get() + ",directories=0,titlebar=0,toolbar=0,location=0,status=0,menubar=0,scrollbars=no,resizable=yes,popup=true");
     if (!subWindow) return;

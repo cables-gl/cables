@@ -36,8 +36,8 @@ creatElement();
 op.toWorkPortsNeedToBeLinked(parentPort);
 
 inMin.onChange =
-    inMax.onChange =
-    inType.onChange = setAttribs;
+inMax.onChange =
+inType.onChange = setAttribs;
 
 function setAttribs()
 {
@@ -49,7 +49,7 @@ function setAttribs()
 
 function creatElement()
 {
-    if (input) input.remove();
+    if (input)input.remove();
     input = document.createElement("input");
 
     input.classList.add("sidebar__text-input-input");

@@ -47,12 +47,12 @@ function updateUi()
 }
 
 inHeight.onChange =
-    inLength.onChange =
-    inWidth.onChange =
-    inBB.onChange = function ()
-    {
-        mesh = null;
-    };
+inLength.onChange =
+inWidth.onChange =
+inBB.onChange = function ()
+{
+    mesh = null;
+};
 buildMesh();
 
 function buildMesh()
@@ -71,7 +71,8 @@ function buildMesh()
     }
 
     geom = new CGL.Geometry(op.name);
-    geom.vertices = [
+    geom.vertices =
+    [
         bb._max[0], bb._max[1], bb._max[2],
         bb._min[0], bb._max[1], bb._max[2],
 
@@ -193,7 +194,7 @@ exec.onTriggered = () =>
     if (inDraw.get())
     {
         if (!geom || !mesh) buildMesh();
-        if (mesh) mesh.render(cgl.getShader());
+        if (mesh)mesh.render(cgl.getShader());
     }
 
     vp = cgl.getViewPort();

@@ -129,12 +129,12 @@ function update()
         let list = [];
         for (let j = 0; j < arrNames.length; j++)
             list.push(
-            {
-                "name": arrNames[j],
-                "pos": [arrPos[j * 3 + 0], arrPos[j * 3 + 1], arrPos[j * 3 + 2]],
-                "scale": [arrScale[j * 3 + 0], arrScale[j * 3 + 1], arrScale[j * 3 + 2]],
-                "rot": [arrRot[j * 4 + 0], arrRot[j * 4 + 1], arrRot[j * 4 + 2], arrRot[j * 4 + 3]]
-            });
+                {
+                    "name": arrNames[j],
+                    "pos": [arrPos[j * 3 + 0], arrPos[j * 3 + 1], arrPos[j * 3 + 2]],
+                    "scale": [arrScale[j * 3 + 0], arrScale[j * 3 + 1], arrScale[j * 3 + 2]],
+                    "rot": [arrRot[j * 4 + 0], arrRot[j * 4 + 1], arrRot[j * 4 + 2], arrRot[j * 4 + 3]]
+                });
 
         list.sort(function (a, b)
         {

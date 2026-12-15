@@ -10,7 +10,7 @@ inObject.onChange =
 function update()
 {
     let obj = inObject.get();
-    if (!obj) obj = {};
+    if (!obj)obj = {};
 
     if (inKey.get()) obj[inKey.get()] = inValue.get();
 

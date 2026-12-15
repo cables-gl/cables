@@ -22,11 +22,11 @@ const
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 maskInvert.onChange =
-    mask.onChange = () =>
-    {
-        shader.toggleDefine("USE_MASK", mask.isLinked());
-        shader.toggleDefine("MASK_INVERT", maskInvert.get());
-    };
+mask.onChange = () =>
+{
+    shader.toggleDefine("USE_MASK", mask.isLinked());
+    shader.toggleDefine("MASK_INVERT", maskInvert.get());
+};
 
 render.onTriggered = function ()
 {
@@ -36,7 +36,7 @@ render.onTriggered = function ()
     cgl.currentTextureEffect.bind();
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
-    if (mask.get()) cgl.setTexture(1, mask.get().tex);
+    if (mask.get())cgl.setTexture(1, mask.get().tex);
 
     cgl.currentTextureEffect.finish();
     cgl.popShader();

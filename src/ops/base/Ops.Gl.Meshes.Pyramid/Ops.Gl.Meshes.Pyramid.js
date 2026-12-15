@@ -15,18 +15,18 @@ create();
 sizeW.onChange =
     sizeH.onChange =
     sizeL.onChange =
-    inSmooth.onChange = create; // () => { mesh = null; };
+    inSmooth.onChange = create;// () => { mesh = null; };
 
 render.onTriggered = function ()
 {
-    if (!mesh) create();
-    if (inDraw.get()) mesh.render(cgl.getShader());
+    if (!mesh)create();
+    if (inDraw.get())mesh.render(cgl.getShader());
     trigger.trigger();
 };
 
 function create()
 {
-    if (!geom) geom = new CGL.Geometry(op.name);
+    if (!geom)geom = new CGL.Geometry(op.name);
     let w = sizeW.get();
     let h = sizeH.get();
     let l = sizeL.get();
@@ -70,7 +70,7 @@ function create()
         4, 2, 1
     ];
 
-    if (!inSmooth.get()) geom.unIndex();
+    if (!inSmooth.get())geom.unIndex();
     geom.calculateNormals({ "forceZUp": false });
 
     mesh = new CGL.Mesh(cgl, geom);

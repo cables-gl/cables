@@ -26,7 +26,7 @@ function update()
             inArrays.push(a);
             if (a.length != inArrays[0].length)
             {
-                if (!showingError) op.setUiError("arraylen", "Arrays do not have the same length !");
+                if (!showingError)op.setUiError("arraylen", "Arrays do not have the same length !");
                 outArr.set(null);
                 showingError = true;
                 return;
@@ -36,7 +36,7 @@ function update()
 
     if (inArrays.length === 0)
     {
-        if (!showingError) op.setUiError("invalid", "No Valid Arrays");
+        if (!showingError)op.setUiError("invalid", "No Valid Arrays");
         // op.setUiAttribs({ "error": "No Valid Arrays" });
         outArr.set(null);
         showingError = true;

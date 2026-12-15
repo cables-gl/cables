@@ -18,8 +18,7 @@ let currentNum = 0;
 op.toWorkPortsNeedToBeLinked(render, inTex);
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": -10,
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -32,7 +31,7 @@ mod.addUniformVert("t", "MOD_texPointSize");
 render.onTriggered = doRender;
 updateDefines();
 mod.addUniformVert("f", "MOD_texSize", 0);
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 inNorm.onChange =
     inTexPS.onChange =
@@ -42,7 +41,7 @@ inNorm.onChange =
 
 let needsMeshSetup = true;
 
-inTex.onChange = () => { if (inTex.get() != CGL.Texture.getEmptyTexture(cgl)) needsMeshSetup = true; };
+inTex.onChange = () => { if (inTex.get() != CGL.Texture.getEmptyTexture(cgl))needsMeshSetup = true; };
 inNum.onChange = () => { needsMeshSetup = true; };
 updateDefines();
 
@@ -65,17 +64,17 @@ function doRender()
         return;
     }
 
-    if (needsMeshSetup) setupMesh();
+    if (needsMeshSetup)setupMesh();
     if (!inTex.get() || !inTex.get().tex) return;
     mod.bind();
-    if (inTex.get()) mod.pushTexture("MOD_tex", inTex.get().tex);
-    if (inTexPS.get()) mod.pushTexture("MOD_texPointSize", inTexPS.get().tex);
+    if (inTex.get())mod.pushTexture("MOD_tex", inTex.get().tex);
+    if (inTexPS.get())mod.pushTexture("MOD_texPointSize", inTexPS.get().tex);
 
     mod.setUniformValue("MOD_texSize", inTex.get().width + 1);
 
     if (numVerts > 0 && inNum.get() >= 0 && mesh)
     {
-        if (inNum.get() > 0) mesh.setNumVertices(Math.min(numVerts, inNum.get()));
+        if (inNum.get() > 0)mesh.setNumVertices(Math.min(numVerts, inNum.get()));
         else mesh.setNumVertices(numVerts);
 
         mesh.render(cgl.getShader());
@@ -115,7 +114,7 @@ function setupMesh()
     geom.verticesIndices = [];
     numVerts = verts.length / 3;
 
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
 
     if (numVerts > 0) mesh = new CGL.Mesh(cgl, geom, { "glPrimitive": cgl.gl.POINTS });
 

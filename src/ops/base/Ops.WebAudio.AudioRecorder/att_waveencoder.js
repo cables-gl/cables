@@ -5,32 +5,28 @@ function clamp(val, min, max)
 
 let BYTES_PER_SAMPLE = 2
 
-let recorded = []
+  let recorded = []
 
-function encode([buffers, numberOfChannels])
-{
+  function encode ([buffers, numberOfChannels]) {
     let length = buffers[0].length
     let data = new Uint8Array(length * numberOfChannels * BYTES_PER_SAMPLE)
     // Interleave
-    for (let i = 0; i < length; i++)
-    {
+    for (let i = 0; i < length; i++ ) {
 
-        for (let channel = 0; channel < numberOfChannels; channel++)
-        {
-            const outputIndex = (i * numberOfChannels + channel) * BYTES_PER_SAMPLE;
+        for (let channel = 0; channel < numberOfChannels; channel++ ) {
+            const outputIndex = ( i * numberOfChannels + channel ) * BYTES_PER_SAMPLE;
 
             // clip the signal if it exceeds [-1, 1]
             let sample = clamp(buffers[channel][i], -1, 1);
             sample = sample * 32767.5 - 0.5;
-            data[outputIndex] = sample;
-            data[outputIndex + 1] = sample >> 8;
+            data[ outputIndex] = sample;
+            data[ outputIndex + 1 ] = sample >> 8;
         }
     }
     recorded.push(data)
-}
+  }
 
-function dump([sampleRate, numberOfChannels])
-{
+  function dump ([sampleRate, numberOfChannels]) {
     let bufferLength = recorded.length ? recorded[0].length : 0
     let length = recorded.length * bufferLength
     let wav = new Uint8Array(44 + length)
@@ -63,23 +59,18 @@ function dump([sampleRate, numberOfChannels])
     // data chunk length
     view.setUint32(40, length, true)
 
-    for (let i = 0; i < recorded.length; i++)
-    {
-        wav.set(recorded[i], i * bufferLength + 44)
+    for (let i = 0; i < recorded.length; i++) {
+      wav.set(recorded[i], i * bufferLength + 44)
     }
 
     recorded = []
     postMessage(wav.buffer, [wav.buffer])
-}
+  }
 
-onmessage = e =>
-{
-    if (e.data[0] === 'encode')
-    {
-        encode(e.data[1])
+  onmessage = e => {
+    if (e.data[0] === 'encode') {
+      encode(e.data[1])
+    } else if (e.data[0] === 'dump') {
+      dump(e.data[1])
     }
-    else if (e.data[0] === 'dump')
-    {
-        dump(e.data[1])
-    }
-}
+  }

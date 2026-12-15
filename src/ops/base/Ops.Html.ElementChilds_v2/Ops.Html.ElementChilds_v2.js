@@ -118,7 +118,7 @@ function rebuild()
             }
             if (p && parent)
             {
-                if (!p.dataset) console.warn("[elementChilds] p no dataset ?!");
+                if (!p.dataset)console.warn("[elementChilds] p no dataset ?!");
                 else p.dataset.cablesChildId = op.id + "_" + i;
                 parent.appendChild(p);
             }

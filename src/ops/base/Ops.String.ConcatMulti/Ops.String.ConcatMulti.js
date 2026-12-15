@@ -4,7 +4,7 @@ const addSpacesCheckBox = op.inBool("add spaces", false),
     result = op.outString("concat string");
 
 stringPorts.onChange = addSpacesCheckBox.onChange =
-    newLinesCheckBox.onChange = update;
+newLinesCheckBox.onChange = update;
 
 addSpacesCheckBox.setUiAttribs({ "hidePort": true });
 newLinesCheckBox.setUiAttribs({ "hidePort": true });

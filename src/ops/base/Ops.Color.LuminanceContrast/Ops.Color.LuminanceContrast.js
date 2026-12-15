@@ -10,16 +10,16 @@ const
     result = op.outNumber("Contrast");
 
 inR1.onChange =
-    inG1.onChange =
-    inB1.onChange =
-    inR2.onChange =
-    inG2.onChange =
-    inB2.onChange =
-    () =>
-    {
-        result.set(
-            chroma.contrast(
-                chroma(inR1.get() * 255, inG1.get() * 255, inB1.get() * 255, "rgb"),
-                chroma(inR2.get() * 255, inG2.get() * 255, inB2.get() * 255, "rgb"))
-        );
-    };
+inG1.onChange =
+inB1.onChange =
+inR2.onChange =
+inG2.onChange =
+inB2.onChange =
+ () =>
+ {
+     result.set(
+         chroma.contrast(
+             chroma(inR1.get() * 255, inG1.get() * 255, inB1.get() * 255, "rgb"),
+             chroma(inR2.get() * 255, inG2.get() * 255, inB2.get() * 255, "rgb"))
+     );
+ };

@@ -75,15 +75,15 @@ function setDegrees()
 {
     let deg = 0;
 
-    if (pressedUp.get()) deg = 360;
-    if (pressedRight.get()) deg = 90;
-    if (pressedDown.get()) deg = 180;
-    if (pressedLeft.get()) deg = 270;
+    if (pressedUp.get())deg = 360;
+    if (pressedRight.get())deg = 90;
+    if (pressedDown.get())deg = 180;
+    if (pressedLeft.get())deg = 270;
 
-    if (pressedUp.get() && pressedRight.get()) deg = 360 + 45;
-    if (pressedDown.get() && pressedRight.get()) deg = 90 + 45;
-    if (pressedDown.get() && pressedLeft.get()) deg = 180 + 45;
-    if (pressedUp.get() && pressedLeft.get()) deg = 270 + 45;
+    if (pressedUp.get() && pressedRight.get())deg = 360 + 45;
+    if (pressedDown.get() && pressedRight.get())deg = 90 + 45;
+    if (pressedDown.get() && pressedLeft.get())deg = 180 + 45;
+    if (pressedUp.get() && pressedLeft.get())deg = 270 + 45;
 
     outDeg.set(deg);
 }
@@ -177,7 +177,7 @@ inActive.onChange = () =>
     pressedRight.set(false);
     updateAny();
     removeListeners();
-    if (inActive.get()) addListeners();
+    if (inActive.get())addListeners();
 };
 
 function removeListeners()

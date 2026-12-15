@@ -43,8 +43,8 @@ render.onTriggered = function ()
     cgl.pushShader(shader);
     cgl.currentTextureEffect.bind();
 
-    uniformAspect.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().width /
-        cgl.currentTextureEffect.getCurrentSourceTexture().height);
+    uniformAspect.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().width
+                            / cgl.currentTextureEffect.getCurrentSourceTexture().height);
 
     uniformTextureWidth.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().width);
     uniformTextureHeight.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().height);

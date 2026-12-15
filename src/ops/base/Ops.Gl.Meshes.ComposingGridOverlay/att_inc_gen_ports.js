@@ -27,6 +27,8 @@ op.initInnerPorts = function (addedOps)
             innerOut_3yfne154r.setUiAttribs({ "title": "Show Center" });
             port_3yfne154r.on("change", (a, v) => { innerOut_3yfne154r.set(a); });
         }
-        if (addedOps[i].innerOutput) {}
+        if (addedOps[i].innerOutput)
+        {
+        }
     }
 };

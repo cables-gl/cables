@@ -4,13 +4,13 @@ const
     outArr = op.outArray("Result");
 
 inActive.onChange =
-    inArr.onChange = function ()
+inArr.onChange = function ()
+{
+    let arr = inArr.get();
+    if (arr)
     {
-        let arr = inArr.get();
-        if (arr)
-        {
-            let arrCopy = arr.slice();
-            if (inActive.get()) arrCopy = arrCopy.reverse();
-            outArr.setRef(arrCopy);
-        }
-    };
+        let arrCopy = arr.slice();
+        if (inActive.get())arrCopy = arrCopy.reverse();
+        outArr.setRef(arrCopy);
+    }
+};

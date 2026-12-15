@@ -79,8 +79,7 @@ function addValue(val, currentIndex)
     let buf = buff[currentIndex];
     buf.push(val);
 
-    if (!trigger.isLinked())
-        if (Date.now() - lastTime > 30) updateGraph();
+    if (!trigger.isLinked()) if (Date.now() - lastTime > 30)updateGraph();
 }
 
 function updateGraph()
@@ -132,10 +131,10 @@ function updateGraph()
 
     if (texOut.get()) texOut.get().initTexture(canvas);
     else texOut.set(new CGL.Texture.createFromImage(cgl, canvas,
-    {
-        "filter": CGL.Texture.FILTER_MIPMAP
+        {
+            "filter": CGL.Texture.FILTER_MIPMAP
 
-    }));
+        }));
 
     lastTime = Date.now();
 }

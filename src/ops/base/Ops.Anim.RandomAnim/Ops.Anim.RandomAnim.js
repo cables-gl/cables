@@ -61,7 +61,7 @@ exe.onTriggered = updateExe;
 
 function updateExe()
 {
-    if (needsReinit) reinit();
+    if (needsReinit)reinit();
 
     const t = CABLES.now() / 1000.0;
     const v = anim.getValue(t);

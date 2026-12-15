@@ -70,12 +70,12 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleFrag = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_COLOR",
-            "srcHeadFrag": srcHeadFrag,
-            "srcBodyFrag": attachments.limitByTexCoords_frag || ""
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_COLOR",
+                "srcHeadFrag": srcHeadFrag,
+                "srcBodyFrag": attachments.limitByTexCoords_frag || ""
+            });
 
         uniTreshhold = new CGL.Uniform(shader, "f", moduleFrag.prefix + "treshhold", inTreshhold);
         uniTime = new CGL.Uniform(shader, "f", moduleFrag.prefix + "time", inTime);

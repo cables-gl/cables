@@ -38,11 +38,11 @@ op.patch.cgl.on("resize", () =>
 });
 
 inAddTimes.onChange =
-    inEvents.onChange = () =>
-    {
-        numEvents.set(getAllTimes().length);
-        events = inEvents.get() || [0];
-    };
+inEvents.onChange = () =>
+{
+    numEvents.set(getAllTimes().length);
+    events = inEvents.get() || [0];
+};
 
 op.patch.cgl.on("heavyEvent", (e) =>
 {
@@ -77,7 +77,7 @@ function getAllTimes()
     let arr = [];
 
     arr = arr.concat(inEvents.get() || [0]);
-    if (inAddTimes.get()) arr = arr.concat(inAddTimes.get());
+    if (inAddTimes.get())arr = arr.concat(inAddTimes.get());
 
     return arr;
 }

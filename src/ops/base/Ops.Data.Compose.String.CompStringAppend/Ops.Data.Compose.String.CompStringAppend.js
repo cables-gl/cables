@@ -12,7 +12,7 @@ update.onTriggered = () =>
     if (inDir.get() == "End") op.patch.tempData.compString += inStr.get();
     else op.patch.tempData.compString = inStr.get() + op.patch.tempData.compString;
 
-    if (inAddBreak.get()) op.patch.tempData.compString += "\n";
+    if (inAddBreak.get())op.patch.tempData.compString += "\n";
 
     next.trigger();
 };

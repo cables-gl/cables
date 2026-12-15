@@ -39,16 +39,14 @@ const STRAIGHT_TICKS = {
 
 const TICKS = {
     "straight": STRAIGHT_TICKS,
-    "dotted":
-    {
+    "dotted": {
         "full": STRAIGHT_TICKS.full + STRAIGHT_TICKS.full / 2,
         "half": STRAIGHT_TICKS.half + STRAIGHT_TICKS.half / 2,
         "quarter": STRAIGHT_TICKS.quarter + STRAIGHT_TICKS.quarter / 2,
         "eigth": STRAIGHT_TICKS.eigth + STRAIGHT_TICKS.eigth / 2,
         "sixteenth": STRAIGHT_TICKS.sixteenth + STRAIGHT_TICKS.sixteenth / 2,
     },
-    "triplet":
-    {
+    "triplet": {
         "full": (STRAIGHT_TICKS.full * 2) / 3,
         "half": (STRAIGHT_TICKS.half * 2) / 3,
         "quarter": (STRAIGHT_TICKS.quarter * 2) / 3,
@@ -79,13 +77,8 @@ eventIn.onChange = () =>
     {
         if (statusByte === CLOCK_CONTINUE) clockContinueOut.trigger();
 
-        const
-        {
-            full,
-            half,
-            quarter,
-            eigth,
-            sixteenth,
+        const {
+            full, half, quarter, eigth, sixteenth,
         } = TICKS[timingIn.get()];
         if (tickCount % 24 === 0)
         {

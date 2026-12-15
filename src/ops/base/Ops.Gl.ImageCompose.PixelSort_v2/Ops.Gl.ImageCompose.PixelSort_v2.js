@@ -145,11 +145,11 @@ function renderSegments(effect)
     if (!rankFb)
     {
         rankFb = new CGL.Framebuffer2(cgl, source.width, source.height,
-        {
-            "pixelFormat": CGL.Texture.PFORMATSTR_RGBA32F,
-            "filter": CGL.Texture.FILTER_NEAREST,
-            "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
-        });
+            {
+                "pixelFormat": CGL.Texture.PFORMATSTR_RGBA32F,
+                "filter": CGL.Texture.FILTER_NEAREST,
+                "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
+            });
     }
     if (rankFb.getWidth() != source.width || rankFb.getHeight() != source.height) rankFb.setSize(source.width, source.height);
 
@@ -194,11 +194,11 @@ function copyToFb(fb, effect)
     if (!fb)
     {
         fb = new CGL.Framebuffer2(cgl, source.width, source.height,
-        {
-            "pixelFormat": source.pixelFormat,
-            "filter": CGL.Texture.FILTER_NEAREST,
-            "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
-        });
+            {
+                "pixelFormat": source.pixelFormat,
+                "filter": CGL.Texture.FILTER_NEAREST,
+                "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
+            });
     }
     if (fb.getWidth() != source.width || fb.getHeight() != source.height) fb.setSize(source.width, source.height);
 

@@ -11,29 +11,25 @@ const
 inDraw.setUiAttribs({ "title": "Render mesh" });
 inDraw.onChange = () => { op.setUiAttrib({ "extendTitle": inDraw.get() ? "" : "x" }); };
 
-const UP = vec3.fromValues(0, 1, 0),
-    RIGHT = vec3.fromValues(1, 0, 0);
-let tmpNormal = vec3.create(),
-    tmpVec = vec3.create();
+const UP = vec3.fromValues(0, 1, 0), RIGHT = vec3.fromValues(1, 0, 0);
+let tmpNormal = vec3.create(), tmpVec = vec3.create();
 
 geomOut.ignoreValueSerialize = true;
 
 let cgl = op.patch.cg || op.patch.cgl;
 let mesh = null;
 let geom = null;
-let j = 0,
-    i = 0,
-    idx = 0;
+let j = 0, i = 0, idx = 0;
 let needsUpdate = true;
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };
 
 rings.onChange =
-    sides.onChange =
-    innerRadius.onChange =
-    outerRadius.onChange = function ()
-    {
-        needsUpdate = true;
-    };
+sides.onChange =
+innerRadius.onChange =
+outerRadius.onChange = function ()
+{
+    needsUpdate = true;
+};
 
 render.onTriggered = function ()
 {
@@ -47,8 +43,8 @@ function updateMesh()
 {
     let nrings = Math.round(rings.get()) + 1;
     let nsides = Math.round(sides.get()) + 1;
-    if (nrings < 3) nrings = 3;
-    if (nsides < 3) nsides = 3;
+    if (nrings < 3)nrings = 3;
+    if (nsides < 3)nsides = 3;
     let r = innerRadius.get();
     let r2 = outerRadius.get();
     generateTorus(r, r2, nrings, nsides);
@@ -146,13 +142,13 @@ function generateTorus(iradius, oradius, nRings, nSides)
         }
     }
 
-    if (geom.biTangents.length == biTangents.length) geom.biTangents.set(biTangents);
+    if (geom.biTangents.length == biTangents.length)geom.biTangents.set(biTangents);
     else geom.biTangents = new Float32Array(biTangents);
 
-    if (geom.tangents.length == tangents.length) geom.tangents.set(tangents);
+    if (geom.tangents.length == tangents.length)geom.tangents.set(tangents);
     else geom.tangents = new Float32Array(tangents);
 
-    if (geom.vertexNormals.length == vertexNormals.length) geom.vertexNormals.set(vertexNormals);
+    if (geom.vertexNormals.length == vertexNormals.length)geom.vertexNormals.set(vertexNormals);
     else geom.vertexNormals = new Float32Array(vertexNormals);
 
     geom.setTexCoords(tc);

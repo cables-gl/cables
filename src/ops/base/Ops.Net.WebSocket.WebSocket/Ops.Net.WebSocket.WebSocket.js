@@ -19,6 +19,7 @@ inUrl.set();
 
 let connecting = false;
 
+
 function checkConnection()
 {
     if (!outConnected.get() && !connecting)
@@ -32,7 +33,7 @@ function checkConnection()
 
 op.onDelete = function ()
 {
-    if (outConnected.get()) connection.close();
+    if (outConnected.get())connection.close();
     connecting = false;
     clearTimeout(timeout);
 };
@@ -57,7 +58,7 @@ function connect()
     try
     {
         connecting = true;
-        if (connection !== null) connection.close();
+        if (connection !== null)connection.close();
         connection = new WebSocket(inUrl.get());
     }
     catch (e)

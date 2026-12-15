@@ -35,8 +35,7 @@ let
     arrayChangedTrans = true;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_VERTEX_POSITION",
     "title": op.name,
     "priority": -2,
@@ -44,15 +43,13 @@ mod.addModule(
     "srcBodyVert": attachments.instancer_body_vert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_VERTEX_MODELVIEW",
     "title": op.name + "_billboard",
     "srcBodyVert": attachments.billboard_vert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_COLOR",
     "priority": -2,
     "title": op.name,
@@ -84,7 +81,7 @@ updateUi();
 exe.onTriggered = doRender;
 
 inLimit.onChange =
-    inNum.onChange =
+inNum.onChange =
     function ()
     {
         updateDefines();
@@ -124,7 +121,7 @@ function updateDefines()
 
 geom.onChange = function ()
 {
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
     mesh = null;
 
     reset();

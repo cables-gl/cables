@@ -16,11 +16,7 @@ const
 const cgl = op.patch.cgl;
 let mesh = null;
 const geom = new CGL.Geometry("fullscreen rectangle");
-let x = 0,
-    y = 0,
-    z = 0,
-    w = 0,
-    h = 0;
+let x = 0, y = 0, z = 0, w = 0, h = 0;
 let updateShaderLater = true;
 
 flipX.onChange = flipY.onChange = rebuildFlip;
@@ -52,7 +48,7 @@ op.preRender = function ()
 {
     updateShader();
     shader.bind();
-    if (mesh) mesh.render(shader);
+    if (mesh)mesh.render(shader);
     doRender();
 };
 
@@ -72,8 +68,10 @@ function doRender()
     cgl.pushViewMatrix();
     mat4.identity(cgl.vMatrix);
 
+
     if (inTexture.get()) cgl.setTexture(0, inTexture.get().tex);
     else cgl.setTexture(0, CGL.Texture.getTempTexture(cgl).tex);
+
 
     cgl.gl.clear(cgl.gl.DEPTH_BUFFER_BIT);
     mesh.render(shader);
@@ -97,8 +95,7 @@ function rebuild()
 
     if (currentViewPort[2] == w && currentViewPort[3] == h && mesh) return;
 
-    let xx = 0,
-        xy = 0;
+    let xx = 0, xy = 0;
 
     w = currentViewPort[2];
     h = currentViewPort[3];

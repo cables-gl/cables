@@ -18,8 +18,8 @@ for (let j = 0; j < NUM_PORTS; j++)
 // const defaultTriggerPort = op.outTrigger("Default Trigger");
 
 op.onLoad =
-    op.onInit =
-    switchPort.onChange = updateIndex;
+op.onInit =
+switchPort.onChange = updateIndex;
 
 function updateIndex()
 {

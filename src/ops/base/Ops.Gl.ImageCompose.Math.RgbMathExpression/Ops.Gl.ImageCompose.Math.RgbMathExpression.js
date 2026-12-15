@@ -36,22 +36,22 @@ const
     uniformZ = new CGL.Uniform(shader, "f", "z", inZ);
 
 inExec.onTriggered =
-    op.onLoadedValueSet = () =>
-    {
-        init = true;
-    };
+op.onLoadedValueSet = () =>
+{
+    init = true;
+};
 
 let init = true;
 
 updateDefines();
 
 inR.onChange =
-    inG.onChange =
-    inB.onChange = () =>
-    {
-        op.setUiAttrib({ "extendTitle": "changed" });
-        // inExec.setUiAttribs({ "greyout": false });
-    };
+inG.onChange =
+inB.onChange = () =>
+{
+    op.setUiAttrib({ "extendTitle": "changed" });
+    // inExec.setUiAttribs({ "greyout": false });
+};
 
 function updateDefines()
 {
@@ -132,9 +132,9 @@ render.onTriggered = function ()
 
     cgl.setTexture(0, cgl.currentTextureEffect.getCurrentSourceTexture().tex);
     // if (inTexMask.get())cgl.setTexture(1, inTexMask.get().tex);
-    if (intexA.get()) cgl.setTexture(2, intexA.get().tex);
-    if (intexB.get()) cgl.setTexture(3, intexB.get().tex);
-    if (intexC.get()) cgl.setTexture(4, intexC.get().tex);
+    if (intexA.get())cgl.setTexture(2, intexA.get().tex);
+    if (intexB.get())cgl.setTexture(3, intexB.get().tex);
+    if (intexC.get())cgl.setTexture(4, intexC.get().tex);
 
     cgl.currentTextureEffect.finish();
     cgl.popShader();

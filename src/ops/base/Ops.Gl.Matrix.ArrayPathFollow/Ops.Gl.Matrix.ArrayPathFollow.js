@@ -32,7 +32,6 @@ let animQW = new CABLES.Anim();
 
 let animLength = 0;
 let timeStep = 0.1;
-
 function setup()
 {
     animX = new CABLES.Anim();

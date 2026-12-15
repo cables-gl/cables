@@ -26,7 +26,7 @@ op.toWorkPortsNeedToBeLinked(render);
 for (let i = 0; i < NUM_BUFFERS; i++)
 {
     let slot = "Default";
-    if (i != 0) slot = "Default";
+    if (i != 0)slot = "Default";
     const p = op.inDropDown("Texture " + i, rt.getTypes(), slot);
     p.onChange = updateDefines;
     slotPorts.push(p);
@@ -119,12 +119,11 @@ function doRender()
         let msSamples = 4;
 
         if (msaa.get() == "none") msSamples = 0;
-        if (msaa.get() == "2x") msSamples = 2;
-        if (msaa.get() == "4x") msSamples = 4;
-        if (msaa.get() == "8x") msSamples = 8;
+        if (msaa.get() == "2x")msSamples = 2;
+        if (msaa.get() == "4x")msSamples = 4;
+        if (msaa.get() == "8x")msSamples = 8;
 
-        fb = new CGL.Framebuffer2(cgl, 8, 8,
-        {
+        fb = new CGL.Framebuffer2(cgl, 8, 8, {
             "numRenderBuffers": numSlots,
             "isFloatingPointTexture": floatingPoint,
             "multisampling": msSamples > 0,

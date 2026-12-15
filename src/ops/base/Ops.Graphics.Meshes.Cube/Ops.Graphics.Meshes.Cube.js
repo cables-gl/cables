@@ -48,7 +48,7 @@ op.preRender = function ()
 
 function buildMesh()
 {
-    if (!geom) geom = new CGL.Geometry("cubemesh");
+    if (!geom)geom = new CGL.Geometry("cubemesh");
     geom.clear();
 
     let x = width.get();
@@ -147,7 +147,7 @@ function buildMesh()
         const sx = 0.25;
         const sy = 1 / 3;
         let bias = 0.0;
-        if (mapping.get() == "Cube Biased") bias = 0.01;
+        if (mapping.get() == "Cube Biased")bias = 0.01;
         geom.setTexCoords([
             // Front face   Z+
             sx + bias, sy * 2 - bias,
@@ -291,10 +291,10 @@ function buildMesh()
         20, 21, 22, 20, 22, 23 // Left face
     ];
 
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
     mesh = new CGL.Mesh(cgl, geom);
     geomOut.set(null);
     geomOut.set(geom);
 }
 
-op.onDelete = function () { if (mesh) mesh.dispose(); };
+op.onDelete = function () { if (mesh)mesh.dispose(); };

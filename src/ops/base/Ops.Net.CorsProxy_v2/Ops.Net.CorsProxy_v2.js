@@ -4,7 +4,7 @@ const
 
 const CORS_CABLES_PROXY = "https://cors.cables.gl/";
 a.onLinkChanged =
-    a.onChange = update;
+a.onChange = update;
 
 update();
 

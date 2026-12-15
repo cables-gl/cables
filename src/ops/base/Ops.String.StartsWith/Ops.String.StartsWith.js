@@ -4,12 +4,12 @@ const
     outResult = op.outBoolNum("Starts with");
 
 inStr.onChange =
-    inSearch.onChange = () =>
+inSearch.onChange = () =>
+{
+    if (!inStr.get() || !inSearch.get())
     {
-        if (!inStr.get() || !inSearch.get())
-        {
-            outResult.set(false);
-            return;
-        }
-        outResult.set(inStr.get().indexOf(inSearch.get()) == 0);
-    };
+        outResult.set(false);
+        return;
+    }
+    outResult.set(inStr.get().indexOf(inSearch.get()) == 0);
+};

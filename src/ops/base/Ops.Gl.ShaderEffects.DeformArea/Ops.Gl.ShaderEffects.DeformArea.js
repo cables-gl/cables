@@ -23,8 +23,7 @@ const srcBodyVert = ""
 // let moduleVert = null;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.deformarea_vert,

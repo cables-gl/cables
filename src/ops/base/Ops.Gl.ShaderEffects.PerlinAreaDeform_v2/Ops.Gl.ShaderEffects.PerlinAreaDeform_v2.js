@@ -1,3 +1,4 @@
+
 let cgl = op.patch.cgl;
 
 op.render = op.addInPort(new CABLES.Port(this, "render", CABLES.Port.TYPE_FUNCTION));
@@ -18,6 +19,7 @@ let scrollx = op.inFloat("Scroll X");
 let scrolly = op.inFloat("Scroll Y");
 let scrollz = op.inFloat("Scroll Z");
 
+
 let shader = null;
 
 let inWorldSpace = op.inBool("WorldSpace");
@@ -30,8 +32,10 @@ function removeModule()
     shader = null;
 }
 
+
 output.onChange = updateOutput;
 op.render.onLinkChanged = removeModule;
+
 
 inWorldSpace.onChange = updateWorldspace;
 
@@ -67,6 +71,7 @@ op.render.onTriggered = function ()
         return;
     }
 
+
     if (CABLES.UI)
     {
         cgl.pushModelMatrix();
@@ -82,14 +87,16 @@ op.render.onTriggered = function ()
 
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
+
 
         cgl.popModelMatrix();
     }
+
 
     if (cgl.getShader() != shader)
     {
@@ -97,13 +104,13 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.perlindeform_vert,
-            "srcBodyVert": attachments.perlindeform_body_vert
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.perlindeform_vert,
+                "srcBodyVert": attachments.perlindeform_body_vert
 
-        });
+            });
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         inStrength.uniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "strength", inStrength);
@@ -121,6 +128,7 @@ op.render.onTriggered = function ()
         updateOutput();
         updateWorldspace();
     }
+
 
     if (!shader) return;
 

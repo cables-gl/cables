@@ -1,7 +1,7 @@
 const
     inArr = op.inArray("Array Numbers"),
     inArrTitles = op.inArray("Titles");
-// inStyle = op.inSwitch("Style", ["Pie", "Graph"], "Pie");
+    // inStyle = op.inSwitch("Style", ["Pie", "Graph"], "Pie");
 
 op.setUiAttrib({ "height": 100, "width": 200, "resizable": true });
 
@@ -48,7 +48,7 @@ op.renderVizLayer = (ctx, layer) =>
         for (let i = 0; i < arr.length; i++)
         {
             let name = "";
-            if (arrNames && arrNames[i]) name = arrNames[i];
+            if (arrNames && arrNames[i])name = arrNames[i];
             let perc = (Math.abs(arr[i]) / total);
             let portionAngle = perc * 2 * Math.PI;
 

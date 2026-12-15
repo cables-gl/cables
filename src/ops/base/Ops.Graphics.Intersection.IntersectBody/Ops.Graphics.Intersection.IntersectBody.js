@@ -20,7 +20,8 @@ const empty = vec3.create();
 updateUi();
 
 let objs = [];
-let obj = {
+let obj =
+{
     "name": "???",
     "type": 1,
 };
@@ -127,8 +128,8 @@ function render()
             o.type = obj.type;
             o.size = [inSizeX.get(), inSizeY.get(), inSizeZ.get()];
 
-            if (o.type == 2) setBox(o);
-            if (o.type == 1) o.radius = radius;
+            if (o.type == 2)setBox(o);
+            if (o.type == 1)o.radius = radius;
 
             cgl.tempData.collisionWorld.bodies.push(o);
             renderOverlay(o);
@@ -145,8 +146,8 @@ function render()
 
         objCopy.size = [inSizeX.get(), inSizeY.get(), inSizeZ.get()];
 
-        if (objCopy.type == 2) setBox(objCopy);
-        if (objCopy.type == 1) objCopy.radius = radius;
+        if (objCopy.type == 2)setBox(objCopy);
+        if (objCopy.type == 1)objCopy.radius = radius;
         renderOverlay(objCopy);
     }
 

@@ -84,12 +84,12 @@ op.init = function ()
         for (let i = 0; i < keys.length; i++)
         {
             data.push(
-            {
-                "varname": keys[i],
-                "type": 0,
-                "title": keys[i]
+                {
+                    "varname": keys[i],
+                    "type": 0,
+                    "title": keys[i]
 
-            });
+                });
         }
         saveData();
     }
@@ -250,7 +250,7 @@ function updatePreset()
         if (p)
         {
             p.set(preset.values[varnames[i]]);
-            if (interpolate === 0) p.forceChange();
+            if (interpolate === 0)p.forceChange();
         }
     }
 
@@ -271,8 +271,7 @@ presetCreate.onTriggered = function ()
 {
     if (!op.patch.isEditorMode()) return;
 
-    new CABLES.UI.ModalDialog(
-    {
+    new CABLES.UI.ModalDialog({
         "prompt": true,
         "title": "New Preset",
         "text": "Enter a new preset name",
@@ -286,8 +285,7 @@ presetCreate.onTriggered = function ()
             presets.push(preset);
             updateDropdown();
             savePresets();
-        }
-    });
+        } });
 };
 
 presetDelete.onTriggered = function ()
@@ -310,8 +308,7 @@ presetRename.onTriggered = function ()
 {
     if (!CABLES.UI) return;
 
-    new CABLES.UI.ModalDialog(
-    {
+    new CABLES.UI.ModalDialog({
         "prompt": true,
         "title": "New Preset",
         "text": "Enter a new preset name",
@@ -347,11 +344,9 @@ dataPort.onChange = function ()
                 const val = op.patch.getVarValue(varname);
                 const port = op.inFloat(varname, val);
 
-                port.setUiAttribs(
-                {
+                port.setUiAttribs({
                     "editableTitle": true,
-                    "title": portObject.title
-                });
+                    "title": portObject.title });
 
                 listenPortChange(port, varname);
 
@@ -450,11 +445,11 @@ addPort.onLinkChanged = function ()
     op.log("pilength", op.portsIn.length);
 
     data.push(
-    {
-        "varname": varname,
-        "title": otherPort.parent.name + " " + otherPort.name,
-        "type": otherPort.type
-    });
+        {
+            "varname": varname,
+            "title": otherPort.parent.name + " " + otherPort.name,
+            "type": otherPort.type
+        });
 
     const oldValue = otherPort.get();
 

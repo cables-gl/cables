@@ -10,8 +10,7 @@ const cgl = op.patch.cgl;
 axis.onChange = updateAxis;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.twist_head_vert,
     "srcBodyVert": attachments.twist_vert

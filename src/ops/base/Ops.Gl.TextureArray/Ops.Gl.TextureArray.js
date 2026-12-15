@@ -12,8 +12,7 @@ function rebuild()
 {
     let i = 0;
     let count = 0;
-    for (i = 0; i < texturePorts.length; i++)
-        if (texturePorts[i].isLinked()) count++;
+    for (i = 0; i < texturePorts.length; i++) if (texturePorts[i].isLinked()) count++;
 
     arr.length = count;
 

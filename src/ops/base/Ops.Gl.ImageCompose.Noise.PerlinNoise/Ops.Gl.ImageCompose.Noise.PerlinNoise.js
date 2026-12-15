@@ -57,11 +57,11 @@ inHarmonics.onChange = () =>
 };
 
 offsetX.onChange =
-    offsetY.onChange =
-    offsetZ.onChange =
-    inTexMask.onChange =
-    inMode.onChange =
-    inTexOffsetZ.onChange = updateDefines;
+offsetY.onChange =
+offsetZ.onChange =
+inTexMask.onChange =
+inMode.onChange =
+inTexOffsetZ.onChange = updateDefines;
 updateDefines();
 
 function updateDefines()

@@ -19,8 +19,7 @@ op.setPortGroup("Texture Settings", [twrap, tfilter, fpTexture, inTransp]);
 texOut.set(CGL.Texture.getEmptyTexture(cgl, fpTexture.get()));
 let effect = null;
 let tex = null;
-let w = 8,
-    h = 8;
+let w = 8, h = 8;
 
 const prevViewPort = [0, 0, 0, 0];
 let reInitEffect = true;
@@ -52,8 +51,8 @@ updateSizePorts();
 
 function initEffect()
 {
-    if (effect) effect.delete();
-    if (tex) tex.delete();
+    if (effect)effect.delete();
+    if (tex)tex.delete();
 
     if (fpTexture.get() && tfilter.get() == "mipmap") op.setUiError("fpmipmap", "Don't use mipmap and HDR at the same time, many systems do not support this.");
     else op.setUiError("fpmipmap", null);
@@ -61,14 +60,14 @@ function initEffect()
     effect = new CGL.TextureEffect(cgl, { "isFloatingPointTexture": fpTexture.get() });
 
     tex = new CGL.Texture(cgl,
-    {
-        "name": "image_compose_v2_" + op.id,
-        "isFloatingPointTexture": fpTexture.get(),
-        "filter": selectedFilter,
-        "wrap": selectedWrap,
-        "width": Math.ceil(width.get()),
-        "height": Math.ceil(height.get()),
-    });
+        {
+            "name": "image_compose_v2_" + op.id,
+            "isFloatingPointTexture": fpTexture.get(),
+            "filter": selectedFilter,
+            "wrap": selectedWrap,
+            "width": Math.ceil(width.get()),
+            "height": Math.ceil(height.get()),
+        });
 
     effect.setSourceTexture(tex);
     texOut.set(CGL.Texture.getEmptyTexture(cgl, fpTexture.get()));
@@ -83,7 +82,7 @@ fpTexture.onChange = function ()
 
 function updateResolution()
 {
-    if (!effect) initEffect();
+    if (!effect)initEffect();
 
     if (useVPSize.get())
     {
@@ -155,7 +154,7 @@ function doRender()
     effect.setSourceTexture(tex);
 
     let bgTex = CGL.Texture.getBlackTexture(cgl);
-    if (inTransp.get()) bgTex = CGL.Texture.getEmptyTexture(cgl, fpTexture.get());
+    if (inTransp.get())bgTex = CGL.Texture.getEmptyTexture(cgl, fpTexture.get());
 
     effect.startEffect(bgTex);
 

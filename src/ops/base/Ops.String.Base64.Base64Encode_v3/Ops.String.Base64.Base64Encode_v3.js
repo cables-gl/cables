@@ -4,14 +4,14 @@ const
     result = op.outString("Result");
 
 inMime.onChange =
-    inString.onChange = function ()
-    {
-        let str = "";
-        if (inMime.get()) str += "data:" + inMime.get() + ";base64,";
-        str += b64EncodeUnicode(inString.get());
+inString.onChange = function ()
+{
+    let str = "";
+    if (inMime.get()) str += "data:" + inMime.get() + ";base64,";
+    str += b64EncodeUnicode(inString.get());
 
-        result.set(str);
-    };
+    result.set(str);
+};
 
 function b64EncodeUnicode(str)
 {

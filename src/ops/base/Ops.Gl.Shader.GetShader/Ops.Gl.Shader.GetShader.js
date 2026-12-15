@@ -9,13 +9,13 @@ const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 let oldShader = null;
 
 mod.addModule(
-{
-    "priority": 2,
-    "title": "getshader",
-    "name": "MODULE_VERTEX_POSITION",
-    "srcHeadVert": "",
-    "srcBodyVert": ""
-});
+    {
+        "priority": 2,
+        "title": "getshader",
+        "name": "MODULE_VERTEX_POSITION",
+        "srcHeadVert": "",
+        "srcBodyVert": ""
+    });
 
 inTrigger.onTriggered = () =>
 {

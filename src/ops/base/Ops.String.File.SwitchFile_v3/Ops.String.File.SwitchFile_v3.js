@@ -40,9 +40,10 @@ idx.onChange =
 /* minimalcore:start */
 function updateUi()
 {
-    if (!CABLES.UI) return;
-    for (let i = 0; i < inStrs.get().length; i++) inStrs.get()[i].setUiAttribs({ arrow: i == idx.get() })
+  if(!CABLES.UI)return;
+  for (let i = 0; i < inStrs.get().length; i++) inStrs.get()[i].setUiAttribs({arrow:i==idx.get()})
 }
-idx.on("change", updateUi);
+idx.on("change",updateUi);
 updateUi();
 /* minimalcore:end */
+

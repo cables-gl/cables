@@ -19,12 +19,12 @@ index.onChange = update;
 init();
 
 op.init = inInteger.onChange =
-    max.onChange = min.onChange =
-    seed.onChange = inInteger.onChange = function ()
-    {
-        init();
-        update();
-    };
+max.onChange = min.onChange =
+seed.onChange = inInteger.onChange = function ()
+{
+    init();
+    update();
+};
 
 function update()
 {

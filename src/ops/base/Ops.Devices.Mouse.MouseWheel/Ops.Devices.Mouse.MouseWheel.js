@@ -54,8 +54,7 @@ max.onChange = function ()
 minUnlimitedPort.onChange = function ()
 {
     let minUnlimited = minUnlimitedPort.get();
-    min.setUiAttribs(
-    {
+    min.setUiAttribs({
         // hidePort: minUnlimited,
         "greyout": minUnlimited
     });
@@ -64,8 +63,7 @@ minUnlimitedPort.onChange = function ()
 maxUnlimitedPort.onChange = function ()
 {
     let maxUnlimited = maxUnlimitedPort.get();
-    max.setUiAttribs(
-    {
+    max.setUiAttribs({
         // hidePort: maxUnlimited,
         "greyout": maxUnlimited
     });
@@ -119,14 +117,14 @@ function checkValue()
 
 flip.onChange = function ()
 {
-    if (flip.get()) dir = -1;
+    if (flip.get())dir = -1;
     else dir = 1;
 };
 
 function onMouseWheel(e)
 {
     let d = CGL.getWheelSpeed(e) * (dir) * mul.get();
-    if (isWindows) d *= 4;
+    if (isWindows)d *= 4;
 
     delta.set(0);
     delta.set(d);
@@ -154,12 +152,12 @@ function updateArea()
     if (area.get() == "Document") listenerElement = document;
     else listenerElement = cgl.canvas;
 
-    if (active.get()) addListener();
+    if (active.get())addListener();
 }
 
 function addListener()
 {
-    if (!listenerElement) updateArea();
+    if (!listenerElement)updateArea();
     listenerElement.addEventListener("wheel", onMouseWheel);
 }
 

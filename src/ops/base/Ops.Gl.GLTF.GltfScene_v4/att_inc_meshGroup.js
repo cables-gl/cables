@@ -30,10 +30,10 @@ const gltfMeshGroup = class
             const useMat = gltf.shaders[this.meshes[i].material];
 
             if (!ignoreMat && useMat) cgl.pushShader(gltf.shaders[this.meshes[i].material]);
-            if (skinRenderer) skinRenderer.renderStart(cgl, _time);
+            if (skinRenderer)skinRenderer.renderStart(cgl, _time);
             if (weights) this.meshes[i].weights = weights;
             this.meshes[i].render(cgl, ignoreMat, skinRenderer, _time);
-            if (skinRenderer) skinRenderer.renderFinish(cgl);
+            if (skinRenderer)skinRenderer.renderFinish(cgl);
             if (!ignoreMat && useMat) cgl.popShader();
         }
     }

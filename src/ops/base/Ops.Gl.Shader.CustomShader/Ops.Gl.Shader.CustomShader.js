@@ -51,7 +51,7 @@ op.init = function ()
 
 function doRender()
 {
-    if (needsUpdate) updateShader();
+    if (needsUpdate)updateShader();
     trigger.trigger();
 }
 
@@ -69,10 +69,8 @@ function bindTextures()
 function hasUniformInput(name)
 {
     let i = 0;
-    for (i = 0; i < uniformInputs.length; i++)
-        if (uniformInputs[i].name == name) return true;
-    for (i = 0; i < uniformTextures.length; i++)
-        if (uniformTextures[i].name == name) return true;
+    for (i = 0; i < uniformInputs.length; i++) if (uniformInputs[i].name == name) return true;
+    for (i = 0; i < uniformTextures.length; i++) if (uniformTextures[i].name == name) return true;
     return false;
 }
 
@@ -111,10 +109,10 @@ function updateShader()
 
         if (
             hasUniformInput(uniform.name) ||
-            uniform.name.indexOf("mod") == 0 ||
-            uniformNameBlacklist.indexOf(uniform.name) != -1
+			uniform.name.indexOf("mod") == 0 ||
+			uniformNameBlacklist.indexOf(uniform.name) != -1
         )
-            continue;
+		    continue;
 
         if (uniform.type == cgl.gl.FLOAT)
         {

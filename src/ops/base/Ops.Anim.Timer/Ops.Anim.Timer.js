@@ -1,16 +1,16 @@
-var playPause = op.inBool("Play", true);
-var reset = op.inTriggerButton("Reset");
-var outTime = op.outNumber("Time");
-var inSpeed = op.inFloat("Speed", 1);
+var playPause=op.inBool("Play",true);
+var reset=op.inTriggerButton("Reset");
+var outTime=op.outNumber("Time");
+var inSpeed=op.inFloat("Speed",1);
 
-var timer = new CABLES.Timer();
+var timer=new CABLES.Timer();
 
-playPause.onChange = setState;
+playPause.onChange=setState;
 setState();
 
 function setState()
 {
-    if (playPause.get())
+    if(playPause.get())
     {
         timer.play();
         op.patch.addOnAnimFrame(op);
@@ -22,15 +22,15 @@ function setState()
     }
 }
 
-reset.onTriggered = function ()
+reset.onTriggered=function()
 {
     timer.setTime(0);
     outTime.set(0);
 };
 
-op.onAnimFrame = function ()
+op.onAnimFrame=function()
 {
     timer.update();
-    outTime.set(timer.get() * inSpeed.get());
+    outTime.set(timer.get()*inSpeed.get());
 
 };

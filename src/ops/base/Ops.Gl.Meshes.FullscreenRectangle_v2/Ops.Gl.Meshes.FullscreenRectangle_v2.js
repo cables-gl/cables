@@ -1,6 +1,6 @@
 const
     render = op.inTrigger("render"),
-    inScale = op.inSwitch("Scale", ["Fit", "Cover", "Stretch"], "Fit"),
+    inScale = op.inSwitch("Scale", ["Fit", "Cover","Stretch"], "Fit"),
     inOffset = op.inFloatSlider("Offset", 0, -1, 1),
     flipY = op.inBool("Flip Y"),
     flipX = op.inBool("Flip X"),
@@ -10,10 +10,7 @@ const
 const cgl = op.patch.cgl;
 let mesh = null;
 let geom = new CGL.Geometry("fullscreen rectangle");
-let x = 0,
-    y = 0,
-    w = 0,
-    h = 0;
+let x = 0, y = 0, w = 0, h = 0;
 
 op.toWorkShouldNotBeChild("Ops.Gl.TextureEffects.ImageCompose", CABLES.Port.TYPE_FUNCTION);
 op.toWorkPortsNeedToBeLinked(render);
@@ -65,7 +62,7 @@ op.preRender = function ()
 {
     updateShader();
     shader.bind();
-    if (mesh) mesh.render(shader);
+    if (mesh)mesh.render(shader);
     doRender();
 };
 
@@ -170,8 +167,7 @@ function rebuild()
 {
     if (cgl.viewPort[2] == w && cgl.viewPort[3] == h && mesh) return;
 
-    let xx = 0,
-        xy = 0;
+    let xx = 0, xy = 0;
 
     w = cgl.viewPort[2];
     h = cgl.viewPort[3];

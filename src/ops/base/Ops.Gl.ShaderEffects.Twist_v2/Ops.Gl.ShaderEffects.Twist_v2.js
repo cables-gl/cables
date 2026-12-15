@@ -1,9 +1,11 @@
+
 let render = op.inTrigger("render");
 let trigger = op.outTrigger("Trigger");
 let amount = op.inFloat("Degree", 180);
 let height = op.inFloat("Height", 2);
 
 let axis = op.inDropDown("Axis", ["X", "Y", "Z"], "Y");
+
 
 let uniAmount = null;
 let uniHeight = null;
@@ -29,9 +31,9 @@ function updateAxis()
     shader.removeDefine(mod.prefix + "AXIS_Y");
     shader.removeDefine(mod.prefix + "AXIS_Z");
 
-    if (axis.get() == "X") shader.define(mod.prefix + "AXIS_X");
-    if (axis.get() == "Y") shader.define(mod.prefix + "AXIS_Y");
-    if (axis.get() == "Z") shader.define(mod.prefix + "AXIS_Z");
+    if (axis.get() == "X")shader.define(mod.prefix + "AXIS_X");
+    if (axis.get() == "Y")shader.define(mod.prefix + "AXIS_Y");
+    if (axis.get() == "Z")shader.define(mod.prefix + "AXIS_Z");
 }
 
 render.onLinkChanged = removeModule;
@@ -42,11 +44,11 @@ render.onTriggered = function ()
         if (shader) removeModule();
         shader = cgl.getShader();
         mod = shader.addModule(
-        {
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": attachments.twist_head_vert,
-            "srcBodyVert": attachments.twist_vert
-        });
+            {
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": attachments.twist_head_vert,
+                "srcBodyVert": attachments.twist_vert
+            });
 
         uniAmount = new CGL.Uniform(shader, "f", mod.prefix + "amount", amount);
         uniHeight = new CGL.Uniform(shader, "f", mod.prefix + "height", height);

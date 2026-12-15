@@ -49,7 +49,7 @@ function setPos(event)
         f1x.set(x);
         f1y.set(y);
 
-        if (event.touches[0].force) f1f.set(event.touches[0].force);
+        if (event.touches[0].force)f1f.set(event.touches[0].force);
     }
 
     if (event.touches && event.touches.length > 1)
@@ -73,7 +73,7 @@ function setPos(event)
         f2x.set(x);
         f2y.set(y);
 
-        if (event.touches[1].force) f2f.set(event.touches[1].force);
+        if (event.touches[1].force)f2f.set(event.touches[1].force);
     }
     outEvents.set(event.touches);
 }
@@ -114,7 +114,6 @@ const ontouchmove = function (event)
 
 const cgl = op.patch.cgl;
 let listenerElement = null;
-
 function addListeners()
 {
     listenerElement.addEventListener("touchmove", ontouchmove, { "passive": false });

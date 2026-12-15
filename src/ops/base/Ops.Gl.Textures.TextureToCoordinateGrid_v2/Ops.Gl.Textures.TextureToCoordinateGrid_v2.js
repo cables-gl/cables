@@ -52,16 +52,15 @@ exec.onTriggered = () =>
 
     next.trigger();
 };
-
 function updateCopy()
 {
     tc = new CGL.CopyTexture(op.patch.cgl, op.objName,
-    {
-        "shader": attachments.rgbe2fp_frag,
-        "isFloatingPointTexture": true,
-        "pixelFormat": inPixelFormat.get(),
-        "filter": CGL.Texture.FILTER_NEAREST
-    });
+        {
+            "shader": attachments.rgbe2fp_frag,
+            "isFloatingPointTexture": true,
+            "pixelFormat": inPixelFormat.get(),
+            "filter": CGL.Texture.FILTER_NEAREST
+        });
 
     needsUpdate = true;
 

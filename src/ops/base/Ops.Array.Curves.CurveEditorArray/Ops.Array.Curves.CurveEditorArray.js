@@ -9,8 +9,8 @@ anim.createPort(op, "Easing", update);
 inGrad.setUiAttribs({ "editShortcut": true, "hidePort": true });
 
 op.onLoaded =
-    inNum.onChange =
-    inGrad.onChange = update;
+  inNum.onChange =
+  inGrad.onChange = update;
 
 inGrad.set("{\"keys\" : [{\"pos\":0,\"r\":0,\"g\":0,\"b\":0},{\"pos\":1,\"r\":1,\"g\":1,\"b\":1}]}");
 

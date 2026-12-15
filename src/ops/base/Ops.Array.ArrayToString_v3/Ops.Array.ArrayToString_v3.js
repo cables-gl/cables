@@ -16,7 +16,7 @@ function exec()
     let result = "";
 
     let sep = inSeperator.get();
-    if (inNewLine.get()) sep += "\n";
+    if (inNewLine.get())sep += "\n";
     sep += inPrefix.get();
 
     if (arr && arr.join)

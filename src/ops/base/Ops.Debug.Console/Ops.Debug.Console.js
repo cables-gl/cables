@@ -32,7 +32,7 @@ visible.onChange = function ()
 
 function addElement()
 {
-    if (eleLog) removeElement();
+    if (eleLog)removeElement();
     eleLog = document.createElement("div");
     eleLog.style.padding = "0px";
     eleLog.style.position = "absolute";
@@ -64,7 +64,7 @@ function removeElement()
 
 function thelog()
 {
-    if (!eleLog) addElement();
+    if (!eleLog)addElement();
     oldLog.apply(console, arguments);
 
     try

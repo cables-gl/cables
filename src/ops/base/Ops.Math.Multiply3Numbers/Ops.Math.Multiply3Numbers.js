@@ -10,12 +10,12 @@ const
     outB = op.outNumber("ResultB", 0);
 
 inR.onChange =
-    inG.onChange =
-    inB.onChange =
-    inMul.onChange = () =>
-    {
-        const m = inMul.get();
-        outR.set(inR.get() * m);
-        outG.set(inG.get() * m);
-        outB.set(inB.get() * m);
-    };
+inG.onChange =
+inB.onChange =
+inMul.onChange = () =>
+{
+    const m = inMul.get();
+    outR.set(inR.get() * m);
+    outG.set(inG.get() * m);
+    outB.set(inB.get() * m);
+};

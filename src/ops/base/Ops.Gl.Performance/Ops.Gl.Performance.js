@@ -56,7 +56,7 @@ const gl = op.patch.cgl.gl;
 const glQueryExt = gl.getExtension("EXT_disjoint_timer_query_webgl2");
 
 inActive.onChange =
-    exe.onLinkChanged =
+exe.onLinkChanged =
     inShow.onChange = () =>
     {
         updateOpened();
@@ -91,8 +91,8 @@ updateVisibility();
 
 op.onDelete = function ()
 {
-    if (canvas) canvas.remove();
-    if (element) element.remove();
+    if (canvas)canvas.remove();
+    if (element)element.remove();
 };
 
 function updatePos()
@@ -167,7 +167,7 @@ function toggleOpened()
 function updateOpened()
 {
     updateText();
-    if (!canvas) createCanvas();
+    if (!canvas)createCanvas();
     if (opened)
     {
         canvas.style.display = "block";
@@ -201,7 +201,7 @@ function updateCanvas()
         if (queue[k] > 60) ctx.fillStyle = colorRAFVeruSlow;
 
         ctx.fillRect(numBars - k, height - queue[k] * hmul, 1, queue[k] * hmul);
-        if (queue[k] > 30) ctx.fillStyle = colorRAF;
+        if (queue[k] > 30)ctx.fillStyle = colorRAF;
     }
 
     for (k = numBars; k >= 0; k--)
@@ -263,16 +263,16 @@ function updateText()
     if (!inShow.get()) return;
     let warn = "";
 
-    if (op.patch.cgl.profileData.getCount("shaderCompile") > 0) warn += "Shader compile (" + op.patch.cgl.profileData.profileShaderCompileName + ") ";
-    if (op.patch.cgl.profileData.getCount("uniformGet") > 0) warn += "Shader get uni loc! (" + op.patch.cgl.profileData.profileShaderGetUniformName + ")";
-    if (op.patch.cgl.profileData.getCount("textureResize") > 0) warn += "Texture resize! ";
-    if (op.patch.cgl.profileData.getCount("profileFrameBuffercreate") > 0) warn += "Framebuffer create! ";
-    if (op.patch.cgl.profileData.getCount("effectBuffercreate") > 0) warn += "Effectbuffer create! " + op.patch.cgl.profileData.profileEffectBuffercreate;
-    if (op.patch.cgl.profileData.getCount("textureDelete") > 0) warn += "Texture delete! ";
-    if (op.patch.cgl.profileData.profileNonTypedAttrib > 0) warn += "Not-Typed Buffer Attrib! " + op.patch.cgl.profileData.profileNonTypedAttribNames;
-    if (op.patch.cgl.profileData.getCount("texturecreated") > 0) warn += "new texture created! ";
-    if (op.patch.cgl.profileData.getCount("textureGenMipMap") > 0) warn += "generating mip maps!";
-    if (op.patch.cgl.profileData.getCount("videoPlaying") > 120) warn += " playing " + op.patch.cgl.profileData.getCount("videoPlaying") + " videos";
+    if (op.patch.cgl.profileData.getCount("shaderCompile") > 0)warn += "Shader compile (" + op.patch.cgl.profileData.profileShaderCompileName + ") ";
+    if (op.patch.cgl.profileData.getCount("uniformGet") > 0)warn += "Shader get uni loc! (" + op.patch.cgl.profileData.profileShaderGetUniformName + ")";
+    if (op.patch.cgl.profileData.getCount("textureResize") > 0)warn += "Texture resize! ";
+    if (op.patch.cgl.profileData.getCount("profileFrameBuffercreate") > 0)warn += "Framebuffer create! ";
+    if (op.patch.cgl.profileData.getCount("effectBuffercreate") > 0)warn += "Effectbuffer create! " + op.patch.cgl.profileData.profileEffectBuffercreate;
+    if (op.patch.cgl.profileData.getCount("textureDelete") > 0)warn += "Texture delete! ";
+    if (op.patch.cgl.profileData.profileNonTypedAttrib > 0)warn += "Not-Typed Buffer Attrib! " + op.patch.cgl.profileData.profileNonTypedAttribNames;
+    if (op.patch.cgl.profileData.getCount("texturecreated") > 0)warn += "new texture created! ";
+    if (op.patch.cgl.profileData.getCount("textureGenMipMap") > 0)warn += "generating mip maps!";
+    if (op.patch.cgl.profileData.getCount("videoPlaying") > 120)warn += " playing " + op.patch.cgl.profileData.getCount("videoPlaying") + " videos";
 
     if (warn.length > 0)
     {
@@ -294,7 +294,7 @@ function updateText()
     {
         html += fps + " fps / ";
         html += "CPU: " + Math.round((op.patch.cgl.profileData.profileOnAnimFrameOps) * 100) / 100 + "ms / ";
-        if (currentTimeGPU) html += "GPU: " + Math.round(currentTimeGPU * 100) / 100 + "ms  ";
+        if (currentTimeGPU)html += "GPU: " + Math.round(currentTimeGPU * 100) / 100 + "ms  ";
         element.innerHTML = html;
     }
 
@@ -485,18 +485,18 @@ function render()
     {
         frameCount++;
 
-        if (glQueryExt && inDoGpu.get() && inShow.get()) op.patch.cgl.profileData.doProfileGlQuery = true;
+        if (glQueryExt && inDoGpu.get() && inShow.get())op.patch.cgl.profileData.doProfileGlQuery = true;
         else op.patch.cgl.profileData.doProfileGlQuery = false;
 
-        if (fpsStartTime === 0) fpsStartTime = Date.now();
+        if (fpsStartTime === 0)fpsStartTime = Date.now();
         if (Date.now() - fpsStartTime >= 1000)
         {
-            // query=null;
+        // query=null;
             fps = frameCount;
             frameCount = 0;
             // frames = 0;
             outFPS.set(fps);
-            if (inShow.get()) updateText();
+            if (inShow.get())updateText();
 
             fpsStartTime = Date.now();
         }
@@ -520,7 +520,7 @@ function render()
 
             if (opened && !op.patch.cgl.profileData.pause)
             {
-                // const timeUsed = performance.now() - lastTime;
+            // const timeUsed = performance.now() - lastTime;
                 queue.push(op.patch.cgl.profileData.profileFrameDelta);
                 queue.shift();
 

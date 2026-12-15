@@ -33,7 +33,7 @@ createFb();
 
 function createFb()
 {
-    if (fb) fb.dispose();
+    if (fb)fb.dispose();
 
     cgl_filter = CGL.Texture.FILTER_LINEAR;
     if (tfilter.get() == "nearest") cgl_filter = CGL.Texture.FILTER_NEAREST;
@@ -41,8 +41,7 @@ function createFb()
 
     if (IS_WEBGL_1)
     {
-        fb = new CGL.Framebuffer(cgl, inWidth.get(), inHeight.get(),
-        {
+        fb = new CGL.Framebuffer(cgl, inWidth.get(), inHeight.get(), {
             "isFloatingPointTexture": inFormat.get() == "32bit",
             "filter": cgl_filter,
             "wrap": CGL.Texture.WRAP_REPEAT
@@ -50,8 +49,7 @@ function createFb()
     }
     else
     {
-        fb = new CGL.Framebuffer2(cgl, inWidth.get(), inHeight.get(),
-        {
+        fb = new CGL.Framebuffer2(cgl, inWidth.get(), inHeight.get(), {
             "isFloatingPointTexture": inFormat.get() == "32bit",
             "filter": cgl_filter,
             "wrap": CGL.Texture.WRAP_REPEAT,

@@ -323,44 +323,44 @@ toggleFresnel.onChange = updateToggles;
 
 function updateToggles()
 {
-    if (toggleLambert.get()) shader.define("SHOW_LAMBERT");
+    if (toggleLambert.get())shader.define("SHOW_LAMBERT");
     else shader.removeDefine("SHOW_LAMBERT");
 
-    if (toggleDiffuse.get()) shader.define("SHOW_DIFFUSE");
+    if (toggleDiffuse.get())shader.define("SHOW_DIFFUSE");
     else shader.removeDefine("SHOW_DIFFUSE");
 
-    if (toggleSpecular.get()) shader.define("SHOW_SPECULAR");
+    if (toggleSpecular.get())shader.define("SHOW_SPECULAR");
     else shader.removeDefine("SHOW_SPECULAR");
 
-    if (toggleNormal.get()) shader.define("SHOW_NORMAL");
+    if (toggleNormal.get())shader.define("SHOW_NORMAL");
     else shader.removeDefine("SHOW_NORMAL");
 
-    if (toggleAo.get()) shader.define("SHOW_AO");
+    if (toggleAo.get())shader.define("SHOW_AO");
     else shader.removeDefine("SHOW_AO");
 
-    if (toggleFalloff.get()) shader.define("SHOW_FALLOFF");
+    if (toggleFalloff.get())shader.define("SHOW_FALLOFF");
     else shader.removeDefine("SHOW_FALLOFF");
 
-    if (toggleEmissive.get()) shader.define("SHOW_EMISSIVE");
+    if (toggleEmissive.get())shader.define("SHOW_EMISSIVE");
     else shader.removeDefine("SHOW_EMISSIVE");
 
-    if (toggleFresnel.get()) shader.define("ENABLE_FRESNEL");
+    if (toggleFresnel.get())shader.define("ENABLE_FRESNEL");
     else shader.removeDefine("ENABLE_FRESNEL");
 
-    if (toggleSpecular.get()) shader.define("ENABLE_SPECULAR");
+    if (toggleSpecular.get())shader.define("ENABLE_SPECULAR");
     else shader.removeDefine("ENABLE_SPECULAR");
 }
 
 updateToggles();
 
 op.preRender =
-    execute.onTriggered = function ()
-    {
-        if (!shader) return;
+execute.onTriggered = function ()
+{
+    if (!shader) return;
 
-        cgl.pushShader(shader);
-        updateLights();
-        bindTextures();
-        next.trigger();
-        cgl.popShader();
-    };
+    cgl.pushShader(shader);
+    updateLights();
+    bindTextures();
+    next.trigger();
+    cgl.popShader();
+};

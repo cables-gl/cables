@@ -30,7 +30,7 @@ exec.onTriggered = () =>
         for (let i = 0; i < numArrays; i++)
         {
             const ar = inArrs[i].get();
-            if (ar) arr = arr.concat(ar);
+            if (ar)arr = arr.concat(ar);
         }
 
         outArr.set(null);

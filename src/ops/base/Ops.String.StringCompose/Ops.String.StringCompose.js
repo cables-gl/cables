@@ -1,28 +1,28 @@
-var format = op.inValueString('Format', "hello $a, $b $c und $d");
-var a = op.inValueString('String A', 'world');
-var b = op.inValueString('String B', 1);
-var c = op.inValueString('String C', 2);
-var d = op.inValueString('String D', 3);
-var e = op.inValueString('String E');
-var f = op.inValueString('String F');
-var result = op.outNumber("Result");
+var format=op.inValueString('Format',"hello $a, $b $c und $d");
+var a=op.inValueString('String A','world');
+var b=op.inValueString('String B',1);
+var c=op.inValueString('String C',2);
+var d=op.inValueString('String D',3);
+var e=op.inValueString('String E');
+var f=op.inValueString('String F');
+var result=op.outNumber("Result");
 
-format.onChange =
-    a.onChange =
-    b.onChange =
-    c.onChange =
-    d.onChange =
-    e.onChange =
-    f.onChange = update;
+format.onChange=
+a.onChange=
+b.onChange=
+c.onChange=
+d.onChange=
+e.onChange=
+f.onChange=update;
 
 update();
 
 function update()
 {
-    var str = format.get() || '';
-    if (typeof str != 'string')
+    var str=format.get()||'';
+    if(typeof str!='string')
     {
-        str = '';
+        str='';
     }
 
     str = str.replace(/\$a/g, a.get());

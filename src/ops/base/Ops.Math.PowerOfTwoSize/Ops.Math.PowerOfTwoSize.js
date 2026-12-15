@@ -18,10 +18,10 @@ function updateStrategy()
 {
     let s = inStrat.get();
 
-    if (s == "floor") getPOT = getPotNextfloor;
-    if (s == "floor/2") getPOT = getPotNextfloorx2;
-    if (s == "ceil") getPOT = getPotNextBigger;
-    if (s == "nearest") getPOT = getPotNearest;
+    if (s == "floor")getPOT = getPotNextfloor;
+    if (s == "floor/2")getPOT = getPotNextfloorx2;
+    if (s == "ceil")getPOT = getPotNextBigger;
+    if (s == "nearest")getPOT = getPotNearest;
 
     update();
 }

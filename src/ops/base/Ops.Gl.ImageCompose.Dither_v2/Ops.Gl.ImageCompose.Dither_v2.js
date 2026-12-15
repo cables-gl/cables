@@ -26,12 +26,12 @@ const
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 inMaskMethod.onChange =
-    inMask.onLinkChanged = function ()
-    {
-        shader.toggleDefine("MASK", inMask.isLinked());
-        shader.toggleDefine("MASK_SRC_R", inMaskMethod.get() == "R");
-        shader.toggleDefine("MASK_SRC_1R", inMaskMethod.get() == "1-R");
-    };
+inMask.onLinkChanged = function ()
+{
+    shader.toggleDefine("MASK", inMask.isLinked());
+    shader.toggleDefine("MASK_SRC_R", inMaskMethod.get() == "R");
+    shader.toggleDefine("MASK_SRC_1R", inMaskMethod.get() == "1-R");
+};
 
 render.onTriggered = function ()
 {

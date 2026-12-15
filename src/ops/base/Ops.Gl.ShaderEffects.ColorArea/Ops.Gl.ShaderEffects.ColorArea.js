@@ -63,6 +63,7 @@ function updateBlend()
     else shader.define(moduleVert.prefix + "BLEND_MULTIPLY");
 }
 
+
 function updateInvert()
 {
     if (!shader) return;
@@ -81,13 +82,13 @@ function updateArea()
     shader.removeDefine(moduleVert.prefix + "AREA_AXIS_Y_INFINITE");
     shader.removeDefine(moduleVert.prefix + "AREA_AXIS_Z_INFINITE");
     shader.removeDefine(moduleVert.prefix + "AREA_SPHERE");
-    if (inArea.get() == "Axis X") shader.define(moduleVert.prefix + "AREA_AXIS_X");
-    else if (inArea.get() == "Axis Y") shader.define(moduleVert.prefix + "AREA_AXIS_Y");
-    else if (inArea.get() == "Axis Z") shader.define(moduleVert.prefix + "AREA_AXIS_Z");
+    if (inArea.get() == "Axis X")shader.define(moduleVert.prefix + "AREA_AXIS_X");
+    else if (inArea.get() == "Axis Y")shader.define(moduleVert.prefix + "AREA_AXIS_Y");
+    else if (inArea.get() == "Axis Z")shader.define(moduleVert.prefix + "AREA_AXIS_Z");
 
-    else if (inArea.get() == "Axis X Infinite") shader.define(moduleVert.prefix + "AREA_AXIS_X_INFINITE");
-    else if (inArea.get() == "Axis Y Infinite") shader.define(moduleVert.prefix + "AREA_AXIS_Y_INFINITE");
-    else if (inArea.get() == "Axis Z Infinite") shader.define(moduleVert.prefix + "AREA_AXIS_Z_INFINITE");
+    else if (inArea.get() == "Axis X Infinite")shader.define(moduleVert.prefix + "AREA_AXIS_X_INFINITE");
+    else if (inArea.get() == "Axis Y Infinite")shader.define(moduleVert.prefix + "AREA_AXIS_Y_INFINITE");
+    else if (inArea.get() == "Axis Z Infinite")shader.define(moduleVert.prefix + "AREA_AXIS_Z_INFINITE");
     else shader.define(moduleVert.prefix + "AREA_SPHERE");
 }
 
@@ -113,11 +114,11 @@ op.render.onTriggered = function ()
         mat4.identity(cgl.mMatrix);
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
 
         if (cgl.shouldDrawHelpers(op))
         {
@@ -139,21 +140,21 @@ op.render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "priority": 2,
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            "srcHeadVert": srcHeadVert,
-            "srcBodyVert": srcBodyVert
-        });
+            {
+                "priority": 2,
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                "srcHeadVert": srcHeadVert,
+                "srcBodyVert": srcBodyVert
+            });
 
         moduleFrag = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_COLOR",
-            "srcHeadFrag": attachments.colorarea_head_frag,
-            "srcBodyFrag": attachments.colorarea_frag
-        }, moduleVert);
+            {
+                "title": op.objName,
+                "name": "MODULE_COLOR",
+                "srcHeadFrag": attachments.colorarea_head_frag,
+                "srcBodyFrag": attachments.colorarea_frag
+            }, moduleVert);
 
         inSize.uniform = new CGL.Uniform(shader, "f", moduleFrag.prefix + "size", inSize);
         inAmount.uniform = new CGL.Uniform(shader, "f", moduleFrag.prefix + "amount", inAmount);

@@ -7,9 +7,9 @@ const NOTE_ON = 0x9;
 
 function getMIDINote(dataByte1LSB)
 {
-    return dataByte1LSB <= 126 ?
-        `${NOTE_VALUES[dataByte1LSB % 12]}${Math.floor(dataByte1LSB / 12) - 2} - ${dataByte1LSB}` :
-        "NO NOTE";
+    return dataByte1LSB <= 126
+        ? `${NOTE_VALUES[dataByte1LSB % 12]}${Math.floor(dataByte1LSB / 12) - 2} - ${dataByte1LSB}`
+        : "NO NOTE";
 }
 
 const noteValues = Array.from(Array(128).keys(), (key) => { return getMIDINote(key); });
@@ -103,7 +103,9 @@ inNoteNumber.onChange = inVelocity.onChange = function ()
         }
     }
 
-    const data = velocity > 0 ? [(NOTE_ON << 4 | (inChannel.get() - 1)), noteIndex, velocity] : [(NOTE_OFF << 4 | (inChannel.get() - 1)), noteIndex, velocity];
+    const data = velocity > 0 ?
+        [(NOTE_ON << 4 | (inChannel.get() - 1)), noteIndex, velocity]
+        : [(NOTE_OFF << 4 | (inChannel.get() - 1)), noteIndex, velocity];
 
     const event = {
         "deviceName": null,
@@ -138,7 +140,9 @@ inNoteArray.onChange = function ()
             "output": null,
             "inputId": 0,
             "messageType": "Note",
-            "data": velocity > 0 ? [(NOTE_ON << 4 | (inChannel.get() - 1)), i, velocity] : [(NOTE_OFF << 4 | (inChannel.get() - 1)), i, velocity],
+            "data": velocity > 0 ?
+                [(NOTE_ON << 4 | (inChannel.get() - 1)), i, velocity]
+                : [(NOTE_OFF << 4 | (inChannel.get() - 1)), i, velocity],
             "index": i,
             "value": velocity,
             "newNote": [i, getMIDINote(i)],

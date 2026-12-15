@@ -43,11 +43,11 @@ render.onTriggered = function ()
     {
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
 
         if (op.isCurrentUiOp())
         {
@@ -58,18 +58,19 @@ render.onTriggered = function ()
         }
     }
 
+
     if (cgl.getShader() != shader)
     {
         if (shader) removeModule();
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-        {
-            "title": op.objName,
-            "name": "MODULE_VERTEX_POSITION",
-            srcHeadVert,
-            srcBodyVert
-        });
+            {
+                "title": op.objName,
+                "name": "MODULE_VERTEX_POSITION",
+                srcHeadVert,
+                srcBodyVert
+            });
 
         uniforms.inSize = new CGL.Uniform(shader, "f", moduleVert.prefix + "size", inSize);
         uniforms.inStrength = new CGL.Uniform(shader, "f", moduleVert.prefix + "strength", inStrength);

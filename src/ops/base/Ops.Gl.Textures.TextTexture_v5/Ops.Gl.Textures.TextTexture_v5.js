@@ -65,7 +65,7 @@ op.setPortGroup("Rendering", [drawMesh, meshScale]);
 
 render.onLinkChanged = () =>
 {
-    if (!render.isLinked()) textureOut.setRef(CGL.Texture.getEmptyTexture(cgl));
+    if (!render.isLinked())textureOut.setRef(CGL.Texture.getEmptyTexture(cgl));
     else textureOut.setRef(tex);
 };
 
@@ -134,7 +134,7 @@ aniso.onChange =
     tfilter.onChange =
     wrap.onChange = () =>
     {
-        if (tex) tex.delete();
+        if (tex)tex.delete();
         tex = null;
         needsRefresh = true;
     };
@@ -261,7 +261,7 @@ function autoLineBreaks(strings)
     }
     let txt = newString;
     strings = txt.split("\n");
-    if (strings[strings.length - 1] == "") strings.pop();
+    if (strings[strings.length - 1] == "")strings.pop();
     // console.log(strings);
     return strings;
 }
@@ -273,9 +273,9 @@ function refresh()
     ctx.fillStyle = rgbStringClear;
     ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
 
-    const rgbString = "rgba(" + Math.floor(r.get() * 255) + "," +
-        Math.floor(g.get() * 255) + "," + Math.floor(b.get() * 255) + "," +
-        inOpacity.get() + ")";
+    const rgbString = "rgba(" + Math.floor(r.get() * 255) + ","
+        + Math.floor(g.get() * 255) + "," + Math.floor(b.get() * 255) + ","
+        + inOpacity.get() + ")";
 
     ctx.fillStyle = rgbString;
     let fontSize = parseFloat(inFontSize.get());
@@ -349,8 +349,8 @@ function refresh()
     if (ctx.canvas.width != autoWidth || ctx.canvas.height != autoHeight) reSize();
 
     let posy = paddingY;
-    if (valign.get() == "Middle") posy = (autoHeight - calcHeight) / 2;
-    else if (valign.get() == "Bottom") posy = (autoHeight - calcHeight);
+    if (valign.get() == "Middle")posy = (autoHeight - calcHeight) / 2;
+    else if (valign.get() == "Bottom")posy = (autoHeight - calcHeight);
 
     const dbg = drawDebug.get();
 
@@ -361,7 +361,7 @@ function refresh()
         if (align.get() == "center") posx = ctx.canvas.width / 2;
         if (align.get() == "right") posx = ctx.canvas.width;
 
-        if (texSizeMeth.get() == "Manual") posx += inLetterspacing.get();
+        if (texSizeMeth.get() == "Manual")posx += inLetterspacing.get();
 
         ctx.fillText(strings[i], posx, posy);
 
@@ -390,7 +390,7 @@ function refresh()
 
     if (!cachetexture.get() || !tex || !textureOut.get() || tex.width != fontImage.width || tex.height != fontImage.height || tex.anisotropic != parseFloat(aniso.get()))
     {
-        if (tex) tex.delete();
+        if (tex)tex.delete();
         tex = new CGL.Texture.createFromImage(cgl, fontImage, { "filter": f, "anisotropic": parseFloat(aniso.get()), "wrap": cgl_wrap });
     }
 

@@ -26,7 +26,7 @@ function update()
 
     for (let i = 0; i < srcArr.length; i++)
     {
-        if (idx === i) arr[i] = inValue.get();
+        if (idx === i)arr[i] = inValue.get();
         else arr[i] = srcArr[i];
     }
 

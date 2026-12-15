@@ -86,8 +86,7 @@ function removePosListener()
 
 op.addEventListener("onEnabledChange", function (enabled)
 {
-    if (!enabled)
-        if (gizmo) gizmo = gizmo.dispose();
+    if (!enabled) if (gizmo) gizmo = gizmo.dispose();
 });
 
 op.onDelete = () =>
@@ -116,8 +115,7 @@ inArr.onChange = () =>
 function numChanged()
 {
     arr.length = Math.max(3, Math.abs(inNum.get() * 3));
-    for (let i = 0; i < arr.length; i++)
-        if (arr[i] === undefined || arr[i] === null) arr[i] = 0.0;
+    for (let i = 0; i < arr.length; i++) if (arr[i] === undefined || arr[i] === null)arr[i] = 0.0;
     changed = true;
 }
 
@@ -137,11 +135,11 @@ exec.onTriggered = () =>
     {
         if (!gizmo) gizmo = new CABLES.UI.Gizmo(op.patch.cgl);
         gizmo.set(
-        {
-            "posX": inPosX,
-            "posY": inPosY,
-            "posZ": inPosZ
-        });
+            {
+                "posX": inPosX,
+                "posY": inPosY,
+                "posZ": inPosZ
+            });
     }
 
     if (changed)

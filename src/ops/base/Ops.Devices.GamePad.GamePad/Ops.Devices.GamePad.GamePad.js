@@ -25,7 +25,7 @@ data.onChange = function ()
     if (data.get())
     {
         outID.set(data.get().id);
-        if (data.get().axes) outAxes.set(data.get().axes);
+        if (data.get().axes)outAxes.set(data.get().axes);
 
         let buttons = data.get().buttons;
         if (buttons)
@@ -41,14 +41,14 @@ data.onChange = function ()
             let axes = data.get().axes;
             if (axes)
             {
-                if (axes[0] < -0.5) pressedLeft.set(true);
+                if (axes[0] < -0.5)pressedLeft.set(true);
                 else pressedLeft.set(false || buttons[14].pressed);
-                if (axes[0] > 0.5) pressedRight.set(true);
+                if (axes[0] > 0.5)pressedRight.set(true);
                 else pressedRight.set(false || buttons[15].pressed);
 
-                if (axes[1] < -0.5) pressedUp.set(true);
+                if (axes[1] < -0.5)pressedUp.set(true);
                 else pressedUp.set(false || buttons[12].pressed);
-                if (axes[1] > 0.5) pressedDown.set(true);
+                if (axes[1] > 0.5)pressedDown.set(true);
                 else pressedDown.set(false || buttons[13].pressed);
             }
         }

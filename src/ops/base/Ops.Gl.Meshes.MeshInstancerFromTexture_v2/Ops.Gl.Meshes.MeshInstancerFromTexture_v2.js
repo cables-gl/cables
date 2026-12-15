@@ -34,8 +34,7 @@ let
     arrayChangedTrans = true;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_VERTEX_POSITION",
     "title": op.name,
     "priority": -2,
@@ -43,8 +42,7 @@ mod.addModule(
     "srcBodyVert": attachments.instancer_body_vert
 });
 
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_COLOR",
     "priority": -2,
     "title": op.name,
@@ -63,12 +61,12 @@ mod.addUniformVert("f", "MOD_texSizeY", 0);
 mod.addUniformVert("3f", "MOD_mulRGB", inMulR, inMulG, inMulB);
 
 inBlendMode.onChange =
-    inRotMode.onChange =
-    inTex.onChange =
-    inTex3.onChange =
-    inTex4.onChange =
-    inTex5.onChange =
-    inTex2.onChange = updateDefines;
+inRotMode.onChange =
+inTex.onChange =
+inTex3.onChange =
+inTex4.onChange =
+inTex5.onChange =
+inTex2.onChange = updateDefines;
 
 // inBlendMode.onChange = updateDefines;
 // doLimit.onChange = updateLimit;
@@ -79,7 +77,7 @@ exe.onLinkChanged = function ()
 };
 
 inLimit.onChange =
-    inNum.onChange =
+inNum.onChange =
     function ()
     {
         arrayChangedTrans = true;
@@ -110,7 +108,7 @@ function updateDefines()
 
 geom.onChange = function ()
 {
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
 
     if (!geom.get() || !geom.get().vertices)
     {
@@ -145,17 +143,17 @@ function doRender()
     if (recalc) setupArray();
 
     if (!inTex.get()) return;
-    if (inTex.get()) mod.pushTexture("MOD_texTrans", inTex.get().tex);
-    if (inTex2.get()) mod.pushTexture("MOD_texRot", inTex2.get().tex);
-    if (inTex3.get()) mod.pushTexture("MOD_texScale", inTex3.get().tex);
-    if (inTex4.get()) mod.pushTexture("MOD_texColor", inTex4.get().tex);
-    if (inTex5.get()) mod.pushTexture("MOD_texCoords", inTex5.get().tex);
+    if (inTex.get())mod.pushTexture("MOD_texTrans", inTex.get().tex);
+    if (inTex2.get())mod.pushTexture("MOD_texRot", inTex2.get().tex);
+    if (inTex3.get())mod.pushTexture("MOD_texScale", inTex3.get().tex);
+    if (inTex4.get())mod.pushTexture("MOD_texColor", inTex4.get().tex);
+    if (inTex5.get())mod.pushTexture("MOD_texCoords", inTex5.get().tex);
 
     mod.bind();
     mod.setUniformValue("MOD_texSizeX", inTex.get().width);
     mod.setUniformValue("MOD_texSizeY", inTex.get().height);
 
-    if (mesh.numInstances != inTex.get().width * inTex.get().height) reset();
+    if (mesh.numInstances != inTex.get().width * inTex.get().height)reset();
 
     outNum.set(mesh.numInstances);
 

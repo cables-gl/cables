@@ -19,26 +19,26 @@ let geomVerticesIndices = [];
 
 inSlices.onChange = inStacks.onChange = inRadius.onChange = function ()
 {
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
     mesh = null;
 };
 
 op.preRender =
-    render.onTriggered = function ()
-    {
-        if (!mesh) updateMesh();
+render.onTriggered = function ()
+{
+    if (!mesh) updateMesh();
 
-        if (inRender.get()) mesh.render(cgl.getShader());
+    if (inRender.get()) mesh.render(cgl.getShader());
 
-        trigger.trigger();
-    };
+    trigger.trigger();
+};
 
 function updateMesh()
 {
     let nslices = Math.round(inSlices.get());
     let nstacks = Math.round(inStacks.get());
-    if (nslices < 1) nslices = 1;
-    if (nstacks < 1) nstacks = 1;
+    if (nslices < 1)nslices = 1;
+    if (nstacks < 1)nstacks = 1;
     let r = inRadius.get();
 
     uvSphere(r, nslices, nstacks);
@@ -53,7 +53,7 @@ function circleTable(n, halfCircle)
     let size = Math.abs(n);
 
     /* Determine the angle between samples */
-    let angle = (halfCircle ? 1 : 2) * Math.PI / n; // ( n === 0 ) ? 1 : n ;
+    let angle = (halfCircle ? 1 : 2) * Math.PI / n;// ( n === 0 ) ? 1 : n ;
 
     /* Allocate memory for n samples, plus duplicate of first entry at the end */
     let sint = [];
@@ -149,11 +149,11 @@ function uvSphere(radius, slices, stacks)
 
     geomOut.set(geom);
 
-    if (!mesh) mesh = new CGL.Mesh(cgl, geom);
+    if (!mesh)mesh = new CGL.Mesh(cgl, geom);
     mesh.setGeom(geom);
 }
 
 op.onDelete = function ()
 {
-    if (mesh) mesh.dispose();
+    if (mesh)mesh.dispose();
 };

@@ -6,7 +6,7 @@ let etcSupported = !!cgl.gl.getExtension("WEBGL_compressed_texture_etc1");
 let dxtSupported = !!cgl.gl.getExtension("WEBGL_compressed_texture_s3tc");
 let bptcSupported = !!cgl.gl.getExtension("EXT_texture_compression_bptc");
 let pvrtcSupported = !!(cgl.gl.getExtension("WEBGL_compressed_texture_pvrtc")) || !!(cgl.gl.getExtension("WEBKIT_WEBGL_compressed_texture_pvrtc"));
-if (astcSupported) HDRsupported = cgl.gl.getExtension("WEBGL_compressed_texture_astc").getSupportedProfiles().includes("hdr");
+if (astcSupported)HDRsupported = cgl.gl.getExtension("WEBGL_compressed_texture_astc").getSupportedProfiles().includes("hdr");
 
 op.outBoolNum("Support ASTC", astcSupported);
 op.outBoolNum("Support ETC1", etcSupported);
@@ -19,12 +19,10 @@ let ktx = CABLES.ktx;
 
 if (!ktx)
 {
-    createKtxReadModule(
+    createKtxReadModule({ "locateFile": () =>
     {
-        "locateFile": () =>
-        {
-            return "data:application/wasm;base64," + staticAttachments.libktx_read_wasm;
-        }
+        return "data:application/wasm;base64," + staticAttachments.libktx_read_wasm;
+    }
     }).then(async (_ktx) =>
     {
         // cgl.addNextFrameOnceCallback(() =>
@@ -131,7 +129,7 @@ function uploadTextureToGl(gl, ktexture)
         let format;
 
         const transferFunction = ktexture.oetf; // KHR_DF_TRANSFER_SRGB or KHR_DF_TRANSFER_LINEAR
-        const isSRGB = ktexture.isHDR; // (transferFunction === LIBKTX.KHR_DF_TRANSFER_SRGB);
+        const isSRGB = ktexture.isHDR;// (transferFunction === LIBKTX.KHR_DF_TRANSFER_SRGB);
         // console.log("ktexture.needsTranscoding", ktexture.needsTranscoding);
 
         // console.log(`Texture is ${isSRGB ? "sRGB" : "linear"}`);
@@ -199,7 +197,7 @@ CABLES.loadKtx = function (url, cb)
 {
     if (!CABLES.ktx) return console.log("no ktx");
     op.checkMainloopExists();
-    if (loadingId) loadingId = op.patch.loading.finished(loadingId);
+    if (loadingId)loadingId = op.patch.loading.finished(loadingId);
 
     loadingId = op.patch.loading.start(op.objName, CABLES.uuid(), op);
 

@@ -82,8 +82,8 @@ function update()
     let width = Math.ceil(inWidth.get());
     let height = Math.ceil(inHeight.get());
 
-    if (width < 1) width = 1;
-    if (height < 1) height = 1;
+    if (width < 1)width = 1;
+    if (height < 1)height = 1;
 
     let pixels;
     const num = width * 4 * height;
@@ -145,8 +145,8 @@ function update()
             for (let i = 0; i < num; i += 4)
             {
                 pixels[i + 0] =
-                    pixels[i + 1] =
-                    pixels[i + 2] = (minR + Math.seededRandom() * diffR) * 255;
+                pixels[i + 1] =
+                pixels[i + 2] = (minR + Math.seededRandom() * diffR) * 255;
                 pixels[i + 3] = 255;
             }
         }
@@ -154,17 +154,13 @@ function update()
 
     if (inInteger.get())
     {
-        for (let i = 0; i < pixels.length; i++) pixels[i] = Math.round(pixels[i] - 0.5);
+        for (let i = 0; i < pixels.length; i++)pixels[i] = Math.round(pixels[i] - 0.5);
     }
 
-    if (!inOutR.get())
-        for (let i = 0; i < num; i += 4) pixels[i + 0] = 0.0;
-    if (!inOutG.get())
-        for (let i = 0; i < num; i += 4) pixels[i + 1] = 0.0;
-    if (!inOutB.get())
-        for (let i = 0; i < num; i += 4) pixels[i + 2] = 0.0;
-    if (!inOutA.get())
-        for (let i = 0; i < num; i += 4) pixels[i + 3] = 0.0;
+    if (!inOutR.get()) for (let i = 0; i < num; i += 4)pixels[i + 0] = 0.0;
+    if (!inOutG.get()) for (let i = 0; i < num; i += 4)pixels[i + 1] = 0.0;
+    if (!inOutB.get()) for (let i = 0; i < num; i += 4)pixels[i + 2] = 0.0;
+    if (!inOutA.get()) for (let i = 0; i < num; i += 4)pixels[i + 3] = 0.0;
 
     let cgl_filter = CGL.Texture.FILTER_NEAREST;
     if (tfilter.get() == "linear") cgl_filter = CGL.Texture.FILTER_LINEAR;

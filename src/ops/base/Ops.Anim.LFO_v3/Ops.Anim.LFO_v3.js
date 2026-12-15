@@ -32,7 +32,7 @@ function square()
 {
     let t = updateTime() + 0.5;
     v = t % 2.0;
-    if (v <= 1.0) v = -1;
+    if (v <= 1.0)v = -1;
     else v = 1;
     v = CABLES.map(v, -1, 1, rangeMin.get(), rangeMax.get());
     result.set(v);

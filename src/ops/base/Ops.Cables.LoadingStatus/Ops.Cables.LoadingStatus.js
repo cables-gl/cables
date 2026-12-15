@@ -118,8 +118,8 @@ exe.onTriggered = () =>
             onAnimFrame = function () {};
         }
 
-        if (preRenderTimeFrames.anim && patch.loading.getProgress() >= 1.0 &&
-            prerenderCount < preRenderTimeFrames.anim.keys.length
+        if (preRenderTimeFrames.anim && patch.loading.getProgress() >= 1.0
+            && prerenderCount < preRenderTimeFrames.anim.keys.length
         )
         {
             onAnimFrame = preRenderAnimFrame;

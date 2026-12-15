@@ -103,8 +103,7 @@ const outWorldPosX = op.outNumber("World Position X");
 const outWorldPosY = op.outNumber("World Position Y");
 const outWorldPosZ = op.outNumber("World Position Z");
 
-const newLight = new CGL.Light(cgl,
-{
+const newLight = new CGL.Light(cgl, {
     "type": "spot",
     "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
@@ -124,8 +123,10 @@ const newLight = new CGL.Light(cgl,
 newLight.castLight = inCastLight.get();
 
 let updateLight = false;
-inR.onChange = inG.onChange = inB.onChange = inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange = inPointAtX.onChange = inPointAtY.onChange = inPointAtZ.onChange = inPosX.onChange = inPosY.onChange = inPosZ.onChange;
-inCastLight.onChange = inIntensity.onChange = inRadius.onChange = inFalloff.onChange = inConeAngle.onChange = inConeAngleInner.onChange = inSpotExponent.onChange = inShadowStrength.onChange = inNear.onChange = inFar.onChange = updateLightParameters;
+inR.onChange = inG.onChange = inB.onChange = inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange
+= inPointAtX.onChange = inPointAtY.onChange = inPointAtZ.onChange = inPosX.onChange = inPosY.onChange = inPosZ.onChange;
+inCastLight.onChange = inIntensity.onChange = inRadius.onChange = inFalloff.onChange = inConeAngle.onChange = inConeAngleInner.onChange
+= inSpotExponent.onChange = inShadowStrength.onChange = inNear.onChange = inFar.onChange = updateLightParameters;
 
 function updateLightParameters()
 {
@@ -219,14 +220,12 @@ function drawHelpers()
     if (cgl.tempData.shadowPass) return;
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransformGizmo(
-        {
+        gui.setTransformGizmo({
             "posX": inPosX,
             "posY": inPosY,
             "posZ": inPosZ,
         });
-        gui.setTransformGizmo(
-        {
+        gui.setTransformGizmo({
             "posX": inPointAtX,
             "posY": inPointAtY,
             "posZ": inPointAtZ,

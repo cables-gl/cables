@@ -28,15 +28,12 @@ const
     outDirZ = op.outNumber("Dir Z");
 
 const vPos = vec3.create();
-let speedx = 0,
-    speedy = 0,
-    speedz = 0;
+let speedx = 0, speedy = 0, speedz = 0;
 const movementSpeedFactor = 0.5;
 
 op.setPortGroup("Move", [inMoveYNeg, inMoveYPos, inMoveXNeg, inMoveXPos]);
 
-let mouseNoPL = {
-    "firstMove": true,
+let mouseNoPL = { "firstMove": true,
     "deltaX": 0,
     "deltaY": 0,
 };
@@ -95,7 +92,7 @@ render.onTriggered = function ()
     calcCameraMovement();
     move();
 
-    if (!fly.get()) posY = 0.0;
+    if (!fly.get())posY = 0.0;
 
     if (speedx !== 0.0 || speedy !== 0.0 || speedz !== 0)
     {
@@ -229,8 +226,8 @@ function mouseDown(e)
 function lockChangeCallback(e)
 {
     if (document.pointerLockElement === canvas ||
-        document.mozPointerLockElement === canvas ||
-        document.webkitPointerLockElement === canvas)
+            document.mozPointerLockElement === canvas ||
+            document.webkitPointerLockElement === canvas)
     {
         document.addEventListener("pointerdown", mouseDown, false);
         document.addEventListener("pointermove", moveCallback, false);
@@ -259,8 +256,8 @@ function startPointerLock()
     {
         document.addEventListener("pointermove", moveCallback, false);
         canvas.requestPointerLock = canvas.requestPointerLock ||
-            canvas.mozRequestPointerLock ||
-            canvas.webkitRequestPointerLock;
+                                    canvas.mozRequestPointerLock ||
+                                    canvas.webkitRequestPointerLock;
         canvas.requestPointerLock();
     }
 }
@@ -349,21 +346,21 @@ function keyDown(e)
 {
     switch (e.which)
     {
-        case 87:
-            pressedW = true;
-            break;
-        case 65:
-            pressedA = true;
-            break;
-        case 83:
-            pressedS = true;
-            break;
-        case 68:
-            pressedD = true;
-            break;
+    case 87:
+        pressedW = true;
+        break;
+    case 65:
+        pressedA = true;
+        break;
+    case 83:
+        pressedS = true;
+        break;
+    case 68:
+        pressedD = true;
+        break;
 
-        default:
-            break;
+    default:
+        break;
     }
 }
 
@@ -371,18 +368,18 @@ function keyUp(e)
 {
     switch (e.which)
     {
-        case 87:
-            pressedW = false;
-            break;
-        case 65:
-            pressedA = false;
-            break;
-        case 83:
-            pressedS = false;
-            break;
-        case 68:
-            pressedD = false;
-            break;
+    case 87:
+        pressedW = false;
+        break;
+    case 65:
+        pressedA = false;
+        break;
+    case 83:
+        pressedS = false;
+        break;
+    case 68:
+        pressedD = false;
+        break;
     }
 }
 

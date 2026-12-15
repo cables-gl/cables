@@ -1,3 +1,4 @@
+
 function Light(config)
 {
     this.type = config.type || "directional";
@@ -13,6 +14,7 @@ function Light(config)
     this.conePointAt = config.conePointAt || [0, 0, 0];
     return this;
 }
+
 
 const inTrigger = op.inTrigger("Trigger In");
 const inPosX = op.inFloat("X", 0);
@@ -44,8 +46,7 @@ op.setPortGroup("Light Attributes", attribIns);
 
 const outTrigger = op.outTrigger("Trigger Out");
 
-const light = new Light(
-{
+const light = new Light({
     "type": "directional",
     "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
@@ -109,6 +110,7 @@ inTrigger.onTriggered = function ()
             200 * light.position[2],
         );
     }
+
 
     cgl.tempData.lightStack.push(light);
     outTrigger.trigger();

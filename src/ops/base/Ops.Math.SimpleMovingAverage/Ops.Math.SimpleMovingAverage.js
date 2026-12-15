@@ -15,14 +15,14 @@ function init()
     let n = Math.abs(Math.floor(num.get()));
     buffer.length = n;
 
-    for (let i = 0; i < buffer.length; i++) buffer[i] = null;
+    for (let i = 0; i < buffer.length; i++)buffer[i] = null;
     index = 0;
 }
 
 val.onChange = function ()
 {
     index++;
-    if (index >= buffer.length) index = 0;
+    if (index >= buffer.length)index = 0;
     buffer[index] = val.get();
 
     let avg = 0;

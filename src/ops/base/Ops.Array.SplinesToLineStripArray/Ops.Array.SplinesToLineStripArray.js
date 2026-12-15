@@ -3,32 +3,32 @@ const
     outArr = op.outArray("Result");
 
 inArrays.onLinkChanged =
-    inArrays.onChange = function ()
+inArrays.onChange = function ()
+{
+    let inArr = inArrays.get();
+
+    let arr = [];
+
+    if (!inArr)
     {
-        let inArr = inArrays.get();
+        outArr.setRef([]);
+        return;
+    }
 
-        let arr = [];
+    for (let i = 0; i < inArr.length; i++)
+    {
+        let pointArray = inArr[i];
 
-        if (!inArr)
+        for (let j = 3; j < pointArray.length - 3; j += 3)
         {
-            outArr.setRef([]);
-            return;
+            arr.push(pointArray[j - 3]);
+            arr.push(pointArray[j - 2]);
+            arr.push(pointArray[j - 1]);
+            arr.push(pointArray[j + 0]);
+            arr.push(pointArray[j + 1]);
+            arr.push(pointArray[j + 2]);
         }
+    }
 
-        for (let i = 0; i < inArr.length; i++)
-        {
-            let pointArray = inArr[i];
-
-            for (let j = 3; j < pointArray.length - 3; j += 3)
-            {
-                arr.push(pointArray[j - 3]);
-                arr.push(pointArray[j - 2]);
-                arr.push(pointArray[j - 1]);
-                arr.push(pointArray[j + 0]);
-                arr.push(pointArray[j + 1]);
-                arr.push(pointArray[j + 2]);
-            }
-        }
-
-        outArr.setRef(arr);
-    };
+    outArr.setRef(arr);
+};

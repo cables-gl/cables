@@ -33,9 +33,9 @@ const
 
 op.setPortGroup("Area", [inArea, inSize, x, y, z, inFalloff, inWorldSpace, inInvert]);
 
-inInvert.onChange =
-    positive.onChange =
-    inArea.onChange =
+inInvert.onChange=
+  positive.onChange =
+inArea.onChange =
     inWorldSpace.onChange =
     inSize.onChange =
     src.onChange =
@@ -47,8 +47,7 @@ const srcHeadVert = "";
 // let startTime = CABLES.now() / 1000.0;
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,

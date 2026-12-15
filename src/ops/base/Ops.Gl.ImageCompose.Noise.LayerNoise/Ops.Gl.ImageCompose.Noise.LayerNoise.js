@@ -86,23 +86,22 @@ inTrigger.onTriggered = function ()
 
 const tile = op.inBool("Tileable", false);
 tile.onChange = updateTileable;
-
 function updateTileable()
 {
-    if (tile.get()) shader.define("DO_TILEABLE");
+    if (tile.get())shader.define("DO_TILEABLE");
     else shader.removeDefine("DO_TILEABLE");
 }
 
 inScale.onChange =
-    inNumLayers.onChange =
-    inLayerMode.onChange =
-    inExponent.onChange =
-    inFactor.onChange =
-    inRGBA.onChange =
-    inScrollX.onChange =
-    inScrollY.onChange =
-    inScrollZ.onChange =
-    function ()
-    {
-        needsUpdate = true;
-    };
+inNumLayers.onChange =
+inLayerMode.onChange =
+inExponent.onChange =
+inFactor.onChange =
+inRGBA.onChange =
+inScrollX.onChange =
+inScrollY.onChange =
+inScrollZ.onChange =
+function ()
+{
+    needsUpdate = true;
+};

@@ -23,7 +23,7 @@ changed();
 inAxis.onChange = () =>
 {
     axis = 0;
-    if (inAxis.get() == "Horizontal") axis = 1;
+    if (inAxis.get() == "Horizontal")axis = 1;
 };
 
 render.onTriggered = function ()
@@ -32,7 +32,7 @@ render.onTriggered = function ()
     if (!cg) return;
 
     asp = cg.getViewPort()[2] / cg.getViewPort()[3];
-    if (!autoAspect.get()) asp = aspect.get();
+    if (!autoAspect.get())asp = aspect.get();
     outAsp.set(asp);
 
     cg.pushPMatrix();
@@ -49,7 +49,8 @@ render.onTriggered = function ()
 
 function changed()
 {
-    op.patch.cgl.tempData.perspective = {
+    op.patch.cgl.tempData.perspective =
+    {
         "fovy": fovY.get(),
         "zFar": zFar.get(),
         "zNear": zNear.get(),

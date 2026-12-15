@@ -57,8 +57,8 @@ decrement.onTriggered = function ()
     val -= inStep.get();
     if (inLimit.get())
     {
-        if (mode == MODE_REWIND && val < 0) val = inLength.get() - 1;
-        if (mode == MODE_STOP && val < 0) val = 0;
+        if (mode == MODE_REWIND && val < 0)val = inLength.get() - 1;
+        if (mode == MODE_STOP && val < 0)val = 0;
     }
     value.set(val);
 
@@ -75,7 +75,7 @@ increment.onTriggered = function ()
             val = 0;
             outRestarted.trigger();
         }
-        if (mode == MODE_STOP && val >= inLength.get()) val = inLength.get() - 1;
+        if (mode == MODE_STOP && val >= inLength.get())val = inLength.get() - 1;
     }
 
     value.set(val);

@@ -27,19 +27,19 @@ let dir = 0;
 direction.set("both");
 direction.onChange = () =>
 {
-    if (direction.get() == "both") dir = 0;
-    if (direction.get() == "horizontal") dir = 1;
-    if (direction.get() == "vertical") dir = 2;
+    if (direction.get() == "both")dir = 0;
+    if (direction.get() == "horizontal")dir = 1;
+    if (direction.get() == "vertical")dir = 2;
 };
 
 clamp.onChange = () => { shader.toggleDefine("CLAMP", clamp.get()); };
 
 maskInvert.onChange =
-    mask.onChange = () =>
-    {
-        shader.toggleDefine("USE_MASK", mask.isLinked());
-        shader.toggleDefine("MASK_INVERT", maskInvert.get());
-    };
+mask.onChange = () =>
+{
+    shader.toggleDefine("USE_MASK", mask.isLinked());
+    shader.toggleDefine("MASK_INVERT", maskInvert.get());
+};
 
 render.onTriggered = function ()
 {
@@ -49,7 +49,7 @@ render.onTriggered = function ()
     uniHeight.setValue(cgl.currentTextureEffect.getCurrentSourceTexture().height);
     const numPasses = amount.get();
 
-    if (mask.get()) cgl.setTexture(1, mask.get().tex);
+    if (mask.get())cgl.setTexture(1, mask.get().tex);
 
     for (let i = 0; i < numPasses; i++)
     {

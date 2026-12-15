@@ -23,11 +23,11 @@ render.onTriggered = () =>
     if (pf != shouldPf || wrap != shouldWrap || filter != shouldFilter)
     {
         tc = new CGL.CopyTexture(cgl, "textureThief",
-        {
-            "pixelFormat": cgl.currentTextureEffect.getCurrentSourceTexture().pixelFormat,
-            "wrap": shouldWrap,
-            "filter": shouldFilter
-        });
+            {
+                "pixelFormat": cgl.currentTextureEffect.getCurrentSourceTexture().pixelFormat,
+                "wrap": shouldWrap,
+                "filter": shouldFilter
+            });
         pf = shouldPf;
         wrap = shouldWrap;
         filter = shouldFilter;

@@ -50,11 +50,11 @@ let doRender = function ()
 
 const shader = new CGL.Shader(cgl, "Wireframe Material");
 
-if (cgl.glVersion > 1) shader.glslVersion = 300;
+if (cgl.glVersion > 1)shader.glslVersion = 300;
 const uniformWidth = new CGL.Uniform(shader, "f", "width", w.get());
 const uniformOpacity = new CGL.Uniform(shader, "f", "opacity", opacity.get());
 
-if (cgl.glVersion == 1) shader.enableExtension("OES_standard_derivatives");
+if (cgl.glVersion == 1)shader.enableExtension("OES_standard_derivatives");
 
 shader.setModules(["MODULE_VERTEX_POSITION", "MODULE_COLOR", "MODULE_BEGIN_FRAG"]);
 shader.setSource(attachments.wireframe_vert || "", attachments.wireframe_frag || "");

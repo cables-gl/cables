@@ -88,7 +88,7 @@ function loadImage(i, nocache)
     url = url.replace(replaceString, numberString);
     url = op.patch.getFilePath(url);
 
-    if (nocache) url += "?rnd=" + CABLES.generateUUID();
+    if (nocache)url += "?rnd=" + CABLES.generateUUID();
 
     if ((filename.get() && filename.get().length > 1))
     {
@@ -111,15 +111,15 @@ function loadImage(i, nocache)
 
                 arr[i - parseInt(indexStart.get())] = tex;
                 if (!tex.isPowerOfTwo()) op.setUiAttribs(
-                {
-                    "hint": "texture dimensions not power of two! - texture filtering will not work.",
-                    "warning": null
-                });
+                    {
+                        "hint": "texture dimensions not power of two! - texture filtering will not work.",
+                        "warning": null
+                    });
                 else op.setUiAttribs(
-                {
-                    "hint": null,
-                    "warning": null
-                });
+                    {
+                        "hint": null,
+                        "warning": null
+                    });
 
                 // textureOut.set(null);
                 // textureOut.set(tex);
@@ -127,8 +127,7 @@ function loadImage(i, nocache)
                 // tex.printInfo();
                 arrOut.set(null);
                 arrOut.set(arr);
-            },
-            {
+            }, {
                 "wrap": cgl_wrap,
                 "flip": flip.get(),
                 "unpackAlpha": unpackAlpha.get(),

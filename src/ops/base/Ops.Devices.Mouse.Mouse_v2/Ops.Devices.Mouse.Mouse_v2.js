@@ -51,12 +51,11 @@ function setValue(x, y)
 smooth.onChange = function ()
 {
     if (smooth.get()) smoothTimer = setInterval(updateSmooth, 5);
-    else if (smoothTimer) clearTimeout(smoothTimer);
+    else if (smoothTimer)clearTimeout(smoothTimer);
 };
 
 let smoothX, smoothY;
-let lineX = 0,
-    lineY = 0;
+let lineX = 0, lineY = 0;
 
 normalize.onChange = function ()
 {
@@ -87,7 +86,7 @@ let speed = 0;
 function updateSmooth()
 {
     speed = smoothSpeed.get();
-    if (speed <= 0) speed = 0.01;
+    if (speed <= 0)speed = 0.01;
     const distanceX = Math.abs(mouseX - lineX);
     const speedX = Math.round(distanceX / speed, 0);
     lineX = (lineX < mouseX) ? lineX + speedX : lineX - speedX;
@@ -204,7 +203,7 @@ function setCoords(e)
         mouseX += offsetX;
         mouseY += offsetY;
 
-        if (mouseY > 460) mouseY = 460;
+        if (mouseY > 460)mouseY = 460;
     }
 }
 
@@ -257,7 +256,7 @@ function removeListeners()
 
 function addListeners()
 {
-    if (listenerElement || !active.get()) removeListeners();
+    if (listenerElement || !active.get())removeListeners();
     if (!active.get()) return;
 
     listenerElement = cgl.canvas;
@@ -282,8 +281,8 @@ function addListeners()
 
 active.onChange = function ()
 {
-    if (listenerElement) removeListeners();
-    if (active.get()) addListeners();
+    if (listenerElement)removeListeners();
+    if (active.get())addListeners();
 };
 
 op.onDelete = function ()

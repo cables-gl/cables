@@ -20,14 +20,14 @@ const
 
 flip.onChange = function ()
 {
-    if (flip.get()) uniFlip.setValue(1);
+    if (flip.get())uniFlip.setValue(1);
     else uniFlip.setValue(0);
 };
 
 axis.onChange = function ()
 {
-    if (axis.get() == "X") uniAxis.setValue(0);
-    else if (axis.get() == "Y") uniAxis.setValue(1);
+    if (axis.get() == "X")uniAxis.setValue(0);
+    else if (axis.get() == "Y")uniAxis.setValue(1);
 };
 
 render.onTriggered = function ()

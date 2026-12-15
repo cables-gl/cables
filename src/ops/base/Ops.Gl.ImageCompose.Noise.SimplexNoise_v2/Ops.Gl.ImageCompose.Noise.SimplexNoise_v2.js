@@ -48,10 +48,10 @@ inHarmonics.onChange = () =>
 CGL.TextureEffect.setupBlending(op, shader, blendMode, amount, maskAlpha);
 
 offsetX.onChange =
-    offsetY.onChange =
-    offsetZ.onChange =
-    inTexMask.onChange =
-    inTexOffsetZ.onChange = updateDefines;
+offsetY.onChange =
+offsetZ.onChange =
+inTexMask.onChange =
+inTexOffsetZ.onChange = updateDefines;
 updateDefines();
 
 function updateDefines()

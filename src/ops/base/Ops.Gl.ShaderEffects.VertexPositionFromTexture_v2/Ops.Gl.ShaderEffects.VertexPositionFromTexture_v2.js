@@ -7,8 +7,7 @@ const
 const cgl = op.patch.cgl;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "priority": 2,
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
@@ -30,7 +29,7 @@ function updateDefines()
 function doRender()
 {
     mod.bind();
-    if (inTex.get()) mod.pushTexture("MOD_tex", inTex.get().tex);
+    if (inTex.get())mod.pushTexture("MOD_tex", inTex.get().tex);
 
     trigger.trigger();
     mod.unbind();

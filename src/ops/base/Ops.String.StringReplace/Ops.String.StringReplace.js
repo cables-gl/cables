@@ -6,9 +6,9 @@ const
     outStr = op.outString("Result");
 
 inRepl.onChange =
-    inStr.onChange =
-    inWhat.onChange =
-    inSearch.onChange = update;
+inStr.onChange =
+inWhat.onChange =
+inSearch.onChange = update;
 
 function update()
 {

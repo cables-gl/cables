@@ -35,16 +35,15 @@ CGL.TextureEffect.setupBlending(op, shader, blendMode, amount);
 
 function updateInvert()
 {
-    if (inv.get()) shader.define("DO_INVERT");
+    if (inv.get())shader.define("DO_INVERT");
     else shader.removeDefine("DO_INVERT");
 }
 
 let tile = op.inBool("Tileable", false);
 tile.onChange = updateTileable;
-
 function updateTileable()
 {
-    if (tile.get()) shader.define("DO_TILEABLE");
+    if (tile.get())shader.define("DO_TILEABLE");
     else shader.removeDefine("DO_TILEABLE");
 }
 

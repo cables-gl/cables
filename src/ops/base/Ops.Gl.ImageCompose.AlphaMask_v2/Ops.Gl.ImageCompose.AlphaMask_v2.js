@@ -18,22 +18,22 @@ const amountUniform = new CGL.Uniform(shader, "f", "amount", inAmount);
 const method = op.inDropDown("method", ["luminance", "image alpha", "red", "green", "blue"], "luminance");
 
 image.onChange =
-    inMethod.onChange =
-    inInvert.onChange =
-    method.onChange = function ()
-    {
-        shader.toggleDefine("FROM_LUMINANCE", method.get() == "luminance");
-        shader.toggleDefine("FROM_ALPHA", method.get() == "image alpha");
-        shader.toggleDefine("FROM_RED", method.get() == "red");
-        shader.toggleDefine("FROM_GREEN", method.get() == "green");
-        shader.toggleDefine("FROM_BLUR", method.get() == "blue");
-        shader.toggleDefine("USE_TEXTURE", image.get());
+inMethod.onChange =
+inInvert.onChange =
+method.onChange = function ()
+{
+    shader.toggleDefine("FROM_LUMINANCE", method.get() == "luminance");
+    shader.toggleDefine("FROM_ALPHA", method.get() == "image alpha");
+    shader.toggleDefine("FROM_RED", method.get() == "red");
+    shader.toggleDefine("FROM_GREEN", method.get() == "green");
+    shader.toggleDefine("FROM_BLUR", method.get() == "blue");
+    shader.toggleDefine("USE_TEXTURE", image.get());
 
-        shader.toggleDefine("INVERT", inInvert.get());
-        shader.toggleDefine("METH_MUL", inMethod.get() == "Mul");
-        shader.toggleDefine("METH_ADD", inMethod.get() == "Add");
-        shader.toggleDefine("METH_OVERRIDE", inMethod.get() == "Override");
-    };
+    shader.toggleDefine("INVERT", inInvert.get());
+    shader.toggleDefine("METH_MUL", inMethod.get() == "Mul");
+    shader.toggleDefine("METH_ADD", inMethod.get() == "Add");
+    shader.toggleDefine("METH_OVERRIDE", inMethod.get() == "Override");
+};
 
 render.onTriggered = function ()
 {

@@ -28,8 +28,7 @@ const srcBodyVert = ""
 let moduleVert = null;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
@@ -55,11 +54,11 @@ render.onTriggered = function ()
     {
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+                {
+                    "posX": x,
+                    "posY": y,
+                    "posZ": z
+                });
 
         if (op.isCurrentUiOp() || gui.shouldDrawOverlay)
         {

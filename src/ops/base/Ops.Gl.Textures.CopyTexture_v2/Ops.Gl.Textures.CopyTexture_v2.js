@@ -33,8 +33,7 @@ let tex = null;
 let needsResUpdate = true;
 let oldTex = null;
 
-let w = 2,
-    h = 2;
+let w = 2, h = 2;
 const prevViewPort = [0, 0, 0, 0];
 let reInitEffect = true;
 
@@ -71,7 +70,7 @@ updateSizePorts();
 
 function initEffect()
 {
-    if (effect) effect.delete();
+    if (effect)effect.delete();
     if (tex)
     {
         tex.delete();
@@ -89,14 +88,14 @@ function initEffect()
     {
         if (tex) tex.delete();
         tex = new CGL.Texture(cgl,
-        {
-            "name": "copytexture_" + op.id,
-            "isFloatingPointTexture": fpTexture.get(),
-            "filter": selectedFilter,
-            "wrap": selectedWrap,
-            "width": Math.floor(width.get()),
-            "height": Math.floor(height.get()),
-        });
+            {
+                "name": "copytexture_" + op.id,
+                "isFloatingPointTexture": fpTexture.get(),
+                "filter": selectedFilter,
+                "wrap": selectedWrap,
+                "width": Math.floor(width.get()),
+                "height": Math.floor(height.get()),
+            });
     }
 
     effect.setSourceTexture(tex);
@@ -115,7 +114,7 @@ function updateSoon()
 function updateResolution()
 {
     if (!inTexture.get() || inTexture.get() == CGL.Texture.getEmptyTexture(cgl)) return;
-    if (!effect) initEffect();
+    if (!effect)initEffect();
 
     if (useVPSize.get())
     {
@@ -185,7 +184,7 @@ function doRender()
 
     if (!inTexture.get() || inTexture.get() == CGL.Texture.getEmptyTexture(cgl))
     {
-        lastTex = null; // CGL.Texture.getEmptyTexture(cgl);
+        lastTex = null;// CGL.Texture.getEmptyTexture(cgl);
         trigger.trigger();
         return;
     }
@@ -213,7 +212,7 @@ function doRender()
     cgl.pushShader(bgShader);
     cgl.currentTextureEffect.bind();
     cgl.setTexture(0, inTexture.get().tex);
-    if (inTextureMask.get()) cgl.setTexture(1, inTextureMask.get().tex);
+    if (inTextureMask.get())cgl.setTexture(1, inTextureMask.get().tex);
 
     cgl.pushBlend(false);
 
@@ -266,11 +265,11 @@ function updateParams()
         reInitEffect = true;
     }
     if (tex && (
-            tex.width != Math.floor(width.get()) ||
-            tex.height != Math.floor(height.get()) ||
-            tex.wrap != selectedWrap ||
-            tex.isFloatingPoint() != fpTexture.get()
-        ))
+        tex.width != Math.floor(width.get()) ||
+        tex.height != Math.floor(height.get()) ||
+        tex.wrap != selectedWrap ||
+        tex.isFloatingPoint() != fpTexture.get()
+    ))
     {
         reInitEffect = true;
     }

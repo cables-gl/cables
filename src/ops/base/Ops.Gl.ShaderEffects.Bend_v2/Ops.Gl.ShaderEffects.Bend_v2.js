@@ -37,8 +37,7 @@ scale.onChange = invalidateMatrices;
 offset.onChange = invalidateMatrices;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule(
-{
+mod.addModule({
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.bend_vert,
     "srcBodyVert": srcBodyVert
@@ -56,7 +55,6 @@ mat4.identity(invTransMatrix);
 
 const tvec = vec3.create();
 const svec = vec4.create();
-
 function updateMatrices()
 {
     if (matricesValid) return;

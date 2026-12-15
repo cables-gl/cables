@@ -53,6 +53,7 @@ function loadCubemapTexture(target, texture, url)
         cgl.patch.loading.finished(loadingId);
     };
 
+
     image.src = url;
 }
 
@@ -68,6 +69,7 @@ function load()
         }
     }
     loadingId = cgl.patch.loading.start("cubemap texture", inFilenames[0].get(), op);
+
 
     texCount = 0;
     skyboxCubemap = cgl.gl.createTexture();

@@ -53,19 +53,18 @@ exec.onTriggered = () =>
 
     next.trigger();
 };
-
 function updateCopy()
 {
     // if(tc)return
     // console.log("inPixelFormat.get(),", inPixelFormat.get());
     tc = new CGL.CopyTexture(op.patch.cgl, op.objName,
-    {
-        "shader": attachments.rgbe2fp_frag,
-        "isFloatingPointTexture": true,
-        "pixelFormat": inPixelFormat.get(),
-        "filter": CGL.Texture.FILTER_NEAREST,
+        {
+            "shader": attachments.rgbe2fp_frag,
+            "isFloatingPointTexture": true,
+            "pixelFormat": inPixelFormat.get(),
+            "filter": CGL.Texture.FILTER_NEAREST,
 
-    });
+        });
     needsUpdate = true;
 
     uni1 = new CGL.Uniform(tc.bgShader, "f", "aspect", inAspect);

@@ -21,7 +21,7 @@ CORNER_PORTS.forEach((port) =>
 op.setPortGroup("Round Corner", CORNER_PORTS);
 
 inStrip.onChange =
-    sizeW.onChange =
+sizeW.onChange =
     sizeH.onChange =
     borderRadius.onChange =
     inSegments.onChange = create;

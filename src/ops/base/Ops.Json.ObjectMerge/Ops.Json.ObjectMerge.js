@@ -14,12 +14,12 @@ function copy(src, dst)
 }
 
 inObj1.onChange =
-    inObj2.onChange = () =>
-    {
-        const newObj = {};
+inObj2.onChange = () =>
+{
+    const newObj = {};
 
-        copy(inObj1.get(), newObj);
-        copy(inObj2.get(), newObj);
+    copy(inObj1.get(), newObj);
+    copy(inObj2.get(), newObj);
 
-        outObj.setRef(newObj);
-    };
+    outObj.setRef(newObj);
+};
