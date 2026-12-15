@@ -87,6 +87,7 @@ export class Uniform extends CgUniform
     resetLoc()
     {
         this._loc = null;
+        this.#lastShaderCompile = -1;
         this.needsUpdate = true;
     }
 
