@@ -188,6 +188,24 @@
                 "type": 0
             },
             {
+                "group": "Cone Attributes",
+                "name": "Cone Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Inner Cone Angle",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Cone Attributes",
+                "name": "Spot Exponent",
+                "subType": "number",
+                "type": 0
+            },
+            {
                 "group": "Position",
                 "name": "X",
                 "subType": "number",
@@ -256,24 +274,6 @@
             {
                 "group": "Specular Color",
                 "name": "Specular B",
-                "subType": "number",
-                "type": 0
-            },
-            {
-                "group": "Cone Attributes",
-                "name": "Cone Angle",
-                "subType": "number",
-                "type": 0
-            },
-            {
-                "group": "Cone Attributes",
-                "name": "Inner Cone Angle",
-                "subType": "number",
-                "type": 0
-            },
-            {
-                "group": "Cone Attributes",
-                "name": "Spot Exponent",
                 "subType": "number",
                 "type": 0
             },

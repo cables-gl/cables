@@ -7,6 +7,12 @@ const inCastLight = op.inBool("Cast Light", true);
 const inIntensity = op.inFloat("Intensity", 2);
 const inRadius = op.inFloat("Radius", 10);
 
+const inConeAngle = op.inFloat("Cone Angle", 120);
+const inConeAngleInner = op.inFloat("Inner Cone Angle", 60);
+const inSpotExponent = op.inFloat("Spot Exponent", 0.97);
+const coneAttribsIn = [inConeAngle, inConeAngleInner, inSpotExponent];
+op.setPortGroup("Cone Attributes", coneAttribsIn);
+
 const inPosX = op.inFloat("X", 1);
 const inPosY = op.inFloat("Y", 3);
 const inPosZ = op.inFloat("Z", 1);
@@ -33,12 +39,6 @@ const inSpecularB = op.inFloatSlider("Specular B", 1);
 inSpecularR.setUiAttribs({ "colorPick": true });
 const colorSpecularIn = [inSpecularR, inSpecularG, inSpecularB];
 op.setPortGroup("Specular Color", colorSpecularIn);
-
-const inConeAngle = op.inFloat("Cone Angle", 120);
-const inConeAngleInner = op.inFloat("Inner Cone Angle", 60);
-const inSpotExponent = op.inFloat("Spot Exponent", 0.97);
-const coneAttribsIn = [inConeAngle, inConeAngleInner, inSpotExponent];
-op.setPortGroup("Cone Attributes", coneAttribsIn);
 
 const inFalloff = op.inFloatSlider("Falloff", 0.00001);
 const lightAttribsIn = [inCastLight, inIntensity, inRadius];
@@ -104,23 +104,23 @@ const outWorldPosY = op.outNumber("World Position Y");
 const outWorldPosZ = op.outNumber("World Position Z");
 
 const newLight = new CGL.Light(cgl,
-{
-    "type": "spot",
-    "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
-    "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
-    "specular": [0, 1, 2].map(function (i) { return colorSpecularIn[i].get(); }),
-    "conePointAt": [0, 1, 2].map(function (i) { return pointAtIn[i].get(); }),
-    "intensity": inIntensity.get(),
-    "radius": inRadius.get(),
-    "falloff": inFalloff.get(),
-    "cosConeAngleInner": Math.cos(CGL.DEG2RAD * inConeAngleInner.get()),
-    "cosConeAngle": Math.cos(CGL.DEG2RAD * inConeAngle.get()),
-    "spotExponent": inSpotExponent.get(),
-    "castShadow": false,
-    "shadowStrength": inShadowStrength.get(),
-    "shadowBias": inBias.get(),
-    "normalOffset": inNormalOffset.get(),
-});
+    {
+        "type": "spot",
+        "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
+        "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
+        "specular": [0, 1, 2].map(function (i) { return colorSpecularIn[i].get(); }),
+        "conePointAt": [0, 1, 2].map(function (i) { return pointAtIn[i].get(); }),
+        "intensity": inIntensity.get(),
+        "radius": inRadius.get(),
+        "falloff": inFalloff.get(),
+        "cosConeAngleInner": Math.cos(CGL.DEG2RAD * inConeAngleInner.get()),
+        "cosConeAngle": Math.cos(CGL.DEG2RAD * inConeAngle.get()),
+        "spotExponent": inSpotExponent.get(),
+        "castShadow": false,
+        "shadowStrength": inShadowStrength.get(),
+        "shadowBias": inBias.get(),
+        "normalOffset": inNormalOffset.get()
+    });
 newLight.castLight = inCastLight.get();
 
 let updateLight = false;
@@ -175,7 +175,7 @@ function updateBuffers()
     const mapSize = Number(inMapSize.get());
     const textureOptions = {
         "isFloatingPointTexture": true,
-        "filter": filterType,
+        "filter": filterType
     };
 
     if (MSAA) Object.assign(textureOptions, { "multisampling": true, "multisamplingSamples": MSAA });
@@ -223,17 +223,17 @@ function drawHelpers()
         if (op.isCurrentUiOp())
         {
             gui.setTransformGizmo(
-            {
-                "posX": inPosX,
-                "posY": inPosY,
-                "posZ": inPosZ,
-            });
+                {
+                    "posX": inPosX,
+                    "posY": inPosY,
+                    "posZ": inPosZ
+                });
             gui.setTransformGizmo(
-            {
-                "posX": inPointAtX,
-                "posY": inPointAtY,
-                "posZ": inPointAtZ,
-            }, 1);
+                {
+                    "posX": inPointAtX,
+                    "posY": inPointAtY,
+                    "posZ": inPointAtZ
+                }, 1);
         }
 
         CABLES.GL_MARKER.drawLineSourceDest(
@@ -243,9 +243,30 @@ function drawHelpers()
             newLight.position[2],
             newLight.conePointAt[0],
             newLight.conePointAt[1],
-            newLight.conePointAt[2],
+            newLight.conePointAt[2]
         );
+
+        drawConeHelper();
     }
+}
+
+function drawConeHelper()
+{
+    const isVertical = resultPos[0] == resultPointAt[0] && resultPos[2] == resultPointAt[2];
+
+    const length = vec3.distance(resultPos, resultPointAt);
+
+    // cone is flipped
+    const angle = Math.min(inConeAngle.get(), 180 - inConeAngle.get());
+    const rad = angle * CGL.DEG2RAD;
+
+    cgl.pushModelMatrix();
+
+    mat4.targetTo(cgl.mMatrix, resultPos, resultPointAt, isVertical ? [0, 0, 1] : [0, 1, 0]);
+
+    if (angle < 80) CABLES.GL_MARKER.drawCone(op, Math.tan(rad) * length, length);
+    CABLES.GL_MARKER.drawCone(op, Math.sin(rad) * inRadius.get(), Math.cos(rad) * inRadius.get());
+    cgl.popModelMatrix();
 }
 
 let errorActive = false;
