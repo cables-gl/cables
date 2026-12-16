@@ -1,0 +1,213 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1593096260561,
+            "message": "Ops.User.cables.ShadowModuleWithoutStruct renamed to Ops.Admin.ShadowModuleModifier",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1761660941521,
+            "message": "turn off face culling for flat meshes",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1791732121846,
+            "message": "created as a new version of Ops.Gl.ShaderEffects.Shadow_v3",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1791732121846,
+    "docs": {
+        "ports": [
+            {
+                "name": "Trigger In",
+                "text": "trigger input"
+            },
+            {
+                "name": "Cast Shadow",
+                "text": "if true, following meshes will cast shadows, if false, following geometries will NOT cast shadows"
+            },
+            {
+                "name": "Receive Shadow",
+                "text": "if true, following meshes will receive shadows"
+            },
+            {
+                "name": "Algorithm index",
+                "text": "index for algorithm"
+            },
+            {
+                "name": "Algorithm",
+                "text": "choose between the 4 algorithms: Default, PCF (Percentage-Closer Filtered Shadows), Poisson, VSM (Variance Shadow Mapping)"
+            },
+            {
+                "name": "Samples",
+                "text": "only active when PCF or Poisson algorithm is used: amount of samples taken to soften shadows"
+            },
+            {
+                "name": "Sample Distribution",
+                "text": "distribution of sampled points, the higher the value, the smaller the \"wash\", if the value is too low, step artefacts can occur"
+            },
+            {
+                "name": "R",
+                "text": "R color channel of the shadow"
+            },
+            {
+                "name": "G",
+                "text": "G color channel of the shadow"
+            },
+            {
+                "name": "B",
+                "text": "B color channel of the shadow"
+            },
+            {
+                "name": "Opacity Threshold",
+                "text": "alpha threshold for discarding pixels "
+            },
+            {
+                "name": "Alpha Mask Source",
+                "text": "source channel of texture for discarding pixels: r, g, b, a or luminance"
+            },
+            {
+                "name": "Opacity Texture",
+                "text": "alpha texture input"
+            },
+            {
+                "name": "Trigger Out",
+                "text": "trigger output"
+            }
+        ]
+    },
+    "exampleProjectId": "auVl18",
+    "id": "b02d11d5-8dac-4709-8f9f-250327e3cd9d",
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "name": "Cast Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Receive Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Algorithm index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Default",
+                    "PCF",
+                    "Poisson",
+                    "VSM"
+                ]
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Samples index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "1",
+                    "2",
+                    "4",
+                    "8"
+                ]
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Sample Distribution",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Bias",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "Self Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Settings",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Discard Transparent",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Opacity Threshold",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Alpha Mask Source index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Luminance",
+                    "R",
+                    "G",
+                    "B",
+                    "A"
+                ]
+            },
+            {
+                "group": "Opacity Settings",
+                "name": "Opacity Texture",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "name": "Cull Backfacing",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "add shadow capabilities to any material",
+    "youtubeids": []
+}
