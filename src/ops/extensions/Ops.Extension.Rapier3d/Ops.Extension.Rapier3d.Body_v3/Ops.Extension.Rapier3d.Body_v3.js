@@ -156,7 +156,7 @@ exec.onTriggered = () =>
     if (eventQueue) {}
 
     if (CABLES.UI)
-        gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), op.uiAttribs.comment || inName.get());
+        gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), op.uiAttribs.comment || inName.get(), "globe");
 
     if (world != lastWorld)
     {

@@ -184,7 +184,7 @@ exec.onTriggered = () =>
     const world = op.patch.frameStore.rapier?.world;
     if (!world || !inActive.get()) return;
 
-    if (CABLES.UI) gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), op.uiAttribs.comment || inName.get());
+    if (CABLES.UI) gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), op.uiAttribs.comment || inName.get(), "globe");
     if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inTranslX, "posY": inTranslY, "posZ": inTranslZ });
 
     if (world != lastWorld)

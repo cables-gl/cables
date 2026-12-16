@@ -93,7 +93,8 @@ const outWorldPosX = op.outNumber("World Position X");
 const outWorldPosY = op.outNumber("World Position Y");
 const outWorldPosZ = op.outNumber("World Position Z");
 
-const newLight = new CGL.Light(cgl, {
+const newLight = new CGL.Light(cgl,
+{
     "type": "point",
     "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
     "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
@@ -108,12 +109,10 @@ newLight.castLight = inCastLight.get();
 
 let updateLight = false;
 
-inPosX.onChange = inPosY.onChange = inPosZ.onChange = inR.onChange = inG.onChange = inB.onChange
-= inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange = inIntensity.onChange
-= inCastLight.onChange = inRadius.onChange = inFalloff.onChange = inNear.onChange = inFar.onChange = inShadowStrength.onChange = function ()
-        {
-            updateLight = true;
-        };
+inPosX.onChange = inPosY.onChange = inPosZ.onChange = inR.onChange = inG.onChange = inB.onChange = inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange = inIntensity.onChange = inCastLight.onChange = inRadius.onChange = inFalloff.onChange = inNear.onChange = inFar.onChange = inShadowStrength.onChange = function ()
+{
+    updateLight = true;
+};
 
 inMapSize.onChange = function ()
 {
@@ -141,10 +140,11 @@ function drawHelpers()
 {
     if (cgl.tempData.shadowPass) return;
 
-    if (CABLES.UI) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get());
+    if (CABLES.UI) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
     if (op.isCurrentUiOp())
     {
-        gui.setTransformGizmo({
+        gui.setTransformGizmo(
+        {
             "posX": inPosX,
             "posY": inPosY,
             "posZ": inPosZ,

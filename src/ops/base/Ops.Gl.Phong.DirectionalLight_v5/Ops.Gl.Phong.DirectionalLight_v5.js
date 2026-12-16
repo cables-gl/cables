@@ -190,6 +190,7 @@ function drawHelpers()
 {
     if (cgl.shouldDrawHelpers(op))
     {
+        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
         gui.setTransformGizmo(
         {
             "posX": inPosX,

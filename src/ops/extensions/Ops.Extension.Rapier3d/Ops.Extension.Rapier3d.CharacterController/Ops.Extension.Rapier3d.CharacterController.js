@@ -108,7 +108,7 @@ exec.onTriggered = () =>
     pos.z += correctedMovement.z;
 
     if (CABLES.UI)
-        gui.setTransform(op.id, pos.x, pos.y, pos.z, op.uiAttribs.comment || "character");
+        gui.setTransform(op.id, pos.x, pos.y, pos.z, op.uiAttribs.comment || "character", "globe");
 
     // outX.set(pos.x);
     // outY.set(pos.y);

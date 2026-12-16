@@ -62,15 +62,15 @@ render.onTriggered = function ()
     {
         if (!posX.isLinked() && !posY.isLinked() && !posZ.isLinked())
         {
-            gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), op.uiAttribs.comment);
+            gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), op.uiAttribs.comment, "gizmo");
 
             if (op.isCurrentUiOp())
                 gui.setTransformGizmo(
-                    {
-                        "posX": posX,
-                        "posY": posY,
-                        "posZ": posZ
-                    });
+                {
+                    "posX": posX,
+                    "posY": posY,
+                    "posZ": posZ
+                });
         }
     }
 };
