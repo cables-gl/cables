@@ -220,18 +220,21 @@ function drawHelpers()
     if (cgl.shouldDrawHelpers(op))
     {
         gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
-        gui.setTransformGizmo(
+        if (op.isCurrentUiOp())
         {
-            "posX": inPosX,
-            "posY": inPosY,
-            "posZ": inPosZ,
-        });
-        gui.setTransformGizmo(
-        {
-            "posX": inPointAtX,
-            "posY": inPointAtY,
-            "posZ": inPointAtZ,
-        }, 1);
+            gui.setTransformGizmo(
+            {
+                "posX": inPosX,
+                "posY": inPosY,
+                "posZ": inPosZ,
+            });
+            gui.setTransformGizmo(
+            {
+                "posX": inPointAtX,
+                "posY": inPointAtY,
+                "posZ": inPointAtZ,
+            }, 1);
+        }
 
         CABLES.GL_MARKER.drawLineSourceDest(
             op,

@@ -178,7 +178,7 @@ inToggleRGBE.onChange = () =>
 inRotation.onChange = () =>
 {
     PrefilteredSizeChanged =
-    IrradianceSizeChanged = true;
+        IrradianceSizeChanged = true;
 };
 
 // utility functions
@@ -186,7 +186,8 @@ function captureIrradianceCubemap(size)
 {
     if (irradianceFrameBuffer) irradianceFrameBuffer.dispose();
 
-    irradianceFrameBuffer = new CGL.CubemapFramebuffer(cgl, Number(size), Number(size), {
+    irradianceFrameBuffer = new CGL.CubemapFramebuffer(cgl, Number(size), Number(size),
+    {
         // "isFloatingPointTexture": false,
         "clear": false,
         "filter": CGL.Texture.FILTER_NEAREST, // due to banding with rgbe
@@ -219,7 +220,8 @@ function captureIrradianceCubemap(size)
 function capturePrefilteredCubemap(size)
 {
     size = Number(size);
-    let captureFBO = new CGL.CubemapFramebuffer(cgl, size, size, {
+    let captureFBO = new CGL.CubemapFramebuffer(cgl, size, size,
+    {
         "isFloatingPointTexture": false,
         "clear": false,
         "filter": CGL.Texture.FILTER_LINEAR,
@@ -228,7 +230,8 @@ function capturePrefilteredCubemap(size)
 
     if (prefilteredFrameBuffer) prefilteredFrameBuffer.dispose();
 
-    prefilteredFrameBuffer = new CGL.CubemapFramebuffer(cgl, size, size, {
+    prefilteredFrameBuffer = new CGL.CubemapFramebuffer(cgl, size, size,
+    {
         "clear": false,
         "filter": CGL.Texture.FILTER_MIPMAP,
         "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
@@ -299,7 +302,8 @@ function computeIBLLUT(size)
 
     if (IS_WEBGL_1)
     {
-        iblLutFrameBuffer = new CGL.Framebuffer(cgl, size, size, {
+        iblLutFrameBuffer = new CGL.Framebuffer(cgl, size, size,
+        {
             "isFloatingPointTexture": true,
             "filter": CGL.Texture.FILTER_LINEAR,
             "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE
@@ -311,7 +315,8 @@ function computeIBLLUT(size)
 
         if (isFloatingPointTexture)
         {
-            iblLutFrameBuffer = new CGL.Framebuffer2(cgl, size, size, {
+            iblLutFrameBuffer = new CGL.Framebuffer2(cgl, size, size,
+            {
                 "pixelFormat": CGL.Texture.PFORMATSTR_RG16F,
                 "filter": CGL.Texture.FILTER_LINEAR,
                 "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
@@ -319,7 +324,8 @@ function computeIBLLUT(size)
         }
         else
         {
-            iblLutFrameBuffer = new CGL.Framebuffer2(cgl, size, size, {
+            iblLutFrameBuffer = new CGL.Framebuffer2(cgl, size, size,
+            {
                 "filter": CGL.Texture.FILTER_LINEAR,
                 "pixelFormat": CGL.Texture.PFORMATSTR_RGBA8UB,
                 "wrap": CGL.Texture.WRAP_CLAMP_TO_EDGE,
@@ -341,26 +347,32 @@ inCubemap.onChange = () =>
         op.setUiError("nocubemapinput", null);
 
     PrefilteredSizeChanged =
-    IrradianceSizeChanged = true;
+        IrradianceSizeChanged = true;
 };
 
 function drawHelpers()
 {
-    gui.setTransformGizmo({
-        "posX": inPCOriginX,
-        "posY": inPCOriginY,
-        "posZ": inPCOriginZ,
-    });
-    gui.setTransformGizmo({
-        "posX": inPCboxMinX,
-        "posY": inPCboxMinY,
-        "posZ": inPCboxMinZ,
-    }, 1);
-    gui.setTransformGizmo({
-        "posX": inPCboxMaxX,
-        "posY": inPCboxMaxY,
-        "posZ": inPCboxMaxZ,
-    }, 2);
+    if (op.isCurrentUiOp())
+    {
+        gui.setTransformGizmo(
+        {
+            "posX": inPCOriginX,
+            "posY": inPCOriginY,
+            "posZ": inPCOriginZ,
+        });
+        gui.setTransformGizmo(
+        {
+            "posX": inPCboxMinX,
+            "posY": inPCboxMinY,
+            "posZ": inPCboxMinZ,
+        }, 1);
+        gui.setTransformGizmo(
+        {
+            "posX": inPCboxMaxX,
+            "posY": inPCboxMaxY,
+            "posZ": inPCboxMaxZ,
+        }, 2);
+    }
     if (CABLES.UI && gui.shouldDrawOverlay)
     {
         cgl.pushShader(CABLES.GL_MARKER.getDefaultShader(cgl));
@@ -433,8 +445,8 @@ inTrigger.onTriggered = function ()
         }
     }
     pbrEnv.texIBLLUT = iblLutFrameBuffer.getTextureColor();
-    pbrEnv.texDiffIrr = irradianceFrameBuffer.getTextureColor();// outTexIrradiance.get();
-    pbrEnv.texPreFiltered = prefilteredFrameBuffer.getTextureColor();// outTexPrefiltered.get();
+    pbrEnv.texDiffIrr = irradianceFrameBuffer.getTextureColor(); // outTexIrradiance.get();
+    pbrEnv.texPreFiltered = prefilteredFrameBuffer.getTextureColor(); // outTexPrefiltered.get();
     pbrEnv.texPreFilteredMipLevels = outMipLevels.get();
 
     pbrEnv.intensity = inIntensity.get();

@@ -146,12 +146,7 @@ inTrigger.onTriggered = function ()
     if (op.patch.isEditorMode() && cgl.shouldDrawHelpers(op))
     {
         gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
-        gui.setTransformGizmo(
-        {
-            "posX": inPosX,
-            "posY": inPosY,
-            "posZ": inPosZ,
-        });
+        if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
         CABLES.GL_MARKER.drawLineSourceDest(
             op,
             light.position[0],

@@ -70,9 +70,9 @@ const DISCARD_FUNCS = {
             vec3.set(tempVec, inArr[i * 3 + 0], inArr[i * 3 + 1], inArr[i * 3 + 2]);
 
             if (
-                Math.abs(tempVec[1] - rootVec[1]) > size
-                || Math.abs(tempVec[0] - rootVec[0]) > size
-                || Math.abs(tempVec[2] - rootVec[2]) > size
+                Math.abs(tempVec[1] - rootVec[1]) > size ||
+                Math.abs(tempVec[0] - rootVec[0]) > size ||
+                Math.abs(tempVec[2] - rootVec[2]) > size
             )
             {
                 if (!inInvert.get()) newArr.push(inArr[i * 3 + 0], inArr[i * 3 + 1], inArr[i * 3 + 2]);
@@ -242,7 +242,7 @@ function drawHelpers()
 {
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
+        if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, rootVec);
         HELPER_FUNCS[inMode.get()]();
