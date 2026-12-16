@@ -33,6 +33,7 @@ export class Light
         this.shadowStrength = config.shadowStrength || 0;
         this.shadowTarget = config.shadowTarget || null;
         this.lightMatrix = null;
+        this.shadowViewProjMatrix = null;
 
         this.shadowMap = null;
         this.shadowMapDepth = null;
@@ -467,9 +468,11 @@ export class Light
 
         if (!this.lightMatrix) this.lightMatrix = mat4.create();
 
+        if (!this.shadowViewProjMatrix) this.shadowViewProjMatrix = mat4.create();
+        mat4.mul(this.shadowViewProjMatrix, this._cgl.pMatrix, this._cgl.vMatrix);
+
         // * create light mvp bias matrix
-        mat4.mul(this.lightMatrix, this._cgl.pMatrix, this._cgl.vMatrix);
-        mat4.mul(this.lightMatrix, this._cgl.mMatrix, this.lightMatrix);
+        mat4.mul(this.lightMatrix, this._cgl.mMatrix, this.shadowViewProjMatrix);
         mat4.mul(this.lightMatrix, this._shaderShadowMap.matrices.biasMatrix, this.lightMatrix);
 
         this._cgl.gl.clearColor(1, 1, 1, 1);

@@ -98,6 +98,8 @@ function drawHelpers()
     // the arrow mesh points down, targetTo aims along -z
     CABLES.GL_MARKER.drawArrow(op, vec3.length(direction), 90);
     cgl.popModelMatrix();
+
+    if (op.isCurrentUiOp() && shadowLight.shadowViewProjMatrix) CABLES.GL_MARKER.drawFrustum(op, shadowLight.shadowViewProjMatrix);
 }
 
 inTrigger.onTriggered = () =>

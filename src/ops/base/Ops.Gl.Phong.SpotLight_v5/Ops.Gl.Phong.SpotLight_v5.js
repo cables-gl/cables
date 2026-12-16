@@ -104,23 +104,23 @@ const outWorldPosY = op.outNumber("World Position Y");
 const outWorldPosZ = op.outNumber("World Position Z");
 
 const newLight = new CGL.Light(cgl,
-    {
-        "type": "spot",
-        "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
-        "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
-        "specular": [0, 1, 2].map(function (i) { return colorSpecularIn[i].get(); }),
-        "conePointAt": [0, 1, 2].map(function (i) { return pointAtIn[i].get(); }),
-        "intensity": inIntensity.get(),
-        "radius": inRadius.get(),
-        "falloff": inFalloff.get(),
-        "cosConeAngleInner": Math.cos(CGL.DEG2RAD * inConeAngleInner.get()),
-        "cosConeAngle": Math.cos(CGL.DEG2RAD * inConeAngle.get()),
-        "spotExponent": inSpotExponent.get(),
-        "castShadow": false,
-        "shadowStrength": inShadowStrength.get(),
-        "shadowBias": inBias.get(),
-        "normalOffset": inNormalOffset.get()
-    });
+{
+    "type": "spot",
+    "position": [0, 1, 2].map(function (i) { return positionIn[i].get(); }),
+    "color": [0, 1, 2].map(function (i) { return colorIn[i].get(); }),
+    "specular": [0, 1, 2].map(function (i) { return colorSpecularIn[i].get(); }),
+    "conePointAt": [0, 1, 2].map(function (i) { return pointAtIn[i].get(); }),
+    "intensity": inIntensity.get(),
+    "radius": inRadius.get(),
+    "falloff": inFalloff.get(),
+    "cosConeAngleInner": Math.cos(CGL.DEG2RAD * inConeAngleInner.get()),
+    "cosConeAngle": Math.cos(CGL.DEG2RAD * inConeAngle.get()),
+    "spotExponent": inSpotExponent.get(),
+    "castShadow": false,
+    "shadowStrength": inShadowStrength.get(),
+    "shadowBias": inBias.get(),
+    "normalOffset": inNormalOffset.get()
+});
 newLight.castLight = inCastLight.get();
 
 let updateLight = false;
@@ -223,17 +223,17 @@ function drawHelpers()
         if (op.isCurrentUiOp())
         {
             gui.setTransformGizmo(
-                {
-                    "posX": inPosX,
-                    "posY": inPosY,
-                    "posZ": inPosZ
-                });
+            {
+                "posX": inPosX,
+                "posY": inPosY,
+                "posZ": inPosZ
+            });
             gui.setTransformGizmo(
-                {
-                    "posX": inPointAtX,
-                    "posY": inPointAtY,
-                    "posZ": inPointAtZ
-                }, 1);
+            {
+                "posX": inPointAtX,
+                "posY": inPointAtY,
+                "posZ": inPointAtZ
+            }, 1);
         }
 
         CABLES.GL_MARKER.drawLineSourceDest(
@@ -243,10 +243,12 @@ function drawHelpers()
             newLight.position[2],
             newLight.conePointAt[0],
             newLight.conePointAt[1],
-            newLight.conePointAt[2]
+            newLight.conePointAt[2], { "light": inCastLight.get() }
         );
 
         drawConeHelper();
+
+        if (inCastShadow.get() && op.isCurrentUiOp() && newLight.shadowViewProjMatrix) CABLES.GL_MARKER.drawFrustum(op, newLight.shadowViewProjMatrix);
     }
 }
 
@@ -264,8 +266,9 @@ function drawConeHelper()
 
     mat4.targetTo(cgl.mMatrix, resultPos, resultPointAt, isVertical ? [0, 0, 1] : [0, 1, 0]);
 
-    if (angle < 80) CABLES.GL_MARKER.drawCone(op, Math.tan(rad) * length, length);
-    CABLES.GL_MARKER.drawCone(op, Math.sin(rad) * inRadius.get(), Math.cos(rad) * inRadius.get());
+    const options = { "light": inCastLight.get() };
+    if (angle < 80) CABLES.GL_MARKER.drawCone(op, Math.tan(rad) * length, length, options);
+    CABLES.GL_MARKER.drawCone(op, Math.sin(rad) * inRadius.get(), Math.cos(rad) * inRadius.get(), options);
     cgl.popModelMatrix();
 }
 

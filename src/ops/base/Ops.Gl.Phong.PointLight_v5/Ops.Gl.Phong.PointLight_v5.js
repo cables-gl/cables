@@ -152,7 +152,7 @@ function drawHelpers()
 
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, transVec);
-        CABLES.GL_MARKER.drawSphere(op, inRadius.get());
+        CABLES.GL_MARKER.drawSphere(op, inRadius.get(), { "light": inCastLight.get() });
         cgl.popModelMatrix();
     }
 }

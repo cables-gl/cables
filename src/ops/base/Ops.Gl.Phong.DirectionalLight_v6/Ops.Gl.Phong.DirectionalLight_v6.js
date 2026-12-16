@@ -209,8 +209,10 @@ function drawHelpers()
         mat4.multiply(cgl.mMatrix, cgl.mMatrix, arrowMatrix);
 
         // the arrow mesh points down, targetTo aims along -z
-        CABLES.GL_MARKER.drawArrow(op, vec3.length(newLight.position), 90);
+        CABLES.GL_MARKER.drawArrow(op, vec3.length(newLight.position), 90, 0, 0, { "light": inCastLight.get() });
         cgl.popModelMatrix();
+
+        if (inCastShadow.get() && op.isCurrentUiOp() && newLight.shadowViewProjMatrix) CABLES.GL_MARKER.drawFrustum(op, newLight.shadowViewProjMatrix);
     }
 }
 
