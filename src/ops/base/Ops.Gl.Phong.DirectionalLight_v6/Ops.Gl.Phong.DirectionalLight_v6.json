@@ -1,0 +1,287 @@
+{
+    "authorName": "simod",
+    "changelog": [
+        {
+            "author": "cables",
+            "date": 1587654151910,
+            "message": "Ops.User.cables.ShadowDirectionalLightCGL renamed to Ops.Admin.ShadowDirectionalLightCGL"
+        },
+        {
+            "author": "pandur",
+            "date": 1596055839393,
+            "message": "Ops.Admin.ShadowDirectionalLightCGL renamed to Ops.Gl.Phong.DirectionalLight_v5"
+        },
+        {
+            "author": "pandur",
+            "date": 1791731994315,
+            "message": "created as a new version of Ops.Gl.Phong.DirectionalLight_v5",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1791731994314,
+    "docs": {
+        "ports": [
+            {
+                "name": "Trigger In",
+                "text": "Trigger input"
+            },
+            {
+                "name": "X",
+                "text": "Direction X"
+            },
+            {
+                "name": "Y",
+                "text": "Direction Y"
+            },
+            {
+                "name": "Z",
+                "text": "Direction Z"
+            },
+            {
+                "name": "R",
+                "text": "R color channel"
+            },
+            {
+                "name": "G",
+                "text": "G color channel"
+            },
+            {
+                "name": "B",
+                "text": "B color channel"
+            },
+            {
+                "name": "Specular R",
+                "text": "specular reflection color channel R"
+            },
+            {
+                "name": "Specular G",
+                "text": "specular reflection color channel G"
+            },
+            {
+                "name": "Specular B",
+                "text": "specular reflection color channel B"
+            },
+            {
+                "name": "Intensity",
+                "text": "intensity of the directional light"
+            },
+            {
+                "name": "Cast Shadow",
+                "text": "if activated, light will generate a shadow map to be used with the shadow material extension"
+            },
+            {
+                "name": "Map Size index",
+                "text": "index of the map size"
+            },
+            {
+                "name": "Map Size",
+                "text": "the size of the generated shadow map, possible values: 256, 512, 1024, 2048"
+            },
+            {
+                "name": "Shadow Strength",
+                "text": "strength of the shadows"
+            },
+            {
+                "name": "LR-BottomTop",
+                "text": "L, R, Bottom and Top culling of the shadow map camera's frustum"
+            },
+            {
+                "name": "Near",
+                "text": "near culling of the shadow map camera's frustum"
+            },
+            {
+                "name": "Far",
+                "text": "far culling of the shadow map camera's frustum"
+            },
+            {
+                "name": "Bias",
+                "text": "biasing for the shadow comparison, refer to the shadow op for an in depth explanation"
+            },
+            {
+                "name": "Polygon Offset",
+                "text": "polygon offset for the shadow map rendering, refer to the shadow op for an in depth explanation"
+            },
+            {
+                "name": "Normal Offset",
+                "text": "normal offset for the shadow map rendering, refer to the shadow op for an in depth explanation"
+            },
+            {
+                "name": "Blur Amount",
+                "text": "blur factor for the VSM shadow algorithm, refer to the shadow op for an in depth explanation"
+            },
+            {
+                "name": "MSAA",
+                "text": "MSAA factor"
+            },
+            {
+                "name": "Texture Filter",
+                "text": "texture filter type"
+            },
+            {
+                "name": "Anisotropic",
+                "text": "anisotropic factor"
+            },
+            {
+                "name": "Trigger Out",
+                "text": "trigger output"
+            },
+            {
+                "name": "Shadow Map",
+                "text": "generated shadow map output"
+            }
+        ]
+    },
+    "exampleProjectId": "nEWpXU",
+    "id": "e063a660-00d5-4ed0-9ec8-21ba06e5c191",
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger In",
+                "type": 1
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Cast Light",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Light Attributes",
+                "name": "Intensity",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Point At",
+                "name": "Point At Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular R",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular G",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Specular Color",
+                "name": "Specular B",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Cast Shadow",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Rendering Active",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Map Size index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "256",
+                    "512",
+                    "1024",
+                    "2048"
+                ]
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Shadow Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Shadow Map Settings",
+                "name": "Blur Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Advanced Options",
+                "name": "Enable Advanced",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger Out",
+                "type": 1
+            },
+            {
+                "name": "Shadow Map",
+                "objType": "texture",
+                "type": 2
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Directional light for phong shading",
+    "youtubeids": []
+}

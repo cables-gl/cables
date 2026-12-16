@@ -192,17 +192,20 @@ function drawHelpers()
     {
         gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
         if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
-        CABLES.GL_MARKER.drawLineSourceDest(
-            op,
-            -200 * newLight.position[0],
-            -200 * newLight.position[1],
-            -200 * newLight.position[2],
-            200 * newLight.position[0],
-            200 * newLight.position[1],
-            200 * newLight.position[2],
-        );
+
+        const isVertical = newLight.position[0] == 0 && newLight.position[2] == 0;
+        mat4.targetTo(arrowMatrix, newLight.position, [0, 0, 0], isVertical ? [0, 0, 1] : [0, 1, 0]);
+
+        cgl.pushModelMatrix();
+        mat4.multiply(cgl.mMatrix, cgl.mMatrix, arrowMatrix);
+
+        // the arrow mesh points down, targetTo aims along -z
+        CABLES.GL_MARKER.drawArrow(op, vec3.length(newLight.position), 90);
+        cgl.popModelMatrix();
     }
 }
+
+const arrowMatrix = mat4.create();
 
 let errorActive = false;
 inTrigger.onTriggered = function ()
