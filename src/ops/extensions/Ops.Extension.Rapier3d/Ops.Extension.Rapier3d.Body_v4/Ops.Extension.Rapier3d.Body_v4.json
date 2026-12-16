@@ -1,5 +1,13 @@
 {
     "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1797400716649,
+            "message": "Add transform gizmo when current op",
+            "type": "improvement"
+        }
+    ],
     "coreLibs": [
         "cgl"
     ],

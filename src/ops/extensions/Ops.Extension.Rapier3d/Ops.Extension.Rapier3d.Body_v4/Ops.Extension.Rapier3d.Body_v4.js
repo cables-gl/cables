@@ -185,6 +185,7 @@ exec.onTriggered = () =>
     if (!world || !inActive.get()) return;
 
     if (CABLES.UI) gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), op.uiAttribs.comment || inName.get());
+    if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inTranslX, "posY": inTranslY, "posZ": inTranslZ });
 
     if (world != lastWorld)
     {
@@ -205,7 +206,6 @@ exec.onTriggered = () =>
 
     if (needsSetup) setup(world);
 
-    // remember the pose before each physics step, to interpolate between the last two steps
     if (op.patch.frameStore.rapier.preStep && inType.get() != "Fixed") op.patch.frameStore.rapier.preStep.push(storePrevPoses);
 
     updateOutputs();
