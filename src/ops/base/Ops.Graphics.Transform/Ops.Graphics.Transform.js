@@ -62,7 +62,7 @@ render.onTriggered = function ()
     {
         if (!posX.isLinked() && !posY.isLinked() && !posZ.isLinked())
         {
-            gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), op.uiAttribs.comment, "gizmo");
+            gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), { "text": op.uiAttribs.comment, "icon": "gizmo" });
 
             if (op.isCurrentUiOp())
                 gui.setTransformGizmo(

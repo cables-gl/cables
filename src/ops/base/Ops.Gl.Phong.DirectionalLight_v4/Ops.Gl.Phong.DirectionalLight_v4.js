@@ -99,7 +99,7 @@ inTrigger.onTriggered = function ()
     if (cgl.shouldDrawHelpers(op))
 
     {
-        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
+        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
         CABLES.GL_MARKER.drawLineSourceDest(
             op,
             -200 * light.position[0],

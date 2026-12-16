@@ -190,7 +190,7 @@ function drawHelpers()
 {
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
+        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
         if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
         CABLES.GL_MARKER.drawLineSourceDest(
             op,

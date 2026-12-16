@@ -124,7 +124,7 @@ const newLight = new CGL.Light(cgl,
 newLight.castLight = inCastLight.get();
 
 let updateLight = false;
-inR.onChange = inG.onChange = inB.onChange = inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange = inPointAtX.onChange = inPointAtY.onChange = inPointAtZ.onChange = inPosX.onChange = inPosY.onChange = inPosZ.onChange;
+inR.onChange = inG.onChange = inB.onChange = inSpecularR.onChange = inSpecularG.onChange = inSpecularB.onChange = inPointAtX.onChange = inPointAtY.onChange = inPointAtZ.onChange = inPosX.onChange = inPosY.onChange = inPosZ.onChange = updateLightParameters;
 inCastLight.onChange = inIntensity.onChange = inRadius.onChange = inFalloff.onChange = inConeAngle.onChange = inConeAngleInner.onChange = inSpotExponent.onChange = inShadowStrength.onChange = inNear.onChange = inFar.onChange = updateLightParameters;
 
 function updateLightParameters()
@@ -219,7 +219,7 @@ function drawHelpers()
     if (cgl.tempData.shadowPass) return;
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
+        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
         if (op.isCurrentUiOp())
         {
             gui.setTransformGizmo(

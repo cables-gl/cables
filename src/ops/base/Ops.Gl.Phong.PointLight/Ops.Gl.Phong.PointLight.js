@@ -106,7 +106,7 @@ exe.onTriggered = function ()
 
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransform(op.id, x.get(), y.get(), z.get(), null, "lightbulb");
+        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "lightbulb" });
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, transVec);
         CABLES.GL_MARKER.drawSphere(op, radius.get() * 2);

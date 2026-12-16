@@ -140,7 +140,7 @@ function drawHelpers()
 {
     if (cgl.tempData.shadowPass) return;
 
-    if (CABLES.UI) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
+    if (CABLES.UI) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
     if (op.isCurrentUiOp())
     {
         gui.setTransformGizmo(

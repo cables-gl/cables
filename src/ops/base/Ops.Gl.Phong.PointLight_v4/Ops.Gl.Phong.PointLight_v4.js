@@ -107,7 +107,7 @@ inTrigger.onTriggered = function ()
     // mat4.getScaling(sc,cgl.mMatrix);
     // light.radius=inRadius.get()*sc[0];
 
-    if (cgl.shouldDrawHelpers(op)) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), null, "lightbulb");
+    if (cgl.shouldDrawHelpers(op)) gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "lightbulb" });
 
     if (op.isCurrentUiOp())
     {
