@@ -40,8 +40,8 @@ export class Uniform extends CgUniform
 {
     #lastShaderCompile = performance.now();
 
-    /** @type {WebGLUniformLocation} */
-    _loc = -1;
+    /** @type {WebGLUniformLocation|null} */
+    #loc = null;
 
     constructor(__shader, __type, __name, _value, _port2, _port3, _port4, _structUniformName, _structName, _propertyName)
     {
@@ -78,7 +78,7 @@ export class Uniform extends CgUniform
 
     isValidLoc()
     {
-        const v = this._loc !== -1 && this._loc != null;
+        const v = this.#loc != null;
         // if (!v)console.log("invalid", this);
         return v;
 
@@ -86,7 +86,7 @@ export class Uniform extends CgUniform
 
     resetLoc()
     {
-        this._loc = null;
+        this.#loc = null;
         this.#lastShaderCompile = -1;
         this.needsUpdate = true;
     }
@@ -95,7 +95,7 @@ export class Uniform extends CgUniform
 
     getLoc()
     {
-        return this._loc;
+        return this.#loc;
     }
 
     updateFromPort4f()
@@ -136,8 +136,8 @@ export class Uniform extends CgUniform
 
             const measure = this._cgl.profileData.start("uni updateloc");
             this.#lastShaderCompile = this._shader.lastCompile;
-            this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
-            if (this._loc == null)
+            this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+            if (this.#loc == null)
             {
                 // console.log("loc null", this);
             }
@@ -155,7 +155,7 @@ export class Uniform extends CgUniform
     {
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform1f(this._loc, this._value);
+        this._shader.getCgl().gl.uniform1f(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -175,9 +175,9 @@ export class Uniform extends CgUniform
     updateValueBool()
     {
         this.#updateLoc();
-        // if (!this.isValidLoc()) this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+        // if (!this.isValidLoc()) this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
         // else this.needsUpdate = false;
-        this._shader.getCgl().gl.uniform1i(this._loc, this._value ? 1 : 0);
+        this._shader.getCgl().gl.uniform1i(this.#loc, this._value ? 1 : 0);
 
         this._cgl.perfProfiler.count("uniformUpdate");
     }
@@ -186,7 +186,7 @@ export class Uniform extends CgUniform
     {
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform1i(this._loc, this._value);
+        this._shader.getCgl().gl.uniform1i(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -197,7 +197,7 @@ export class Uniform extends CgUniform
 
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform2i(this._loc, this._value[0], this._value[1]);
+        this._shader.getCgl().gl.uniform2i(this.#loc, this._value[0], this._value[1]);
 
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
@@ -208,7 +208,7 @@ export class Uniform extends CgUniform
         if (!this._value) return;
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform3i(this._loc, this._value[0], this._value[1], this._value[2]);
+        this._shader.getCgl().gl.uniform3i(this.#loc, this._value[0], this._value[1], this._value[2]);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -216,7 +216,7 @@ export class Uniform extends CgUniform
     updateValue4I()
     {
         this.#updateLoc();
-        this._shader.getCgl().gl.uniform4i(this._loc, this._value[0], this._value[1], this._value[2], this._value[3]);
+        this._shader.getCgl().gl.uniform4i(this.#loc, this._value[0], this._value[1], this._value[2], this._value[3]);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -296,7 +296,7 @@ export class Uniform extends CgUniform
         this.#updateLoc();
 
         if (!this._value) return;
-        this._shader.getCgl().gl.uniform4fv(this._loc, this._value);
+        this._shader.getCgl().gl.uniform4fv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -312,7 +312,7 @@ export class Uniform extends CgUniform
         this.#updateLoc();
 
         if (!this._value) return;
-        this._shader.getCgl().gl.uniform3fv(this._loc, this._value);
+        this._shader.getCgl().gl.uniform3fv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -328,7 +328,7 @@ export class Uniform extends CgUniform
         this.#updateLoc();
 
         if (!this._value) return;
-        this._shader.getCgl().gl.uniform2fv(this._loc, this._value);
+        this._shader.getCgl().gl.uniform2fv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -347,7 +347,7 @@ export class Uniform extends CgUniform
         // if(!this._value)
         // console.log("updateValueArrayF", this._value);
         // console.trace("updateValueArrayF", this._value);
-        this._shader.getCgl().gl.uniform1fv(this._loc, this._value);
+        this._shader.getCgl().gl.uniform1fv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -363,7 +363,7 @@ export class Uniform extends CgUniform
         if (!this._value) return;
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform3f(this._loc, this._value[0], this._value[1], this._value[2]);
+        this._shader.getCgl().gl.uniform3f(this.#loc, this._value[0], this._value[1], this._value[2]);
         this.needsUpdate = false;
         this._cgl.perfProfiler.count("uniformUpdate");
     }
@@ -393,13 +393,13 @@ export class Uniform extends CgUniform
 
         // if (!this._isValidLoc())
         // {
-        //     this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+        //     this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
         // this._cgl.perfProfiler.count("uniformGet");
         //     this._cgl.profileData.profileShaderGetUniformName = this._name;
         // }
         this.#updateLoc();
 
-        this._shader.getCgl().gl.uniform2f(this._loc, this._value[0], this._value[1]);
+        this._shader.getCgl().gl.uniform2f(this.#loc, this._value[0], this._value[1]);
         this.needsUpdate = false;
         this._cgl.perfProfiler.count("uniformUpdate");
     }
@@ -425,7 +425,7 @@ export class Uniform extends CgUniform
     {
         // if (!this._isValidLoc())
         // {
-        //     this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+        //     this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
         // this._cgl.perfProfiler.count("uniformGet");
         //     this._cgl.profileData.profileShaderGetUniformName = this._name;
         // }
@@ -437,7 +437,7 @@ export class Uniform extends CgUniform
             this._value = [0, 0, 0, 0];
         }
 
-        this._shader.getCgl().gl.uniform4f(this._loc, this._value[0], this._value[1], this._value[2], this._value[3]);
+        this._shader.getCgl().gl.uniform4f(this.#loc, this._value[0], this._value[1], this._value[2], this._value[3]);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -467,14 +467,14 @@ export class Uniform extends CgUniform
     {
         // if (!this._isValidLoc())
         // {
-        //     this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+        //     this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
         // this._cgl.perfProfiler.count("uniformGet");
         //     this._cgl.profileData.profileShaderGetUniformName = this._name;
         // }
         this.#updateLoc();
         if (!this._value || this._value.length % 16 != 0) return console.log("this.name", this._name, this._value);
 
-        this._shader.getCgl().gl.uniformMatrix4fv(this._loc, false, this._value);
+        this._shader.getCgl().gl.uniformMatrix4fv(this.#loc, false, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
     }
@@ -487,12 +487,12 @@ export class Uniform extends CgUniform
 
     updateValueArrayT()
     {
-        // if (!this._isValidLoc()) this._loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
+        // if (!this._isValidLoc()) this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
         // else this.needsUpdate = false;
         this.#updateLoc();
 
         if (!this._value) return;
-        this._shader.getCgl().gl.uniform1iv(this._loc, this._value);
+        this._shader.getCgl().gl.uniform1iv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
     }
 
@@ -507,7 +507,7 @@ export class Uniform extends CgUniform
             this._log.warn(" texture index invalid", this._value + "/" + this._cgl.maxTextureUnits);
         }
 
-        this._shader.getCgl().gl.uniform1i(this._loc, this._value);
+        this._shader.getCgl().gl.uniform1i(this.#loc, this._value);
         this.needsUpdate = false;
     }
 
