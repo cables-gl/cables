@@ -60,18 +60,15 @@ render.onTriggered = function ()
 
     if (CABLES.UI)
     {
-        if (!posX.isLinked() && !posY.isLinked() && !posZ.isLinked())
-        {
-            gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), { "text": op.uiAttribs.comment, "icon": "gizmo" });
+        gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), { "text": op.uiAttribs.comment, "icon": "gizmo" });
 
-            if (op.isCurrentUiOp())
-                gui.setTransformGizmo(
-                {
-                    "posX": posX,
-                    "posY": posY,
-                    "posZ": posZ
-                });
-        }
+        if (op.isCurrentUiOp())
+            gui.setTransformGizmo(
+            {
+                "posX": posX,
+                "posY": posY,
+                "posZ": posZ
+            });
     }
 };
 

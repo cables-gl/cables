@@ -13,6 +13,12 @@
             "date": 1778586199413,
             "message": "Overlay dot will now display the op comment",
             "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797509738977,
+            "message": "continue showing gizmo when one axis is connected",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
