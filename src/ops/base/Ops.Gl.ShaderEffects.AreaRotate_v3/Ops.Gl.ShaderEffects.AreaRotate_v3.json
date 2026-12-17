@@ -1,0 +1,103 @@
+{
+    "author": "55d744634cdc152216eb9aad",
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1559038475780,
+            "message": "fixed - ports"
+        },
+        {
+            "author": "pandur",
+            "date": 1596093602153,
+            "message": "Ops.Exp.Gl.ShaderEffects.AreaRotate renamed to Ops.Gl.ShaderEffects.AreaRotate"
+        },
+        {
+            "author": "pandur",
+            "date": 1652966937221,
+            "message": "cloned op from Ops.Gl.ShaderEffects.AreaRotate"
+        },
+        {
+            "author": "pandur",
+            "date": 1652967596784,
+            "message": "Ops.User.pandur.AreaRotateV2 renamed to Ops.Gl.ShaderEffects.AreaRotate_v2"
+        },
+        {
+            "author": "stephan",
+            "date": 1657552244911,
+            "message": " added core lib: cgl_shadermodifier"
+        },
+        {
+            "author": "pandur",
+            "date": 1797497586392,
+            "message": "created as a new version of Ops.Gl.ShaderEffects.AreaRotate_v2",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1797497586391,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "7mss1Q",
+    "id": "25d8d198-dc55-4db2-bfdd-b17adc3600ed",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Size",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "rotate vertices in an area around a center point",
+    "tags": [
+        "twist",
+        "spin",
+        "swirl",
+        "local rotation",
+        "volume",
+        "deform",
+        "vertex"
+    ],
+    "youtubeid": ""
+}

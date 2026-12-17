@@ -8,9 +8,8 @@ float MOD_diameter=MOD_size*2.0;
 #endif
 
 #ifdef MOD_AREA_BOX
-    if( abs(MOD_y/MOD_sizeAxis.y-MOD_areaPos.y/(MOD_sizeAxis.y*MOD_diameter))>0.5 ||
-        abs(MOD_x/MOD_sizeAxis.x-MOD_areaPos.x/(MOD_sizeAxis.x*MOD_diameter))>0.5 ||
-        abs(MOD_z/MOD_sizeAxis.z-MOD_areaPos.z/(MOD_sizeAxis.z*MOD_diameter))>0.5 ) MOD_de=1.0;
+    vec3 MOD_boxDist=abs((vec3(MOD_x,MOD_y,MOD_z)-MOD_areaPos.xyz)/MOD_sizeAxis);
+    MOD_de=max(MOD_boxDist.x,max(MOD_boxDist.y,MOD_boxDist.z));
 #endif
 
 #ifdef MOD_AREA_AXIS_X

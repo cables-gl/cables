@@ -101,7 +101,8 @@ render.onTriggered = function ()
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
         mat4.scale(cgl.mMatrix, cgl.mMatrix, [inSizeX.get(), inSizeY.get(), inSizeZ.get()]);
-        CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
+        if (inArea.get() == "Sphere") CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
+        if (inArea.get() == "Box") CABLES.GL_MARKER.drawCube(op, inSize.get());
         cgl.popModelMatrix();
     }
 
