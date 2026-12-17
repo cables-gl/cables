@@ -167,10 +167,27 @@ function drawHelpers()
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
 
+        const falloff = inFalloff.get();
+        let w = inSize.get();
+        let h = w;
+        let d = w;
+
+        if (doScale.get())
+        {
+            w *= sizeX.get();
+            h *= sizeY.get();
+            d *= sizeZ.get();
+        }
+
         if (inArea.get() == "Sphere")
         {
-            CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
-            CABLES.GL_MARKER.drawSphere(op, inSize.get() + inFalloff.get(), { "dashed": true });
+            CABLES.GL_MARKER.drawSphere(op, w, { "outline": true });
+            CABLES.GL_MARKER.drawSphere(op, w + falloff, { "dashed": true });
+        }
+        if (inArea.get() == "Box")
+        {
+            CABLES.GL_MARKER.drawCube(op, w, h, d);
+            if (falloff > 0) CABLES.GL_MARKER.drawCube(op, w + falloff, h + falloff, d + falloff, { "dashed": true });
         }
         cgl.popModelMatrix();
     }
