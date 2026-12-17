@@ -190,8 +190,8 @@ render.onTriggered = function ()
             }
             else if (inArea.get() == "Sphere")
             {
-                CABLES.GL_MARKER.drawCircle(op, inSize.get());
-                CABLES.GL_MARKER.drawCircle(op, inSize.get() + inFalloff.get());
+                CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
+                CABLES.GL_MARKER.drawSphere(op, inSize.get() + inFalloff.get(), { "dashed": true });
             }
 
             cgl.popModelMatrix();
