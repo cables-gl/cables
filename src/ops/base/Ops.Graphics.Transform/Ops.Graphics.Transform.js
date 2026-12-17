@@ -60,14 +60,18 @@ render.onTriggered = function ()
 
     if (CABLES.UI)
     {
-        gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), { "text": op.uiAttribs.comment, "icon": "gizmo" });
+        gui.setTransform(op.id, posX.get(), posY.get(), posZ.get(), { "text": op.uiAttribs.comment, "icon": "gizmo", "rotate": true, "scale": true });
 
         if (op.isCurrentUiOp())
             gui.setTransformGizmo(
             {
                 "posX": posX,
                 "posY": posY,
-                "posZ": posZ
+                "posZ": posZ,
+                "rotX": rotX,
+                "rotY": rotY,
+                "rotZ": rotZ,
+                "scale": scale
             });
     }
 };

@@ -19,6 +19,12 @@
             "date": 1797497275139,
             "message": "New version v6: correct translation of the overlay and area using current translation",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1797513368796,
+            "message": "scale gizmo for size",
+            "type": "feature"
         }
     ],
     "coreLibs": [

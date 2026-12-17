@@ -19,6 +19,12 @@
             "date": 1797509738977,
             "message": "continue showing gizmo when one axis is connected",
             "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797513368179,
+            "message": "rotate and scale gizmo",
+            "type": "feature"
         }
     ],
     "coreLibs": [

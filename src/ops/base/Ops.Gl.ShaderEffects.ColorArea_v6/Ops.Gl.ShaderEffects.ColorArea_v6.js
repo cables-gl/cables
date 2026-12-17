@@ -159,10 +159,10 @@ function drawHelpers()
     if (cgl.tempData.shadowPass) return;
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed", "scale": true });
 
         if (op.isCurrentUiOp())
-            gui.setTransformGizmo({ "posX": x, "posY": y, "posZ": z });
+            gui.setTransformGizmo({ "posX": x, "posY": y, "posZ": z, "scaleX": sizeX, "scaleY": sizeY, "scaleZ": sizeZ, "scale": inSize });
 
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
