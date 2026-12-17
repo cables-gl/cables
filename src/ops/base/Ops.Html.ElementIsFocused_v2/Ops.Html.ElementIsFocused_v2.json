@@ -1,0 +1,49 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1757847314234,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797510588930,
+            "message": "created as a new version of Ops.Html.ElementIsFocused",
+            "type": "new op"
+        }
+    ],
+    "created": 1797510588930,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "9jTwz1",
+    "id": "b047837b-99c9-4aff-b94b-1a1bfa2aa729",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Element",
+                "objType": "element",
+                "type": 2
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Has Focus",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Is the connected element currently focused",
+    "tags": [
+        "focus",
+        "active",
+        "input",
+        "keyboard",
+        "test",
+        "bool"
+    ]
+}
