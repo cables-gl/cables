@@ -87,6 +87,7 @@ function updateUi()
     const forceRes = inWhat.get() == "Resolution";
     inWidth.setUiAttribs({ "greyout": !forceRes });
     inHeight.setUiAttribs({ "greyout": !forceRes });
+    inScaleFit.setUiAttribs({ "greyout": !forceRes });
 
     inPresets.setUiAttribs({ "greyout": forceRes });
     inStretch.setUiAttribs({ "greyout": forceRes });
@@ -219,7 +220,7 @@ inTrigger.onTriggered = function ()
         outMarginTop.set(0);
     }
 
-    if (inScaleFit.get())
+    if (inScaleFit.get() && inWhat.get() == "Resolution")
     {
         const rect = clientRect;
         const scX = rect.width / inWidth.get();
@@ -235,8 +236,18 @@ inTrigger.onTriggered = function ()
     {
         outWidth.set(w);
         outHeight.set(h);
+
+        const oldWidth = cgl.canvasWidth;
+        const oldHeight = cgl.canvasHeight;
         cgl.setSize(w, h);
+
+        if (cgl.canvasWidth != oldWidth || cgl.canvasHeight != oldHeight)
+        {
+            // the mainloop already started this frame with the old size
+            cgl.setViewPort(0, 0, cgl.canvasWidth, cgl.canvasHeight);
+            mat4.perspective(cgl.pMatrix, 45, cgl.canvasWidth / cgl.canvasHeight, 0.1, 1000.0);
+        }
     }
-    // else
+
     next.trigger();
 };
