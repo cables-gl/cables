@@ -22,7 +22,9 @@ exec.onTriggered = () =>
         for (let i = 0; i < bodies.length; i++)
         {
             if (t)bodies[i].addForce({ "x": myVecX.get(), "y": myVecY.get(), "z": myVecZ.get() }, true);
-            else bodies[i].applyTorqueForce({ "x": myVecX.get(), "y": myVecY.get(), "z": myVecZ.get() }, true);
+            else bodies[i].addTorque({ "x": myVecX.get(), "y": myVecY.get(), "z": myVecZ.get() }, true);
         }
     }
+
+    next.trigger();
 };
