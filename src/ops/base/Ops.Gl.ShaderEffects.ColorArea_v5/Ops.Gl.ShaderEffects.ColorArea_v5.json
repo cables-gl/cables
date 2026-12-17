@@ -7,6 +7,12 @@
             "date": 1591626936196,
             "message": "op created",
             "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797496546764,
+            "message": "Overlay vizualisation now 2d billboarded circle and fallof circle is dashed",
+            "type": "feature"
         }
     ],
     "coreLibs": [
