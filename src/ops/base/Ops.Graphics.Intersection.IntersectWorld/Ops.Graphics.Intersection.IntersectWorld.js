@@ -42,6 +42,23 @@ function testCollision(bodyA, bodyB)
         }
     }
     else
+    if (bodyA.type === SHAPE_AABB && bodyB.type === SHAPE_AABB)
+    {
+        if (
+            bodyA.minX < bodyB.maxX && bodyA.maxX > bodyB.minX &&
+            bodyA.minY < bodyB.maxY && bodyA.maxY > bodyB.minY &&
+            bodyA.minZ < bodyB.maxZ && bodyA.maxZ > bodyB.minZ
+        )
+        {
+            return {
+                "body0": bodyA,
+                "name0": bodyA.name,
+                "body1": bodyB,
+                "name1": bodyB.name
+            };
+        }
+    }
+    else
     if (bodyA.type === SHAPE_POINT && bodyB.type === SHAPE_POINT)
     {
         if (bodyA.pos[0] === bodyB.pos[0] && bodyA.pos[1] === bodyB.pos[1] && bodyA.pos[2] === bodyB.pos[2])
@@ -57,7 +74,7 @@ function testCollision(bodyA, bodyB)
     else
     if (
         (bodyB.type === SHAPE_SPHERE && bodyA.type === SHAPE_POINT) ||
-                    (bodyA.type === SHAPE_SPHERE && bodyB.type === SHAPE_POINT)
+        (bodyA.type === SHAPE_SPHERE && bodyB.type === SHAPE_POINT)
     )
     {
         let bodyPoint = bodyA;
@@ -80,13 +97,14 @@ function testCollision(bodyA, bodyB)
                 "body0": bodyA,
                 "name0": bodyA.name,
                 "body1": bodyB,
-                "name1": bodyB.name };
+                "name1": bodyB.name
+            };
         }
     }
     else
     if (
         (bodyB.type === SHAPE_AABB && bodyA.type === SHAPE_POINT) ||
-                    (bodyA.type === SHAPE_AABB && bodyB.type === SHAPE_POINT)
+        (bodyA.type === SHAPE_AABB && bodyB.type === SHAPE_POINT)
     )
     {
         let bodyPoint = bodyA;
@@ -108,7 +126,8 @@ function testCollision(bodyA, bodyB)
                 "body0": bodyA,
                 "name0": bodyA.name,
                 "body1": bodyB,
-                "name1": bodyB.name };
+                "name1": bodyB.name
+            };
         }
     }
     else
@@ -126,6 +145,7 @@ function testCollision(bodyA, bodyB)
         let dmin = 0;
 
         let dist_squared = bSphere.radius * bSphere.radius;
+
         /* assume bBox.minand C2 are element-wise sorted, if not, do that now */
         if (bSphere.pos[0] < bBox.minX) dist_squared -= (bSphere.pos[0] - bBox.minX) ** 2;
         else if (bSphere.pos[0] > bBox.maxX) dist_squared -= (bSphere.pos[0] - bBox.maxX) ** 2;
@@ -146,7 +166,7 @@ function testCollision(bodyA, bodyB)
     }
     else
     {
-        console.warn("unknown collision pair...", bodyA.type, bodyB.type);
+        // console.warn("unknown collision pair...", bodyA.type, bodyB.type);
     }
 }
 
@@ -162,7 +182,7 @@ function checkCollisions()
             if (i != j)
             {
                 const c = testCollision(bodies[i], bodies[j]);
-                if (c)collisions.push(c);
+                if (c) collisions.push(c);
             }
         }
     }
