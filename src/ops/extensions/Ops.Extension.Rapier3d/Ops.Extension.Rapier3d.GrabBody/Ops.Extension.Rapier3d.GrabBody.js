@@ -93,7 +93,11 @@ exec.onTriggered = () =>
 
     const screenInput = inInput.get() == "Screen";
     if (screenInput) calcMouseRay();
-    else vec3.set(inputPos, inPosX.get(), inPosY.get(), inPosZ.get());
+    else
+    {
+        vec3.set(inputPos, inPosX.get(), inPosY.get(), inPosZ.get());
+        drawHelpers();
+    }
 
     const grabbing = inGrab.get();
     if (grabbing && !wasGrabbing)
@@ -124,6 +128,21 @@ function updateUi()
     inPosY.setUiAttribs({ "greyout": screenInput });
     inPosZ.setUiAttribs({ "greyout": screenInput });
     inReach.setUiAttribs({ "greyout": screenInput });
+}
+
+function drawHelpers()
+{
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    cgl.pushModelMatrix();
+    mat4.identity(cgl.mMatrix); // the position is in world space
+
+    gui.setTransform(op.id, inputPos[0], inputPos[1], inputPos[2], { "icon": "circle-dashed" });
+    if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
+
+    mat4.translate(cgl.mMatrix, cgl.mMatrix, inputPos);
+    CABLES.GL_MARKER.drawSphere(op, inReach.get(), { "outline": true });
+    cgl.popModelMatrix();
 }
 
 function isGrabbing()

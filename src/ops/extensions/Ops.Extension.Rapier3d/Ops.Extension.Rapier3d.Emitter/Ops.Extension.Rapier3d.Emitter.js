@@ -80,6 +80,7 @@ exec.onTriggered = () =>
 
     if (!world) return;
     if (world != lastWorld) removeBodies();
+    drawHelpers();
     // if (!eventQueue)
     {
         eventQueue = op.patch.frameStore.rapier.eventQueue;
@@ -141,6 +142,26 @@ exec.onTriggered = () =>
 
     next.trigger();
 };
+
+function drawHelpers()
+{
+    const cgl = op.patch.cgl;
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    cgl.pushModelMatrix();
+    mat4.identity(cgl.mMatrix); // bodies spawn in world space
+
+    gui.setTransform(op.id, inTranslX.get(), inTranslY.get(), inTranslZ.get(), { "text": inName.get(), "icon": "circle-dashed" });
+    if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inTranslX, "posY": inTranslY, "posZ": inTranslZ });
+
+    mat4.translate(cgl.mMatrix, cgl.mMatrix, [inTranslX.get(), inTranslY.get(), inTranslZ.get()]);
+
+    const radius = inCollRadius.get();
+    if (inCollShape.get() == "Ball") CABLES.GL_MARKER.drawSphere(op, radius, { "outline": true });
+    else if (inCollShape.get() == "Cylinder") CABLES.GL_MARKER.drawCube(op, radius, inCollSizeY.get(), radius);
+    else CABLES.GL_MARKER.drawCube(op, inCollSizeX.get(), inCollSizeY.get(), inCollSizeZ.get());
+    cgl.popModelMatrix();
+}
 
 function updateUi()
 {

@@ -15,6 +15,7 @@ const
     outY = op.outNumber("Hit Y"),
     outZ = op.outNumber("Hit Z");
 
+const MAX_DISTANCE = 999;
 const cgl = op.patch.cgl;
 let world = null;
 let didsetCursor = false;
@@ -39,6 +40,27 @@ function updateQueryGroups(tools)
 {
     queryGroups = tools.getQueryGroups(inGroups.get());
     groupsChanged = false;
+}
+
+function drawHelpers(origin, dir, result)
+{
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    const hit = result && result.collider;
+    const end = vec3.scaleAndAdd(vec3.create(), origin, dir, hit ? result.timeOfImpact : MAX_DISTANCE);
+
+    cgl.pushModelMatrix();
+    mat4.identity(cgl.mMatrix); // the ray is in world space
+
+    // screen rays start at the camera and would only be a dot
+    if (inType.get() == "World") CABLES.GL_MARKER.drawLineSourceDest(op, origin[0], origin[1], origin[2], end[0], end[1], end[2]);
+
+    if (hit)
+    {
+        mat4.translate(cgl.mMatrix, cgl.mMatrix, end);
+        CABLES.GL_MARKER.drawSphere(op, 0.1, { "outline": true });
+    }
+    cgl.popModelMatrix();
 }
 
 function update()
@@ -102,7 +124,8 @@ function update()
             if (inExclSensors.get())
                 filterFlags = RAPIER.QueryFilterFlags.EXCLUDE_SENSORS;
 
-            const result = world.castRay(ray, 999, true, filterFlags, queryGroups);
+            const result = world.castRay(ray, MAX_DISTANCE, true, filterFlags, queryGroups);
+            drawHelpers(origin, dir, result);
 
             if (result && result.collider)
             {

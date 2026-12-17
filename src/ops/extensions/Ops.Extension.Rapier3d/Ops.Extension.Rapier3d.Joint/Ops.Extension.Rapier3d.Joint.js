@@ -130,4 +130,6 @@ function setup()
 exec.onTriggered = () =>
 {
     if (needsSetup) setup();
+
+    next.trigger();
 };
