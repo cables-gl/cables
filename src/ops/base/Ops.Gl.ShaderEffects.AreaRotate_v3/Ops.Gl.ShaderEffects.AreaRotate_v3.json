@@ -5,32 +5,13 @@
         {
             "author": "andro",
             "date": 1559038475780,
-            "message": "fixed - ports"
-        },
-        {
-            "author": "pandur",
-            "date": 1596093602153,
-            "message": "Ops.Exp.Gl.ShaderEffects.AreaRotate renamed to Ops.Gl.ShaderEffects.AreaRotate"
-        },
-        {
-            "author": "pandur",
-            "date": 1652966937221,
-            "message": "cloned op from Ops.Gl.ShaderEffects.AreaRotate"
-        },
-        {
-            "author": "pandur",
-            "date": 1652967596784,
-            "message": "Ops.User.pandur.AreaRotateV2 renamed to Ops.Gl.ShaderEffects.AreaRotate_v2"
-        },
-        {
-            "author": "stephan",
-            "date": 1657552244911,
-            "message": " added core lib: cgl_shadermodifier"
+            "message": "fixed - ports",
+            "type": "bugfix"
         },
         {
             "author": "pandur",
             "date": 1797497586392,
-            "message": "created as a new version of Ops.Gl.ShaderEffects.AreaRotate_v2",
+            "message": "new version v3: better overlays, fix normal rotation, axis selection",
             "type": "new op"
         }
     ],
@@ -54,6 +35,25 @@
                 "name": "Size",
                 "subType": "number",
                 "type": 0
+            },
+            {
+                "name": "Source index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Vertex position",
+                    "Object position"
+                ]
+            },
+            {
+                "name": "Axis index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "X",
+                    "Y",
+                    "Z"
+                ]
             },
             {
                 "name": "Strength",

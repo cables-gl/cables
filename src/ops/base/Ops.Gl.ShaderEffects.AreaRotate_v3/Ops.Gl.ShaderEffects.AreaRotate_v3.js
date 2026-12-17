@@ -1,6 +1,8 @@
 const
     render = op.inTrigger("render"),
     inSize = op.inFloat("Size", 1),
+    inSrc = op.inSwitch("Source", ["Vertex position", "Object position"], "Vertex position"),
+    inAxis = op.inSwitch("Axis", ["X", "Y", "Z"], "Z"),
     inStrength = op.inFloat("Strength", 1),
     inSmooth = op.inBool("Smooth", true),
     x = op.inFloat("x"),
@@ -10,7 +12,7 @@ const
 
 const cgl = op.patch.cgl;
 const srcBodyVert = ""
-    .endl() + "pos=MOD_scaler(pos,MOD_invParentMatrix*mMatrix);"
+    .endl() + "pos=MOD_scaler(pos,MOD_invParentMatrix*mMatrix,norm);"
     .endl();
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
@@ -33,6 +35,18 @@ mod.addUniform("f", "MOD_z", z);
 mod.addUniform("f", "MOD_size", inSize);
 mod.addUniform("f", "MOD_strength", inStrength);
 mod.addUniform("b", "MOD_smooth", inSmooth);
+
+inAxis.onChange =
+    inSrc.onChange = updateDefines;
+updateDefines();
+
+function updateDefines()
+{
+    mod.toggleDefine("MOD_AXIS_X", inAxis.get() == "X");
+    mod.toggleDefine("MOD_AXIS_Y", inAxis.get() == "Y");
+    mod.toggleDefine("MOD_AXIS_Z", inAxis.get() == "Z");
+    mod.toggleDefine("MOD_OBJECT_POS", inSrc.get() == "Object position");
+}
 
 render.onTriggered = function ()
 {
