@@ -41,11 +41,6 @@
                 "type": 0
             },
             {
-                "name": "Area",
-                "subType": "string",
-                "type": 0
-            },
-            {
                 "group": "Size",
                 "name": "Size",
                 "subType": "number",

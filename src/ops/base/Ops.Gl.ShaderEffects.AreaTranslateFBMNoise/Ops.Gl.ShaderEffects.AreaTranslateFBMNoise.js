@@ -56,9 +56,11 @@ render.onTriggered = function ()
         if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": x, "posY": y, "posZ": z });
         if (cgl.shouldDrawHelpers(op))
         {
+            gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+
             cgl.pushModelMatrix();
             mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
-            CABLES.GL_MARKER.drawSphere(op, inSize.get());
+            CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
             cgl.popModelMatrix();
         }
     }
@@ -69,12 +71,12 @@ render.onTriggered = function ()
         shader = cgl.getShader();
 
         moduleVert = shader.addModule(
-            {
-                "title": op.objName,
-                "name": "MODULE_VERTEX_POSITION",
-                "srcHeadVert": srcHeadVert,
-                "srcBodyVert": srcBodyVert
-            });
+        {
+            "title": op.objName,
+            "name": "MODULE_VERTEX_POSITION",
+            "srcHeadVert": srcHeadVert,
+            "srcBodyVert": srcBodyVert
+        });
 
         updateMode();
 
@@ -91,7 +93,6 @@ render.onTriggered = function ()
         uniforms.tyUniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "ty", ty);
         uniforms.tzUniform = new CGL.Uniform(shader, "f", moduleVert.prefix + "tz", tz);
     }
-
 
     if (!shader) return;
 

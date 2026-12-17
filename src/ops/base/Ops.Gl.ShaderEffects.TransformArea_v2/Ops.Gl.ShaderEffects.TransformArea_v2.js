@@ -48,14 +48,16 @@ const srcBodyVert = ""
     .endl();
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.deformarea_vert,
     "srcBodyVert": srcBodyVert
 });
 
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_COLOR",
     "srcHeadFrag": "IN float MOD_viz;".endl(),
@@ -109,11 +111,16 @@ render.onTriggered = function ()
 
         if (cgl.shouldDrawHelpers(op))
         {
+            gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+
             cgl.pushModelMatrix();
             mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
 
             if (inArea.get() == "Sphere")
-                CABLES.GL_MARKER.drawSphere(op, inRadius.get());
+            {
+                CABLES.GL_MARKER.drawSphere(op, inRadius.get(), { "outline": true });
+                CABLES.GL_MARKER.drawSphere(op, inRadius.get() + inFalloff.get(), { "dashed": true });
+            }
             cgl.popModelMatrix();
         }
     }

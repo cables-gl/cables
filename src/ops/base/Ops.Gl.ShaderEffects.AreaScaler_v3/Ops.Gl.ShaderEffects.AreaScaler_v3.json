@@ -107,7 +107,11 @@
                 "group": "Influence",
                 "name": "Source index",
                 "subType": "integer",
-                "type": 0
+                "type": 0,
+                "values": [
+                    "Vertex position",
+                    "Object position"
+                ]
             },
             {
                 "group": "Influence",

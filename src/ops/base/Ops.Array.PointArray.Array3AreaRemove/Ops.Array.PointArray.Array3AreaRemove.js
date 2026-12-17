@@ -228,7 +228,7 @@ inTrigger.onTriggered = () =>
 };
 
 const HELPER_FUNCS = {
-    "Sphere": () => { return CABLES.GL_MARKER.drawSphere(op, inSize.get()); },
+    "Sphere": () => { return CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true }); },
     "Box": () => { return CABLES.GL_MARKER.drawCube(op, inSize.get(), inSize.get(), inSize.get()); },
     "Axis X": () => { return CABLES.GL_MARKER.drawCube(op, inSize.get(), 2, 2); },
     "Axis Y": () => { return CABLES.GL_MARKER.drawCube(op, 2, inSize.get(), 2); },
@@ -242,6 +242,8 @@ function drawHelpers()
 {
     if (cgl.shouldDrawHelpers(op))
     {
+        gui.setTransform(op.id, inPosX.get(), inPosY.get(), inPosZ.get(), { "icon": "circle-dashed" });
+
         if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inPosX, "posY": inPosY, "posZ": inPosZ });
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, rootVec);

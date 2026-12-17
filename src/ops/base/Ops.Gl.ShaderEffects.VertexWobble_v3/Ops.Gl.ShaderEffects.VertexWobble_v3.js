@@ -109,12 +109,14 @@ render.onTriggered = function ()
 
     if (cgl.shouldDrawHelpers(op))
     {
+        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
         if (inArea.get() == "Sphere")
         {
-            CABLES.GL_MARKER.drawSphere(op, inSize.get() / 2);
-            if (inFalloff.get() > 0) CABLES.GL_MARKER.drawSphere(op, inSize.get() / 2 + inFalloff.get());
+            CABLES.GL_MARKER.drawSphere(op, inSize.get() / 2, { "outline": true });
+            if (inFalloff.get() > 0) CABLES.GL_MARKER.drawSphere(op, inSize.get() / 2 + inFalloff.get(), { "dashed": true });
         }
         if (inArea.get() == "Box")
         {

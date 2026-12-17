@@ -19,7 +19,6 @@ const cgl = op.patch.cgl;
 op.setPortGroup("Size", [inSize, inSizeY, inSizeX, inSizeZ]);
 op.setPortGroup("Position", [x, y, z, inWorldSpace]);
 
-
 const srcHeadVert = ""
     .endl() + "OUT vec4 MOD_areaPos;"
     .endl();
@@ -34,20 +33,22 @@ const srcBodyVert = ""
     .endl();
 
 inWorldSpace.onChange =
-inInvert.onChange =
-inRepeat.onChange =
-inArea.onChange = updateDefines;
+    inInvert.onChange =
+    inRepeat.onChange =
+    inArea.onChange = updateDefines;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
 
-mod.addModule({
+mod.addModule(
+{
     "priority": 2,
     "title": op.objName,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": srcHeadVert,
     "srcBodyVert": srcBodyVert
 });
-mod.addModule({
+mod.addModule(
+{
     "title": op.objName,
     "name": "MODULE_COLOR",
     "srcHeadFrag": attachments.areadiscard_head_frag || "",
@@ -85,13 +86,21 @@ render.onTriggered = function ()
 {
     if (op.isCurrentUiOp())
         gui.setTransformGizmo(
-            {
-                "posX": x,
-                "posY": y,
-                "posZ": z
-            });
+        {
+            "posX": x,
+            "posY": y,
+            "posZ": z
+        });
 
-    if (cgl.shouldDrawHelpers(op)) CABLES.GL_MARKER.drawSphere(op, inSize.get());
+    if (cgl.shouldDrawHelpers(op))
+    {
+        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+
+        cgl.pushModelMatrix();
+        mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
+        CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
+        cgl.popModelMatrix();
+    }
 
     mod.bind();
     next.trigger();

@@ -23,7 +23,8 @@ const srcBodyVert = ""
 // let moduleVert = null;
 
 const mod = new CGL.ShaderModifier(cgl, op.name, { "opId": op.id });
-mod.addModule({
+mod.addModule(
+{
     "title": op.name,
     "name": "MODULE_VERTEX_POSITION",
     "srcHeadVert": attachments.deformarea_vert,
@@ -46,9 +47,11 @@ render.onTriggered = function ()
 
         if (cgl.shouldDrawHelpers(op))
         {
+            gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+
             cgl.pushModelMatrix();
             mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
-            CABLES.GL_MARKER.drawSphere(op, inSize.get());
+            CABLES.GL_MARKER.drawSphere(op, inSize.get(), { "outline": true });
             cgl.popModelMatrix();
         }
     }
