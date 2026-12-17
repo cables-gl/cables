@@ -11,6 +11,19 @@ const
     outNum = op.outNumber("Num Bodies"),
     result = op.outNumber("Result");
 
+const cgl = op.patch.cgl;
+
+function drawHelpers(pos, minDistance, maxDistance)
+{
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    cgl.pushModelMatrix();
+    mat4.fromTranslation(cgl.mMatrix, [pos.x, pos.y, pos.z]); // bodies are in world space
+    CABLES.GL_MARKER.drawSphere(op, minDistance, { "dashed": true });
+    CABLES.GL_MARKER.drawSphere(op, maxDistance, { "outline": true });
+    cgl.popModelMatrix();
+}
+
 exec.onTriggered = () =>
 {
     const bodies = inBodies.get();
@@ -44,6 +57,7 @@ exec.onTriggered = () =>
             {
                 const attractor = attractors[j];
                 const attractorPos = attractor.translation();
+                drawHelpers(attractorPos, minDistance, maxDistance);
 
                 for (let i = 0; i < bodies.length; i++)
                 {
