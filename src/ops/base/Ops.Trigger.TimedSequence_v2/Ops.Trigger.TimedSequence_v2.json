@@ -1,0 +1,96 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1797521719689,
+            "message": "created as a new version of Ops.Trigger.TimedSequence",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797521763354,
+            "message": "trigger outputs are a multiport now",
+            "type": "feature"
+        }
+    ],
+    "created": 1797521719689,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "GbEqL-",
+    "id": "cc5d19c3-de27-4efc-9a77-cd3cc1763b08",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "exe",
+                "type": 1
+            },
+            {
+                "name": "current",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "overwriteTime",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "ignoreInSubPatch",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "triggerAlways",
+                "type": 1
+            },
+            {
+                "name": "Names",
+                "type": 3
+            },
+            {
+                "name": "currentKeyTime",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Current",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "longPort": 4,
+                "name": "trigger 0",
+                "type": 1
+            },
+            {
+                "name": "trigger 1",
+                "type": 1
+            },
+            {
+                "name": "trigger 2",
+                "type": 1
+            },
+            {
+                "name": "trigger 3",
+                "type": 1,
+                "uititle": "add port"
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "timed switching of trigger",
+    "tags": [
+        "timeline",
+        "schedule",
+        "sequence",
+        "time based",
+        "cue",
+        "steps",
+        "staggered",
+        "delay chain"
+    ]
+}
