@@ -91,12 +91,16 @@ render.onTriggered = function ()
         {
             "posX": x,
             "posY": y,
-            "posZ": z
+            "posZ": z,
+            "scaleX": inSizeX,
+            "scaleY": inSizeY,
+            "scaleZ": inSizeZ,
+            "scale": inSize
         });
 
     if (cgl.shouldDrawHelpers(op))
     {
-        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed" });
+        gui.setTransform(op.id, x.get(), y.get(), z.get(), { "icon": "circle-dashed", "scale": true });
 
         cgl.pushModelMatrix();
         mat4.translate(cgl.mMatrix, cgl.mMatrix, [x.get(), y.get(), z.get()]);
