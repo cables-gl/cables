@@ -69,7 +69,7 @@ function renderOverlay(body)
     cgl.pushModelMatrix();
     mat4.fromTranslation(cgl.mMatrix, body.pos); // bodies are in world space and ignore rotation and scale
 
-    if (objs.length == 0) gui.setTransform(op.id, 0, 0, 0, { "text": body.name, "icon": "circle-dashed" });
+    if (objs.length == 0) gui.setTransform(op.id, 0, 0, 0, { "text": body.name, "icon": "cube" });
 
     if (body.type === SHAPE_SPHERE) CABLES.GL_MARKER.drawSphere(op, body.radius, { "outline": true });
     else if (body.type === SHAPE_AABB) CABLES.GL_MARKER.drawCube(op, body.size[0] / 2, body.size[1] / 2, body.size[2] / 2);
