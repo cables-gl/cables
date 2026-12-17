@@ -22,9 +22,25 @@ op.toWorkPortsNeedToBeLinked(trigger);
 
 trigger.onTriggered = doRender;
 
+function drawHelpers()
+{
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    cgl.pushModelMatrix();
+    mat4.identity(cgl.mMatrix); // the point is in world space
+
+    gui.setTransform(op.id, inX.get(), inY.get(), inZ.get(), { "icon": "circle-dashed" });
+    if (op.isCurrentUiOp()) gui.setTransformGizmo({ "posX": inX, "posY": inY, "posZ": inZ });
+
+    mat4.translate(cgl.mMatrix, cgl.mMatrix, [inX.get(), inY.get(), inZ.get()]);
+    CABLES.GL_MARKER.drawAxisMarker(op, 0.05);
+    cgl.popModelMatrix();
+}
+
 function doRender()
 {
     next.trigger();
+    drawHelpers();
 
     if (cgl.tempData.collisionWorld)
     {

@@ -20,8 +20,7 @@ const empty = vec3.create();
 updateUi();
 
 let objs = [];
-let obj =
-{
+let obj = {
     "name": "???",
     "type": 1,
 };
@@ -65,40 +64,18 @@ const SHAPE_POINT = 3;
 
 function renderOverlay(body)
 {
-    if (!CABLES.UI) return;
     if (!cgl.shouldDrawHelpers(op)) return;
-    // const collisions = [];
-    // const bodies = cgl.tempData.collisionWorld.bodies;
 
-    // for (let i = 0; i < bodies.length; i++)
-    // {
-    // const body = bodies[i];
+    cgl.pushModelMatrix();
+    mat4.fromTranslation(cgl.mMatrix, body.pos); // bodies are in world space and ignore rotation and scale
 
-    if (body.type === SHAPE_SPHERE) // sphere
-    {
-        // console.log("sphere")
-        cgl.pushModelMatrix();
-        // mat4.translate(cgl.mMatrix, cgl.mMatrix, body.pos);
-        CABLES.UI.OverlayMeshes.drawSphere(op, body.radius, true);
-        cgl.popModelMatrix();
-    }
-    else if (body.type === SHAPE_AABB) // AABB
-    {
-        cgl.pushModelMatrix();
-        // mat4.translate(cgl.mMatrix, cgl.mMatrix, body.pos);
-        CABLES.UI.OverlayMeshes.drawCube(op, body.size[0] / 2, body.size[1] / 2, body.size[2] / 2);
-        cgl.popModelMatrix();
-    }
-    else if (body.type === SHAPE_POINT) // point
-    {
-        cgl.pushModelMatrix();
-        // mat4.translate(cgl.mMatrix, cgl.mMatrix, body.pos);
-        CABLES.UI.OverlayMeshes.drawAxisMarker(op, 0.05);
-        cgl.popModelMatrix();
-    }
-    else console.warn("[intersectWorld] unknown col shape");
+    if (objs.length == 0) gui.setTransform(op.id, 0, 0, 0, { "text": body.name, "icon": "circle-dashed" });
 
-    // }
+    if (body.type === SHAPE_SPHERE) CABLES.GL_MARKER.drawSphere(op, body.radius, { "outline": true });
+    else if (body.type === SHAPE_AABB) CABLES.GL_MARKER.drawCube(op, body.size[0] / 2, body.size[1] / 2, body.size[2] / 2);
+    else if (body.type === SHAPE_POINT) CABLES.GL_MARKER.drawAxisMarker(op, 0.05);
+
+    cgl.popModelMatrix();
 }
 
 function render()
@@ -128,8 +105,8 @@ function render()
             o.type = obj.type;
             o.size = [inSizeX.get(), inSizeY.get(), inSizeZ.get()];
 
-            if (o.type == 2)setBox(o);
-            if (o.type == 1)o.radius = radius;
+            if (o.type == 2) setBox(o);
+            if (o.type == 1) o.radius = radius;
 
             cgl.tempData.collisionWorld.bodies.push(o);
             renderOverlay(o);
@@ -137,6 +114,7 @@ function render()
     }
     else
     {
+        objs.length = 0;
         const objCopy = getCopyObj();
         cgl.tempData.collisionWorld.bodies.push(objCopy);
         objCopy.name = inName.get();
@@ -146,8 +124,8 @@ function render()
 
         objCopy.size = [inSizeX.get(), inSizeY.get(), inSizeZ.get()];
 
-        if (objCopy.type == 2)setBox(objCopy);
-        if (objCopy.type == 1)objCopy.radius = radius;
+        if (objCopy.type == 2) setBox(objCopy);
+        if (objCopy.type == 1) objCopy.radius = radius;
         renderOverlay(objCopy);
     }
 

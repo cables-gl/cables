@@ -42,6 +42,38 @@ function updateUi()
     inToZ.setUiAttribs({ "greyout": inCoords.get() != "XYZ-XYZ" });
 }
 
+function drawHelpers(origin)
+{
+    if (!cgl.shouldDrawHelpers(op)) return;
+
+    const hit = outHasHit.get();
+    const hitPos = [outX.get(), outY.get(), outZ.get()];
+
+    cgl.pushModelMatrix();
+    mat4.identity(cgl.mMatrix); // the ray is in world space
+
+    // screen rays start at the camera and would only be a dot
+    if (inCoords.get() == "XYZ-XYZ")
+    {
+        const end = hit ? hitPos : vec3.scaleAndAdd(vec3.create(), origin, dir, 999);
+        CABLES.GL_MARKER.drawLineSourceDest(op, origin[0], origin[1], origin[2], end[0], end[1], end[2]);
+
+        gui.setTransform(op.id, origin[0], origin[1], origin[2], { "icon": "circle-dashed" });
+        if (op.isCurrentUiOp())
+        {
+            gui.setTransformGizmo({ "posX": inX, "posY": inY, "posZ": inZ });
+            gui.setTransformGizmo({ "posX": inToX, "posY": inToY, "posZ": inToZ }, 1);
+        }
+    }
+
+    if (hit)
+    {
+        mat4.translate(cgl.mMatrix, cgl.mMatrix, hitPos);
+        CABLES.GL_MARKER.drawSphere(op, 0.1, { "outline": true });
+    }
+    cgl.popModelMatrix();
+}
+
 function doRender()
 {
     next.trigger();
@@ -164,5 +196,7 @@ function doRender()
             outY.set(0);
             outZ.set(0);
         }
+
+        drawHelpers(origin);
     }
 }
