@@ -4,19 +4,8 @@
         {
             "author": "pandur",
             "date": 1686154780826,
-            "message": "created op"
-        },
-        {
-            "author": "pandur",
-            "date": 1686155504866,
-            "message": "Ops.Patch.PgJmjmy.FilterCollisions renamed to Ops.Team.CollisionOps.FilterCollisions",
-            "type": "rename"
-        },
-        {
-            "author": "pandur",
-            "date": 1687166354484,
-            "message": "Ops.Team.CollisionOps.FilterCollisions renamed to Ops.Graphics.Intersection.FilterIntersections",
-            "type": "rename"
+            "message": "created op",
+            "type": "new op"
         }
     ],
     "created": 1686154804127,

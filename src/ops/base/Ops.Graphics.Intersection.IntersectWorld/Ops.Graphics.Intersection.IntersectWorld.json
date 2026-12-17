@@ -4,24 +4,19 @@
         {
             "author": "pandur",
             "date": 1686148927736,
-            "message": "created op"
-        },
-        {
-            "author": "pandur",
-            "date": 1686155480998,
-            "message": "Ops.Patch.PgJmjmy.CollisionWorld renamed to Ops.Team.CollisionOps.CollisionWorld",
-            "type": "rename"
-        },
-        {
-            "author": "pandur",
-            "date": 1687166338186,
-            "message": "Ops.Team.CollisionOps.CollisionWorld renamed to Ops.Graphics.Intersection.IntersectWorld",
-            "type": "rename"
+            "message": "created op",
+            "type": "new op"
         },
         {
             "author": "pandur",
             "date": 1715676230289,
             "message": "Removed render toggle, can be toggled with overlay hotkey",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797506011356,
+            "message": "Added Box to Box collision",
             "type": "improvement"
         }
     ],
