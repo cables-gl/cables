@@ -291,7 +291,7 @@ function formatValue(t)
 {
     const minutes = String(new Date(t * 1000).getUTCMinutes()).padStart(2, "0");
     const seconds = String(new Date(t * 1000).getUTCSeconds()).padStart(2, "0");
-    const millis = String(new Date(t * 1000).getUTCMilliseconds()).padStart(2, "0").padEnd(3, "0");
+    const millis = String(new Date(t * 1000).getUTCMilliseconds()).padStart(3, "0");
     const html = minutes + ":" + seconds + ":" + millis;
     return html;
 }
