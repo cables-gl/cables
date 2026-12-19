@@ -1,5 +1,8 @@
 import { Anim } from "./anim.js";
 
+/** @typedef {import("./anim.js").KeyUiAttribs} KeyUiAttribs */
+/** @typedef {import("./anim.js").SerializedKey} SerializedKeyType */
+
 export class AnimKey
 {
 
@@ -19,7 +22,7 @@ export class AnimKey
     /** @type {Object} */
     temp = {};
 
-    /** @type {import("./anim.js").KeyUiAttribs} */
+    /** @type {KeyUiAttribs} */
     uiAttribs = {};
 
     /** @type {Anim} */
@@ -27,7 +30,7 @@ export class AnimKey
     clipId = null;
 
     /**
-     * @param {import("./anim.js").SerializedKey} obj
+     * @param {SerializedKeyType} obj
      * @param {Anim} [an]
      */
     constructor(obj, an)

@@ -2,6 +2,9 @@ import { Logger } from "cables-shared-client";
 import { Patch } from "./core_patch.js";
 import { Port } from "./core_port.js";
 
+/** @typedef {import("./core_op.js").Op<any>} OpAny */
+/** @typedef {import("./core_port.js").PortUiAttribs} PortUiAttribs */
+
 const MIN_NUM_PORTS = 2;
 
 export class MultiPort extends Port
@@ -9,12 +12,12 @@ export class MultiPort extends Port
 
     /* minimalcore:start */
     /**
-     * @param {import("./core_op.js").Op<any>} __parent
+     * @param {OpAny} __parent
      * @param {string} name
      * @param {number} type
      * @param {number} dir
-     * @param {import("./core_port.js").PortUiAttribs} uiAttribs
-     * @param {import("./core_port.js").PortUiAttribs} [uiAttribsPorts]
+     * @param {PortUiAttribs} uiAttribs
+     * @param {PortUiAttribs} [uiAttribsPorts]
      */
     constructor(__parent, name, type, dir, uiAttribs, uiAttribsPorts)
     {
@@ -252,7 +255,7 @@ export class MultiPort extends Port
         this.newPort = () =>
         {
 
-            /** @type {import("./core_port.js").PortUiAttribs} */
+            /** @type {PortUiAttribs} */
             const attrs = {};
             // if (type == CABLES.OP_PORT_TYPE_STRING) attrs.type = "string";
             attrs.type = type;

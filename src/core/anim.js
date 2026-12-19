@@ -5,6 +5,8 @@ import { Op } from "./core_op.js";
 import { Port } from "./core_port.js";
 import { Patch } from "./core_patch.js";
 
+/** @typedef {import("./anim.js").Anim} AnimType */
+
 let counts = {};
 
 /**
@@ -35,7 +37,7 @@ let counts = {};
  * @property {string} [clipId]
  * @property {KeyUiAttribs} [uiAttribs]
  * @property {Function} [cb]
- * @property {import("./anim.js").Anim} [anim] do not use
+ * @property {AnimType} [anim] do not use
  * @property {number} [value] do not use
  * @property {number} [time] do not use
  * @property {number[]} [cp1]

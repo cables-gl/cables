@@ -5,6 +5,9 @@ import { Anim } from "./anim.js";
 import { PatchVariable } from "./core_variable.js";
 import { Op } from "./core_op.js";
 
+/** @typedef {import("../../../cables_ui/src/ui/api/opsserver.js").LinterDiag} LinterDiag */
+/** @typedef {import("cables-shared-client").SerializedPort} SerializedPort */
+
 // nsrtetsrneisrt
 
 /**
@@ -26,7 +29,7 @@ import { Op } from "./core_op.js";
  * @property  {Number} [stride] internal: do not set manually
  * @property  {Boolean} [expose] internal: do not set manually
  * @property  {String} [increment] internal: do not set manually
- * @property  {import("../../../cables_ui/src/ui/api/opsserver.js").LinterDiag[]} [editorDiagnostics] diagnostics
+ * @property  {LinterDiag[]} [editorDiagnostics] diagnostics
  * @property  {String} [axis] internal: do not set manually
  * @property  {String} [type] internal: do not set manually
  * @property  {String} [objType] internal: do not set manually
@@ -662,7 +665,7 @@ export class Port extends Events
             if (this.type != Port.TYPE_OBJECT && !this.isAnimated) return "";
         }
 
-        /** @type {import("cables-shared-client").SerializedPort} */
+        /** @type {SerializedPort} */
         let obj = { "name": this.getName() };
 
         if (this.attribs && Object.keys(this.attribs).length > 0) obj.attribs = this.attribs;

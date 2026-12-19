@@ -7,6 +7,10 @@ import { Patch } from "./core_patch.js";
 import { MultiPort2 } from "./core_port_multi2.js";
 import { showUiErrors } from "./uierrors.js";
 
+/** @typedef {import("../corelibs/shadergraph/shadergraphprogram.js").ShaderNode} ShaderNode */
+/** @typedef {import("./core_port.js").PortUiAttribs} PortUiAttribs */
+/** @typedef {import("cables-shared-client").SerializedOp} SerializedOp */
+
 /**
  * a op id of a single of many that are living in a patch
  * @typedef OpInstanceId
@@ -139,7 +143,7 @@ import { showUiErrors } from "./uierrors.js";
  * @property {Object} [origData]
  * @property {Object} [scopeAreaEndOp]
  * @property {Object} [scopeAreaStartOp]
- * @property {import("../corelibs/shadergraph/shadergraphprogram.js").ShaderNode} [shaderNode]
+ * @property {ShaderNode} [shaderNode]
  */
 
 /**
@@ -892,7 +896,7 @@ export class Op extends Events
     /**
      * @param {string} name
      * @param {number} type
-     * @param {import("./core_port.js").PortUiAttribs} uiAttrs
+     * @param {PortUiAttribs} uiAttrs
      */
     inMultiPort2(name, type, uiAttrs, minNum = 2)
     {
@@ -1613,7 +1617,7 @@ export class Op extends Events
     }
 
     /**
-     * @returns {import("cables-shared-client").SerializedOp}
+     * @returns {SerializedOp}
      */
     getSerialized()
     {
@@ -1621,7 +1625,7 @@ export class Op extends Events
         // @TODO should be move to extend...
 
         /* minimalcore:start */
-        /** @type {import("cables-shared-client").SerializedOp} */
+        /** @type {SerializedOp} */
         const opObj = {};
 
         if (this.opId) opObj.opId = this.opId;
@@ -2337,7 +2341,7 @@ export class Op extends Events
      * @param {Op} op
      * @param {string} name
      * @param {number} type
-     * @param {import("./core_port.js").PortUiAttribs} [uiAttribs]
+     * @param {PortUiAttribs} [uiAttribs]
      */
     newPort(op, name, type, uiAttribs)
     {

@@ -1,6 +1,8 @@
 import { Patch } from "./core_patch.js";
 import { Port } from "./core_port.js";
 
+/** @typedef {import("./core_port.js").PortUiAttribs} PortUiAttribs */
+
 export class SwitchPort extends Port
 {
     constructor(__parent, name, type, uiAttribs, indexPort)
@@ -61,7 +63,7 @@ export class SwitchPort extends Port
     }
 
     /**
-     * @param {import("./core_port.js").PortUiAttribs} attribs
+     * @param {PortUiAttribs} attribs
      */
     setUiAttribs(attribs)
     {

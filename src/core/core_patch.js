@@ -9,6 +9,11 @@ import { Timer } from "./timer.js";
 import { RenderLoop } from "./renderloop.js";
 import { PerfProfiler } from "./perfprofiler.js";
 
+/** @typedef {import("../corelibs/cgl/cgl_state.js").CglContext} CglContext */
+/** @typedef {import("./core_op.js").OpAttribs} OpAttribs */
+/** @typedef {import("./core_op.js").OpInstanceId} OpInstanceId */
+/** @typedef {import("./core_op.js").OpId} OpId */
+
 /** @global CABLES.OPS  */
 
 /**
@@ -187,7 +192,7 @@ export class Patch extends Events
         this.vars = {};
         if (cfg && cfg.vars) this.vars = cfg.vars; // vars is old!
 
-        /** @type {import("../corelibs/cgl/cgl_state.js").CglContext} */
+        /** @type {CglContext} */
         this.cgl = null;// new CGL.Context(this);
         this.cgp = null;
 
@@ -572,7 +577,7 @@ export class Patch extends Events
      * @param {string} [id]
      * @param {boolean} [fromDeserialize]
      * @param {string} [opName] e.g. Ops.Math.Sum
-     * @param {import("./core_op.js").OpAttribs} opAttribs
+     * @param {OpAttribs} opAttribs
      * @returns {T} op
      * @example
      * // add invisible op
@@ -828,7 +833,7 @@ export class Patch extends Events
 
     // @todo move to ui ?
     /**
-     * @param {import("./core_op.js").OpInstanceId} opid
+     * @param {OpInstanceId} opid
      * @param {boolean} [tryRelink]
      * @param {boolean} [reloadingOp]
      */
@@ -1019,7 +1024,7 @@ export class Patch extends Events
     /* minimalcore:end */
 
     /**
-     * @param {import("./core_op.js").OpInstanceId} opid
+     * @param {OpInstanceId} opid
      * @returns {T}
      */
     getOpById(opid)
@@ -1039,7 +1044,7 @@ export class Patch extends Events
     }
 
     /**
-     * @param {import("./core_op.js").OpId} opid
+     * @param {OpId} opid
      */
     getOpsByOpId(opid)
     {
@@ -1087,8 +1092,8 @@ export class Patch extends Events
     }
 
     /**
-     * @param {import("./core_op.js").OpInstanceId} opinid
-     * @param {import("./core_op.js").OpInstanceId} opoutid
+     * @param {OpInstanceId} opinid
+     * @param {OpInstanceId} opoutid
      * @param {string} inName
      * @param {string} outName
      */

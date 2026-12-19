@@ -2,6 +2,8 @@ import { Events, Logger } from "cables-shared-client";
 import { Patch } from "./core_patch.js";
 import { Port } from "./core_port.js";
 
+/** @typedef {import("cables-shared-client").SerializedLink} SerializedLink */
+
 /**
  * A link is a connection between two ports: one input and one output port.
  *
@@ -168,7 +170,7 @@ export class Link extends Events
     {
 
         /* minimalcore:start */
-        /** @type {import("cables-shared-client").SerializedLink} */
+        /** @type {SerializedLink} */
         const obj = {};
 
         obj.portIn = this.portIn.getName();
