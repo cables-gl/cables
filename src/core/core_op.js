@@ -124,6 +124,7 @@ import { showUiErrors } from "./uierrors.js";
  * @property {boolean} [selectChildsOnClick] clicking the area op selects all ops in its area
  * @property {boolean} [resizableX]
  * @property {boolean} [resizableY]
+ * @property {boolean} [allowStacking]
  * @property {boolean} [moveableOnlyY]
  * @property {number} [tlOrder]
  * @property {number} [heatmapIntensity]
@@ -349,6 +350,7 @@ export class Op extends Events
     /** @returns {Port} */
     getFirstPortOut() { return null; }
     isInBlueprint2() { return false; } // keep for compatibility
+    /** @returns {OpId|false} */
     isInSubpatchop() { return false; }
 
     /** @returns {string} */

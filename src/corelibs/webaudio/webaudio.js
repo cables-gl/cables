@@ -365,8 +365,8 @@ export class WebAudio
      * Loads an audio file and updates the loading indicators when cables is run in the editor.
      * @param {Patch} patch - The cables patch, when called from inside an op this is `op.patch`
      * @param {string} url - The url of the audio file to load
-     * @param {function} onFinished - The callback to be called when the loading is finished, passes the AudioBuffer
-     * @param {function} onError - The callback when there was an error loading the file, the rror message is passed
+     * @param {(audioBuffer: AudioBuffer) => void} onFinished - callback when loading is finished
+     * @param {(error: DOMException | Error) => void} onError - callback when error while loading the file
      * @param {boolean} loadingTask Create loadingtask
      * @param {Op} [op] - Op to attach the loadingtask to
      * @see {@link https://developer.mozilla.org/de/docs/Web/API/AudioContext/decodeAudioData}
