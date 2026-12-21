@@ -14,11 +14,11 @@ See example usecases on the [Headless Examples Patchlist](https://cables.gl/patc
 Select the "Headless" option in the export dialog. The resulting export will contain the patch,
 a package.json file and a run.js.
 
-You can also use [cables-cli](../0_cli/cli) to export a patch using `cables export -t headless`.
+You can also use [cables-cli](../0_cli/cli) to export a patch using `cables export --type headless`.
 
 ## Running
 
-Open the directory in a terminal and run:
+Open the directory you exported to in a terminal and run:
 
 ```sh
 npm install
@@ -32,6 +32,13 @@ the needed packages will be installed during the `npm install` step above.
 
 Check out the [Ops.Extension.Standalone](https://cables.gl/ops/Ops.Extension.Standalone) namespace for
 a few examples of npm-usage.
+
+## Updating/Building
+
+If you created a [buildable export](../2_builder/builder) of your patch, you can turn it into a patch running in headless
+mode using:
+
+`cables build mypatch --type headless`
 
 ## Prerequisites
 
