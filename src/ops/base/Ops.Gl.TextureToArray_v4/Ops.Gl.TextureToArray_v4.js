@@ -5,14 +5,16 @@ const
     flipY = op.inBool("Flip Y", false),
     outTrigger = op.outTrigger("trigger"),
     outColors = op.outArray("Colors", null, 4),
-    outIsFloatingPoint = op.outBoolNum("Floating Point"),
-    outNumPixel = op.outNumber("Num Pixel");
+    outIsFloatingPoint = op.outBoolNum("Floating Point");
 
 let
     fb = null,
     texChanged = false;
-tex.onChange = function () { needsUpdate = true;
-    texChanged = true; };
+tex.onChange = function ()
+{
+    needsUpdate = true;
+    texChanged = true;
+};
 flipY.onChange = function () { needsUpdate = true; };
 
 let isFloatingPoint = false;

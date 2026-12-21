@@ -103,11 +103,6 @@
                 "name": "Floating Point",
                 "subType": "boolean",
                 "type": 0
-            },
-            {
-                "name": "Num Pixel",
-                "subType": "number",
-                "type": 0
             }
         ]
     },
