@@ -30,6 +30,12 @@
             "date": 1738150509973,
             "message": "New version: always output floating point numbers",
             "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797867831713,
+            "message": "Add Flip Y checkbox to correct bottom-to-top pixel order",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
@@ -46,6 +52,10 @@
             {
                 "name": "texture",
                 "text": "texture in to turn into an array. Beware of high resolutions."
+            },
+            {
+                "name": "Flip Y",
+                "text": "Flip the resulting array of the image vertically."
             },
             {
                 "name": "trigger",
@@ -73,6 +83,11 @@
             {
                 "name": "texture",
                 "type": 2
+            },
+            {
+                "name": "Flip Y",
+                "subType": "boolean",
+                "type": 0
             }
         ],
         "portsOut": [

@@ -2,6 +2,7 @@ const
     cgl = op.patch.cgl,
     pUpdate = op.inTrigger("update"),
     tex = op.inObject("texture"),
+    flipY = op.inBool("Flip Y", false),
     outTrigger = op.outTrigger("trigger"),
     outColors = op.outArray("Colors", null, 4),
     outIsFloatingPoint = op.outBoolNum("Floating Point"),
@@ -10,7 +11,9 @@ const
 let
     fb = null,
     texChanged = false;
-tex.onChange = function () { needsUpdate = true; texChanged = true; };
+tex.onChange = function () { needsUpdate = true;
+    texChanged = true; };
+flipY.onChange = function () { needsUpdate = true; };
 
 let isFloatingPoint = false;
 let channelType = op.patch.cgl.gl.UNSIGNED_BYTE;
@@ -38,7 +41,8 @@ pUpdate.onTriggered = function ()
 
 function updateArray()
 {
-    const realTexture = tex.get(), gl = cgl.gl;
+    const realTexture = tex.get(),
+        gl = cgl.gl;
 
     if (op.patch.cgl.currentTextureEffect) op.setUiError("texeffect", "texcture2colorArray should not be in an imagecompose", 1);
 
@@ -88,7 +92,25 @@ function updateArray()
         for (let i = 0; i < pixel.length; i++)
         {
             convertedpixel[i] = pixel[i];
-            if (channelType == gl.UNSIGNED_BYTE)convertedpixel[i] /= 255;
+            if (channelType == gl.UNSIGNED_BYTE) convertedpixel[i] /= 255;
+        }
+
+        if (flipY.get())
+        {
+            const w = realTexture.width;
+            const h = realTexture.height;
+            const rowLen = w * origNumChannels;
+            for (let row = 0; row < Math.floor(h / 2); row++)
+            {
+                const top = row * rowLen;
+                const bot = (h - 1 - row) * rowLen;
+                for (let i = 0; i < rowLen; i++)
+                {
+                    const tmp = convertedpixel[top + i];
+                    convertedpixel[top + i] = convertedpixel[bot + i];
+                    convertedpixel[bot + i] = tmp;
+                }
+            }
         }
 
         outColors.setRef(convertedpixel || pixel);
