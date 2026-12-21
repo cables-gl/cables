@@ -5,20 +5,18 @@ const
     inFilename = op.inString("Filename", ""),
     inStr = op.inString("Content", ""),
     exec = op.inTriggerButton("Write"),
-    auto=op.inBool("Write on change",false),
+    auto = op.inBool("Write on change", false),
     next = op.outTrigger("Next"),
     outFile = op.outString("Resolved path"),
     error = op.outBoolNum("Has Error"),
     errorStr = op.outString("Error");
 
-
 exec.onTriggered = write;
 
-
-inStr.onChange=()=>{
-    if(auto.get())write()
+inStr.onChange = () =>
+{
+    if (auto.get()) write()
 }
-
 
 function write()
 {
@@ -26,7 +24,12 @@ function write()
 
     outFile.set(null);
 
-    if(inFilename.get()=="")return
+    if (inFilename.get() == "" || inFilename.get().trim() == "")
+    {
+
+        errorStr.set("Error: No filename");
+        return
+    }
 
     let filename = inFilename.get();
     if (!path.isAbsolute(filename))
@@ -47,7 +50,8 @@ function write()
         }
         else
         {
-            fs.writeFile(filename, inStr.get()||"", {
+            fs.writeFile(filename, inStr.get() || "",
+            {
                 "encoding": "utf8",
                 "flag": "w"
             }, (err) =>
@@ -67,6 +71,5 @@ function write()
         }
 
     });
-
 
 }

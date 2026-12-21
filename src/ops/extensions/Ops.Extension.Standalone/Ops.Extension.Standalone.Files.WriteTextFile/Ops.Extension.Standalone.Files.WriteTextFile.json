@@ -18,6 +18,13 @@
             "date": 1771743501824,
             "message": "Auto write file when string changes",
             "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1797868923036,
+            "message": "Handle empty filename better",
+            "type": "improvement",
+            "url": "https://github.com/cables-gl/cables/issues/9041"
         }
     ],
     "coreLibs": [
