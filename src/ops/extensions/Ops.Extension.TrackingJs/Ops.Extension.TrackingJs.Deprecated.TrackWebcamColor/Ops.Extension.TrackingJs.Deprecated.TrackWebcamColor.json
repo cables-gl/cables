@@ -32,6 +32,12 @@
             "date": 1796733106913,
             "message": "op Extension.Trackingjs.TrackWebcamColor was deprecated",
             "type": "deprecation"
+        },
+        {
+            "author": "pandur",
+            "date": 1797857678987,
+            "message": "op Extension.Deprecated.TrackingJs.TrackWebcamColor was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1640086074317,

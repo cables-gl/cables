@@ -1,0 +1,26 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1762791362359,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797932125523,
+            "message": "op Team.HtmlToTexture.Html was deprecated",
+            "type": "deprecation"
+        }
+    ],
+    "created": 1762791362330,
+    "dependencies": [
+        {
+            "src": "https://unpkg.com/modern-screenshot/dist/index.js",
+            "type": "commonjs"
+        }
+    ],
+    "id": "fcbf577f-5054-468d-af22-34815c4f774d",
+    "license": "MIT"
+}

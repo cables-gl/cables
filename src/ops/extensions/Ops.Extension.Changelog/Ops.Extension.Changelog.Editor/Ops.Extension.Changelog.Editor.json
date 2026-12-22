@@ -708,6 +708,18 @@
             "date": 1796924260297,
             "message": "Core: Asynchronous shader compilation",
             "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1797403334493,
+            "message": "Fix transformation gizmos where slightly off positioned in some cases",
+            "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1797505578232,
+            "message": "Improved overlay system and gizmos",
+            "type": "feature"
         }
     ],
     "created": 1773655929509,

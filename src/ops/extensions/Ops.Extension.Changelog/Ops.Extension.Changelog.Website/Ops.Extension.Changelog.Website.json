@@ -321,6 +321,18 @@
             "message": "Docs: Building patches/exports locally",
             "type": "feature",
             "url": "https://cables.gl/docs/6_3_commandline/2_builder/builder"
+        },
+        {
+            "author": "pandur",
+            "date": 1797348921897,
+            "message": "Search results will activate and show results in first tab that has content",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797925289484,
+            "message": "Press [ / ] to focus the search field",
+            "type": "feature"
         }
     ],
     "created": 1773656563587,

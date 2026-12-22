@@ -15,6 +15,12 @@
             "author": "GeertVanDamme",
             "date": 1605645541807,
             "message": "cloned op from Ops.User.GeertVanDamme.DateCalc"
+        },
+        {
+            "author": "pandur",
+            "date": 1797868285758,
+            "message": "op Date.DateCalc was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1605645541805,
