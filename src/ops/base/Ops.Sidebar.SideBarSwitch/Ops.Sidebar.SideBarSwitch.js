@@ -14,6 +14,7 @@ const parentPort = op.inObject("link"),
     outStr = op.outString("String");
 
 let elTabActive = null;
+let pendingInput = -1;
 const el = document.createElement("div");
 el.classList.add("sidebar__item");
 el.dataset.op = op.id;
@@ -64,11 +65,13 @@ function rebuildHtml()
     const arr = inArr.get();
     if (!arr) return;
 
+    const activeIndex = pendingInput >= 0 ? pendingInput : inDefault.get();
     for (let i = 0; i < arr.length; i++)
     {
         const el = addTab(String(arr[i]));
-        if (i == inDefault.get())setActiveTab(el);
+        if (i == activeIndex) setActiveTab(el);
     }
+    if (pendingInput < arr.length) pendingInput = -1;
 }
 
 setDefaultValueButtonPort.onTriggered = () =>
@@ -122,7 +125,7 @@ inInput.onChange = () =>
 {
     if (tabEles.length > inInput.get())
         tabClicked({ "target": tabEles[inInput.get()] });
-    // setActiveTab(tabEles[inInput.get()]);
+    else pendingInput = inInput.get();
 };
 
 function setActiveTab(el)
