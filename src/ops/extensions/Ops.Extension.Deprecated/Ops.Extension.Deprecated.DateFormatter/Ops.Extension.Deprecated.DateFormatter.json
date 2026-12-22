@@ -10,6 +10,12 @@
             "author": "pandur",
             "date": 1606335426722,
             "message": " added lib: moment.js"
+        },
+        {
+            "author": "pandur",
+            "date": 1797868373506,
+            "message": "op Date.DateFormatter was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1605644930764,

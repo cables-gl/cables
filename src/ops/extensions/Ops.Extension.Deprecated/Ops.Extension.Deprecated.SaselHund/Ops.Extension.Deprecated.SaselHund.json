@@ -12,6 +12,12 @@
             "date": 1750170371764,
             "message": "Extension.WebGpu.Sasel renamed to Ops.Extension.WebGpu.SaselHund",
             "type": "rename"
+        },
+        {
+            "author": "pandur",
+            "date": 1797931842718,
+            "message": "op Extension.WebGpu.SaselHund was deprecated",
+            "type": "deprecation"
         }
     ],
     "created": 1750170338191,
