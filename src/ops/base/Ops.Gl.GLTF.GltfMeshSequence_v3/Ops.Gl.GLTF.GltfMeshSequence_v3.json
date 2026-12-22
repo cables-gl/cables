@@ -1,0 +1,85 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1713346712323,
+            "message": "new version: fix bug with name detection",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945481392,
+            "message": "created as a new version of Ops.Gl.GLTF.GltfMeshSequence_v2",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945494800,
+            "message": "node transform was applied twice with Transformation on",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1797945481392,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "FiJsxn",
+    "id": "3f79b2d0-d5c2-4d75-b121-6650970296aa",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Node Name",
+                "type": 5
+            },
+            {
+                "name": "Transformation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Ignore Material",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Found",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Current Index",
+                "subType": "number",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "switch between meshes e.g. like a stop motion animation",
+    "tags": [
+        "stop motion",
+        "flipbook",
+        "frame animation",
+        "switch meshes",
+        "sequence",
+        "mesh animation"
+    ]
+}

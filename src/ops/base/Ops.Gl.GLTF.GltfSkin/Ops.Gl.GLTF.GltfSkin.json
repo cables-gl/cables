@@ -25,6 +25,12 @@
             "author": "pandur",
             "date": 1634109850994,
             "message": "Ops.User.pandur.GltfRig renamed to Ops.Gl.GLTF.GltfSkin"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945496448,
+            "message": "crashed on files without animations",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [

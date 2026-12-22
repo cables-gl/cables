@@ -6,6 +6,12 @@
             "date": 1790597545910,
             "message": "op created",
             "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945495879,
+            "message": "Found was true when no texture matched, Next was never triggered",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [

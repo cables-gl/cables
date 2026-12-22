@@ -224,6 +224,12 @@
             "date": 1796746651821,
             "message": "Fix broken tangents when bad uv mapping",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945497015,
+            "message": "primitives without indices were empty with Calc Normals Mikkt",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [

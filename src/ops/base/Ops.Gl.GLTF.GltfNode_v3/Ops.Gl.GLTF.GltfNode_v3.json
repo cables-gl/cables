@@ -1,0 +1,105 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1592407895084,
+            "message": "created op",
+            "type": "new"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945480929,
+            "message": "created as a new version of Ops.Gl.GLTF.GltfNode_v2",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797945494270,
+            "message": "node transform was applied twice with Transformation on",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1797945480929,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "6MsLhR",
+    "id": "d8e0f691-e95c-4772-b548-e0a6a81cd1f1",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "name": "Node Name",
+                "type": 5
+            },
+            {
+                "name": "Transformation",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Draw Mesh",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Draw Childs",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Ignore Material",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Use Scene Time",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Time",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "Geometry",
+                "objType": "geometry",
+                "type": 2
+            },
+            {
+                "name": "Found",
+                "subType": "boolean",
+                "type": 0
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Control a single node from the GLTFscene op",
+    "tags": [
+        "object",
+        "control node",
+        "transform",
+        "find node",
+        "part",
+        "bone",
+        "child"
+    ],
+    "youtubeids": [
+        "QNLw21hSweg",
+        "I_eD5nml_5A"
+    ]
+}
