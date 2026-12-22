@@ -13,6 +13,7 @@ const
     outColNums = op.outArray("Column Numbers", [], 1);
 
 inNumX.onChange =
+    inMult.onChange =
     inNumY.onChange =
     inCenter.onChange =
     inWidth.onChange =
