@@ -5,8 +5,11 @@ const
     inPath = op.inString("Path", "~/"),
     outDir = op.outString("Result");
 
-inPath.onChange = update;
-update();
+if (path)
+{
+    inPath.onChange = update;
+    update();
+}
 
 function update()
 {
