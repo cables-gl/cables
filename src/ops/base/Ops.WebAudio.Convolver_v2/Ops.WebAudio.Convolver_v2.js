@@ -82,7 +82,7 @@ impulseResponse.onChange = () =>
             {
                 if (buffer.sampleRate != audioContext.sampleRate)
                 {
-                    op.log("[impulse response] Sample rate of the impulse response does not match! Should be " + audioContext.sampleRate);
+                    // op.log("[impulse response] Sample rate of the impulse response does not match! Should be " + audioContext.sampleRate);
                     op.setUiError("wrongSampleRate", "Sample rate of the impulse response does not match! Should be " + audioContext.sampleRate, 2);
                     return;
                 }
@@ -116,7 +116,7 @@ impulseResponse.onChange = () =>
         		    op.log("[audio in] Could not connect audio in to convolver" + e);
         		}
 
-                op.log("[impulse response] Impulse Response (" + impulseUrl + ") loaded");
+                // op.log("[impulse response] Impulse Response (" + impulseUrl + ") loaded");
 
                 impulseResponseLoaded = true;
                 cgl.patch.loading.finished(loadingId);
@@ -178,7 +178,7 @@ audioIn.onChange = function ()
             return;
         }
 
-        op.log("[audio in] connected");
+        // op.log("[audio in] connected");
 
         try
         {
