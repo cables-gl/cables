@@ -2,19 +2,10 @@
     "authorName": "stephan",
     "changelog": [
         {
-            "author": "pandur",
-            "date": 1613548255738,
-            "message": "Ops.Array.ArrayIterator renamed to Ops.Array.ArrayIteratorNumbers"
-        },
-        {
-            "author": "stephan",
-            "date": 1620740481047,
-            "message": "cloned op from Ops.Array.ArrayIteratorNumbers"
-        },
-        {
             "author": "stephan",
             "date": 1620741005753,
-            "message": "Ops.User.stephan.ArrayIteratorStrings renamed to Ops.Array.ArrayIteratorStrings"
+            "message": "new op",
+            "type": "new op"
         }
     ],
     "created": 1620740481047,
