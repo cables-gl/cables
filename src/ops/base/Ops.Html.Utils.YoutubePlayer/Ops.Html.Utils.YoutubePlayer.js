@@ -44,6 +44,7 @@ let createTimeout = null;
 op.init = function ()
 {
     initialized = true;
+    updateURL();
     createTimeout = setTimeout(() => { update(); }, 100);
 };
 
