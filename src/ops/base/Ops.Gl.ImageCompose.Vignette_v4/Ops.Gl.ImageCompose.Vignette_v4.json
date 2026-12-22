@@ -1,0 +1,111 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1548344228988,
+            "message": "added : Blend modes",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1797924398287,
+            "message": "v3: fix alpha mode amount/strength multiplier",
+            "type": "bugfix"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1797924398286,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "WDPlT6",
+    "id": "e8de7d48-dee7-4554-9315-a8c63acb1633",
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Render",
+                "type": 1
+            },
+            {
+                "group": "Blending",
+                "name": "Blend Mode index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Alpha Mask index",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Blending",
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Strength",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Sharp",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Aspect",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Alpha",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Simulating an old camera effect of fading away the edges of the image",
+    "tags": [
+        "dark corners",
+        "edges",
+        "fade",
+        "camera",
+        "lens",
+        "spotlight",
+        "frame"
+    ],
+    "youtubeids": []
+}
