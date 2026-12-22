@@ -56,7 +56,7 @@ inExec.onTriggered = function ()
     {
         // node.transform(cgl, node._lastTimeTrans);
 
-        if (inSpace.get()) mat4.copy(m, node.modelMatAbs());
+        if (inSpace.get() == "World") mat4.copy(m, node.modelMatAbs());
         else mat4.copy(m, node.mat);
 
         mat4.multiply(cgl.mMatrix, cgl.mMatrix, m);

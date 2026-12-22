@@ -264,7 +264,7 @@ let gltfMesh = class
         const geo = geom.copy();
 
         geo.name = geom.name;
-        geo.unIndex(false, true);
+        if (geo.verticesIndices.length) geo.unIndex(false, true);
         if (!this.hasMorphTargets)
         {
             if (window.MIKKTSPACE &&

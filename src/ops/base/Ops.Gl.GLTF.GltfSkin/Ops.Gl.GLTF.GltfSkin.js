@@ -91,7 +91,7 @@ function transformBlend(node, cgl, time)
     // let hasScale = node._anims.scale.length > 0;
     // hasScale = false;
 
-    const animnames = Object.keys(cgl.tempData.currentScene.uniqueAnimNames);
+    const animnames = Object.keys(cgl.tempData.currentScene.uniqueAnimNames || {});
 
     const weights = inBlendAnims.get();
 
@@ -112,14 +112,17 @@ function transformBlend(node, cgl, time)
 
         if (playAnims)
         {
-            let _x = 0, _y = 0, _z = 0, _w = 0;
+            let _x = 0,
+                _y = 0,
+                _z = 0,
+                _w = 0;
 
             for (let i = 0; i < animnames.length; i++)
             {
                 const animName = animnames[i];
                 if (!node._animActions[animName] || !node._animActions[animName].translation) continue;
 
-                let _time = time;// times[animnames[i]];
+                let _time = time; // times[animnames[i]];
                 // let _anim = node._anims.trans[i];
 
                 let _anim = node._animActions[animName].translation;
@@ -155,7 +158,7 @@ function transformBlend(node, cgl, time)
                 const animName = animnames[i];
                 if (!node._animActions[animName] || !node._animActions[animName].translation) continue;
 
-                let _time = time;// times[animnames[i]];
+                let _time = time; // times[animnames[i]];
 
                 let _tempQuat2 = node._tempQuats[i] || quat.create();
 
@@ -192,14 +195,17 @@ function transformBlend(node, cgl, time)
 
         if (playAnims)
         {
-            let _x = 0, _y = 0, _z = 0, _w = 0;
+            let _x = 0,
+                _y = 0,
+                _z = 0,
+                _w = 0;
 
             for (let i = 0; i < animnames.length; i++)
             {
                 const animName = animnames[i];
                 if (!node._animActions[animName] || !node._animActions[animName].translation) continue;
 
-                let _time = time;// times[animnames[i]];
+                let _time = time; // times[animnames[i]];
 
                 // let _anim = node._anims.scale[i];
                 let _anim = node._animActions[animName].scaling;
@@ -228,7 +234,7 @@ function transformBlend(node, cgl, time)
         mat4.mul(cgl.mMatrix, cgl.mMatrix, node._animMat);
     }
 
-    if (node.addTranslate)mat4.translate(cgl.mMatrix, cgl.mMatrix, node.addTranslate);
+    if (node.addTranslate) mat4.translate(cgl.mMatrix, cgl.mMatrix, node.addTranslate);
 
     if (node.addMulMat) mat4.mul(cgl.mMatrix, cgl.mMatrix, node.addMulMat);
 

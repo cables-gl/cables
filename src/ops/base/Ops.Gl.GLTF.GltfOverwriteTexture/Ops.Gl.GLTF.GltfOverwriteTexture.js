@@ -49,13 +49,15 @@ exec.onTriggered = function ()
             tex.disposable = false;
             outFound.set(true);
             // outTex.setRef(gltf.textures[index].tex);
+            next.trigger();
             return;
             // }
             // else console.log("no tex ?");
         }
     }
-    outFound.set(true);
+    outFound.set(false);
     op.setUiError("id", "texture not found!", 1);
+    next.trigger();
     // outTex.setRef(CGL.Texture.getEmptyTexture(cgl));
 
     // console.log("text",cgl.tempData.currentScene)
