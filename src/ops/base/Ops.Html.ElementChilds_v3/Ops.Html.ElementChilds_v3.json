@@ -12,6 +12,12 @@
             "date": 1762955955615,
             "message": "fix bug when it was not readding the child again when parent changed\t",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1797925086045,
+            "message": "fix count when not using all ports",
+            "type": "bugfix"
         }
     ],
     "created": 1765449292451,
@@ -67,8 +73,6 @@
     },
     "license": "MIT",
     "summary": "add child elements to another HTML Element",
-    "exampleProjectId": "zC9iWh",
-    "isReleased": true,
     "tags": [
         "children",
         "append",

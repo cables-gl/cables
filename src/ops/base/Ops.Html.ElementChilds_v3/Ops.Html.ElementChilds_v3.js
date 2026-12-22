@@ -11,8 +11,16 @@ inObjs.onChange =
     parentPort.onChange = () =>
     {
         rebuild();
-        outNum.set(oldEles.length);
+        outNum.set(countEles());
     };
+
+function countEles()
+{
+    let num = 0;
+    for (let i = 0; i < oldEles.length; i++)
+        if (oldEles[i]) num++;
+    return num;
+}
 
 function removeOldEles()
 {
@@ -70,7 +78,7 @@ function rebuild()
         }
     }
 
-    outNum.set(oldEles.length);
+    outNum.set(countEles());
     if (parent == fakeParent) outParent.setRef(null);
     else outParent.setRef(parent);
 }
