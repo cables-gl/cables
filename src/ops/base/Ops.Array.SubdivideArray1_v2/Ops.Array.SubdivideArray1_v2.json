@@ -1,0 +1,82 @@
+{
+    "authorName": "andro",
+    "changelog": [
+        {
+            "author": "andro",
+            "date": 1561395575686,
+            "message": "created op",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797922979944,
+            "message": "v2: does no longet drop last value",
+            "type": "bugfix"
+        }
+    ],
+    "created": 1797922979943,
+    "docs": {
+        "ports": [
+            {
+                "name": "Points",
+                "text": "The array in to subdivide"
+            },
+            {
+                "name": "Num Subdivs",
+                "text": "Amount of subdivisions applied to the array in"
+            },
+            {
+                "name": "Smooth",
+                "text": "Enable to smooth out differences in the array"
+            },
+            {
+                "name": "Result",
+                "text": "Subdivided array out"
+            }
+        ]
+    },
+    "exampleProjectId": "RJiCqH",
+    "id": "6d1c5fb5-01f1-4753-a06b-512154c56bae",
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Points",
+                "type": 3
+            },
+            {
+                "name": "Num Subdivs",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "name": "Smooth",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "name": "Bezier Start/End Points",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Result",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "For subdividing splines, smoothing lines using cubic bezier interpolation",
+    "tags": [
+        "smooth",
+        "bezier",
+        "curve",
+        "round",
+        "refine",
+        "spline",
+        "interpolate"
+    ],
+    "youtubeids": []
+}
