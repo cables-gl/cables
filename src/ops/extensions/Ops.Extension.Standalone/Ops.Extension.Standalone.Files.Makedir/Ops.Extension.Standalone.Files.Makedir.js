@@ -5,11 +5,12 @@ const
     exec = op.inTriggerButton("Create"),
     outNext = op.outTrigger("Next");
 
-exec.onTriggered = () =>
-{
-    mkdirp(inPath.get()).then(
-        () =>
-        {
-            outNext.trigger();
-        });
-};
+if (mkdirp)
+    exec.onTriggered = () =>
+    {
+        mkdirp(inPath.get()).then(
+            () =>
+            {
+                outNext.trigger();
+            });
+    };
