@@ -1,0 +1,114 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1721061709865,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797928908894,
+            "message": "created as a new version of Ops.Extension.Rapier3d.CharacterController",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797928968107,
+            "message": "position inputs, Reset/Height/Width/Mass rebuild the character, removed on delete, movement per simulation step",
+            "type": "new op"
+        }
+    ],
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1797928908894,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "sexkbm",
+    "id": "a795e4d5-b950-4b14-aaa1-454aa93b9fdf",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "Trigger",
+                "type": 1
+            },
+            {
+                "name": "Reset",
+                "type": 1
+            },
+            {
+                "name": "Height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Mass",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Vector X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Vector Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Vector Z",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "Next",
+                "type": 1
+            },
+            {
+                "name": "X",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Collider",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Simulate a character in a physics worlda",
+    "tags": [
+        "rapier",
+        "physics",
+        "simulation",
+        "player",
+        "walk",
+        "character",
+        "fps",
+        "kinematic",
+        "collision",
+        "game",
+        "movement"
+    ]
+}
