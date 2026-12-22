@@ -1,0 +1,145 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1751894031405,
+            "message": "op created",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1797922174607,
+            "message": "created as a new version of Ops.Array.PointArray.PointsRectangleRounded_v2",
+            "type": "new op"
+        }
+    ],
+    "cloneOf": "86c99074-4929-44d0-a826-49e7f8bdf5c4",
+    "coreLibs": [
+        "cgl"
+    ],
+    "created": 1797922174607,
+    "docs": {
+        "ports": [
+            {
+                "name": "Segments",
+                "text": "amount of segments for corner circles"
+            },
+            {
+                "name": "width",
+                "text": "width of rectangle"
+            },
+            {
+                "name": "height",
+                "text": "height of rectangle"
+            },
+            {
+                "name": "border radius",
+                "text": "radius of corner circles"
+            },
+            {
+                "name": "Top Left",
+                "text": "round top left corner"
+            },
+            {
+                "name": "Top Right",
+                "text": "round top right corner"
+            },
+            {
+                "name": "Bottom Left",
+                "text": "round bottom left corner"
+            },
+            {
+                "name": "Bottom Right",
+                "text": "round bottom right corner"
+            },
+            {
+                "name": "Draw",
+                "text": "show/hide rectangle"
+            }
+        ]
+    },
+    "exampleProjectId": "A7nLgQ",
+    "id": "276854f3-181a-4e21-af36-076b03a22fad",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "group": "Size",
+                "name": "Segments",
+                "subType": "integer",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "width",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "height",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Size",
+                "name": "border radius",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Top Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Top Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Bottom Left",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Round Corner",
+                "name": "Bottom Right",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Draw",
+                "name": "Draw",
+                "subType": "boolean",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            },
+            {
+                "name": "Points",
+                "type": 3
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "Generate an array of points of a rectangle with rounded corners",
+    "tags": [
+        "rounded rect",
+        "rounded corners",
+        "pill",
+        "card",
+        "outline"
+    ]
+}
