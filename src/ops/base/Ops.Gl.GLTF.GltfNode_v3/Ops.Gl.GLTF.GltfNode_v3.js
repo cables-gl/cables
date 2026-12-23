@@ -49,7 +49,12 @@ function updateNodesByName(scene)
 inExec.onTriggered = function ()
 {
     const scene = cgl.tempData.currentScene;
-    if (!scene || !scene.nodes) return outFound.set(false);
+    if (!scene || !scene.nodes)
+    {
+        currentScene = null;
+        outGeom.set(null);
+        return outFound.set(false);
+    }
 
     if (currentScene != scene || currentSceneLoaded != scene.loaded)
     {
@@ -63,11 +68,9 @@ inExec.onTriggered = function ()
         searched = true;
         node = nodesByName.get(inNodeName.get()) || null;
 
-        if (node && node.mesh && node.mesh.meshes)
-        {
-            if (node.mesh.meshes[0].geom) outGeom.setRef(node.mesh.meshes[0].geom);
-            else outGeom.set(null);
-        }
+        const geom = node && node.mesh && node.mesh.meshes && node.mesh.meshes[0] && node.mesh.meshes[0].geom;
+        if (geom) outGeom.setRef(geom);
+        else outGeom.set(null);
 
         if (!node) op.setUiError("nf", "Node not found", 1);
         else op.setUiError("nf", null);
