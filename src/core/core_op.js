@@ -211,6 +211,8 @@ export class Op extends Events
 
     enabled = true;
 
+    onFileChanged = null; // @TODO remove and use events
+    onFileUploaded = null; // @TODO remove and use events
     onAnimFrame = null;
     onAnimFramePre = null;
 
