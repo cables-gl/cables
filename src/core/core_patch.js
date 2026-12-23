@@ -114,7 +114,11 @@ export class Patch extends Events
 
     profiler = null;
     aborted = false;
+
+    /** @type {Op<any>[]} */
     _crashedOps = [];
+
+    /** @type {Op<any>[]} */
     animFrameOps = [];
     _animReq = null;
     _opIdCache = {};
@@ -188,9 +192,6 @@ export class Patch extends Events
 
         /** @type {Object<string,PatchVariable>} */
         this._variables = {};
-
-        this.vars = {};
-        if (cfg && cfg.vars) this.vars = cfg.vars; // vars is old!
 
         /** @type {CglContext} */
         this.cgl = null;// new CGL.Context(this);
@@ -1500,7 +1501,7 @@ export class Patch extends Events
      * @function setVariable
      * @memberof Patch
      * @param {String} name of variable
-     * @param {Number|String|Boolean} val value
+     * @param {any} val value
      */
     setVariable(name, val)
     {

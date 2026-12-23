@@ -137,6 +137,7 @@ import { showUiErrors } from "./uierrors.js";
  * @property {boolean} [widthOnlyGrow]
  * @property {number} [forceAspect]
  * @property {boolean} [vizLayerFullOpSize]
+ * @property {boolean} [pasted]
  */
 
 /**
