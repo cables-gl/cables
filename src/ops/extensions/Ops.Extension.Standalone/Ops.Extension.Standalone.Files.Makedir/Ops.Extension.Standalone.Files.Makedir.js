@@ -5,7 +5,7 @@ const
     exec = op.inTriggerButton("Create"),
     outNext = op.outTrigger("Next");
 
-if (mkdirp)
+if (typeof mkdirp === "function")
     exec.onTriggered = () =>
     {
         mkdirp(inPath.get()).then(

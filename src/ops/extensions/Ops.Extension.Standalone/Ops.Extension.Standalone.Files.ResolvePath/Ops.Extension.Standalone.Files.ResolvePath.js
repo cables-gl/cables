@@ -5,7 +5,7 @@ const
     inPath = op.inString("Path", "~/"),
     outDir = op.outString("Result");
 
-if (path)
+if (path && path.resolve)
 {
     inPath.onChange = update;
     update();
