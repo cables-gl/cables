@@ -43,11 +43,7 @@ inExec.onTriggered = function ()
         for (let i = 0; i < cgl.tempData.currentScene.nodes.length; i++)
         {
             if (cgl.tempData.currentScene.nodes[i].name.indexOf(name) == 0)
-            {
                 nodes.push(cgl.tempData.currentScene.nodes[i]);
-                cgl.tempData.currentScene.nodes[i].render(cgl, !inTrans.get(), false, inIgnMaterial.get(), true, true);
-                outFound.set(true);
-            }
         }
         outFound.set(nodes.length);
     }
