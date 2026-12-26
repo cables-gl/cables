@@ -143,6 +143,8 @@ function findTexSlot(shader, uni)
 exec.onTriggered = () =>
 {
     const cgl = op.patch.cgl;
+    if (cgl.tempData.shadowPass) return next.trigger(); // the shadow shader has no material properties
+
     const shader = cgl.getShader();
     const props = (shader && shader.materialPropUniforms) || {};
 
