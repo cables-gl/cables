@@ -18,6 +18,12 @@
             "date": 1791732121846,
             "message": "created as a new version of Ops.Gl.ShaderEffects.Shadow_v3",
             "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1798298980102,
+            "message": "PCF: better sampling",
+            "type": "improvement"
         }
     ],
     "coreLibs": [

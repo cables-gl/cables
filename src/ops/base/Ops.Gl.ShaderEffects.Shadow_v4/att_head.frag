@@ -70,9 +70,7 @@ float MOD_when_neq(float x, float y) { return abs(sign(x - y)); } // comparator 
         }
     #endif
     // float diskRadius = 0.05;
-    #define RIGHT_BOUND float((SAMPLE_AMOUNT-1.)/2.)
-    #define LEFT_BOUND -RIGHT_BOUND
-    #define PCF_DIVISOR float(SAMPLE_AMOUNT*SAMPLE_AMOUNT)
+    #define PCF_DIVISOR float((SAMPLE_AMOUNT-1.)*(SAMPLE_AMOUNT-1.))
 
     #define SAMPLE_AMOUNT_POINT int(SAMPLE_AMOUNT * 2. + 4.)
     // https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows
@@ -105,14 +103,20 @@ float MOD_when_neq(float x, float y) { return abs(sign(x - y)); } // comparator 
     }
 
     float MOD_ShadowFactorPCF(sampler2D shadowMap, vec2 shadowMapLookup, float shadowMapSize, float shadowMapDepth, float bias, float shadowStrength) {
-        float texelSize = 1. / shadowMapSize;
+        if (SAMPLE_AMOUNT < 2.) return step(shadowMapDepth - bias, texture(shadowMap, shadowMapLookup).r);
+
+        // the outer samples fade in and out with the position between the texels, otherwise the edges have steps
+        vec2 texelPos = shadowMapLookup * shadowMapSize - 0.5;
+        vec2 fade = fract(texelPos);
+        vec2 firstTexel = floor(texelPos) + 1.5 - SAMPLE_AMOUNT * 0.5;
         float visibility = 0.;
 
-        // sample neighbouring pixels & get mean value
-        for (float x = LEFT_BOUND; x <= RIGHT_BOUND; x += 1.0) {
-            for (float y = LEFT_BOUND; y <= RIGHT_BOUND; y += 1.0) {
-                float texelDepth = texture(shadowMap, shadowMapLookup + vec2(x, y) * texelSize).r;
-                visibility += step(shadowMapDepth - bias, texelDepth);
+        for (float x = 0.; x < SAMPLE_AMOUNT; x += 1.0) {
+            float weightX = x < 0.5 ? 1. - fade.x : (x > SAMPLE_AMOUNT - 1.5 ? fade.x : 1.);
+            for (float y = 0.; y < SAMPLE_AMOUNT; y += 1.0) {
+                float weightY = y < 0.5 ? 1. - fade.y : (y > SAMPLE_AMOUNT - 1.5 ? fade.y : 1.);
+                float texelDepth = texture(shadowMap, (firstTexel + vec2(x, y)) / shadowMapSize).r;
+                visibility += weightX * weightY * step(shadowMapDepth - bias, texelDepth);
             }
         }
 
