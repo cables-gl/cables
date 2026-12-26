@@ -5,13 +5,20 @@
         {
             "author": "pandur",
             "date": 1706107072924,
-            "message": "cloned op from Ops.Gl.ImageCompose.Hue"
+            "message": "op created",
+            "type": "new op"
         },
         {
             "author": "pandur",
             "date": 1798297394518,
             "message": "fixed agx modes, multiply for hejidawson and black pixels with reinhard",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1798298828575,
+            "message": "Dev.Gl.ImageCompose.ToneMap renamed to Ops.Gl.ImageCompose.ToneMap",
+            "type": "rename"
         }
     ],
     "coreLibs": [
