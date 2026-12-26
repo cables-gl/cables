@@ -1,0 +1,166 @@
+{
+    "authorName": "pandur",
+    "changelog": [
+        {
+            "author": "pandur",
+            "date": 1595498625438,
+            "message": "Ops.User.pandur.MeshPixelNoise_v2 renamed to Ops.Gl.ShaderEffects.MeshPixelNoise_v2"
+        },
+        {
+            "author": "pandur",
+            "date": 1596015921285,
+            "message": " added core lib: cgl_shadermodifier"
+        },
+        {
+            "author": "pandur",
+            "date": 1798304184725,
+            "message": "added contrast and detail",
+            "type": "feature"
+        },
+        {
+            "author": "pandur",
+            "date": 1798304355622,
+            "message": "created as a new version of Ops.Gl.ShaderEffects.MeshPixelNoise_v2",
+            "type": "new op"
+        },
+        {
+            "author": "pandur",
+            "date": 1798304375604,
+            "message": "color is no longer inverted, default is white",
+            "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1798304773879,
+            "message": "added gradient texture for color variation",
+            "type": "feature"
+        }
+    ],
+    "coreLibs": [
+        "cgl_shadermodifier",
+        "cgl"
+    ],
+    "created": 1798304355622,
+    "docs": {
+        "ports": []
+    },
+    "exampleProjectId": "V7rjQ6",
+    "id": "f4203794-207d-4be5-902e-43ed2e81bf91",
+    "issues": "",
+    "layout": {
+        "portsIn": [
+            {
+                "name": "render",
+                "type": 1
+            },
+            {
+                "name": "Scale",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Amount",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Blendmode index",
+                "subType": "integer",
+                "type": 0,
+                "values": [
+                    "Sub",
+                    "Add",
+                    "Mul",
+                    "Alpha"
+                ]
+            },
+            {
+                "name": "WorldSpace",
+                "subType": "boolean",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "r",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "g",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color",
+                "name": "b",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "x",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "y",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Position",
+                "name": "z",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Contrast",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "name": "Detail",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Variation",
+                "name": "Gradient",
+                "objType": "texture",
+                "type": 2
+            },
+            {
+                "group": "Color Variation",
+                "name": "Variation",
+                "subType": "number",
+                "type": 0
+            },
+            {
+                "group": "Color Variation",
+                "name": "Variation Scale",
+                "subType": "number",
+                "type": 0
+            }
+        ],
+        "portsOut": [
+            {
+                "name": "trigger",
+                "type": 1
+            }
+        ]
+    },
+    "license": "MIT",
+    "summary": "3d space noise for mesh materials",
+    "tags": [
+        "3d noise",
+        "grain",
+        "dirt",
+        "surface noise",
+        "texture",
+        "procedural",
+        "noise"
+    ],
+    "youtubeids": []
+}
