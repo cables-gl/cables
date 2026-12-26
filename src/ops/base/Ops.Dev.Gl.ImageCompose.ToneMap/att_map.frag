@@ -30,12 +30,7 @@ vec3 tonemap_hej(vec3 colour)
 
 vec3 reinhard(vec3 colour)
 {
-    float lum = lum(colour.rgb);
-    float lumTm = lum * adjust;
-    float scale = lumTm / (1.0 + lumTm);
-
-    colour *= scale / lum;
-    return colour;
+    return colour * adjust / (1.0 + lum(colour) * adjust);
 
 }
 
@@ -159,7 +154,7 @@ vec3 agxEotf(vec3 val) {
   // sRGB IEC 61966-2-1 2.2 Exponent Reference EOTF Display
   // NOTE: We're linearizing the output here. Comment/adjust when
   // *not* using a sRGB render target
-  val = pow(val, vec3(2.2));
+  val = pow(max(val, 0.0), vec3(2.2));
 
   return val;
 }
@@ -189,7 +184,8 @@ vec3 agxLook(vec3 val) {
 #endif
 
   // ASC CDL
-  val = pow(val * slope + offset, power);
+  // the contrast curve is slightly negative for black, pow would return nan
+  val = pow(max(val * slope + offset, 0.0), power);
 
   return luma + sat * (val - luma);
 }
@@ -205,7 +201,7 @@ void main()
             col.rgb=aces_tonemap(col.rgb*adjust);
         #endif
         #ifdef MAP_AGX
-            col.rgb=agxLook(col.rgb*adjust);
+            col.rgb=agxEotf(agxLook(agx(col.rgb*adjust)));
         #endif
         #ifdef MAP_UNCHARTED
             col.rgb=tonemap_Uncharted2(col.rgb*adjust);
@@ -223,7 +219,7 @@ void main()
             col.rgb=tonemap_photographic(col.rgb);
         #endif
         #ifdef MAP_HEJ
-            col.rgb=tonemap_hej(col.rgb);
+            col.rgb=tonemap_hej(col.rgb*adjust);
         #endif
     #endif
 

@@ -6,6 +6,12 @@
             "author": "pandur",
             "date": 1706107072924,
             "message": "cloned op from Ops.Gl.ImageCompose.Hue"
+        },
+        {
+            "author": "pandur",
+            "date": 1798297394518,
+            "message": "fixed agx modes, multiply for hejidawson and black pixels with reinhard",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [
