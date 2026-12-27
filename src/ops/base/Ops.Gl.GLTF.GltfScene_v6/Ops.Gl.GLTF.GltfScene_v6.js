@@ -24,7 +24,7 @@ const
     inMaterials = op.inObject("Materials"),
     inUseMatProps = op.inBool("Use Material Properties", true),
     inUseMatTexProps = op.inBool("Use Material Textures", true),
-    inSetGlStates = op.inBool("Set gl states", false), // next version after 5 TRUE BY DEFAULT!!
+    inSetGlStates = op.inBool("Set gl states", true),
     inGpuInstancing = op.inBool("Use GPU Instancing", true),
 
     freeMem = op.inSwitch("Free Memory", ["None", "All"], "None"),
