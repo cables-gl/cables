@@ -203,18 +203,22 @@ const gltfNode = class
 
     setAnimAction(name)
     {
-        if (!name) return;
-
         this._currentAnimaction = name;
 
-        if (name && !this._animActions[name]) return null;
+        // without a name all animations are played together
+        let anims = Object.assign({}, ...Object.values(this._animActions));
+        if (name) anims = this._animActions[name] || {};
 
-        for (let path in this._animActions[name])
+        this._animTrans = anims.translation;
+        this._animRot = anims.rotation;
+        this._animScale = anims.scale;
+        this.animWeights = anims.weights || [];
+
+        if (this.weights)
         {
-            if (path == "translation") this._animTrans = this._animActions[name][path];
-            else if (path == "rotation") this._animRot = this._animActions[name][path];
-            else if (path == "scale") this._animScale = this._animActions[name][path];
-            else if (path == "weights") this.animWeights = this._animActions[name][path];
+            const mesh = this._gltf.json.meshes[this._node.mesh] || {};
+            const defaultWeights = this._node.weights || mesh.weights || [];
+            this.weights = this.weights.map((w, i) => { return defaultWeights[i] || 0; });
         }
     }
 

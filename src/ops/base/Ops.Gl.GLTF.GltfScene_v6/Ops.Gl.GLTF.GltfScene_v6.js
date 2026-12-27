@@ -640,11 +640,16 @@ function updateAnimation()
 {
     if (gltf && gltf.nodes)
     {
+        const name = inAnimation.get();
         for (let i = 0; i < gltf.nodes.length; i++)
         {
-            gltf.nodes[i].setAnimAction(inAnimation.get());
+            gltf.nodes[i].setAnimAction(name);
         }
-        const animName = inAnimation.get() || Object.keys(maxTimeDict)[0];
+
+        const found = !name || (gltf.uniqueAnimNames && gltf.uniqueAnimNames[name]);
+        op.setUiError("animnotfound", found ? null : "Animation not found: " + name, 1);
+
+        const animName = name || Object.keys(maxTimeDict)[0];
         maxTime = maxTimeDict[animName] || -1;
         outAnimLength.set(maxTime);
         gltf.maxTime = maxTime;
