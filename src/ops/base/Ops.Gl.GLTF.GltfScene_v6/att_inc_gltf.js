@@ -117,8 +117,8 @@ function Utf8ArrayToStr(array)
             char2 = array[i++];
             char3 = array[i++];
             out += String.fromCharCode(((c & 0x0F) << 12) |
-                    ((char2 & 0x3F) << 6) |
-                    ((char3 & 0x3F) << 0));
+                ((char2 & 0x3F) << 6) |
+                ((char3 & 0x3F) << 0));
             break;
         }
     }
@@ -175,6 +175,8 @@ function readChunk(dv, bArr, arrayBuffer, offset)
 }
 
 const COMPONENT_ARRAYS = { "5120": Int8Array, "5121": Uint8Array, "5122": Int16Array, "5123": Uint16Array, "5125": Uint32Array, "5126": Float32Array };
+
+const NORMALIZED_MAX = { "5120": 127, "5121": 255, "5122": 32767, "5123": 65535 };
 
 function readPackedArray(dataView, view, byteOffset, componentType, num)
 {
@@ -253,8 +255,8 @@ function loadAnims(gltf)
                 else if (accOut.type === "VEC4") numComps = 4;
                 else if (accOut.type === "SCALAR")
                 {
-                    numComps = bufferOut.length / bufferIn.length; // is this really the way to find out ? cant find any other way,except number of morph targets, but not really connected...
-                    // if (numComps != 1) console.log("numcomps scalar", numComps, accOut, an);
+                    // morph weights: one value per morph target for every key
+                    numComps = bufferOut.length / bufferIn.length;
 
                     if (sampler.interpolation === "CUBICSPLINE") numComps /= 3;
                 }
@@ -574,7 +576,7 @@ function parseGltf(arrayBuffer)
 
                     if (acc.sparse) applySparseValues(chunks[1].dataView, views, acc, dataBuff, numComps);
 
-                    const normalizedMax = { "5120": 127, "5121": 255, "5122": 32767, "5123": 65535 }[acc.componentType];
+                    const normalizedMax = NORMALIZED_MAX[acc.componentType];
                     if (acc.normalized && normalizedMax)
                     {
                         // -128 and -32768 would be slightly below -1
