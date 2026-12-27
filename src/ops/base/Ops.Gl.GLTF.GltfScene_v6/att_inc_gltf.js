@@ -95,31 +95,31 @@ function Utf8ArrayToStr(array)
         c = array[i++];
         switch (c >> 4)
         {
-        case 0:
-        case 1:
-        case 2:
-        case 3:
-        case 4:
-        case 5:
-        case 6:
-        case 7:
-            // 0xxxxxxx
-            out += String.fromCharCode(c);
-            break;
-        case 12:
-        case 13:
-            // 110x xxxx   10xx xxxx
-            char2 = array[i++];
-            out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
-            break;
-        case 14:
-            // 1110 xxxx  10xx xxxx  10xx xxxx
-            char2 = array[i++];
-            char3 = array[i++];
-            out += String.fromCharCode(((c & 0x0F) << 12) |
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+                // 0xxxxxxx
+                out += String.fromCharCode(c);
+                break;
+            case 12:
+            case 13:
+                // 110x xxxx   10xx xxxx
+                char2 = array[i++];
+                out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
+                break;
+            case 14:
+                // 1110 xxxx  10xx xxxx  10xx xxxx
+                char2 = array[i++];
+                char3 = array[i++];
+                out += String.fromCharCode(((c & 0x0F) << 12) |
                     ((char2 & 0x3F) << 6) |
                     ((char3 & 0x3F) << 0));
-            break;
+                break;
         }
     }
 
@@ -484,16 +484,20 @@ function parseGltf(arrayBuffer)
                             accPos += 4;
                         }
                     }
-                    else if (acc.componentType == 5123) // UNSIGNED_SHORT
+                    else if (acc.componentType == 5123 || acc.componentType == 5122) // UNSIGNED_SHORT or SHORT
                     {
                         stride = stride || 2;
 
-                        dataBuff = new Uint16Array(num);
+                        const isSigned = acc.componentType == 5122;
+                        if (isSigned) dataBuff = new Int16Array(num);
+                        else dataBuff = new Uint16Array(num);
+
                         dataBuff.cblStride = numComps;
 
                         for (j = 0; j < num; j++)
                         {
-                            dataBuff[j] = chunks[1].dataView.getUint16(accPos, le);
+                            if (isSigned) dataBuff[j] = chunks[1].dataView.getInt16(accPos, le);
+                            else dataBuff[j] = chunks[1].dataView.getUint16(accPos, le);
 
                             if (stride != 2 && (j + 1) % numComps === 0) accPos += stride - (numComps * 2);
 
@@ -540,6 +544,14 @@ function parseGltf(arrayBuffer)
                     else
                     {
                         console.error("unknown component type", acc.componentType);
+                    }
+
+                    const normalizedMax = { "5120": 127, "5121": 255, "5122": 32767, "5123": 65535 } [acc.componentType];
+                    if (acc.normalized && normalizedMax)
+                    {
+                        // -128 and -32768 would be slightly below -1
+                        dataBuff = Float32Array.from(dataBuff, (v) => { return Math.max(v / normalizedMax, -1); });
+                        dataBuff.cblStride = numComps;
                     }
 
                     gltf.accBuffers.push(dataBuff);
