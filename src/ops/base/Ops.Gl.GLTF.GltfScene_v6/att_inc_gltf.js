@@ -95,31 +95,31 @@ function Utf8ArrayToStr(array)
         c = array[i++];
         switch (c >> 4)
         {
-            case 0:
-            case 1:
-            case 2:
-            case 3:
-            case 4:
-            case 5:
-            case 6:
-            case 7:
-                // 0xxxxxxx
-                out += String.fromCharCode(c);
-                break;
-            case 12:
-            case 13:
-                // 110x xxxx   10xx xxxx
-                char2 = array[i++];
-                out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
-                break;
-            case 14:
-                // 1110 xxxx  10xx xxxx  10xx xxxx
-                char2 = array[i++];
-                char3 = array[i++];
-                out += String.fromCharCode(((c & 0x0F) << 12) |
+        case 0:
+        case 1:
+        case 2:
+        case 3:
+        case 4:
+        case 5:
+        case 6:
+        case 7:
+            // 0xxxxxxx
+            out += String.fromCharCode(c);
+            break;
+        case 12:
+        case 13:
+            // 110x xxxx   10xx xxxx
+            char2 = array[i++];
+            out += String.fromCharCode(((c & 0x1F) << 6) | (char2 & 0x3F));
+            break;
+        case 14:
+            // 1110 xxxx  10xx xxxx  10xx xxxx
+            char2 = array[i++];
+            char3 = array[i++];
+            out += String.fromCharCode(((c & 0x0F) << 12) |
                     ((char2 & 0x3F) << 6) |
                     ((char3 & 0x3F) << 0));
-                break;
+            break;
         }
     }
 
@@ -172,6 +172,28 @@ function readChunk(dv, bArr, arrayBuffer, offset)
     }
 
     return chunk;
+}
+
+const COMPONENT_ARRAYS = { "5120": Int8Array, "5121": Uint8Array, "5122": Int16Array, "5123": Uint16Array, "5125": Uint32Array, "5126": Float32Array };
+
+function readPackedArray(dataView, view, byteOffset, componentType, num)
+{
+    const ArrayType = COMPONENT_ARRAYS[componentType];
+    const start = dataView.byteOffset + (view.byteOffset || 0) + (byteOffset || 0);
+
+    // slice, because typed arrays can not start at unaligned offsets
+    return new ArrayType(dataView.buffer.slice(start, start + num * ArrayType.BYTES_PER_ELEMENT));
+}
+
+function applySparseValues(dataView, views, acc, dataBuff, numComps)
+{
+    const sparse = acc.sparse;
+    const indices = readPackedArray(dataView, views[sparse.indices.bufferView], sparse.indices.byteOffset, sparse.indices.componentType, sparse.count);
+    const values = readPackedArray(dataView, views[sparse.values.bufferView], sparse.values.byteOffset, acc.componentType, sparse.count * numComps);
+
+    for (let i = 0; i < sparse.count; i++)
+        for (let j = 0; j < numComps; j++)
+            dataBuff[indices[i] * numComps + j] = values[i * numComps + j];
 }
 
 function loadAnims(gltf)
@@ -233,6 +255,8 @@ function loadAnims(gltf)
                 {
                     numComps = bufferOut.length / bufferIn.length; // is this really the way to find out ? cant find any other way,except number of morph targets, but not really connected...
                     // if (numComps != 1) console.log("numcomps scalar", numComps, accOut, an);
+
+                    if (sampler.interpolation === "CUBICSPLINE") numComps /= 3;
                 }
                 else op.log("[] UNKNOWN accOut.type", accOut.type);
 
@@ -243,7 +267,6 @@ function loadAnims(gltf)
                 for (let k = 0; k < numComps; k++)
                 {
                     const newAnim = new CABLES.Anim();
-                    // newAnim.name=an.name;
                     newAnim.name = chan.target.path + " " + k;
 
                     newAnim.batchMode = true;
@@ -257,12 +280,10 @@ function loadAnims(gltf)
                     for (let k = 0; k < numComps; k++) anims[k].defaultEasing = CABLES.Anim.EASING_CUBICSPLINE;
                 else op.warn("unknown interpolation", sampler.interpolation);
 
-                // console.log(bufferOut)
-
-                // if there is no keyframe for time 0 copy value of first keyframe at time 0
+                const firstValueIdx = sampler.interpolation === "CUBICSPLINE" ? numComps : 0;
                 if (bufferIn[0] !== 0.0)
                     for (let k = 0; k < numComps; k++)
-                        anims[k].setValue(0, bufferOut[0 * numComps + k]);
+                        anims[k].setValue(0, bufferOut[firstValueIdx + k]);
 
                 for (let j = 0; j < bufferIn.length; j++)
                 {
@@ -277,8 +298,6 @@ function loadAnims(gltf)
                             const key = anims[k].setValue(bufferIn[j], bufferOut[idx + numComps]);
                             key.bezTangIn = bufferOut[idx];
                             key.bezTangOut = bufferOut[idx + (numComps * 2)];
-
-                            // console.log(an.name,k,bufferOut[idx+1]);
                         }
                         else
                         {
@@ -425,7 +444,6 @@ function parseGltf(arrayBuffer)
 
     op.setUiError("gltfdraco", null);
     op.setUiError("gltfktx", null);
-    op.setUiError("sparse", null);
 
     if (views)
     {
@@ -433,9 +451,6 @@ function parseGltf(arrayBuffer)
         {
             const acc = accessors[i];
             const view = views[acc.bufferView];
-            if (acc.sparse)
-                op.setUiError("sparse", "Sparse accessors not supported: Disable sparse optimization in your exporter!", 1);
-
             let numComps = 0;
             if (acc.type == "SCALAR") numComps = 1;
             else if (acc.type == "VEC2") numComps = 2;
@@ -458,14 +473,25 @@ function parseGltf(arrayBuffer)
 
             if (chunks[1].dataView)
             {
-                if (view)
+                if (view || acc.sparse)
                 {
                     const num = acc.count * numComps;
-                    let accPos = (view.byteOffset || 0) + (acc.byteOffset || 0);
-                    let stride = view.byteStride || 0;
+                    let accPos = 0;
+                    let stride = 0;
                     let dataBuff = null;
 
-                    if (acc.componentType == 5126 || acc.componentType == 5125) // 4byte FLOAT or INT
+                    if (view)
+                    {
+                        accPos = (view.byteOffset || 0) + (acc.byteOffset || 0);
+                        stride = view.byteStride || 0;
+                    }
+
+                    if (!view) // sparse accessors without a bufferView start with zeros
+                    {
+                        dataBuff = new COMPONENT_ARRAYS[acc.componentType](num);
+                        dataBuff.cblStride = numComps;
+                    }
+                    else if (acc.componentType == 5126 || acc.componentType == 5125) // 4byte FLOAT or INT
                     {
                         stride = stride || 4;
 
@@ -546,7 +572,9 @@ function parseGltf(arrayBuffer)
                         console.error("unknown component type", acc.componentType);
                     }
 
-                    const normalizedMax = { "5120": 127, "5121": 255, "5122": 32767, "5123": 65535 } [acc.componentType];
+                    if (acc.sparse) applySparseValues(chunks[1].dataView, views, acc, dataBuff, numComps);
+
+                    const normalizedMax = { "5120": 127, "5121": 255, "5122": 32767, "5123": 65535 }[acc.componentType];
                     if (acc.normalized && normalizedMax)
                     {
                         // -128 and -32768 would be slightly below -1

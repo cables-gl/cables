@@ -93,6 +93,9 @@ let gltfMesh = class
         }
         else
         {
+            if (this.primitive == this.TRIANGLE_STRIP || this.primitive == this.TRIANGLE_FAN)
+                this.convertToTriangles(gltf.json.accessors[prim.attributes.POSITION].count);
+
             gltf.loadingMeshes--;
             this.fillGeomAttribs(gltf, this.geom, prim.attributes);
 
@@ -122,6 +125,23 @@ let gltfMesh = class
             }
             if (finished) finished(this);
         }
+    }
+
+    convertToTriangles(numVertices)
+    {
+        let source = this.geom.verticesIndices;
+        if (!source.length) source = Array.from({ "length": numVertices }, (v, i) => { return i; });
+
+        const indices = [];
+        for (let i = 0; i < source.length - 2; i++)
+        {
+            if (this.primitive == this.TRIANGLE_FAN) indices.push(source[i + 1], source[i + 2], source[0]);
+            else if (i % 2 == 0) indices.push(source[i], source[i + 1], source[i + 2]);
+            else indices.push(source[i], source[i + 2], source[i + 1]);
+        }
+
+        this.geom.verticesIndices = new Uint32Array(indices);
+        this.primitive = this.TRIANGLES;
     }
 
     calcVertexColors(arr, numComps)

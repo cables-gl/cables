@@ -252,7 +252,7 @@
         {
             "author": "pandur",
             "date": 1798380909977,
-            "message": "matrix support/texcoords/quantized/animation switching fixes/tweaks",
+            "message": "matrix support/texcoords/quantized/animation switching/triangle strips+fans/sparse accessors/cubicspline fixes/tweaks",
             "type": "bugfix"
         }
     ],
