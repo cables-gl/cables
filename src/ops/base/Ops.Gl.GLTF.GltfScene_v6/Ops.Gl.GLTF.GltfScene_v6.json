@@ -242,6 +242,12 @@
             "date": 1798378861350,
             "message": "correct colors: base color factor is converted from linear to srgb, vertex colors match the material shaders, vertex alpha is no longer converted",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1798380375398,
+            "message": "Calc Normals: Auto and Mikkt are merged, missing normals are always calculated, all missing tangents use mikktspace",
+            "type": "improvement"
         }
     ],
     "coreLibs": [
@@ -364,7 +370,6 @@
                 "values": [
                     "Auto",
                     "Force Smooth",
-                    "Mikkt",
                     "Never"
                 ]
             },

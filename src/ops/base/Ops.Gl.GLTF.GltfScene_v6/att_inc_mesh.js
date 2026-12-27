@@ -219,41 +219,31 @@ let gltfMesh = class
 
         geo.name = geom.name;
         if (geo.verticesIndices.length) geo.unIndex(false, true);
-        if (!this.hasMorphTargets)
+
+        let tangents = null;
+        try
         {
-            if (window.MIKKTSPACE &&
-                geo.vertices &&
-                geo.vertexNormals &&
-                geo.texCoords &&
-                (geo.vertices.length / 3) == (geo.vertexNormals.length / 3) &&
-                (geo.vertices.length / 3) == (geo.texCoords.length / 2) // &&
-            )
-            {
-                try
-                {
-                    const a = MIKKTSPACE.generateTangents(geo.vertices, geo.vertexNormals, geo.texCoords);
-                    geo.tangents = a;
-                    // console.log("text",geo.tangents);
-                }
-                catch (e) { console.log("mikkt error", e); }
-
-                return geo;
-            }
-            else
-            {
-                console.log("not all attribs for tang calc", this.name);
-
-                if (!geo.vertices) console.log("no verts");
-                if (!geo.vertexNormals) console.log("no vertNorms");
-                if (!geo.texCoords) console.log("no texcoords");
-                if ((geo.vertices.length / 3) != (geo.vertexNormals.length / 3)) console.log("wrong length");
-                if ((geo.vertices.length / 3) != (geo.texCoords.length / 2)) console.log("wrong texcoord length");
-            }
+            tangents = MIKKTSPACE.generateTangents(new Float32Array(geo.vertices), new Float32Array(geo.vertexNormals), new Float32Array(geo.texCoords));
         }
-        else console.log("has targets...");
+        catch (e)
+        {
+            console.log("mikkt error", this.name, e);
+            return geom;
+        }
 
+        if (!this.hasMorphTargets || !geom.isIndexed())
+        {
+            geo.tangents = tangents;
+            return geo;
+        }
+
+        const indexed = new Float32Array(geom.vertices.length / 3 * 4);
+        for (let i = 0; i < geom.verticesIndices.length; i++)
+            for (let j = 0; j < 4; j++)
+                indexed[geom.verticesIndices[i] * 4 + j] = tangents[i * 4 + j];
+
+        geom.tangents = indexed;
         return geom;
-
     }
 
     setGeom(geom)
@@ -284,13 +274,23 @@ let gltfMesh = class
 
             if (this.primitive == this.TRIANGLES)
             {
-                if (!window.MIKKTSPACE) console.log("GLTF mikktspace not loaded");
-
-                if (inCalcNormals.get() == "Force Smooth" || inCalcNormals.get() == false) geom.calculateNormals();
-                else if (!geom.vertexNormals.length && inCalcNormals.get() == "Auto") geom.calculateNormals({ "smooth": false });
-                else if (inCalcNormals.get() == "Mikkt" && (!geom.tangents.length))
+                if (inCalcNormals.get() != "Never")
                 {
-                    geom = this.geomMikkt(geom);
+                    const forceSmooth = inCalcNormals.get() == "Force Smooth";
+                    if (forceSmooth || !geom.vertexNormals.length)
+                    {
+                        // new array, the one from the file can be shared by several primitives
+                        geom.vertexNormals = [];
+
+                        // flat normals need unindexed vertices, morph targets would not fit anymore
+                        const flat = !forceSmooth && !this.hasMorphTargets && geom.isIndexed();
+                        geom.calculateNormals({ "smooth": !flat });
+
+                        // tangents of the file do not fit the new normals
+                        geom.tangents = [];
+                    }
+
+                    if (!geom.tangents.length) geom = this.geomMikkt(geom);
                 }
 
                 if ((!geom.biTangents || geom.biTangents.length == 0) && geom.tangents)
@@ -335,10 +335,6 @@ let gltfMesh = class
                     }
                 }
 
-                if (geom.tangents.length === 0 && inCalcNormals.get() != "Never")
-                {
-                    geom.calcTangentsBitangents();
-                }
             }
             else
             {
