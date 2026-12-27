@@ -81,7 +81,9 @@ const gltfNode = class
 
     updateMatrix()
     {
-        mat4.identity(this.mat);
+        if (this._node.matrix) mat4.copy(this.mat, this._node.matrix);
+        else mat4.identity(this.mat);
+
         if (this._node.translation) mat4.translate(this.mat, this.mat, this._node.translation);
 
         if (this._node.rotation)

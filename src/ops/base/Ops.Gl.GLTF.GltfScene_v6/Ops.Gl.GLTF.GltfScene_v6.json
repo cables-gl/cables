@@ -251,8 +251,8 @@
         },
         {
             "author": "pandur",
-            "date": 1798380808256,
-            "message": "KHR_texture_transform: fix vertical offset",
+            "date": 1798380909977,
+            "message": "matrix support/texcoords fixes/tweaks",
             "type": "bugfix"
         }
     ],
