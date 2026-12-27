@@ -248,6 +248,12 @@
             "date": 1798380375398,
             "message": "Calc Normals: Auto and Mikkt are merged, missing normals are always calculated, all missing tangents use mikktspace",
             "type": "improvement"
+        },
+        {
+            "author": "pandur",
+            "date": 1798380808256,
+            "message": "KHR_texture_transform: fix vertical offset",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [

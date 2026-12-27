@@ -101,12 +101,11 @@ let GltfMaterial = class
 
                 if (this.json.pbrMetallicRoughness.baseColorTexture.extensions && this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform)
                 {
-                    this.texTransform = [
-                        this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform.scale[0],
-                        this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform.scale[1],
-                        this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform.offset[0],
-                        this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform.offset[1]
-                    ];
+                    const transform = this.json.pbrMetallicRoughness.baseColorTexture.extensions.KHR_texture_transform;
+                    const scale = transform.scale || [1, 1];
+                    const offset = transform.offset || [0, 0];
+
+                    this.texTransform = [scale[0], scale[1], offset[0], offset[1]];
                 }
             }
             if (this.json.pbrMetallicRoughness.hasOwnProperty("metallicRoughnessTexture"))
@@ -232,8 +231,15 @@ let GltfMaterial = class
                 }
             }
 
-            if (uniTexTrans && this.texTransform)
-                uniTexTrans.setValue(this.texTransform);
+            if (uniTexTrans)
+            {
+                const [scaleX, scaleY, offsetX, offsetY] = this.texTransform;
+
+                // materials flip y before the transform, gltf expects it after
+                const flippedOffsetY = 1 - scaleY - offsetY;
+
+                uniTexTrans.setValue([scaleX, scaleY, offsetX, currentShader.hasDefine("FLIP_TEX") ? offsetY : flippedOffsetY]);
+            }
 
             if (uniTexDiff && uniTexDiff.isValidLoc())
                 currentShader.setUniformTexture(currentShader.materialPropUniforms.diffuseTexture, (this._matTexDiffuse || whiteTex).tex, cgl.gl.TEXTURE_2D);

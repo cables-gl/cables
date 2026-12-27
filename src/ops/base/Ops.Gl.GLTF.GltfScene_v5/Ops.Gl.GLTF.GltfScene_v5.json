@@ -230,6 +230,12 @@
             "date": 1797945497015,
             "message": "primitives without indices were empty with Calc Normals Mikkt",
             "type": "bugfix"
+        },
+        {
+            "author": "pandur",
+            "date": 1798380807792,
+            "message": "KHR_texture_transform: fix vertical offset, fix crash when scale or offset is missing",
+            "type": "bugfix"
         }
     ],
     "coreLibs": [
