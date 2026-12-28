@@ -7,9 +7,9 @@
     "docs": {
         "ports": []
     },
+    "exampleProjectId": "Qf2SxE",
     "id": "a16c565a-574d-48d2-a95e-1bdce96dc00f",
     "isReleased": true,
-    "issues": "",
     "layout": {
         "portsIn": [
             {
@@ -32,6 +32,5 @@
         "pink",
         "missing",
         "placeholder"
-    ],
-    "youtubeids": []
+    ]
 }
