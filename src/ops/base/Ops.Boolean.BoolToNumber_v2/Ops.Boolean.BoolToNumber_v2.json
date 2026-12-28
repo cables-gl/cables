@@ -4,18 +4,17 @@
         {
             "author": "pandur",
             "date": 1572940876805,
-            "message": "Ops.Value.ValueToggle renamed to Ops.Value.ToggleNumber"
-        },
-        {
-            "author": "pandur",
-            "date": 1701853477499,
-            "message": "Ops.Value.ToggleNumber renamed to Ops.Number.ToggleNumber",
-            "type": "rename"
+            "message": "created op",
+            "type": "new op"
         }
     ],
     "created": 1558014712164,
     "docs": {
         "ports": [
+            {
+                "name": "Use Value 1",
+                "text": "When `false` `Value 0` will be used, `Value 1` otherwise"
+            },
             {
                 "name": "Value 0",
                 "text": "The default value which will be used (when `Use Value 1` is not set)."
@@ -25,15 +24,12 @@
                 "text": "The value to be used (when `Use Value 1` is checked)."
             },
             {
-                "name": "Use Value 1",
-                "text": "When `false` `Value 0` will be used, `Value 1` otherwise"
-            },
-            {
                 "name": "Out Value",
                 "text": "Either `Value 0` or `Value 1`"
             }
         ]
     },
+    "exampleProjectId": "6aQQxE",
     "id": "400eea7d-5a68-4dda-a94d-2bb2ee7c2331",
     "isReleased": true,
     "layout": {
