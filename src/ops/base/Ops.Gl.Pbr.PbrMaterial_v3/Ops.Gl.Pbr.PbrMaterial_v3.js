@@ -28,6 +28,13 @@ const inThinFilmThickness = op.inFloat("Thin Film Thickness (nm)", 600.0);
 const inTFThicknessTexMin = op.inFloat("Thickness Tex Min", 300.0);
 const inTFThicknessTexMax = op.inFloat("Thickness Tex Max", 600.0);
 
+const inUseGlitter = op.inValueBool("Use Glitter", false);
+const inGlitterIntensity = op.inFloatSlider("Glitter Mix", 1.0);
+const inGlitterDensity = op.inFloatSlider("Glitter Density", 1.0);
+const inGlitterCellSize = op.inFloatSlider("Glitter Cell Size", 0.25);
+const inGlitterRoughness = op.inFloatSlider("Glitter Roughness", 0.3);
+const inGlitterEnvRoughness = op.inFloatSlider("Glitter Lookup Roughness", 0.3);
+
 const inTonemapping = op.inSwitch("Tonemapping", ["None", "sRGB", "HejiDawson", "Photographic"], "sRGB");
 const inTonemappingExposure = op.inFloat("Exposure", 1.0);
 
@@ -58,6 +65,7 @@ const inTexNormal = op.inTexture("Normal map");
 const inTexHeight = op.inTexture("Height");
 const inLightmap = op.inTexture("Lightmap");
 const inTexThinFilm = op.inTexture("Thin Film");
+const inTexGlitterMask = op.inTexture("Glitter Mask");
 
 const inDiffuseIntensity = op.inFloat("Diffuse Intensity", 1.0);
 const inSpecularIntensity = op.inFloat("Specular Intensity", 1.0);
@@ -89,11 +97,13 @@ inEmissiveR.setUiAttribs({ "colorPick": true });
 op.setPortGroup("Shader Parameters", [inRoughness, inMetalness, inAlphaMode]);
 op.setPortGroup("Emission", [inEmissiveR, inEmissiveG, inEmissiveB, inEmissiveStrength, inTexEmission]);
 op.setPortGroup("Advanced Shader Parameters", [inToggleGR, inToggleNMGR, inUseVertexColours, inVertexColourMode, inHeightDepth, inUseOptimizedHeight, inDoubleSided]);
-op.setPortGroup("Textures", [inTexAlbedo, inTexRM, inTexAO, inTexNormal, inTexHeight, inLightmap, inTexThinFilm]);
+op.setPortGroup("Textures", [inTexAlbedo, inTexRM, inTexAO, inTexNormal, inTexHeight, inLightmap, inTexThinFilm, inTexGlitterMask]);
 op.setPortGroup("Lighting", [inDiffuseIntensity, inSpecularIntensity, inLightmapIntensity, inLightmapRGBE, inLightmapAO, inTexIBLLUT, inTexIrradiance, inTexPrefiltered, inMipLevels]);
 op.setPortGroup("Tonemapping", [inTonemapping, inTonemappingExposure]);
 op.setPortGroup("Clear Coat", [inUseClearCoat, inClearCoatIntensity, inClearCoatRoughness, inUseNormalMapForCC, inTexClearCoatNormal]);
 op.setPortGroup("Thin Film Iridescence", [inUseThinFilm, inThinFilmIntensity, inThinFilmIOR, inThinFilmThickness, inTFThicknessTexMin, inTFThicknessTexMax]);
+op.setPortGroup("Glitter", [inUseGlitter, inGlitterIntensity, inGlitterDensity, inGlitterCellSize, inGlitterRoughness, inGlitterEnvRoughness]);
+
 // globals
 let PBRShader = new CGL.Shader(cgl, "PBRShader", this);
 PBRShader.setModules(["MODULE_VERTEX_POSITION", "MODULE_COLOR", "MODULE_BEGIN_FRAG", "MODULE_VERTEX_MODELVIEW"]);
@@ -174,6 +184,7 @@ const inHeightUniform = new CGL.Uniform(PBRShader, "t", "_HeightMap");
 const inLightmapUniform = new CGL.Uniform(PBRShader, "t", "_Lightmap");
 const inLightmapIntensityUniform = new CGL.Uniform(PBRShader, "f", "lightmapIntensity", inLightmapIntensity);
 const inTexThinFilmUniform = new CGL.Uniform(PBRShader, "t", "_ThinFilmMap");
+const inTexGlitterMaskUniform = new CGL.Uniform(PBRShader, "t", "_GlitterMask");
 
 const inDiffuseColor = new CGL.Uniform(PBRShader, "4f", "_Albedo", inDiffuseR, inDiffuseG, inDiffuseB, inDiffuseA);
 const inRoughnessUniform = new CGL.Uniform(PBRShader, "f", "_Roughness", inRoughness);
@@ -191,6 +202,12 @@ const inThinFilmThicknessUniform = new CGL.Uniform(PBRShader, "f", "_ThinFilmThi
 const inTFThicknessTexMinUniform = new CGL.Uniform(PBRShader, "f", "_TFThicknessTexMin", inTFThicknessTexMin);
 const inTFThicknessTexMaxUniform = new CGL.Uniform(PBRShader, "f", "_TFThicknessTexMax", inTFThicknessTexMax);
 const inUnlitUniform = new CGL.Uniform(PBRShader, "f", "_Unlit", 0);
+
+const inGlitterIntensityUniform = new CGL.Uniform(PBRShader, "f", "_GlitterIntensity", inGlitterIntensity);
+const inGlitterRoughnessUniform = new CGL.Uniform(PBRShader, "f", "_GlitterRoughness", inGlitterRoughness);
+const inGlitterCellSizeUniform = new CGL.Uniform(PBRShader, "f", "_GlitterCellSize", inGlitterCellSize);
+const inGlitterEnvRoughnessUniform = new CGL.Uniform(PBRShader, "f", "_GlitterEnvRoughness", inGlitterEnvRoughness);
+const inGlitterDensityUniform = new CGL.Uniform(PBRShader, "f", "_GlitterDensity", inGlitterDensity);
 
 const inPCOrigin = new CGL.Uniform(PBRShader, "3f", "_PCOrigin", [0, 0, 0]);
 const inPCboxMin = new CGL.Uniform(PBRShader, "3f", "_PCboxMin", [-1, -1, -1]);
@@ -241,7 +258,9 @@ inTexAO.onChange =
     inUseThinFilm.onChange =
     inTexFlip.onChange =
     inLightmapAO.onChange =
-    inVertexColourMode.onChange = updateDefines;
+    inVertexColourMode.onChange =
+    inTexGlitterMask.onChange =
+    inUseGlitter.onChange = updateDefines;
 
 inTexAO.onLinkChanged =
     inTexRM.onLinkChanged = () =>
@@ -270,6 +289,7 @@ function updateDefines()
     PBRShader.toggleDefine("EMISSION_SRGB", inTexEmission.get() && inTexEmission.get().pixelFormat == "SRGBA 8bit ubyte");
     PBRShader.toggleDefine("USE_THIN_FILM_MAP", inTexThinFilm.get());
     PBRShader.toggleDefine("FLIP_TEX", inTexFlip.get());
+    PBRShader.toggleDefine("USE_GLITTER", inUseGlitter.get());
 
     // VERTEX_COLORS
     PBRShader.toggleDefine("VCOL_COLOUR", inVertexColourMode.get() === "colour");
@@ -292,6 +312,8 @@ function updateDefines()
     PBRShader.toggleDefine("USE_AO_TEX", inTexAO.get());
     inRoughness.setUiAttribs({ "greyout": inTexRM.isLinked() });
     inMetalness.setUiAttribs({ "greyout": inTexRM.isLinked() });
+
+    PBRShader.toggleDefine("USE_GLITTER_MASK", inTexGlitterMask.get());
 
     // lightmaps
     PBRShader.toggleDefine("VERTEX_COLORS", inUseVertexColours.get());
@@ -517,6 +539,7 @@ function doRender()
     if (inLightmap.get()) PBRShader.pushTexture(inLightmapUniform, inLightmap.get().tex);
     if (inTexClearCoatNormal.get()) PBRShader.pushTexture(inCCNormalUniform, inTexClearCoatNormal.get().tex);
     if (inTexThinFilm.get()) PBRShader.pushTexture(inTexThinFilmUniform, inTexThinFilm.get().tex);
+    if (inTexGlitterMask.get()) PBRShader.pushTexture(inTexGlitterMaskUniform, inTexGlitterMask.get().tex);
 
     updateLights();
     updateLightUniforms();
