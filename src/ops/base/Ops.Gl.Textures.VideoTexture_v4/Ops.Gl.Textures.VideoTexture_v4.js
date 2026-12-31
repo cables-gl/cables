@@ -70,14 +70,17 @@ volume.onChange =
 
 tfilter.onChange = wrap.onChange = () =>
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
     tex = null;
 };
 
 op.onDelete = () =>
 {
-    if (tex)tex.delete();
-    videoElement.remove();
+    clearTimeout(timeout);
+    if (tex) tex.delete();
+    videoElement.pause();
+    videoElement.removeAttribute("src");
+    videoElement.load();
 };
 
 inExec.onTriggered = () =>
@@ -102,7 +105,7 @@ inExec.onTriggered = () =>
 
 function reInitTexture()
 {
-    if (tex)tex.delete();
+    if (tex) tex.delete();
 
     cgl_filter = CGL.Texture.FILTER_NEAREST;
     if (tfilter.get() == "linear") cgl_filter = CGL.Texture.FILTER_LINEAR;
@@ -213,6 +216,7 @@ function updateTexture()
 
     if (!filename.get())
     {
+        if (tex) tex.delete();
         tex = null;
         textureOut.set(emptyTexture);
         return;
@@ -220,7 +224,7 @@ function updateTexture()
 
     if (!videoElementPlaying) return;
 
-    if (!tex)reInitTexture();
+    if (!tex) reInitTexture();
     if (tex.width != videoElement.videoWidth || tex.height != videoElement.videoHeight)
     {
         // op.log("video size", videoElement.videoWidth, videoElement.videoHeight);
@@ -351,7 +355,11 @@ function embedVideo(force)
             addedListeners = true;
             videoElement.addEventListener("canplaythrough", initVideo, true);
             videoElement.addEventListener("loadedmetadata", loadedMetaData);
-            videoElement.addEventListener("ended", () => { outEnded.trigger(); }, true);
+            videoElement.addEventListener("ended", () =>
+            {
+                outEnded.trigger();
+                console.log("video ended");
+            }, true);
             videoElement.addEventListener("playing", function () { videoElementPlaying = true; }, true);
             videoElement.onerror = function ()
             {
