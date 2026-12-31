@@ -35,6 +35,16 @@ UNI vec4 _Albedo;
     UNI float _TFThicknessTexMax;
 #endif
 
+#ifdef USE_GLITTER
+    UNI float _GlitterIntensity;
+    UNI float _GlitterRoughness;
+    UNI float _GlitterCellSize;
+    UNI float _GlitterEnvRoughness;
+    UNI float _GlitterDensity;
+    #ifdef USE_GLITTER_MASK
+        UNI sampler2D _GlitterMask;
+    #endif
+#endif
 
 #ifdef USE_AO_TEX
     UNI sampler2D _AOMap;
@@ -384,6 +394,26 @@ vec3 evalIridescence(float outsideIOR, float eta2, float cosTheta1, float thinFi
 }
 #endif
 
+#ifdef USE_GLITTER
+// from https://github.com/BabylonJS/Babylon.js/blob/5e6321d887637877d8b28b417410abbbeb651c6e/src/Shaders/ShadersInclude/importanceSampling.fx
+vec3 hemisphereCosSample(vec2 u, float scale)
+{
+    float phi = 2. * PI * u.x;
+
+    float cosTheta2 = 1. - u.y * scale;
+    float cosTheta = sqrt(cosTheta2);
+    float sinTheta = sqrt(1. - cosTheta2);
+
+    return vec3(sinTheta * cos(phi), sinTheta * sin(phi), cosTheta);
+}
+// from https://www.shadertoy.com/view/Msf3WH (MIT, Inigo Quilez)
+vec2 hash(vec2 p)
+{
+	p = vec2(dot(p,vec2(127.1,311.7)), dot(p,vec2(269.5,183.3)));
+	return -1.0 + 2.0*fract(sin(p)*43758.5453123);
+}
+#endif
+
 {{PBR_FRAGMENT_HEAD}}
 void main()
 {
@@ -589,6 +619,37 @@ void main()
     // combine IBL
     col.rgb = directLighting;
     #ifdef USE_ENVIRONMENT_LIGHTING
+        #ifdef USE_GLITTER
+            // TODO: very basic, should be improved in the future
+            #ifdef USE_GLITTER_MASK
+                vec3 gMask          = texture(_GlitterMask, UV0).rgb;
+                float gDensity      = 1.0 - gMask.r;
+                float gRoughness    = gMask.g;
+                float gEnvRoughness = gMask.b;
+            #else
+                float gRoughness    = _GlitterRoughness;
+                float gEnvRoughness = _GlitterEnvRoughness;
+                float gDensity      = _GlitterDensity;
+            #endif
+            vec3 gRand  = hemisphereCosSample(abs(hash(round(texCoord.xy*1000.0*_GlitterCellSize)/1000.0*_GlitterCellSize)), gRoughness);
+            vec3 gRandN = normalize(TBN * gRand);
+            vec3 gR     = reflect(-V, gRandN);
+            #ifdef USE_PARALLAX_CORRECTION
+                gR      = BoxProjection(gR, FragPos.xyz, _PCOrigin, _PCboxMin, _PCboxMax);
+            #endif
+            #ifndef DONT_USE_GR
+                gEnvRoughness = max(gEnvRoughness * gEnvRoughness, geometricRoughnessFactor);
+            #endif
+            float gMip        = (gEnvRoughness * gEnvRoughness) * MAX_REFLECTION_LOD;
+            vec3 gPrefiltered = DecodeRGBE8(SAMPLETEX(_prefilteredEnvironmentColour, gR, gMip)) * specularIntensity;
+            float gNdotV      = max(dot(gRandN, V), 0.0);
+
+            vec2 gBRDF = texture(IBL_BRDF_LUT, vec2(gNdotV, 0.0)).xy;
+            vec3 gE    = mix(gBRDF.xxx, gBRDF.yyy, F0);
+            vec3 gFr   = gE * gPrefiltered;
+            gFr *= specOcclusion * horizonOcclusion;
+            Fr   = mix(Fr + gFr * gDensity, mix(Fr, gFr, gDensity), _GlitterIntensity);
+        #endif
 
         col.rgb += Fr + Fd;
 
