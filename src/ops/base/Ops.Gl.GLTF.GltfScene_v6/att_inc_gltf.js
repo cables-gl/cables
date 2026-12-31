@@ -285,7 +285,7 @@ function loadAnims(gltf)
                 const firstValueIdx = sampler.interpolation === "CUBICSPLINE" ? numComps : 0;
                 if (bufferIn[0] !== 0.0)
                     for (let k = 0; k < numComps; k++)
-                        anims[k].setValue(0, bufferOut[firstValueIdx + k]);
+                        anims[k].setValue(0, bufferOut[firstValueIdx + k]).setEasing(CABLES.Anim.EASING_ABSOLUTE);
 
                 for (let j = 0; j < bufferIn.length; j++)
                 {
@@ -298,8 +298,14 @@ function loadAnims(gltf)
                             const idx = ((j * numComps) * 3 + k);
 
                             const key = anims[k].setValue(bufferIn[j], bufferOut[idx + numComps]);
-                            key.bezTangIn = bufferOut[idx];
-                            key.bezTangOut = bufferOut[idx + (numComps * 2)];
+                            const tangentIn = bufferOut[idx];
+                            const tangentOut = bufferOut[idx + (numComps * 2)];
+
+                            // gltf tangents are change per second, core keys use bezier handles relative to the key
+                            const handleIn = j > 0 ? (bufferIn[j] - bufferIn[j - 1]) / 3 : 0;
+                            const handleOut = j < bufferIn.length - 1 ? (bufferIn[j + 1] - bufferIn[j]) / 3 : 0;
+                            key.bezCp1 = [-handleIn, -handleIn * tangentIn];
+                            key.bezCp2 = [handleOut, handleOut * tangentOut];
                         }
                         else
                         {
