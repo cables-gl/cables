@@ -43,6 +43,18 @@ export class Uniform extends CgUniform
     /** @type {WebGLUniformLocation|null} */
     #loc = null;
 
+    /**
+     * @param {Shader | CgShader} __shader
+     * @param {string} __type
+     * @param {string} __name
+     * @param {number | number[] | Port} [_value]
+     * @param {Port} [_port2]
+     * @param {Port} [_port3]
+     * @param {Port} [_port4]
+     * @param {string} [_structUniformName]
+     * @param {string} [_structName]
+     * @param {undefined} [_propertyName]
+    */
     constructor(__shader, __type, __name, _value, _port2, _port3, _port4, _structUniformName, _structName, _propertyName)
     {
         super(__shader, __type, __name, _value, _port2, _port3, _port4, _structUniformName, _structName, _propertyName);
@@ -344,9 +356,6 @@ export class Uniform extends CgUniform
         this.#updateLoc();
 
         if (!this._value) return;
-        // if(!this._value)
-        // console.log("updateValueArrayF", this._value);
-        // console.trace("updateValueArrayF", this._value);
         this._shader.getCgl().gl.uniform1fv(this.#loc, this._value);
         this._cgl.perfProfiler.count("uniformUpdate");
         this.needsUpdate = false;
@@ -423,12 +432,6 @@ export class Uniform extends CgUniform
 
     updateValue4F()
     {
-        // if (!this._isValidLoc())
-        // {
-        //     this.#loc = this._shader.getCgl().gl.getUniformLocation(this._shader.getProgram(), this._name);
-        // this._cgl.perfProfiler.count("uniformGet");
-        //     this._cgl.profileData.profileShaderGetUniformName = this._name;
-        // }
         this.#updateLoc();
 
         if (!this._value)
